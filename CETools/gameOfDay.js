@@ -1,67 +1,81 @@
 var gameOfDay =
 {
     "game": {
-        "gameType": 1,
-        "platformId": 1954100,
-        "CEId": "d8226935-eb6c-491f-aac2-d6db16691de7",
-        "name": "Bunny Hop : Eggstreme",
-        "header": "https://cdn.akamai.steamstatic.com/steam/apps/1954100/header.jpg?t=1668042474",
+        "gameType": 0,
+        "platformId": 1164860,
+        "CEId": "22078d98-d884-4290-8f25-28971ac85963",
+        "name": "Darkour",
+        "header": "https://cdn.akamai.steamstatic.com/steam/apps/1164860/header.jpg?t=1573502427",
         "genre": [
-            "First-Person"
+            "Platformer"
         ],
-        "tier": 5,
-        "points": 200,
+        "tier": 1,
+        "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 3015,
-        "createdAt": "2022-11-28T01:59:15.000Z",
+        "medianPlaytime": 281,
+        "createdAt": "2022-11-29T17:48:35.000Z",
         "updatedAt": "2026-11-25T04:24:04.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 7,
-        "playersStarted": 11,
-        "playersTotal": 177,
+        "playersCompleted": 13,
+        "playersStarted": 0,
+        "playersTotal": 21,
+        "priceData": {
+            "USD": {
+                "initial": 99,
+                "final": 99,
+                "discountPercent": 0
+            },
+            "EUR": {
+                "initial": 79,
+                "final": 79,
+                "discountPercent": 0
+            },
+            "GBP": {
+                "initial": 79,
+                "final": 79,
+                "discountPercent": 0
+            },
+            "JPY": {
+                "initial": 10000,
+                "final": 10000,
+                "discountPercent": 0
+            },
+            "AUD": {
+                "initial": 150,
+                "final": 150,
+                "discountPercent": 0
+            },
+            "CAD": {
+                "initial": 119,
+                "final": 119,
+                "discountPercent": 0
+            }
+        },
         "milestones": {
-            "primary": 3,
-            "primaryText": "Mad Sprint [100\u2605]\nBeat the gold time on all extreme maps.\n\nModerate Run [60\u2605]\nBeat the gold time on all hard maps.\n\nLight Jog [40\u2605]\nBeat the gold time on all easy and medium maps.",
+            "primary": 1,
+            "primaryText": "Swift Shifts [10\u2605]\nGet an A+ rank in every level. / Collect all lightbulbs.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
             "communityText": "",
-            "achievements": 83
+            "achievements": 12
         },
         "CETags": {
             "genre": [
-                "First Person Movement"
+                "2D Platformer"
             ],
-            "info": [
-                "Free"
-            ]
+            "info": []
         },
         "gameTags": [
-            "Score Attack",
-            "3D Platformer",
-            "First-Person",
-            "Parkour",
-            "Hidden Object",
-            "Singleplayer",
-            "Multiplayer",
-            "Racing",
-            "FPS",
-            "Platformer",
-            "3D",
-            "Colorful",
-            "Stylized",
-            "Relaxing",
             "Action",
-            "Sports",
-            "Nature",
             "Indie",
-            "Free to Play"
+            "Platformer",
+            "2D",
+            "Difficult"
         ],
         "languages": {
-            "english": "I",
-            "french": "I",
-            "russian": "I"
+            "english": "I"
         }
     }
 }
-var gameOfDayDate = '2026-11-28'
+var gameOfDayDate = '2026-11-29'
