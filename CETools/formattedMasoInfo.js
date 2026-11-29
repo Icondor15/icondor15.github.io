@@ -3543,7 +3543,7 @@ var masoData =
     "2231450": {
         "description": "\u2733 Pizza, Pasta, Put it in a box",
         "tier": "2",
-        "owners": 113,
+        "owners": 114,
         "completions": 41,
         "playtime": 59.18821138211382,
         "newestCompletion": "2026-11-19T22:36:50.000Z"
@@ -4504,9 +4504,9 @@ var masoData =
         "description": "\u2733 Silksong",
         "tier": "2",
         "owners": 172,
-        "completions": 43,
-        "playtime": 109.9050387596899,
-        "newestCompletion": "2026-07-18T16:09:38.000Z"
+        "completions": 44,
+        "playtime": 109.97196969696967,
+        "newestCompletion": "2026-11-25T09:00:17.000Z"
     },
     "322170": {
         "description": "\ud83c\udf96\ufe0f \ud83c\udf1f The impossibler game",
@@ -4523,7 +4523,7 @@ var masoData =
     "312520": {
         "description": "\u2606 you're in for a whole new world of rain",
         "tier": "3",
-        "owners": 117,
+        "owners": 118,
         "completions": 3,
         "playtime": 218.23333333333332,
         "newestCompletion": "2026-08-05T23:09:22.000Z"
@@ -4611,9 +4611,9 @@ var masoData =
     "238460": {
         "description": "\ud83c\udf96\ufe0f \u2733 society if cats ruled the world (Co-op)",
         "tier": "0",
-        "owners": 92,
-        "completions": 26,
-        "playtime": 80.62051282051281,
+        "owners": 93,
+        "completions": 27,
+        "playtime": 79.75987654320987,
         "newestCompletion": "2026-03-15T17:22:26.000Z",
         "badges": {
             "count": 1,
