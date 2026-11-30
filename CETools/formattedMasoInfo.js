@@ -175,7 +175,7 @@ var masoData =
     "485510": {
         "description": "\u2733 \u30c0\u30fc\u30af\u30bd\u30a6\u30eb\u3088\u308a\u3082\u826f\u3044",
         "tier": "2",
-        "owners": 60,
+        "owners": 61,
         "completions": 12,
         "playtime": 174.96666666666667,
         "newestCompletion": "2025-07-31T01:32:10.000Z"
@@ -463,7 +463,7 @@ var masoData =
     "435790": {
         "description": "\u2733 Pathfinding Ninja X",
         "tier": "2",
-        "owners": 146,
+        "owners": 147,
         "completions": 53,
         "playtime": 10.852515723270438,
         "newestCompletion": "2026-10-14T08:55:50.000Z"
@@ -528,9 +528,9 @@ var masoData =
         "description": "\ud83c\udf1f Rekt",
         "tier": "5",
         "owners": 120,
-        "completions": 22,
-        "playtime": 35.9780303030303,
-        "newestCompletion": "2026-08-12T19:47:26.000Z"
+        "completions": 23,
+        "playtime": 35.46159420289855,
+        "newestCompletion": "2026-11-18T17:05:49.000Z"
     },
     "785880": {
         "description": "\u2733 New Camera+",
@@ -632,9 +632,9 @@ var masoData =
         "description": "\u272a Unplug Me",
         "tier": "4",
         "owners": 47,
-        "completions": 12,
-        "playtime": 20.23888888888889,
-        "newestCompletion": "2024-08-11T04:03:28.000Z"
+        "completions": 13,
+        "playtime": 19.98974358974359,
+        "newestCompletion": "2026-11-22T12:24:36.000Z"
     },
     "253350": {
         "description": "\u2733 That\"s a lot of content",
@@ -761,7 +761,7 @@ var masoData =
         "tier": "2",
         "owners": 284,
         "completions": 211,
-        "playtime": 248.0092417061612,
+        "playtime": 248.03586097946294,
         "newestCompletion": "2026-09-22T19:58:16.000Z",
         "badges": {
             "count": 2,
@@ -1209,7 +1209,7 @@ var masoData =
         "tier": "5",
         "owners": 210,
         "completions": 73,
-        "playtime": 204.13447488584472,
+        "playtime": 204.134703196347,
         "newestCompletion": "2026-10-27T18:37:41.000Z",
         "badges": {
             "count": 1,
@@ -1365,7 +1365,7 @@ var masoData =
         "tier": "2",
         "owners": 222,
         "completions": 157,
-        "playtime": 20.73662420382165,
+        "playtime": 20.737367303609332,
         "newestCompletion": "2026-07-13T00:08:54.000Z"
     },
     "211260": {
@@ -1535,7 +1535,7 @@ var masoData =
     "447150": {
         "description": "\u272a Hotline Harambe",
         "tier": "4",
-        "owners": 106,
+        "owners": 107,
         "completions": 25,
         "playtime": 64.95133333333334,
         "newestCompletion": "2026-04-15T22:39:05.000Z",
@@ -1745,7 +1745,7 @@ var masoData =
         "tier": "5",
         "owners": 97,
         "completions": 35,
-        "playtime": 52.2495238095238,
+        "playtime": 52.250476190476185,
         "newestCompletion": "2026-08-13T09:02:47.000Z"
     },
     "846870": {
@@ -1988,9 +1988,9 @@ var masoData =
         "description": "\u2606 Visually challenging rhythm gameplay",
         "tier": "3",
         "owners": 123,
-        "completions": 39,
-        "playtime": 91.94572649572649,
-        "newestCompletion": "2026-07-26T06:26:05.000Z",
+        "completions": 40,
+        "playtime": 91.13291666666666,
+        "newestCompletion": "2026-08-31T13:48:54.000Z",
         "badges": {
             "count": 2,
             "points": 12
@@ -2237,7 +2237,7 @@ var masoData =
         "tier": "4",
         "owners": 127,
         "completions": 52,
-        "playtime": 243.5153846153846,
+        "playtime": 243.59839743589743,
         "newestCompletion": "2026-11-15T01:05:20.000Z",
         "badges": {
             "count": 1,
@@ -2757,7 +2757,7 @@ var masoData =
         "tier": "3",
         "owners": 71,
         "completions": 21,
-        "playtime": 197.2246031746032,
+        "playtime": 202.3388888888889,
         "newestCompletion": "2025-07-09T03:28:07.000Z",
         "badges": {
             "count": 2,
@@ -3147,7 +3147,7 @@ var masoData =
     "342610": {
         "description": "\u272a Exponentially increasing opportunities to get dunked on",
         "tier": "4",
-        "owners": 88,
+        "owners": 89,
         "completions": 7,
         "playtime": 241.54999999999998,
         "newestCompletion": "2024-12-06T21:13:47.000Z",
@@ -3345,7 +3345,7 @@ var masoData =
         "tier": "2",
         "owners": 126,
         "completions": 42,
-        "playtime": 87.05753968253968,
+        "playtime": 87.11031746031748,
         "newestCompletion": "2026-11-04T01:01:11.000Z",
         "badges": {
             "count": 3,
@@ -3535,7 +3535,7 @@ var masoData =
     "528720": {
         "description": "\u2733 Hope you got your running shues on!",
         "tier": "2",
-        "owners": 49,
+        "owners": 50,
         "completions": 9,
         "playtime": 19.13518518518519,
         "newestCompletion": "2025-10-15T03:19:41.000Z"
@@ -3545,7 +3545,7 @@ var masoData =
         "tier": "2",
         "owners": 114,
         "completions": 41,
-        "playtime": 59.18821138211382,
+        "playtime": 59.49756097560976,
         "newestCompletion": "2026-11-19T22:36:50.000Z"
     },
     "1442170": {
@@ -4075,7 +4075,7 @@ var masoData =
     "1909770": {
         "description": "\u2606 PAIN CLIMB",
         "tier": "3",
-        "owners": 27,
+        "owners": 28,
         "completions": 4,
         "playtime": 62.8,
         "newestCompletion": "2026-09-06T14:55:53.000Z"
@@ -4139,10 +4139,10 @@ var masoData =
     "2424650": {
         "description": "&quot;She was a sk8er frog&quot;",
         "tier": "1",
-        "owners": 34,
-        "completions": 12,
-        "playtime": 6.849999999999999,
-        "newestCompletion": "2026-07-17T00:46:09.000Z"
+        "owners": 35,
+        "completions": 13,
+        "playtime": 6.537179487179486,
+        "newestCompletion": "2026-11-21T05:25:12.000Z"
     },
     "1887840": {
         "description": "American Assist Mode",
@@ -4311,7 +4311,7 @@ var masoData =
     "1548940": {
         "description": "\ud83c\udf1f DASH: The gap in between these f***ing spikes",
         "tier": "5",
-        "owners": 59,
+        "owners": 60,
         "completions": 3,
         "playtime": 107.83333333333333,
         "newestCompletion": "2025-04-15T21:46:21.000Z",
@@ -4365,7 +4365,7 @@ var masoData =
         "tier": "2",
         "owners": 24,
         "completions": 10,
-        "playtime": 77.87000000000002,
+        "playtime": 78.01833333333335,
         "newestCompletion": "2026-04-08T17:19:22.000Z"
     },
     "1345860": {
@@ -4647,7 +4647,7 @@ var masoData =
     "1761390": {
         "description": "\ud83c\udf96\ufe0f \ud83c\udf1f The Disappearance of your free time",
         "tier": "0",
-        "owners": 19,
+        "owners": 20,
         "completions": 4,
         "playtime": 264.80833333333334,
         "newestCompletion": "2026-03-16T17:15:06.000Z",
@@ -4659,7 +4659,7 @@ var masoData =
     "3288210": {
         "description": "\u272a Maso 101... now in 3D!",
         "tier": "4",
-        "owners": 24,
+        "owners": 25,
         "completions": 9,
         "playtime": 31.67592592592593,
         "newestCompletion": "2026-11-21T16:34:18.000Z"
@@ -4771,7 +4771,7 @@ var masoData =
     "612880": {
         "description": "\u272a schei\u00dfe auf mein chungus leben",
         "tier": "4",
-        "owners": 25,
+        "owners": 26,
         "completions": 6,
         "playtime": 71.01944444444445,
         "newestCompletion": "2025-10-31T20:53:52.000Z"
@@ -4779,7 +4779,7 @@ var masoData =
     "782330": {
         "description": "\ud83c\udf96\ufe0f \ud83c\udf1f The only thing they fear is you.",
         "tier": "0",
-        "owners": 43,
+        "owners": 45,
         "completions": 13,
         "playtime": 89.59615384615384,
         "newestCompletion": "2026-11-26T02:20:57.000Z",
@@ -4799,7 +4799,7 @@ var masoData =
     "2533600": {
         "description": "\ud83c\udf96\ufe0f to kill a god you must first become one",
         "tier": "0",
-        "owners": 10,
+        "owners": 11,
         "completions": 3,
         "playtime": 40.09444444444444,
         "newestCompletion": "2026-08-19T02:48:36.000Z",
