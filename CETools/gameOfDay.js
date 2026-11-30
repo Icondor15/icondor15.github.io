@@ -1,81 +1,47 @@
 var gameOfDay =
 {
     "game": {
-        "gameType": 0,
-        "platformId": 1164860,
-        "CEId": "22078d98-d884-4290-8f25-28971ac85963",
-        "name": "Darkour",
-        "header": "https://cdn.akamai.steamstatic.com/steam/apps/1164860/header.jpg?t=1573502427",
+        "gameType": 1,
+        "platformId": 613920,
+        "CEId": "76574ec1-42df-4488-a511-b9f2d9290e5d",
+        "name": "- Challenge Enthusiasts -",
+        "header": "https://upload.cedb.me/JZj5JD.png",
         "genre": [
-            "Platformer"
+            "Arcade"
         ],
-        "tier": 1,
-        "points": 10,
+        "tier": 0,
+        "points": 0,
         "secondaryPoints": 0,
-        "medianPlaytime": 281,
-        "createdAt": "2022-11-29T17:48:35.000Z",
+        "medianPlaytime": 2,
+        "createdAt": "2022-11-30T16:47:27.000Z",
         "updatedAt": "2026-11-25T04:24:04.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 13,
+        "playersCompleted": 0,
         "playersStarted": 0,
-        "playersTotal": 21,
-        "priceData": {
-            "USD": {
-                "initial": 99,
-                "final": 99,
-                "discountPercent": 0
-            },
-            "EUR": {
-                "initial": 79,
-                "final": 79,
-                "discountPercent": 0
-            },
-            "GBP": {
-                "initial": 79,
-                "final": 79,
-                "discountPercent": 0
-            },
-            "JPY": {
-                "initial": 10000,
-                "final": 10000,
-                "discountPercent": 0
-            },
-            "AUD": {
-                "initial": 150,
-                "final": 150,
-                "discountPercent": 0
-            },
-            "CAD": {
-                "initial": 119,
-                "final": 119,
-                "discountPercent": 0
-            }
-        },
+        "playersTotal": 326,
         "milestones": {
-            "primary": 1,
-            "primaryText": "Swift Shifts [10\u2605]\nGet an A+ rank in every level. / Collect all lightbulbs.",
+            "primary": 0,
+            "primaryText": "",
             "secondary": 0,
             "secondaryText": "",
-            "community": 0,
-            "communityText": "",
-            "achievements": 12
+            "community": 132,
+            "communityText": "Intro Quest\nBe a member of the Steam group and have your Steam and RetroAchievement profiles linked to CE.\n\n\"I'll add it to the backlog.\"\nOwn 365 or more site-listed games.\n\nAdventurer\nEarn 250 points across at least 10 games in the Action-Adventure genre.\n\nAiming Low, Shooting High\nEarn 250 points across at least 10 games in the Vertical Shoot 'Em Up genre.\n\nAppraised for Days\nObtain \"P\" Rank.\n\nArena Champion\nEarn 250 points across at least 10 games in the Arena Shooter genre.\n\nAvatar of Ambition\nObtain any objective in 25 separate T5 games or 50 separate T4 or higher games.\n\nBehind the Scenes (Retiring -> Award)\nGive feedback in an official poll or feedback form.\n\nBrawler\nEarn 250 points across at least 10 games in the Beat 'Em Up genre.\n\nChase the Rainbow\nObtain a role of every color (see verification requirements for specific required colors).\n\nDarkest Soul\nEarn 250 points across at least 10 games in the Souls-like genre.\n\nDeep Thinker\nEarn 250 points across at least 10 games in the Puzzle genre.\n\nEnvironmentally Aware\nEarn 250 points across at least 10 games in the Puzzle Platformer genre.\n\nFearless\nEarn 250 points across at least 10 games in the Horror genre.\n\nFinal Boss\nEarn 250 points across at least 10 games in the Boss Rush genre.\n\nHack Slinging Slasher\nEarn 250 points across at least 10 games in the Hack & Slash genre.\n\nHappy Anniversary\nBe a continuous member of the Discord server for over a year.\n\nHeart of the Cards\nEarn 250 points across at least 10 games in the Deck-Builder genre.\n\nInsert Tired Old Meme Here\nSend over 9000 total messages in the Discord server.\n\nJuggle Act\nEarn 250 points across at least 10 games in the Multitasking genre.\n\nJumpman\nEarn 250 points across at least 10 games in the 2D Platformer genre.\n\nKusogod\nEarn 250 points across at least 10 games in the Awkward Movement genre.\n\nMetroidvaniac\nEarn 250 points across at least 10 games in the Metroidvania genre.\n\nMini-Gamer\nEarn 250 points across at least 10 games in the Mini-Games genre.\n\nMountain Climber\nEarn 250 points across at least 10 games in the Foddian genre.\n\nOlympian\nEarn 250 points across at least 10 games in the Sports genre.\n\nOverwhelmingly Dedicated\nObtain 3,000 or more points in a single category.\n\nPerpetual Motion Machine\nEarn 250 points across at least 10 games in the Autorunner genre.\n\nPersistent Reincarnator\nEarn 250 points across at least 10 games in the Rogue-like genre.\n\nPolyglot\nEarn 250 points across at least 10 games in the Miscellaneous genre.\n\nProven Yourself\nObtain 15 separate objectives whose requirements are to \"Prove yourself\".\n\nQuick Thinker\nEarn 250 points across at least 10 games in the Arcade Puzzler genre.\n\nRun 'n Gunner\nEarn 250 points across at least 10 games in the Run & Gun genre.\n\nScore Attacker\nEarn 250 points across at least 10 games in the Score Attack genre.\n\nSharpshooter\nEarn 250 points across at least 10 games in the First Person Shooter genre.\n\nSideways Shooter\nEarn 250 points across at least 10 games in the Horizontal Shoot 'Em Up genre.\n\nSpatial Navigator\nEarn 250 points across at least 10 games in the 3D Platformer genre.\n\nSticking Around\nEarn 250 points across at least 10 games in the Twin Stick genre.\n\nStomper\nEarn 250 points across at least 10 games in the Action-Platformer genre.\n\nSupporter (Retiring -> Award)\nHave one of the Patreon Supporter roles or the Nitro Booster role.\n\nSwinger\nEarn 250 points across at least 10 games in the Grappler genre.\n\nSymphony Master\nEarn 250 points across at least 10 games in the Rhythm genre.\n\nTable Turner\nEarn 250 points across at least 10 games in the Turn-Based genre.\n\nTop Gear\nEarn 250 points across at least 10 games in the Racing genre.\n\nTraceur\nEarn 250 points across at least 10 games in the First Person Movement genre.\n\nTrivia Master\nObtain 1000 or more points from the CE Objective Quiz bot.\n\nUltra Instinct\nEarn 250 points across at least 10 games in the Reflex/Reaction genre.\n\nVeteran\nBe a member of the discord for over 3 years.\n\nWell Rounded\nEarn 250 points across at least 10 games in the Marble genre.\n\nAs God Intended (Retiring -> Award)\nObtain 5 or more community objectives with \"Made of\" in their title.\n\nChallenge Sequence\nComplete all primary objectives in a game worth 5 points, do the same for each increment of 5 up to and including 100.\n\nFlash of Nostalgia\nComplete all primary objectives in 10 different site listed games that were originally a flash game, or derived from one.\n\nFollow the Masses\nComplete all primary objectives in 10 different games on CE that have been completed by 100 or more people.\n\nFor the Love of the Game\nComplete all primary and secondary objectives in a T3 or lower game with a median completion time of greater than 100 hours.\n\nFree Advertising\nComplete at least one primary objective in a game from each background video loop on the front page of CE.\n\nGirl Boss\nComplete all primary objectives in 15 different site listed games where the main character is a woman.\n\nImmersive Difficulty\nComplete all primary objectives in 5 separate site listed games that can only be completed in VR.\n\nLiving in the Past (Retiring)\nComplete all primary objectives in 15 separate site listed Retro games or Steam games that were originally released before Steam (2003). Remasters count.\n\nNumber One Fan\nObtain a \"Franchise Community Objective\" by completing all primary objectives for a single franchise.\n\nObjectively Cracked\nComplete 100 or more objectives worth 10 or more points.\n\nPoint-and-Click Proficiency\nComplete all primary objectives in 10 different site listed games with the \"Mouse Focused\" informational tag.\n\nPushing the Limit\nObtain 400 points or more from a single game. \n\nPuzzle Grandmaster\nComplete 10 separate objectives from the \"Puzzle Games\" list.\n\nReading Rainbow\nComplete all primary objectives for games whose name start with each letter of the English alphabet (A-Z).\n\nSO Cool\nEarn enough Secondary Objectives to overflow to a second line on your profile (15 total).\n\nSuper Super Super Super Super Super Super Super Super Super Super Super Super Super Super Star\nObtain all primary objectives in 15 separate site listed games with \"super\" in their name.\n\nSweet 16\nUsing any combination of filters, complete at least 1 PO in each of the 16 games shown on the games list. See requirements for specific details.\n\nTag Team\nObtain 5 Primary Objectives on the site, across at least 3 games, in which completion requires or strongly implies the assistance of another player.\n\nThat Belongs In A Museum!\nBe placed on the Hall of Fame.\n\nThe 1%\nComplete all primary objectives for a game that has a CE completion rate of less than or equal to 1.0%.\n\nThis Pain is Free\nComplete all primary objectives in 10 separate site listed games that cost no money on Steam.\n\nWhy Not Both?\nObtain at least 1 Primary Objective from 5 games of DIFFERENT category combinations.\n\nWord From the Wise\nComplete all primary objectives in one game featured on the steam curator for each of the 6 categories on CE.\n\nZookeeper\nComplete all primary objectives in 15 different site listed games where the main character is a non-human animal.\n\nAny Time, Any Season\nClaim a bounty from 4 separate seasons.\n\nBeat a Dead Horse\nClaim a Bounty that has already been claimed by someone else during the window in which it's retiring. \n\nBig Game Hunter\nClaim a bounty worth 10 or more points (before multipliers).\n\nGold Rush (Retiring)\nClaim a bounty that has been claimed by at least four other people. \n\nKilling Blow\nClaim a bounty for having cleared an UNCLEARED objective. \n\nLoyal Customer\nPurchase one item from each category in the mercantile. \n\nOld Western\nClaim an official \"Retro\" bounty.\n\nOne Man Army\nClaim 5 separate \"potentials\" bounties from the same category in a single season.\n\nOpportunity Calls\nClaim a bounty worth MORE than 30 points (with AT LEAST ONE multiplier).\n\nQuickdraw Specialist\nClaim a \"potentials\" bounty within a week after its value increased.\n\nScourge of the Wild\nObtain all other Bounty related site achievements.\n\nSeasoned Hunter\nEarn any amount of bounty points for two seasons in a row.\n\nSide Quest\nClaim a bounty posted by another member or a Low Clear bounty that has been boosted by another member.\n\nSix Shooter\nIn a single bounty season, claim a \"potentials\" bounty from all six categories.\n\nStar of Extinction \nIn a single bounty season either; claim 10 bounties of any kind from the same category or 20 bounties of any kind across all categories.\n\nTake the Shot\nClaim a \"Low Clear\" bounty.\n\nVeteran of the Hunt\nObtain 250 or more Bounty Points.\n\nWanted Poster\nPost your own bounty in the Bounty Hub, or spend 10 or more points on a Low Clear multiplier.\n\nHigh Roller\nObtain five different random roll achievements.\n\nMarathonist\nAsk Folkius to attempt this achievement; complete all 12 rolls of the 2023 Roll Event.\n\nThe Buckets of Fortune\nClear one of the game buckets of the July 2023 co-op event, either solo or with your team if you participated in the event.\n\nWhat A Long Strange Trip It's Been\nObtain all other \"Random Roll\" related achievements. \n\nDestiny Alignment\nYou and another player of the same rank ask the CE bot to roll a random game the other person has completed. Both players must go on to complete all primary objectives in each game.\n\nGame Theory (Retiring)\nYou and another player agree to a \"duel\". Once agreed, each player will secretly DM Folkius a category in which a T1 game will be randomly rolled for the other person. The first person to complete their game wins this achievement.\n\nHit the Jackpot\nObtain the special reward from the CE bot when attempting a new Casino solo roll.\n\nSoul Mates\nYou and another person must agree on a tier, then ask the CE bot to roll a random game for that tier. Both players must then go on to complete all primary objectives in that game within a time limit relative to that tier.\n\nTeamwork Makes the Dream Work\nYou and another player ask the CE bot to roll 4 random T3 games. Then between the two of you, have all primary objectives complete within a month.\n\nWinner Takes All (Retiring)\nYou and another player choose a category and tier, then ask the CE bot to roll random game with those conditions. The first person to obtain all primary objectives in that game earns this achievement.\n\nOne Hell of a Day\nAsk the CE bot to roll a random T1 game, and then complete all primary objectives for it within 24 hours.\n\nOne Hell of a Week\nRequires \"One Hell of a Day\": Ask the CE bot to roll a random T1 game for each category, and within a week have all primary objectives for each completed.\n\nOne Hell of a Month\nRequires \"One Hell of a Week\": Ask the CE bot to roll 5 T1 games from EACH of 5 different categories, then complete all primary objectives for 3 of 5 from each category within a month.\n\nTwo Week T2 Streak\nAsk the CE bot to roll a random T2 game, then complete all primary objectives for it within a week. Then repeat this process for a different category.\n\nTwo \"Two Week T2 Streak\" Streak\nRequires \"Two Week T2 Streak\": Ask the CE bot to roll a random T2 game, then complete all primary objectives for it within a week. Then repeat this process 3 more times for different categories.\n\nNever Lucky\nAsk the CE bot to roll a random T3 for you on the site, and then finish all primary objectives for it.\n\nTriple Threat\nRequires \"Never Lucky\": Pick a category, then ask the CE bot to roll 3 random T3 games in that category. Then complete all primary objectives for each within a month.\n\nLet Fate Decide\nAsk the CE bot to roll a random T4 game in a category of your choosing, and then complete all primary objectives for it.\n\nFourward Thinking\nRequires \"Let Fate Decide\": Ask the CE bot to attempt this achievement. See proof submission for full details of rules and requirements.\n\nRussian Roulette\nRequires \"Let Fate Decide\": Pick a T5 from all 6 categories, ask Folkius to roll one of them randomly, then complete all primary objectives in that game. \n\nApex Instinct\nObtain a CR of 1000 or more in First Person games.\n\nImmortal Wanderer\nObtain a CR of 1000 or more in Platformer games.\n\nOmniscient \nObtain a CR of 1000 or more in Strategy games.\n\nSavant of Diversity\nObtain a CR of 1000 or more in Arcade games.\n\nTrue Last Boss\nObtain a CR of 1000 or more in Bullet Hell games.\n\nWeapon of Mass Destruction\nObtain a CR of 1000 or more in Action games.\n\nOver Rated\nObtain a CR of 1500 or more in a single category. (See below for exceptions)\n\nOff the Charts\nObtain an overall CR of 5000 or more.\n\nA Trip Down Memory Lane\nComplete all primary objectives in at least one game from each platform.\n\nAmbitemporal\nComplete all primary objectives in at least one game from each family of consoles and platforms.\n\nJourney Across the Pixelated Multiverse\nComplete all primary objectives in at least one game from each console and platform. \n\nOld School Difficulty\nComplete all primary objectives in a T4 or higher Retro game. \n\nGenerational Challenger\nComplete all Primary Objectives in one game from each of the \"Other\" family of consoles.\n\nHit Every Target\nComplete all Primary Objectives in 10 separate games from the Atari family of consoles.\n\nNow You're Playing With Power\nComplete all Primary Objectives in one game from each of the Nintendo family of consoles.\n\nPlay Has No Limits\nComplete all Primary Objectives in 10 different games from the PlayStation family of consoles.\n\nTo Be This Good Takes AGES\nComplete all Primary Objectives in 10 separate games from the SEGA family of consoles.\n\nVideo Game Player of the Century\nComplete all Primary Objectives in 10 different games from Arcade cabinets.\n\nSteam Roller\nComplete all Primary Objectives in 100 separate games on Steam.\n\nTime Traveller\nComplete all Primary Objectives in 50 different \"Retro\" games.",
+            "achievements": 0
         },
         "CETags": {
-            "genre": [
-                "2D Platformer"
-            ],
+            "genre": [],
             "info": []
         },
         "gameTags": [
-            "Action",
-            "Indie",
-            "Platformer",
-            "2D",
-            "Difficult"
+            "360 Video",
+            "Short",
+            "Violent",
+            "VR"
         ],
         "languages": {
-            "english": "I"
-        }
+            "english": "IA"
+        },
+        "information": "This is the current page for site-listed achievements. \n\n__To be eligible for these achievements,__ please add the game to your list by pressing the \"Add\" button at the end of this column.\n\nFor site achievements related to roles in the Discord server, [please see the list of qualified games here](https://docs.google.com/spreadsheets/d/1H7yXaUUck_qqAg5ZkMOhKHfaLHSLKdivl9bHVTl1Tyc/edit#gid=0)."
     }
 }
-var gameOfDayDate = '2026-11-29'
+var gameOfDayDate = '2026-11-30'
