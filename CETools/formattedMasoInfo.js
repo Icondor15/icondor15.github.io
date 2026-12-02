@@ -761,7 +761,7 @@ var masoData =
         "tier": "2",
         "owners": 284,
         "completions": 211,
-        "playtime": 248.03586097946294,
+        "playtime": 248.32195892575044,
         "newestCompletion": "2026-09-22T19:58:16.000Z",
         "badges": {
             "count": 2,
@@ -968,9 +968,9 @@ var masoData =
         "description": "\u2733 Go Zangyourself",
         "tier": "2",
         "owners": 73,
-        "completions": 18,
-        "playtime": 21.67592592592593,
-        "newestCompletion": "2025-09-24T16:53:18.000Z"
+        "completions": 19,
+        "playtime": 20.630701754385967,
+        "newestCompletion": "2026-11-28T05:50:03.000Z"
     },
     "207350": {
         "description": "\u272a They told me RPG\"s are for casuls",
@@ -3483,7 +3483,7 @@ var masoData =
     "1462040": {
         "description": "\u2733 That's got to be the most expensive game in the curator's history. And the game is not even finished.",
         "tier": "2",
-        "owners": 24,
+        "owners": 25,
         "completions": 5,
         "playtime": 80.53333333333333,
         "newestCompletion": "2023-11-26T01:28:45.000Z"
@@ -3565,7 +3565,7 @@ var masoData =
         "tier": "3",
         "owners": 62,
         "completions": 12,
-        "playtime": 163.82083333333333,
+        "playtime": 164.38333333333333,
         "newestCompletion": "2026-04-18T11:36:29.000Z",
         "badges": {
             "count": 1,
@@ -4779,7 +4779,7 @@ var masoData =
     "782330": {
         "description": "\ud83c\udf96\ufe0f \ud83c\udf1f The only thing they fear is you.",
         "tier": "0",
-        "owners": 45,
+        "owners": 46,
         "completions": 13,
         "playtime": 89.59615384615384,
         "newestCompletion": "2026-11-26T02:20:57.000Z",
