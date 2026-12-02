@@ -2,67 +2,62 @@ var gameOfDay =
 {
     "game": {
         "gameType": 1,
-        "platformId": 1484800,
-        "CEId": "c571833c-d196-401c-b7b7-c09f384c8f20",
-        "name": "Zardy's Maze",
-        "header": "https://cdn.akamai.steamstatic.com/steam/apps/1484800/header.jpg?t=1611597939",
+        "platformId": 1058640,
+        "CEId": "6f60a578-2524-4d07-8db6-2f7a85d63f6d",
+        "name": "RED HOT VENGEANCE",
+        "header": "https://cdn.akamai.steamstatic.com/steam/apps/1058640/header.jpg?t=1572210555",
         "genre": [
-            "First-Person"
+            "Action"
         ],
-        "tier": 2,
-        "points": 20,
-        "secondaryPoints": 130,
-        "medianPlaytime": 625,
-        "createdAt": "2021-12-01T04:39:42.000Z",
-        "updatedAt": "2026-11-27T03:33:10.000Z",
-        "playersOvercompleted": 2,
-        "playersCompleted": 26,
+        "tier": 1,
+        "points": 10,
+        "secondaryPoints": 0,
+        "medianPlaytime": 662,
+        "createdAt": "2023-12-02T01:12:46.000Z",
+        "updatedAt": "2026-11-25T04:24:04.000Z",
+        "playersOvercompleted": 0,
+        "playersCompleted": 16,
         "playersStarted": 0,
-        "playersTotal": 220,
+        "playersTotal": 142,
         "milestones": {
             "primary": 1,
-            "primaryText": "Maize Runner [20\u2605]\nBeat the main game without leaving the maze after first entering it. / Destroy 14 weeds or more in Challenge 10.",
-            "secondary": 2,
-            "secondaryText": "Fool's Errand [110\u2605]\nComplete a custom game with all enemy counts and difficulties set to the maximum.\n\nWeed Eater [20\u2605]\nDestroy 21 weeds and find the secret character at the start of the maze in Challenge 10.",
-            "community": 1,
-            "communityText": "Lord of the Harvest\nDestroy 41 weeds and enter the endgame loop in Challenge 10.",
-            "achievements": 25
+            "primaryText": "Vengeance Delivered [10\u2605]\nGet all medals on new game plus. / Complete all challenges. ",
+            "secondary": 0,
+            "secondaryText": "",
+            "community": 0,
+            "communityText": "",
+            "achievements": 15
         },
         "CETags": {
             "genre": [
-                "Horror"
+                "Twin Stick"
             ],
             "info": [
-                "Free",
-                "Has Community Objectives",
-                "Has Secondary Objectives"
+                "Overwhelmingly Positive",
+                "Free"
             ]
         },
         "gameTags": [
-            "Horror",
-            "Action",
-            "Survival",
-            "Strategy",
             "Free to Play",
-            "Multiplayer",
-            "Mystery",
-            "Difficult",
-            "Stealth",
-            "First-Person",
-            "Survival Horror",
-            "3D",
+            "Gore",
+            "Violent",
             "Indie",
+            "Action",
             "Singleplayer",
-            "Dark",
-            "Cartoony",
-            "Stylized",
-            "Psychological Horror",
-            "Supernatural",
-            "Multiple Endings"
+            "Shooter",
+            "Top-Down",
+            "Top-Down Shooter",
+            "Level Editor",
+            "Twin Stick Shooter",
+            "Isometric",
+            "Difficult",
+            "Great Soundtrack"
         ],
         "languages": {
-            "english": "IS"
+            "english": "IAS",
+            "spanish": "IS",
+            "russian": "IS"
         }
     }
 }
-var gameOfDayDate = '2026-12-01'
+var gameOfDayDate = '2026-12-02'
