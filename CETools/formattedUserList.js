@@ -10416,10 +10416,10 @@ var userData =
     "42eeb080-51e4-403d-9330-23dadd5d8e79": {
         "name": "nuepiyoo",
         "avatar": "https://avatars.steamstatic.com/168b9dcc01df9d13af2f07243dcd52645ccf10fa_full.jpg",
-        "points": 10030,
+        "points": 10040,
         "skill": {
             "rank": 5,
-            "rating": 5935.23
+            "rating": 5937.4
         },
         "completions": {
             "rank": 20,
@@ -10491,40 +10491,40 @@ var userData =
             "1613e135-ccaa-4270-abcf-3902e9a472eb": {
                 "points": 120
             },
-            "3c570bec-43ab-4829-b91b-a6b5c528c119": {
-                "points": 120
-            },
             "49228d19-1573-48a0-a0fd-43b904029618": {
                 "points": 120
             },
-            "3ab06a37-44b3-46bc-8850-a3712a03bd4d": {
+            "3c570bec-43ab-4829-b91b-a6b5c528c119": {
+                "points": 120
+            },
+            "e7b09b01-e52f-443e-97a3-cd1aac854b3f": {
                 "points": 100
             },
             "222dbb63-3e42-4bd8-9528-216dd1f82ffb": {
                 "points": 100
             },
-            "e7b09b01-e52f-443e-97a3-cd1aac854b3f": {
+            "3ab06a37-44b3-46bc-8850-a3712a03bd4d": {
                 "points": 100
             },
-            "00330c84-4e4f-4b52-b275-4809596aaf3a": {
+            "56d0314e-a40a-4024-98d0-e05bb742ee6a": {
                 "points": 85
             },
             "7aa332da-f6ab-4583-a733-6a98b263fee0": {
                 "points": 85
             },
-            "56d0314e-a40a-4024-98d0-e05bb742ee6a": {
+            "00330c84-4e4f-4b52-b275-4809596aaf3a": {
                 "points": 85
             },
             "00731d5c-6db8-4f90-99a8-66d3871c9f35": {
                 "points": 80
             },
-            "d7a3d2ca-c07f-4aca-b3c2-dac8736795ce": {
+            "3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d": {
                 "points": 80
             },
             "01c4fa87-42ec-41ab-9957-dc8dbec8e527": {
                 "points": 80
             },
-            "3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d": {
+            "d7a3d2ca-c07f-4aca-b3c2-dac8736795ce": {
                 "points": 80
             },
             "2ef84e31-28e2-4b2e-8c97-e4a613d3389a": {
@@ -10539,28 +10539,28 @@ var userData =
             "e856964a-bf6c-4552-9da8-49ae596ce9ef": {
                 "points": 70
             },
-            "bedaf17e-a054-4973-b2f6-71140fec4cbb": {
+            "e4ed5073-d93d-4134-ab0b-b5a3ab316be4": {
                 "points": 70
             },
-            "e4ed5073-d93d-4134-ab0b-b5a3ab316be4": {
+            "bedaf17e-a054-4973-b2f6-71140fec4cbb": {
                 "points": 70
             },
             "23dfa792-591a-4f55-99ae-1c34180b22c8": {
                 "points": 65
             },
-            "019e4494-d54e-4432-a101-8455253e231a": {
+            "fcb2bef9-e847-4390-9c12-6315fa149e3f": {
                 "points": 65
             },
-            "fcb2bef9-e847-4390-9c12-6315fa149e3f": {
+            "019e4494-d54e-4432-a101-8455253e231a": {
                 "points": 65
             },
             "6d210be2-50de-49f4-a533-8eb5fa0c6bbc": {
                 "points": 60
             },
-            "21144d8d-c943-4130-8349-6e768220cfc9": {
+            "50d89c40-3346-4ec2-a83e-6417c8630b72": {
                 "points": 55
             },
-            "50d89c40-3346-4ec2-a83e-6417c8630b72": {
+            "21144d8d-c943-4130-8349-6e768220cfc9": {
                 "points": 55
             },
             "f5d6c619-aa00-41f9-a2cc-665bb11270ba": {
@@ -10569,7 +10569,16 @@ var userData =
             "529715f6-f17d-4f92-98e4-67c9f025ce30": {
                 "points": 55
             },
-            "1f710a58-25f6-4f40-aab1-efa9c88874c5": {
+            "572378f1-4415-4903-8c4d-a00dd623eebf": {
+                "points": 50
+            },
+            "49138677-18a3-4238-9c44-f8bd35503fe4": {
+                "points": 50
+            },
+            "2c48916a-d8e6-45ba-a990-3bc55ea15355": {
+                "points": 50
+            },
+            "81e61570-a500-4dec-8e9f-3fa2c9b2796a": {
                 "points": 50
             },
             "97c80c86-1a30-4ff8-9954-a2aad53af72f": {
@@ -10581,19 +10590,10 @@ var userData =
             "34adb440-4ae5-4e56-8266-0d376b0cc042": {
                 "points": 50
             },
-            "81e61570-a500-4dec-8e9f-3fa2c9b2796a": {
-                "points": 50
-            },
             "139ceec9-109c-4b12-8738-5ac08be0ac85": {
                 "points": 50
             },
-            "49138677-18a3-4238-9c44-f8bd35503fe4": {
-                "points": 50
-            },
-            "572378f1-4415-4903-8c4d-a00dd623eebf": {
-                "points": 50
-            },
-            "2c48916a-d8e6-45ba-a990-3bc55ea15355": {
+            "1f710a58-25f6-4f40-aab1-efa9c88874c5": {
                 "points": 50
             },
             "021b06b7-a5b5-4a54-bf45-36ed9037ee1d": {
@@ -10602,43 +10602,61 @@ var userData =
             "d019971d-d4e4-4578-96bd-4dc991a9326b": {
                 "points": 45
             },
-            "d43a1fda-b45a-464d-b5ef-8b9e5985223b": {
+            "1bc1e6a6-b45c-4354-9543-21b3e7e78d5d": {
                 "points": 40
             },
             "2f7cfb3e-0c58-46f0-8f08-84ac39451abb": {
                 "points": 40
             },
-            "78638e50-8b7f-468f-a53b-c017c16c088f": {
+            "3bcc3f66-4bfd-47c0-ab69-94c10ee0ca35": {
                 "points": 40
             },
             "6a7dd5fd-f342-464e-a274-a083ac374aa7": {
                 "points": 40
             },
-            "1bc1e6a6-b45c-4354-9543-21b3e7e78d5d": {
+            "33b9dda2-03f8-4f50-8e93-349996e6b00a": {
                 "points": 40
             },
-            "33b9dda2-03f8-4f50-8e93-349996e6b00a": {
+            "78638e50-8b7f-468f-a53b-c017c16c088f": {
                 "points": 40
             },
             "38d014bd-e4d7-4fd8-917e-6ce986034565": {
                 "points": 40
             },
-            "3bcc3f66-4bfd-47c0-ab69-94c10ee0ca35": {
+            "d43a1fda-b45a-464d-b5ef-8b9e5985223b": {
                 "points": 40
             },
-            "d4f6a3ac-c123-4ee4-a409-e0e1d44a137f": {
+            "3e1590ab-b0d5-4995-9904-a532b658ab10": {
                 "points": 35
             },
             "d8ac0211-8275-4736-aa86-54a70956ddf3": {
                 "points": 35
             },
+            "d4f6a3ac-c123-4ee4-a409-e0e1d44a137f": {
+                "points": 35
+            },
             "19f0fa81-7fe1-4fd4-bbf0-974da7960011": {
                 "points": 35
             },
-            "3e1590ab-b0d5-4995-9904-a532b658ab10": {
-                "points": 35
+            "535d2f2f-ed84-4d60-92e6-1059440eee17": {
+                "points": 30
+            },
+            "138ce1be-e128-433f-a82f-05722d1fc6ef": {
+                "points": 30
+            },
+            "cf176ebc-d223-47b4-82c4-50ecaaf9fa5b": {
+                "points": 30
             },
             "b895c098-e2b1-4073-ba4c-e55fbd50d2b9": {
+                "points": 30
+            },
+            "fb1ef8b0-a9b0-4f4b-a0f3-843397e4c906": {
+                "points": 30
+            },
+            "ec85335b-e321-4d80-a0d8-09028e61fd1e": {
+                "points": 30
+            },
+            "6cadf0ed-5fe6-48bb-a290-afdc6b36774c": {
                 "points": 30
             },
             "c2bfbc96-5391-4d6d-8b97-4ec24c23058b": {
@@ -10647,52 +10665,28 @@ var userData =
             "6838768e-e6b0-43e1-a68f-b18d0278b593": {
                 "points": 30
             },
-            "6cadf0ed-5fe6-48bb-a290-afdc6b36774c": {
-                "points": 30
-            },
-            "ec85335b-e321-4d80-a0d8-09028e61fd1e": {
-                "points": 30
-            },
-            "fb1ef8b0-a9b0-4f4b-a0f3-843397e4c906": {
-                "points": 30
-            },
-            "cf176ebc-d223-47b4-82c4-50ecaaf9fa5b": {
-                "points": 30
-            },
-            "535d2f2f-ed84-4d60-92e6-1059440eee17": {
-                "points": 30
-            },
-            "138ce1be-e128-433f-a82f-05722d1fc6ef": {
-                "points": 30
-            },
-            "00dd6e0d-3ee9-439f-b84b-ef10fbf73a75": {
-                "points": 25
-            },
-            "b5cfb737-310f-4427-8ea4-2674687a5c4a": {
-                "points": 25
-            },
-            "f2571e56-0b55-472d-a318-9c8775c4c5eb": {
+            "81b955a8-1398-4c78-9892-088bb1bcab40": {
                 "points": 25
             },
             "3cf23b8c-d846-4c4f-9241-e01606714a3c": {
                 "points": 25
             },
+            "ec0a8f17-0960-4b02-b0f5-70e345812c1c": {
+                "points": 25
+            },
+            "29ff5f41-1e2e-4aa5-81eb-1f001628a823": {
+                "points": 25
+            },
+            "eaef9371-0dde-494f-be9a-faf3b1979ef5": {
+                "points": 25
+            },
+            "f2571e56-0b55-472d-a318-9c8775c4c5eb": {
+                "points": 25
+            },
             "742a51d5-e5f1-4d80-84fb-08bd0ea13a32": {
                 "points": 25
             },
-            "46e87e0e-6336-4a94-91a2-7370b03a859d": {
-                "points": 25
-            },
-            "81b955a8-1398-4c78-9892-088bb1bcab40": {
-                "points": 25
-            },
             "a0c9f721-919b-46f2-82f7-d3ebfad86aff": {
-                "points": 25
-            },
-            "48be3857-aa89-4744-a91c-84cb1457ad71": {
-                "points": 25
-            },
-            "a28536f3-626a-4aa3-85c1-543ad5ceef71": {
                 "points": 25
             },
             "a19ce969-d5d9-4498-ab56-7f310b472c09": {
@@ -10701,43 +10695,40 @@ var userData =
             "d005156c-6b00-4db5-acdc-a58fffcaeec9": {
                 "points": 25
             },
+            "48be3857-aa89-4744-a91c-84cb1457ad71": {
+                "points": 25
+            },
+            "46e87e0e-6336-4a94-91a2-7370b03a859d": {
+                "points": 25
+            },
+            "00dd6e0d-3ee9-439f-b84b-ef10fbf73a75": {
+                "points": 25
+            },
             "d94de3f2-12b5-49d8-a9d4-005796a1a890": {
                 "points": 25
             },
-            "eaef9371-0dde-494f-be9a-faf3b1979ef5": {
+            "a28536f3-626a-4aa3-85c1-543ad5ceef71": {
                 "points": 25
             },
-            "29ff5f41-1e2e-4aa5-81eb-1f001628a823": {
+            "b5cfb737-310f-4427-8ea4-2674687a5c4a": {
                 "points": 25
             },
-            "ec0a8f17-0960-4b02-b0f5-70e345812c1c": {
-                "points": 25
-            },
-            "c22b0045-6a26-4e0c-9937-e5f5a3aee0d9": {
+            "c026c669-6f4d-4131-aa85-3e8740becfc3": {
                 "points": 20
             },
             "4408b00f-eac4-4a5f-98f3-0ed3897e73a4": {
                 "points": 20
             },
-            "c026c669-6f4d-4131-aa85-3e8740becfc3": {
+            "d6f910bb-fcb4-429a-ba70-b2a1e5edc152": {
+                "points": 20
+            },
+            "c22b0045-6a26-4e0c-9937-e5f5a3aee0d9": {
                 "points": 20
             },
             "c431414e-c92b-462a-880b-0de3b52df26e": {
                 "points": 20
             },
-            "f4db0788-4f8a-40f3-aab4-a819c30317ee": {
-                "points": 20
-            },
-            "2f1bd762-f732-4148-bb79-d94283881040": {
-                "points": 20
-            },
             "678ee54f-fdd8-48f9-8ad6-286e3c9715b5": {
-                "points": 20
-            },
-            "38fe51b2-1a16-4ae6-a2df-42a89115b6b5": {
-                "points": 20
-            },
-            "6699e6ad-ac54-4af1-a592-142f48ceeb70": {
                 "points": 20
             },
             "bdba8d9b-7f96-45f4-aee7-4d34b2cc87d4": {
@@ -10746,8 +10737,26 @@ var userData =
             "1dc96730-1ef6-463b-8cbc-c47d50c4f68f": {
                 "points": 20
             },
-            "d6f910bb-fcb4-429a-ba70-b2a1e5edc152": {
+            "38fe51b2-1a16-4ae6-a2df-42a89115b6b5": {
                 "points": 20
+            },
+            "2f1bd762-f732-4148-bb79-d94283881040": {
+                "points": 20
+            },
+            "6699e6ad-ac54-4af1-a592-142f48ceeb70": {
+                "points": 20
+            },
+            "f4db0788-4f8a-40f3-aab4-a819c30317ee": {
+                "points": 20
+            },
+            "4e7f25f5-47a1-496c-a3e7-ab4b06a03d4f": {
+                "points": 15
+            },
+            "f6723b3f-5ccb-4bb6-9320-5d7636029f94": {
+                "points": 15
+            },
+            "8c6551c6-e391-46c6-a028-db438c2e6ef0": {
+                "points": 15
             },
             "5de045de-c895-4ffa-a9b2-2b18160ad07f": {
                 "points": 15
@@ -10755,19 +10764,10 @@ var userData =
             "566c0c0c-3cf3-4c42-8f57-75b42481647c": {
                 "points": 15
             },
-            "8c6551c6-e391-46c6-a028-db438c2e6ef0": {
-                "points": 15
-            },
             "7d071686-ad50-456e-9079-00ef6b385a1c": {
                 "points": 15
             },
-            "4e7f25f5-47a1-496c-a3e7-ab4b06a03d4f": {
-                "points": 15
-            },
-            "6bd79f05-d56d-469d-a657-978d588c39fc": {
-                "points": 15
-            },
-            "2122531e-7f5a-4c96-a329-28c3f12aa94d": {
+            "f1eab776-645c-42d1-b640-244cbf4a590d": {
                 "points": 15
             },
             "8342ba10-667e-4776-a343-840e3c659cdb": {
@@ -10776,46 +10776,79 @@ var userData =
             "50f3310d-04b0-4619-9c43-d0aa689f1303": {
                 "points": 15
             },
-            "6bc41790-c17f-416a-b1d8-2422f76c303c": {
+            "a861fa8d-f313-44b2-afc2-43340602438b": {
+                "points": 15
+            },
+            "2122531e-7f5a-4c96-a329-28c3f12aa94d": {
                 "points": 15
             },
             "2105b7d4-3612-4e55-9fff-765a7c986854": {
                 "points": 15
             },
-            "51b213d9-0cfd-4bfe-bdcd-730d504aee24": {
-                "points": 15
-            },
-            "b95b6f0e-dd84-43cd-a483-66099b7604dc": {
-                "points": 15
-            },
             "bd8772bd-8508-402f-b77c-debfca28a48b": {
-                "points": 15
-            },
-            "b87adbf6-8114-4a6d-b756-dc580ee8468d": {
-                "points": 15
-            },
-            "a861fa8d-f313-44b2-afc2-43340602438b": {
-                "points": 15
-            },
-            "f1eab776-645c-42d1-b640-244cbf4a590d": {
-                "points": 15
-            },
-            "f6723b3f-5ccb-4bb6-9320-5d7636029f94": {
                 "points": 15
             },
             "b35f483f-43f3-4787-afe8-7615c6f52282": {
                 "points": 15
             },
-            "4ebd3f97-a120-4961-89f4-ea1bd3de16cc": {
+            "b95b6f0e-dd84-43cd-a483-66099b7604dc": {
+                "points": 15
+            },
+            "b87adbf6-8114-4a6d-b756-dc580ee8468d": {
+                "points": 15
+            },
+            "6bc41790-c17f-416a-b1d8-2422f76c303c": {
+                "points": 15
+            },
+            "51b213d9-0cfd-4bfe-bdcd-730d504aee24": {
+                "points": 15
+            },
+            "6bd79f05-d56d-469d-a657-978d588c39fc": {
+                "points": 15
+            },
+            "c02ab048-9e97-4dc6-a93e-cad11ae6f613": {
                 "points": 10
             },
             "d7ed54f8-8dac-497d-ae7b-a0f27bf31873": {
                 "points": 10
             },
+            "ce8ac365-fdbc-4c86-8543-bab271fa4b17": {
+                "points": 10
+            },
+            "a9886977-b572-418e-808c-6d64cd7d8194": {
+                "points": 10
+            },
+            "d5b52d31-5dee-4f0b-9fa8-3c41c76c0063": {
+                "points": 10
+            },
             "b18b698a-bcac-479b-9224-e4e8c322b2ea": {
                 "points": 10
             },
+            "f7b13c84-0849-45c3-8aad-62fa551b0cb5": {
+                "points": 10
+            },
+            "e5b91554-215a-41b9-8974-e921044b2081": {
+                "points": 10
+            },
+            "dc7b88d0-c4af-4807-b8bb-b96a5889eaa0": {
+                "points": 10
+            },
+            "bcc69398-dfb1-44a6-89b2-248b101c7035": {
+                "points": 10
+            },
             "00e18e29-db63-44a2-964a-2d51771a5ae3": {
+                "points": 10
+            },
+            "4ebd3f97-a120-4961-89f4-ea1bd3de16cc": {
+                "points": 10
+            },
+            "3f17a484-790f-4f15-860e-164585c93a75": {
+                "points": 10
+            },
+            "781af028-10e5-4e24-9f00-aa4cfdd7ed35": {
+                "points": 10
+            },
+            "f1bb81ad-953d-408c-8117-eef948cbdf65": {
                 "points": 10
             },
             "43dc8349-6d7e-452e-9d07-879573c6bbcb": {
@@ -10824,58 +10857,55 @@ var userData =
             "446ad264-b5cb-4f8a-bfa6-34a30685bf37": {
                 "points": 10
             },
-            "e5b91554-215a-41b9-8974-e921044b2081": {
-                "points": 10
-            },
-            "f7b13c84-0849-45c3-8aad-62fa551b0cb5": {
-                "points": 10
-            },
-            "bcc69398-dfb1-44a6-89b2-248b101c7035": {
-                "points": 10
-            },
-            "d5b52d31-5dee-4f0b-9fa8-3c41c76c0063": {
-                "points": 10
-            },
-            "ce8ac365-fdbc-4c86-8543-bab271fa4b17": {
-                "points": 10
-            },
-            "f1bb81ad-953d-408c-8117-eef948cbdf65": {
-                "points": 10
-            },
-            "781af028-10e5-4e24-9f00-aa4cfdd7ed35": {
-                "points": 10
-            },
-            "c02ab048-9e97-4dc6-a93e-cad11ae6f613": {
-                "points": 10
-            },
-            "a9886977-b572-418e-808c-6d64cd7d8194": {
-                "points": 10
-            },
-            "3f17a484-790f-4f15-860e-164585c93a75": {
-                "points": 10
-            },
-            "dbadb072-02ad-46e1-9f51-29d266fca1d7": {
-                "points": 5
-            },
-            "db21aec8-327f-45ba-bc59-579775c34092": {
-                "points": 5
-            },
-            "e21723a8-2049-4556-9eb6-2948a8f8759b": {
-                "points": 5
-            },
-            "da7c5dc4-861a-4b46-b6fb-6f1a91185667": {
-                "points": 5
-            },
-            "b4d26943-7e8c-43ce-925f-f0cb03548eb2": {
+            "71a9ee46-e8ff-4736-9c37-275536a9fec4": {
                 "points": 5
             },
             "918dc588-b5e3-4c7b-86cc-423e8bb16417": {
                 "points": 5
             },
-            "71a9ee46-e8ff-4736-9c37-275536a9fec4": {
+            "737d9bce-2530-4a7d-ad96-49cab2a4164b": {
                 "points": 5
             },
-            "737d9bce-2530-4a7d-ad96-49cab2a4164b": {
+            "fbc64727-02af-4607-8f29-c50d93d8723b": {
+                "points": 5
+            },
+            "f41bff5d-ae5a-4338-bc19-a0a42939dcf2": {
+                "points": 5
+            },
+            "d22aa842-4808-41b1-a02f-b1444f827b8a": {
+                "points": 5
+            },
+            "cbbbc23d-c2b9-4e91-99f2-0ac449eb32cb": {
+                "points": 5
+            },
+            "c835878a-f73e-4049-9eb2-7653c5525767": {
+                "points": 5
+            },
+            "c0d6be9e-5ba0-4cd8-b35c-ab9bbdd6baa9": {
+                "points": 5
+            },
+            "da7c5dc4-861a-4b46-b6fb-6f1a91185667": {
+                "points": 5
+            },
+            "db21aec8-327f-45ba-bc59-579775c34092": {
+                "points": 5
+            },
+            "b4d26943-7e8c-43ce-925f-f0cb03548eb2": {
+                "points": 5
+            },
+            "b1aeb3eb-71d9-4159-903f-c32e349ffc81": {
+                "points": 5
+            },
+            "d054a81e-a31b-4d7a-81e6-2a2ae4f5cb42": {
+                "points": 5
+            },
+            "dbadb072-02ad-46e1-9f51-29d266fca1d7": {
+                "points": 5
+            },
+            "e21723a8-2049-4556-9eb6-2948a8f8759b": {
+                "points": 5
+            },
+            "a9ad487a-333e-430a-975d-5c791ffc4c66": {
                 "points": 5
             },
             "93847607-3a88-46a1-8834-c75482290eb0": {
@@ -10887,46 +10917,10 @@ var userData =
             "849b5379-3bdc-4b4a-a786-f916c6ed2022": {
                 "points": 5
             },
-            "a9ad487a-333e-430a-975d-5c791ffc4c66": {
-                "points": 5
-            },
-            "d22aa842-4808-41b1-a02f-b1444f827b8a": {
-                "points": 5
-            },
             "d69d749e-d203-42c6-aeb1-7ae81361e01c": {
                 "points": 5
             },
-            "c0d6be9e-5ba0-4cd8-b35c-ab9bbdd6baa9": {
-                "points": 5
-            },
-            "f41bff5d-ae5a-4338-bc19-a0a42939dcf2": {
-                "points": 5
-            },
-            "c835878a-f73e-4049-9eb2-7653c5525767": {
-                "points": 5
-            },
-            "d054a81e-a31b-4d7a-81e6-2a2ae4f5cb42": {
-                "points": 5
-            },
-            "b1aeb3eb-71d9-4159-903f-c32e349ffc81": {
-                "points": 5
-            },
-            "fbc64727-02af-4607-8f29-c50d93d8723b": {
-                "points": 5
-            },
-            "cbbbc23d-c2b9-4e91-99f2-0ac449eb32cb": {
-                "points": 5
-            },
-            "6360b1aa-fbe6-4919-80be-846efe4ae060": {
-                "points": 5
-            },
-            "2ace7fe2-a941-4b50-a0f7-ed56a6f0f6d6": {
-                "points": 5
-            },
-            "4095099a-70e2-4319-9822-0c76939f5bcd": {
-                "points": 5
-            },
-            "4597fd09-c43c-4b7a-9a1b-14993eb01d70": {
+            "46cea5ca-0787-494c-8cef-558f327b76b0": {
                 "points": 5
             },
             "20cb9527-1ecf-4554-a4ef-03e01863330e": {
@@ -10935,13 +10929,22 @@ var userData =
             "119e88eb-f409-4c45-a246-5603406e9068": {
                 "points": 5
             },
-            "46cea5ca-0787-494c-8cef-558f327b76b0": {
-                "points": 5
-            },
             "31e57700-1182-4cfc-83cc-549f7fb85ecc": {
                 "points": 5
             },
+            "4095099a-70e2-4319-9822-0c76939f5bcd": {
+                "points": 5
+            },
             "056e10c5-3640-4fd7-876a-a8000637e7d8": {
+                "points": 5
+            },
+            "4597fd09-c43c-4b7a-9a1b-14993eb01d70": {
+                "points": 5
+            },
+            "35d705c9-5dc5-4857-a35e-998da34bd760": {
+                "points": 5
+            },
+            "6360b1aa-fbe6-4919-80be-846efe4ae060": {
                 "points": 5
             },
             "19903188-b0cc-4dc0-855f-3d048d8a5845": {
@@ -10950,51 +10953,51 @@ var userData =
             "1b6399d1-b078-4d4f-8e09-7257f43d165d": {
                 "points": 5
             },
-            "35d705c9-5dc5-4857-a35e-998da34bd760": {
+            "2ace7fe2-a941-4b50-a0f7-ed56a6f0f6d6": {
                 "points": 5
             }
         },
         "gamesNoPoints": [
-            "dbb075b3-a4cf-46ca-ae81-db8a8fee0a20",
-            "2468acfe-71ad-46d5-a473-e0cd446d3da9",
-            "1914f149-5eeb-4671-9874-4b907692c68b",
             "251e0184-1172-43b8-bc42-bcbffc5b3b4b",
+            "d28e20d0-b092-45c6-8c5b-25e448b09215",
+            "283628ff-600e-4daa-8e80-e6c76766b039",
             "25667c9b-98bb-4e42-826d-d97d3a2c74ea",
             "d415208e-0b56-43e5-a4fc-f8d350953cb9",
             "2641ff76-b3c5-4a77-86d6-1fdec4c2b7b1",
-            "d28e20d0-b092-45c6-8c5b-25e448b09215",
-            "bd3b5df5-89e7-496d-b1b5-ca2503cf9921",
+            "2468acfe-71ad-46d5-a473-e0cd446d3da9",
             "2330b737-ee21-4c36-a282-e3730553d457",
-            "dac3414d-7f7f-4903-a33b-eb6a13ffd032",
             "1abf89db-7a49-4493-a866-ad6bb3f403b5",
-            "1e9a0bcc-4211-4ec4-8e93-6cc275dab6db",
-            "1d009b6d-1d85-41d1-b9ee-aeb5338581b1",
+            "dac3414d-7f7f-4903-a33b-eb6a13ffd032",
             "1b3b090a-625f-40a4-9c61-c5f73fa3f430",
-            "d807b4a9-f957-444e-ab8e-2ea76a11cc17",
+            "1d009b6d-1d85-41d1-b9ee-aeb5338581b1",
             "d89eac1b-d042-485b-9f92-7e20aa5bf337",
+            "d807b4a9-f957-444e-ab8e-2ea76a11cc17",
+            "1e9a0bcc-4211-4ec4-8e93-6cc275dab6db",
             "d7e7a54e-78cb-4504-99c8-afa06a028920",
-            "283628ff-600e-4daa-8e80-e6c76766b039",
-            "31c0cea6-9d6b-45fb-be0d-6cec0c3faffa",
-            "32e57fc5-c04e-442f-b29b-3d90c999407d",
+            "dbb075b3-a4cf-46ca-ae81-db8a8fee0a20",
+            "28977539-4671-4634-8683-b5a192bf0059",
+            "2929c6cc-6f31-47e9-9ebd-f8e1e428ec12",
             "3331ee34-f221-4c0b-b9e3-b307e9fa047d",
             "359bcea6-42c1-4eaf-8410-011e2fec58c2",
-            "bff50fde-a66c-47ad-a683-98fce90d6306",
             "374d4bf9-c2f8-4032-aa54-5c11194287ab",
+            "bff50fde-a66c-47ad-a683-98fce90d6306",
+            "37770c9d-2600-44f9-aecf-436958019de8",
             "becfd8f1-67f4-4f14-b789-bfd99a9d7a1f",
             "be30c038-87e7-42bb-a737-2b8babcdeec2",
-            "37770c9d-2600-44f9-aecf-436958019de8",
+            "37e2dea6-b6ef-4799-86b0-a3906c17eb85",
+            "32e57fc5-c04e-442f-b29b-3d90c999407d",
             "c4e82c1c-0ba0-4a84-9e95-86cb6db7e171",
             "c65c5160-1eeb-4ffe-bf59-891e4eb68579",
-            "28977539-4671-4634-8683-b5a192bf0059",
-            "2c955a37-501f-46d7-a375-379f42641796",
-            "2929c6cc-6f31-47e9-9ebd-f8e1e428ec12",
-            "463f2415-71d9-4ccb-8569-86f623401530",
-            "cf5d020d-4a16-4fa0-bfcf-ffb728ae3c14",
-            "2b4b485d-3a69-41c1-9948-e42830b58b46",
             "2dd524ca-1c99-4a3d-bd6c-44a01279eb7f",
-            "c9dda468-5ade-4cbf-9ed2-3bdd3a0d5e68",
+            "463f2415-71d9-4ccb-8569-86f623401530",
+            "2b4b485d-3a69-41c1-9948-e42830b58b46",
+            "cf5d020d-4a16-4fa0-bfcf-ffb728ae3c14",
+            "2c955a37-501f-46d7-a375-379f42641796",
             "30b7a3a7-460e-46b4-8ed6-3acba5585d2c",
-            "37e2dea6-b6ef-4799-86b0-a3906c17eb85",
+            "c9dda468-5ade-4cbf-9ed2-3bdd3a0d5e68",
+            "31c0cea6-9d6b-45fb-be0d-6cec0c3faffa",
+            "3a1cce1b-d69a-4593-bc63-91ccd29838f5",
+            "1914f149-5eeb-4671-9874-4b907692c68b",
             "ff73f8f0-e5c6-4c90-9702-add88b698e03",
             "f5002235-3248-453d-93b8-b96736bb4712",
             "0691dcc6-5d17-4223-80f0-a9c74da1c0f5",
@@ -11020,7 +11023,7 @@ var userData =
             "05d31dda-14ce-4b42-85d0-ce260a8379f0",
             "ed562131-c414-4a72-9244-0b1fcf47d4cd",
             "08615566-f2ee-4379-8e80-0e7175088d9a",
-            "0ade411b-db3d-42ad-a5e8-d9748e57f062",
+            "172a248a-1d49-4380-80a8-3810c340252d",
             "174b7089-ad07-4a8c-87d5-159d5c170cab",
             "e36d7abf-edcb-406f-a9cc-39423ab0b793",
             "e3208e03-3c25-4681-a257-1752f7d55110",
@@ -11030,9 +11033,9 @@ var userData =
             "dff3ca1d-f9b5-4f5e-a486-e455713c8cec",
             "df6a2a71-2bbb-4bd9-ab4a-a51049d13a73",
             "ddd9c722-8428-44ff-b4dd-ee29c11b28a4",
-            "dcc5d1ff-675d-44f6-8411-88cb6dc513f1",
-            "172a248a-1d49-4380-80a8-3810c340252d",
             "e5cdf084-95b2-4137-82e7-dea9e36999cc",
+            "115d23f3-cc07-41d9-949b-26defdc5b6f0",
+            "0ade411b-db3d-42ad-a5e8-d9748e57f062",
             "0c10c492-c431-41fb-9fbf-89526130b3f4",
             "ebe1cad0-4175-47b2-a80a-0d60acaa63db",
             "0caef657-87fb-48a7-a964-1b84d7931cc2",
@@ -11042,104 +11045,103 @@ var userData =
             "ea50306a-12d2-4654-889d-b37ea20407bc",
             "e866e699-cfd9-4163-9bc1-7fe6e6003546",
             "1007daa0-7424-4c8f-88b5-15e06693b842",
-            "115d23f3-cc07-41d9-949b-26defdc5b6f0",
-            "dc7b88d0-c4af-4807-b8bb-b96a5889eaa0",
+            "dcc5d1ff-675d-44f6-8411-88cb6dc513f1",
+            "bd3b5df5-89e7-496d-b1b5-ca2503cf9921",
             "8f9a223b-cd2e-4600-b216-a04d9c68ba0b",
-            "50faeeb7-afd2-459d-946c-94b9b9b88b5d",
-            "81d72fd5-75c3-40c9-92fa-2afa81c7dc31",
             "515aeb2f-bee8-4a17-a4f3-e55016217e3e",
+            "81d72fd5-75c3-40c9-92fa-2afa81c7dc31",
+            "557c467d-243c-4179-9fc9-6256f3cc071a",
             "8194c133-1305-400c-a71a-7621c96ac9a5",
             "7d0aae8e-6d89-490d-9ef4-ae9ad428cc4a",
-            "557c467d-243c-4179-9fc9-6256f3cc071a",
+            "55f99820-f351-445a-8dae-23ea2e40588d",
             "7c882169-4cde-4b1a-9ef7-5544ba5d56ce",
             "7b40692a-c9cd-4540-9e47-6942fb02c321",
-            "55f99820-f351-445a-8dae-23ea2e40588d",
-            "7918bc97-0c7b-48f9-b833-e9d781b91b95",
-            "4f5f309e-3875-461d-b883-a710046e5581",
+            "58025692-ffe1-4996-8bae-dade878e8868",
+            "50faeeb7-afd2-459d-946c-94b9b9b88b5d",
             "84496d96-e271-4e5b-afa3-851e18a5986a",
+            "847d86f5-65c6-4f68-b5a7-ed0c8de895f4",
             "8f312ee6-38f3-4661-ad28-79393fae123a",
             "8c92197d-249b-4446-8636-c758779463a9",
-            "4b8efe4e-5b3e-4602-9c1a-dd68e4d62610",
-            "8a9c8f92-d732-4b5d-bbc2-e31e758b530e",
             "4d09b04c-33f5-4c96-8a5d-a7789af95758",
-            "88af438b-312a-4ba8-8c81-e8097eeea7d5",
+            "8a9c8f92-d732-4b5d-bbc2-e31e758b530e",
             "4ec1cf22-63bf-404c-b094-98e7c14892d4",
-            "85e5d2d8-bdd0-4df3-8a60-8bc6d01ac0d5",
+            "88af438b-312a-4ba8-8c81-e8097eeea7d5",
             "4f4671a5-70e2-41c3-87dc-f93b67ae08c6",
-            "847d86f5-65c6-4f68-b5a7-ed0c8de895f4",
+            "85e5d2d8-bdd0-4df3-8a60-8bc6d01ac0d5",
+            "4f5f309e-3875-461d-b883-a710046e5581",
+            "7918bc97-0c7b-48f9-b833-e9d781b91b95",
             "790590f1-b29b-4357-8e0f-51df2dde00ab",
-            "58025692-ffe1-4996-8bae-dade878e8868",
-            "60b028eb-256a-4803-b015-6508ddc2457e",
-            "6d0b175f-0e5c-440f-b6d7-6ad1562d5186",
+            "5c0aced2-5141-4cf4-8eaa-cf15a673cf4c",
             "61591deb-f0bb-4635-b8a6-d5552384ebbb",
+            "6d0b175f-0e5c-440f-b6d7-6ad1562d5186",
             "631f2d3d-a5f0-4e9f-a344-a0fc95537cfd",
             "6c0f3d61-3046-48bd-88fd-5eac74f01306",
             "63fa5368-a755-474a-b6c1-f8277d720632",
             "66b4a1be-b77e-4a2b-9872-ac695081e091",
             "66f5c64b-093e-4118-8b40-7096737ce90a",
             "68a54e83-a273-4b5f-967e-972175999a3e",
-            "6965bda7-e180-4294-870d-bcd8394e288d",
+            "68ae89a2-a230-42b7-bc62-c3a4333d1bbf",
             "70626c90-96eb-46d7-8eee-e6ce6fac68a5",
             "70c9bccc-9d37-413c-a80c-f0360df7f387",
+            "7149f02d-a4bf-44ca-a571-7a3eafa3b8b6",
             "7854630c-6075-4ee9-a7d7-ff74e04faa6a",
-            "5c0aced2-5141-4cf4-8eaa-cf15a673cf4c",
+            "5d3e3747-a88c-4c8f-a320-d0dffdd23caf",
             "76574ec1-42df-4488-a511-b9f2d9290e5d",
             "7632d9d3-8d02-4af6-932c-0d7b59842e48",
-            "5d3e3747-a88c-4c8f-a320-d0dffdd23caf",
-            "73b7bbf4-f872-46e6-bd75-b348737669aa",
             "5d413ab9-5a78-4f6b-a897-e223a48847bc",
-            "71e93a1b-1e24-484c-8aaa-1685908ea0b4",
+            "73b7bbf4-f872-46e6-bd75-b348737669aa",
             "6078595e-f017-49bf-b962-d289a5e38001",
-            "7149f02d-a4bf-44ca-a571-7a3eafa3b8b6",
-            "68ae89a2-a230-42b7-bc62-c3a4333d1bbf",
-            "3a1cce1b-d69a-4593-bc63-91ccd29838f5",
-            "3f469144-aa2e-448d-ade6-1c7a3bf9ec19",
+            "71e93a1b-1e24-484c-8aaa-1685908ea0b4",
+            "60b028eb-256a-4803-b015-6508ddc2457e",
+            "6965bda7-e180-4294-870d-bcd8394e288d",
+            "90675a65-03e1-4bdf-ba97-68f47cd8d30a",
+            "3a6ed67e-e16c-48d8-a98a-afc0d9d91aa4",
+            "3fa0356b-f027-48e6-8923-d279b6e65b7b",
             "b2d420b9-d2ac-4736-a263-a28ef3618085",
             "b2396993-cef0-40b4-8635-99b13a015383",
             "b2061008-ed4c-45e5-9e53-3528b28095c1",
-            "3fa0356b-f027-48e6-8923-d279b6e65b7b",
-            "b1a4cb5c-7e80-4c50-aafa-2c5b40180835",
             "3faa1091-47c1-4144-ae59-e0fbb8bc354c",
+            "b1a4cb5c-7e80-4c50-aafa-2c5b40180835",
+            "41c40d2d-42e6-4c3b-9db9-c251c6194900",
             "ab9b169a-0df0-4b9b-9092-5311ef6ca324",
             "ab6f6ce4-97c7-4e3b-ac66-a0574e4ac062",
-            "41c40d2d-42e6-4c3b-9db9-c251c6194900",
             "b4a79b58-82e7-4e67-b811-ec4d30835f08",
+            "3f469144-aa2e-448d-ade6-1c7a3bf9ec19",
             "3ea54fc2-86aa-4a7f-b7bf-480a3a429c5b",
             "bca5df9f-22ef-4bfa-9ebb-3edeb1759b78",
             "bb77e5e6-3121-4fc5-8b1d-b3d965bad952",
             "b97a37a4-4aad-4e01-99e2-1c8bdb2fc5f5",
-            "3a6ed67e-e16c-48d8-a98a-afc0d9d91aa4",
+            "1f67cb6d-926b-4af5-877e-73d3050d4684",
             "b94450d9-99a1-4139-abca-8cbb86493535",
             "b8a5558a-2545-458f-947c-230aad511953",
-            "1f67cb6d-926b-4af5-877e-73d3050d4684",
             "3ad152d0-13e1-4e5c-b4b0-a59f3911a316",
-            "b6d65b4d-43e0-4547-9439-810f581b01fb",
             "3ae88663-19d9-4e13-8622-7986aaee9cbc",
+            "b6d65b4d-43e0-4547-9439-810f581b01fb",
             "46217abd-fa12-4ba1-8f3c-ff760a7d3917",
             "a91b59c2-f9d4-4eee-a355-d176675cf7df",
+            "473fc1c0-fe8b-4049-93ad-f25af100d664",
             "9a457867-09f2-4fc7-9258-91359f3a74f5",
-            "4ac81312-f142-4fdf-b461-0ed989b070c1",
+            "4ae515b7-97b6-40a6-98d5-9822fa31de98",
             "970f15f0-11d4-42f4-beb5-71b6626fd409",
             "9608be0e-147f-4302-9d99-4b95407dd19a",
             "95dc81da-a00b-48f0-9d44-a6298fd22d4d",
-            "4ae515b7-97b6-40a6-98d5-9822fa31de98",
+            "4b204d8e-2d76-4dd2-86fa-266bb56ab535",
             "93365482-c865-4e26-b09b-869ec227d7af",
             "92c8c25e-67e2-4bb3-a666-77971669932b",
             "919b0103-d11c-4f8d-aa2e-d0fd1c95a5bc",
-            "4b204d8e-2d76-4dd2-86fa-266bb56ab535",
             "9bab3269-84b0-4638-ab62-6602b3238552",
             "9c5dd0bc-1a72-44e9-9fb9-f2dd70279432",
-            "473fc1c0-fe8b-4049-93ad-f25af100d664",
+            "9d88ce61-8497-4053-a9b7-a8f7a71acc80",
+            "49018728-d19c-48d7-b3cd-d60bfa3f1088",
             "a4687062-7145-4a6d-859c-f72a53f509c5",
             "a3f590e7-261b-4ba6-8abf-198bd92c2ecc",
-            "49018728-d19c-48d7-b3cd-d60bfa3f1088",
-            "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
             "493bdf6a-3596-4f16-ac67-de8372682370",
+            "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
             "4a9f7e74-2e61-46e6-b788-66a42b212d86",
+            "4ac81312-f142-4fdf-b461-0ed989b070c1",
             "a0017de9-942d-496c-8b7a-31bcba2c9223",
             "9de86b88-6632-40e8-b7d2-592fee970bd7",
-            "9d88ce61-8497-4053-a9b7-a8f7a71acc80",
-            "90675a65-03e1-4bdf-ba97-68f47cd8d30a"
+            "4b8efe4e-5b3e-4602-9c1a-dd68e4d62610"
         ]
     },
     "a353f430-ea22-42a6-a531-6ea50594de35": {
@@ -13698,10 +13700,10 @@ var userData =
     "5053c1de-d3cf-4c5e-92e8-ec90607cde11": {
         "name": "KingConn",
         "avatar": "https://avatars.steamstatic.com/7cadfce2a2a57627f099ac43464b55492df1508c_full.jpg",
-        "points": 9170,
+        "points": 9180,
         "skill": {
             "rank": 9,
-            "rating": 5104.45
+            "rating": 5114.26
         },
         "completions": {
             "rank": 17,
@@ -13748,10 +13750,10 @@ var userData =
             "a59989ce-0420-46f9-8546-aad3750f34b7": {
                 "points": 240
             },
-            "c65c5160-1eeb-4ffe-bf59-891e4eb68579": {
+            "4217e27f-a6c9-4389-b219-8711a25b0886": {
                 "points": 200
             },
-            "4217e27f-a6c9-4389-b219-8711a25b0886": {
+            "c65c5160-1eeb-4ffe-bf59-891e4eb68579": {
                 "points": 200
             },
             "b6d65b4d-43e0-4547-9439-810f581b01fb": {
@@ -13778,13 +13780,13 @@ var userData =
             "e17a963d-bc43-4286-98bf-bc9c43ab1d83": {
                 "points": 95
             },
+            "5d3e3747-a88c-4c8f-a320-d0dffdd23caf": {
+                "points": 90
+            },
             "572378f1-4415-4903-8c4d-a00dd623eebf": {
                 "points": 90
             },
             "2f0c11dd-0339-49c9-ad57-fa9df01250a4": {
-                "points": 90
-            },
-            "5d3e3747-a88c-4c8f-a320-d0dffdd23caf": {
                 "points": 90
             },
             "00330c84-4e4f-4b52-b275-4809596aaf3a": {
@@ -13796,10 +13798,10 @@ var userData =
             "d89eac1b-d042-485b-9f92-7e20aa5bf337": {
                 "points": 80
             },
-            "3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d": {
+            "2ef84e31-28e2-4b2e-8c97-e4a613d3389a": {
                 "points": 80
             },
-            "2ef84e31-28e2-4b2e-8c97-e4a613d3389a": {
+            "3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d": {
                 "points": 80
             },
             "20131ea1-ec6f-42aa-90c7-a29a7c2224ff": {
@@ -13811,13 +13813,13 @@ var userData =
             "8a9c8f92-d732-4b5d-bbc2-e31e758b530e": {
                 "points": 65
             },
-            "23dfa792-591a-4f55-99ae-1c34180b22c8": {
-                "points": 65
-            },
             "1bf151af-123a-4c9c-a65d-aa2729fd5f9e": {
                 "points": 65
             },
             "e3208e03-3c25-4681-a257-1752f7d55110": {
+                "points": 65
+            },
+            "23dfa792-591a-4f55-99ae-1c34180b22c8": {
                 "points": 65
             },
             "bf9f47c9-e668-4a9a-9483-de0de5d33223": {
@@ -13826,25 +13828,25 @@ var userData =
             "f90aa4cc-7ca6-4366-9153-d65e171a6823": {
                 "points": 60
             },
-            "174b7089-ad07-4a8c-87d5-159d5c170cab": {
+            "db656089-8b3d-4050-83e1-6b7199be5d60": {
                 "points": 60
             },
             "f05f01b0-bc91-49c4-9c50-b428dfe692a0": {
                 "points": 60
             },
-            "db656089-8b3d-4050-83e1-6b7199be5d60": {
-                "points": 60
-            },
             "3c5f121d-5081-4b05-9d63-9fcbdc0cdcb7": {
                 "points": 60
             },
-            "50d89c40-3346-4ec2-a83e-6417c8630b72": {
-                "points": 55
+            "174b7089-ad07-4a8c-87d5-159d5c170cab": {
+                "points": 60
             },
             "847d86f5-65c6-4f68-b5a7-ed0c8de895f4": {
                 "points": 55
             },
             "59658bac-7e98-4371-a5c6-0548ab331d8a": {
+                "points": 55
+            },
+            "50d89c40-3346-4ec2-a83e-6417c8630b72": {
                 "points": 55
             },
             "81e61570-a500-4dec-8e9f-3fa2c9b2796a": {
@@ -13853,80 +13855,95 @@ var userData =
             "8f9a223b-cd2e-4600-b216-a04d9c68ba0b": {
                 "points": 50
             },
+            "0f859cf5-452a-4dec-81ab-17044f83d369": {
+                "points": 45
+            },
             "63aa6f43-5699-4dca-b3c3-2a798d779db1": {
                 "points": 45
             },
             "64312957-bbd9-4476-9146-5834a97690e5": {
                 "points": 45
             },
-            "0f859cf5-452a-4dec-81ab-17044f83d369": {
-                "points": 45
-            },
-            "faa802aa-2730-439b-9422-22f3cad60cf3": {
-                "points": 40
-            },
-            "6a7dd5fd-f342-464e-a274-a083ac374aa7": {
-                "points": 40
-            },
-            "6e6edb7f-6def-45d1-af53-8af86535282f": {
-                "points": 40
-            },
-            "3bcc3f66-4bfd-47c0-ab69-94c10ee0ca35": {
-                "points": 40
-            },
-            "4ac81312-f142-4fdf-b461-0ed989b070c1": {
-                "points": 40
-            },
-            "031d6e17-ee00-4762-8cea-d4bb5419d14a": {
-                "points": 40
-            },
             "2f7cfb3e-0c58-46f0-8f08-84ac39451abb": {
-                "points": 40
-            },
-            "33b9dda2-03f8-4f50-8e93-349996e6b00a": {
-                "points": 40
-            },
-            "66647036-1771-4f51-a233-ba6abf5aef32": {
-                "points": 40
-            },
-            "ba80ac2a-186d-4b55-8981-d4bce6a34663": {
                 "points": 40
             },
             "d43a1fda-b45a-464d-b5ef-8b9e5985223b": {
                 "points": 40
             },
+            "33b9dda2-03f8-4f50-8e93-349996e6b00a": {
+                "points": 40
+            },
+            "4ac81312-f142-4fdf-b461-0ed989b070c1": {
+                "points": 40
+            },
+            "faa802aa-2730-439b-9422-22f3cad60cf3": {
+                "points": 40
+            },
+            "ba80ac2a-186d-4b55-8981-d4bce6a34663": {
+                "points": 40
+            },
+            "6a7dd5fd-f342-464e-a274-a083ac374aa7": {
+                "points": 40
+            },
+            "3bcc3f66-4bfd-47c0-ab69-94c10ee0ca35": {
+                "points": 40
+            },
             "09fbf7f1-f244-4d42-be42-69a77d360ec5": {
                 "points": 40
             },
-            "f75dde8d-4f3f-4404-a3e7-876e2a0b4fee": {
-                "points": 35
+            "66647036-1771-4f51-a233-ba6abf5aef32": {
+                "points": 40
             },
-            "1f276ebb-5b07-4ac5-af3c-b53a61480c86": {
-                "points": 35
+            "6e6edb7f-6def-45d1-af53-8af86535282f": {
+                "points": 40
             },
-            "642ad5b1-8ce1-4627-b1ff-0e8e5e1f5410": {
-                "points": 35
+            "031d6e17-ee00-4762-8cea-d4bb5419d14a": {
+                "points": 40
             },
-            "ed562131-c414-4a72-9244-0b1fcf47d4cd": {
+            "c9dda468-5ade-4cbf-9ed2-3bdd3a0d5e68": {
                 "points": 35
             },
             "bb4ce5e7-6d78-4a89-8fbd-97cbd46904d3": {
                 "points": 35
             },
+            "3e1590ab-b0d5-4995-9904-a532b658ab10": {
+                "points": 35
+            },
+            "515aeb2f-bee8-4a17-a4f3-e55016217e3e": {
+                "points": 35
+            },
             "022d4e38-d7ce-4973-83ba-2a7a19931c2e": {
+                "points": 35
+            },
+            "f75dde8d-4f3f-4404-a3e7-876e2a0b4fee": {
+                "points": 35
+            },
+            "642ad5b1-8ce1-4627-b1ff-0e8e5e1f5410": {
                 "points": 35
             },
             "9598c5f5-1bda-43d9-90f0-5623c4860177": {
                 "points": 35
             },
-            "3e1590ab-b0d5-4995-9904-a532b658ab10": {
+            "ed562131-c414-4a72-9244-0b1fcf47d4cd": {
                 "points": 35
             },
-            "c9dda468-5ade-4cbf-9ed2-3bdd3a0d5e68": {
+            "1f276ebb-5b07-4ac5-af3c-b53a61480c86": {
                 "points": 35
             },
-            "515aeb2f-bee8-4a17-a4f3-e55016217e3e": {
-                "points": 35
+            "26c67b0b-cbb6-40c5-a433-65e030d83c34": {
+                "points": 30
+            },
+            "6838768e-e6b0-43e1-a68f-b18d0278b593": {
+                "points": 30
+            },
+            "6cadf0ed-5fe6-48bb-a290-afdc6b36774c": {
+                "points": 30
+            },
+            "ea897b12-27bd-43cd-a04e-9ae4a06b9f08": {
+                "points": 30
+            },
+            "b895c098-e2b1-4073-ba4c-e55fbd50d2b9": {
+                "points": 30
             },
             "535d2f2f-ed84-4d60-92e6-1059440eee17": {
                 "points": 30
@@ -13934,46 +13951,25 @@ var userData =
             "8f312ee6-38f3-4661-ad28-79393fae123a": {
                 "points": 30
             },
-            "ea897b12-27bd-43cd-a04e-9ae4a06b9f08": {
-                "points": 30
-            },
             "240ae2b0-cb95-4db2-b511-2f108aff686f": {
                 "points": 30
             },
-            "6838768e-e6b0-43e1-a68f-b18d0278b593": {
-                "points": 30
-            },
-            "26c67b0b-cbb6-40c5-a433-65e030d83c34": {
-                "points": 30
-            },
-            "6cadf0ed-5fe6-48bb-a290-afdc6b36774c": {
-                "points": 30
-            },
-            "b895c098-e2b1-4073-ba4c-e55fbd50d2b9": {
-                "points": 30
-            },
-            "db6428e4-780d-4348-8ca7-78e6ffca8c3a": {
-                "points": 25
-            },
-            "aceed2b3-4890-44ac-afcc-035035278d98": {
-                "points": 25
-            },
-            "7632d9d3-8d02-4af6-932c-0d7b59842e48": {
-                "points": 25
-            },
-            "f2571e56-0b55-472d-a318-9c8775c4c5eb": {
-                "points": 25
-            },
-            "06af14b9-161b-4d47-bf84-f028fe2a39ca": {
-                "points": 25
-            },
-            "9b209163-a21a-462d-875e-f3cdd97dbe8e": {
+            "90d57d49-e431-4785-bef0-9a8ad1081976": {
                 "points": 25
             },
             "48be3857-aa89-4744-a91c-84cb1457ad71": {
                 "points": 25
             },
-            "90d57d49-e431-4785-bef0-9a8ad1081976": {
+            "9b209163-a21a-462d-875e-f3cdd97dbe8e": {
+                "points": 25
+            },
+            "7632d9d3-8d02-4af6-932c-0d7b59842e48": {
+                "points": 25
+            },
+            "db6428e4-780d-4348-8ca7-78e6ffca8c3a": {
+                "points": 25
+            },
+            "aceed2b3-4890-44ac-afcc-035035278d98": {
                 "points": 25
             },
             "86723119-e5b6-4621-be5e-243b3785726f": {
@@ -13982,40 +13978,46 @@ var userData =
             "d807b4a9-f957-444e-ab8e-2ea76a11cc17": {
                 "points": 25
             },
-            "aa9a3ad8-a339-4072-b804-da39cacb3e63": {
-                "points": 20
+            "06af14b9-161b-4d47-bf84-f028fe2a39ca": {
+                "points": 25
             },
-            "73fa4996-aac5-4352-ab66-c70d8c0d8e1c": {
-                "points": 20
-            },
-            "6699e6ad-ac54-4af1-a592-142f48ceeb70": {
-                "points": 20
-            },
-            "a12bf8e5-5ab9-4bd3-979a-042f1745ce40": {
-                "points": 20
-            },
-            "56be6b0c-365c-4741-a60f-84743133a55a": {
-                "points": 20
+            "f2571e56-0b55-472d-a318-9c8775c4c5eb": {
+                "points": 25
             },
             "4408b00f-eac4-4a5f-98f3-0ed3897e73a4": {
-                "points": 20
-            },
-            "9f0dc07a-4134-4645-b931-5e11490caab7": {
                 "points": 20
             },
             "a2a176d3-40ae-412b-a690-faba912064d3": {
                 "points": 20
             },
-            "539cff04-7157-4a17-9181-5713f26b3ab9": {
+            "a12bf8e5-5ab9-4bd3-979a-042f1745ce40": {
+                "points": 20
+            },
+            "9f0dc07a-4134-4645-b931-5e11490caab7": {
+                "points": 20
+            },
+            "56be6b0c-365c-4741-a60f-84743133a55a": {
+                "points": 20
+            },
+            "d5863239-58a1-4f49-b8ac-4772d7a6fdc9": {
                 "points": 20
             },
             "1f37cc83-5f23-475e-babe-a1a57eb53892": {
                 "points": 20
             },
-            "f4db0788-4f8a-40f3-aab4-a819c30317ee": {
+            "539cff04-7157-4a17-9181-5713f26b3ab9": {
                 "points": 20
             },
-            "d5863239-58a1-4f49-b8ac-4772d7a6fdc9": {
+            "aa9a3ad8-a339-4072-b804-da39cacb3e63": {
+                "points": 20
+            },
+            "6699e6ad-ac54-4af1-a592-142f48ceeb70": {
+                "points": 20
+            },
+            "73fa4996-aac5-4352-ab66-c70d8c0d8e1c": {
+                "points": 20
+            },
+            "f4db0788-4f8a-40f3-aab4-a819c30317ee": {
                 "points": 20
             },
             "90d3b1f9-b4c1-41a4-a4cf-6f26cf411ae8": {
@@ -14024,94 +14026,70 @@ var userData =
             "300c34d9-a14f-41e2-b26b-7102f087b783": {
                 "points": 20
             },
-            "8b1f7594-eaae-4f15-99e9-d0602fdb6b3d": {
-                "points": 15
-            },
             "2105b7d4-3612-4e55-9fff-765a7c986854": {
-                "points": 15
-            },
-            "24a71dc9-52b6-43da-98aa-da7c83e6830c": {
-                "points": 15
-            },
-            "51b213d9-0cfd-4bfe-bdcd-730d504aee24": {
                 "points": 15
             },
             "1f4e697e-61e0-446c-ad24-7d4436f59deb": {
                 "points": 15
             },
-            "5dc49366-4bc0-45ea-886a-76bb50e64fae": {
+            "359bcea6-42c1-4eaf-8410-011e2fec58c2": {
                 "points": 15
             },
-            "7149f02d-a4bf-44ca-a571-7a3eafa3b8b6": {
+            "51b213d9-0cfd-4bfe-bdcd-730d504aee24": {
                 "points": 15
             },
             "633d7ddf-c346-42c1-a5d6-9666f2a05e49": {
                 "points": 15
             },
-            "359bcea6-42c1-4eaf-8410-011e2fec58c2": {
-                "points": 15
-            },
-            "1abf89db-7a49-4493-a866-ad6bb3f403b5": {
-                "points": 15
-            },
-            "deee7db2-1d09-4af9-962a-fe70281f4241": {
+            "5dc49366-4bc0-45ea-886a-76bb50e64fae": {
                 "points": 15
             },
             "e51888ca-756f-4b6f-a00e-1417ffcc8d0a": {
                 "points": 15
             },
-            "7dcb3557-802b-4531-89a8-763bdc9b3fad": {
-                "points": 15
-            },
-            "283628ff-600e-4daa-8e80-e6c76766b039": {
-                "points": 15
-            },
-            "42f56cfc-11cf-4b5d-84a2-d7db709343d0": {
-                "points": 15
-            },
-            "6981b2c6-209c-457f-9733-8cec6f9891ba": {
+            "7149f02d-a4bf-44ca-a571-7a3eafa3b8b6": {
                 "points": 15
             },
             "387739c8-9a21-470c-be07-34768aa55be0": {
                 "points": 15
             },
-            "463f2415-71d9-4ccb-8569-86f623401530": {
+            "1abf89db-7a49-4493-a866-ad6bb3f403b5": {
                 "points": 15
             },
-            "a1cedbb5-68ec-45ae-848d-1766bed33a8d": {
+            "8b1f7594-eaae-4f15-99e9-d0602fdb6b3d": {
+                "points": 15
+            },
+            "deee7db2-1d09-4af9-962a-fe70281f4241": {
                 "points": 15
             },
             "ac228995-b1eb-4a4f-bec5-d58cd2ee776f": {
                 "points": 15
             },
-            "d9512a9b-e89b-417c-9fa2-cc22396a5f72": {
-                "points": 10
+            "24a71dc9-52b6-43da-98aa-da7c83e6830c": {
+                "points": 15
             },
-            "62ca3ebd-038a-49b0-b666-58f745ae4a54": {
-                "points": 10
+            "463f2415-71d9-4ccb-8569-86f623401530": {
+                "points": 15
             },
-            "3f17a484-790f-4f15-860e-164585c93a75": {
-                "points": 10
+            "6981b2c6-209c-457f-9733-8cec6f9891ba": {
+                "points": 15
             },
-            "afb8a630-dd42-4537-a072-df4167b31826": {
-                "points": 10
+            "a1cedbb5-68ec-45ae-848d-1766bed33a8d": {
+                "points": 15
             },
-            "43058ae1-0122-4507-9677-55db60d9ecd0": {
-                "points": 10
+            "42f56cfc-11cf-4b5d-84a2-d7db709343d0": {
+                "points": 15
             },
-            "05b7fd04-ba65-4574-bd61-ccf6284e1267": {
-                "points": 10
+            "283628ff-600e-4daa-8e80-e6c76766b039": {
+                "points": 15
             },
-            "b0c4c8b6-abda-4862-9f8a-b6e4fcb76487": {
-                "points": 10
-            },
-            "ae24fb3e-43a7-41c9-aa64-6c51ec5f805e": {
-                "points": 10
+            "7dcb3557-802b-4531-89a8-763bdc9b3fad": {
+                "points": 15
             },
             "68a54e83-a273-4b5f-967e-972175999a3e": {
                 "points": 10
             },
-            "a9886977-b572-418e-808c-6d64cd7d8194": {
+            "0c503c16-eadc-44a9-97a2-10ce32aab0ff": {
                 "points": 10
             },
             "e5b91554-215a-41b9-8974-e921044b2081": {
@@ -14120,52 +14098,112 @@ var userData =
             "ea5c1827-79de-466d-82aa-f5b5e256c524": {
                 "points": 10
             },
-            "915f593b-f92d-4b70-9637-889ed9dfb697": {
-                "points": 10
-            },
-            "d7ed54f8-8dac-497d-ae7b-a0f27bf31873": {
-                "points": 10
-            },
-            "51cf3c7e-0e64-45df-a0ec-3830db33dd11": {
-                "points": 10
-            },
-            "c1f79638-43bc-4384-a7c4-0c99b6bb3d90": {
-                "points": 10
-            },
-            "2e88773a-ab25-4e3f-a4bb-48e063ac882b": {
-                "points": 10
-            },
             "5fd38c1a-c388-46a2-bc26-da4b83bb6cbb": {
                 "points": 10
             },
-            "c11ca766-d7e2-4d88-b7f7-6bf9c296ab24": {
+            "62ca3ebd-038a-49b0-b666-58f745ae4a54": {
                 "points": 10
             },
-            "ce8ac365-fdbc-4c86-8543-bab271fa4b17": {
+            "05b7fd04-ba65-4574-bd61-ccf6284e1267": {
                 "points": 10
             },
-            "22078d98-d884-4290-8f25-28971ac85963": {
-                "points": 10
-            },
-            "9dda4581-5c83-4151-9bc2-cbb9f773a8c7": {
-                "points": 10
-            },
-            "8d5a813c-c647-42ea-9cbd-ae7e7b141e41": {
+            "e5cdf084-95b2-4137-82e7-dea9e36999cc": {
                 "points": 10
             },
             "71d059f5-c6f4-4eed-bde2-b044d190179d": {
                 "points": 10
             },
+            "9dda4581-5c83-4151-9bc2-cbb9f773a8c7": {
+                "points": 10
+            },
+            "d9512a9b-e89b-417c-9fa2-cc22396a5f72": {
+                "points": 10
+            },
+            "ce8ac365-fdbc-4c86-8543-bab271fa4b17": {
+                "points": 10
+            },
+            "ae24fb3e-43a7-41c9-aa64-6c51ec5f805e": {
+                "points": 10
+            },
+            "2e88773a-ab25-4e3f-a4bb-48e063ac882b": {
+                "points": 10
+            },
+            "c1f79638-43bc-4384-a7c4-0c99b6bb3d90": {
+                "points": 10
+            },
+            "a9886977-b572-418e-808c-6d64cd7d8194": {
+                "points": 10
+            },
+            "c11ca766-d7e2-4d88-b7f7-6bf9c296ab24": {
+                "points": 10
+            },
+            "22078d98-d884-4290-8f25-28971ac85963": {
+                "points": 10
+            },
+            "afb8a630-dd42-4537-a072-df4167b31826": {
+                "points": 10
+            },
+            "51cf3c7e-0e64-45df-a0ec-3830db33dd11": {
+                "points": 10
+            },
             "d5b52d31-5dee-4f0b-9fa8-3c41c76c0063": {
                 "points": 10
             },
-            "0c503c16-eadc-44a9-97a2-10ce32aab0ff": {
+            "915f593b-f92d-4b70-9637-889ed9dfb697": {
                 "points": 10
+            },
+            "8d5a813c-c647-42ea-9cbd-ae7e7b141e41": {
+                "points": 10
+            },
+            "b0c4c8b6-abda-4862-9f8a-b6e4fcb76487": {
+                "points": 10
+            },
+            "d7ed54f8-8dac-497d-ae7b-a0f27bf31873": {
+                "points": 10
+            },
+            "43058ae1-0122-4507-9677-55db60d9ecd0": {
+                "points": 10
+            },
+            "3f17a484-790f-4f15-860e-164585c93a75": {
+                "points": 10
+            },
+            "737d9bce-2530-4a7d-ad96-49cab2a4164b": {
+                "points": 5
+            },
+            "c0d6be9e-5ba0-4cd8-b35c-ab9bbdd6baa9": {
+                "points": 5
             },
             "f6462444-2797-4ad1-b9c6-839671a9e551": {
                 "points": 5
             },
-            "737d9bce-2530-4a7d-ad96-49cab2a4164b": {
+            "cbbbc23d-c2b9-4e91-99f2-0ac449eb32cb": {
+                "points": 5
+            },
+            "86b06c47-f3fa-49af-b820-7c43b5b716d3": {
+                "points": 5
+            },
+            "dfd173bf-2875-4f43-8f31-7bf893900023": {
+                "points": 5
+            },
+            "d69d749e-d203-42c6-aeb1-7ae81361e01c": {
+                "points": 5
+            },
+            "9279b845-d843-4325-a1f5-c2570778c7f9": {
+                "points": 5
+            },
+            "d301043e-b889-48b0-8658-c68087561b49": {
+                "points": 5
+            },
+            "a5df6091-89d8-404a-bba1-10e93550c292": {
+                "points": 5
+            },
+            "c416132f-7098-435f-b752-523da1a3cda5": {
+                "points": 5
+            },
+            "8138b17d-127f-43ea-ae1e-dea2749061dd": {
+                "points": 5
+            },
+            "f3bf16c1-88ee-47d0-b1a8-22f5e14117e7": {
                 "points": 5
             },
             "fa54c87c-d896-47d4-b70f-9d5248d0863c": {
@@ -14174,111 +14212,80 @@ var userData =
             "6ddb8e2a-8a88-41be-b588-de5a276086c8": {
                 "points": 5
             },
-            "f3bf16c1-88ee-47d0-b1a8-22f5e14117e7": {
-                "points": 5
-            },
-            "8138b17d-127f-43ea-ae1e-dea2749061dd": {
-                "points": 5
-            },
-            "cbbbc23d-c2b9-4e91-99f2-0ac449eb32cb": {
-                "points": 5
-            },
-            "d301043e-b889-48b0-8658-c68087561b49": {
-                "points": 5
-            },
-            "c0d6be9e-5ba0-4cd8-b35c-ab9bbdd6baa9": {
-                "points": 5
-            },
-            "86b06c47-f3fa-49af-b820-7c43b5b716d3": {
-                "points": 5
-            },
-            "9279b845-d843-4325-a1f5-c2570778c7f9": {
-                "points": 5
-            },
-            "a5df6091-89d8-404a-bba1-10e93550c292": {
-                "points": 5
-            },
-            "d69d749e-d203-42c6-aeb1-7ae81361e01c": {
-                "points": 5
-            },
-            "dfd173bf-2875-4f43-8f31-7bf893900023": {
-                "points": 5
-            },
-            "c416132f-7098-435f-b752-523da1a3cda5": {
-                "points": 5
-            },
-            "6700ac41-40c8-4ead-acc1-865e04917906": {
-                "points": 5
-            },
-            "056e10c5-3640-4fd7-876a-a8000637e7d8": {
-                "points": 5
-            },
-            "1b6399d1-b078-4d4f-8e09-7257f43d165d": {
-                "points": 5
-            },
-            "46cea5ca-0787-494c-8cef-558f327b76b0": {
+            "173687d2-fdca-4443-bd2a-6823a2e2c273": {
                 "points": 5
             },
             "5381856b-3256-4ff6-914b-6cfd1b6e3813": {
                 "points": 5
             },
-            "6360b1aa-fbe6-4919-80be-846efe4ae060": {
-                "points": 5
-            },
-            "4597fd09-c43c-4b7a-9a1b-14993eb01d70": {
-                "points": 5
-            },
-            "173687d2-fdca-4443-bd2a-6823a2e2c273": {
-                "points": 5
-            },
-            "0bfcb5da-9f3b-4cd8-9793-bf86f26134d7": {
-                "points": 5
-            },
-            "4095099a-70e2-4319-9822-0c76939f5bcd": {
-                "points": 5
-            },
-            "1609f25e-60bf-4d3e-8fdc-9daf19b367e3": {
-                "points": 5
-            },
-            "46d964eb-3baa-471a-9df4-55c99e4cef55": {
-                "points": 5
-            },
-            "1659bc66-f7e3-4f74-aadd-8316a1a18ae4": {
-                "points": 5
-            },
-            "34c593d6-e8bd-4bd3-9fa0-73ea2258922f": {
-                "points": 5
-            },
-            "1bfa67c1-e30b-46e7-9e20-4d5608e99c13": {
-                "points": 5
-            },
-            "35d705c9-5dc5-4857-a35e-998da34bd760": {
-                "points": 5
-            },
-            "492bafd5-851f-45ed-9d17-126ac4d43e6a": {
-                "points": 5
-            },
-            "1dbb6c21-585a-4faf-9b88-ef0070bba40e": {
+            "056e10c5-3640-4fd7-876a-a8000637e7d8": {
                 "points": 5
             },
             "19903188-b0cc-4dc0-855f-3d048d8a5845": {
                 "points": 5
             },
+            "0bfcb5da-9f3b-4cd8-9793-bf86f26134d7": {
+                "points": 5
+            },
+            "6700ac41-40c8-4ead-acc1-865e04917906": {
+                "points": 5
+            },
+            "46d964eb-3baa-471a-9df4-55c99e4cef55": {
+                "points": 5
+            },
+            "4597fd09-c43c-4b7a-9a1b-14993eb01d70": {
+                "points": 5
+            },
+            "46cea5ca-0787-494c-8cef-558f327b76b0": {
+                "points": 5
+            },
             "0b7469ee-c181-449f-a860-479bdaeb60ee": {
+                "points": 5
+            },
+            "1609f25e-60bf-4d3e-8fdc-9daf19b367e3": {
+                "points": 5
+            },
+            "1b6399d1-b078-4d4f-8e09-7257f43d165d": {
+                "points": 5
+            },
+            "34c593d6-e8bd-4bd3-9fa0-73ea2258922f": {
+                "points": 5
+            },
+            "6360b1aa-fbe6-4919-80be-846efe4ae060": {
+                "points": 5
+            },
+            "35d705c9-5dc5-4857-a35e-998da34bd760": {
+                "points": 5
+            },
+            "1dbb6c21-585a-4faf-9b88-ef0070bba40e": {
+                "points": 5
+            },
+            "1bfa67c1-e30b-46e7-9e20-4d5608e99c13": {
+                "points": 5
+            },
+            "492bafd5-851f-45ed-9d17-126ac4d43e6a": {
+                "points": 5
+            },
+            "1659bc66-f7e3-4f74-aadd-8316a1a18ae4": {
+                "points": 5
+            },
+            "4095099a-70e2-4319-9822-0c76939f5bcd": {
                 "points": 5
             }
         },
         "gamesNoPoints": [
-            "1e2b4f12-228a-4786-8876-f04faba55134",
-            "1f0ce3d0-f919-4e76-9a86-f1b5dd0e74e7",
-            "d3f20695-cfc0-4842-8b7e-e104d585b88e",
+            "2081ebfa-8919-4b78-a3af-2a6a73783ba0",
+            "d48fe070-aaf4-46cc-8eb6-4471b110c4b9",
             "d4a63dd5-1e76-4f60-925f-5b64b28f6e37",
             "1f710a58-25f6-4f40-aab1-efa9c88874c5",
+            "1f0ce3d0-f919-4e76-9a86-f1b5dd0e74e7",
+            "31ec1dec-e09b-454a-b47d-f1c006dc14d8",
+            "178214bc-2dcb-41bc-b5fc-21cf24e9f321",
+            "1e2b4f12-228a-4786-8876-f04faba55134",
             "d8226935-eb6c-491f-aac2-d6db16691de7",
-            "d48fe070-aaf4-46cc-8eb6-4471b110c4b9",
             "1e8565aa-b9f2-4b41-9578-22e4c2a5436b",
-            "2081ebfa-8919-4b78-a3af-2a6a73783ba0",
-            "d1b82b89-eb0a-4c9e-abed-c103973a578c",
+            "29788450-49ac-4254-916e-2f20564d58d7",
+            "d3f20695-cfc0-4842-8b7e-e104d585b88e",
             "bd4f1822-cb18-4929-a469-f378c5520214",
             "be895e91-9503-4d71-af30-0b558f0a5c72",
             "bedaf17e-a054-4973-b2f6-71140fec4cbb",
@@ -14288,17 +14295,15 @@ var userData =
             "2e0a208c-fc31-447b-a96e-e01c3c4bf6fa",
             "2c48916a-d8e6-45ba-a990-3bc55ea15355",
             "2ba9d050-5da3-47df-8878-6f54ecb2da7a",
-            "29ddddcf-2420-4cff-8e93-491957d24880",
             "cb546dc4-30ca-46fe-bcdb-d648df1e8462",
-            "29788450-49ac-4254-916e-2f20564d58d7",
+            "29ddddcf-2420-4cff-8e93-491957d24880",
             "ceeb091a-405b-40b0-a436-3337d90859a2",
             "d005156c-6b00-4db5-acdc-a58fffcaeec9",
             "d189bd84-f8d8-49a1-ba5b-929e717b7a15",
+            "d1b82b89-eb0a-4c9e-abed-c103973a578c",
             "2330b737-ee21-4c36-a282-e3730553d457",
             "bb77e5e6-3121-4fc5-8b1d-b3d965bad952",
-            "1b59d51b-f444-419b-a73d-a42dcd88f38f",
             "da7c5dc4-861a-4b46-b6fb-6f1a91185667",
-            "0ade411b-db3d-42ad-a5e8-d9748e57f062",
             "f1eab776-645c-42d1-b640-244cbf4a590d",
             "f24bff96-21a9-4af2-93b1-da948b0f9e6a",
             "0783e71a-eade-4803-a961-87ae7e277978",
@@ -14306,7 +14311,6 @@ var userData =
             "f4d85a0a-b909-4df1-9b32-7f95c2d826f7",
             "f5002235-3248-453d-93b8-b96736bb4712",
             "f53c019a-7478-40ab-847b-75f74483cae0",
-            "f572d3dd-20b2-4ef2-9dfb-067201c408fd",
             "030deb49-fd46-4101-8b20-c5b11efc5499",
             "f6ff9c0c-4301-4539-9439-1947d17eb9b0",
             "02efdfd7-887f-45d2-bf7b-c8bc5698dfb0",
@@ -14314,28 +14318,28 @@ var userData =
             "01c4fa87-42ec-41ab-9957-dc8dbec8e527",
             "00e18e29-db63-44a2-964a-2d51771a5ae3",
             "006d7f9c-4e86-4f2f-9cb5-ddf4bfcdca55",
+            "fb1ef8b0-a9b0-4f4b-a0f3-843397e4c906",
+            "0ade411b-db3d-42ad-a5e8-d9748e57f062",
             "dc95f7fb-c828-4b7b-89a8-f960b0c3f14d",
             "1081ff4a-7f0d-4b36-97fe-d120c9f8a81b",
             "dad688bf-50f4-4294-a58d-b234c64598fd",
             "b4a79b58-82e7-4e67-b811-ec4d30835f08",
+            "1b59d51b-f444-419b-a73d-a42dcd88f38f",
+            "f572d3dd-20b2-4ef2-9dfb-067201c408fd",
             "1b1be0c6-5088-4f26-8c1a-2b92a989efbe",
-            "fc2a85fc-690c-4e44-8c07-3e60137b8a58",
             "1a0ae529-642f-43cd-97cf-a25775ebf54f",
-            "1914f149-5eeb-4671-9874-4b907692c68b",
             "e235fb6a-3b7e-42be-ab03-b5834719d9a9",
-            "179162b0-62a4-458c-8938-59afe45bf59d",
+            "1914f149-5eeb-4671-9874-4b907692c68b",
             "e5164ce6-6faf-4c0b-a427-2bce7c0c0663",
-            "178214bc-2dcb-41bc-b5fc-21cf24e9f321",
+            "179162b0-62a4-458c-8938-59afe45bf59d",
             "e55d67c0-7198-4cfe-a06c-e6b29e695a0f",
-            "e5cdf084-95b2-4137-82e7-dea9e36999cc",
             "e77c672e-3f9a-4509-9e73-2bd09d93348c",
             "16d16e46-a967-42ae-a82a-d1b42a842356",
             "e8e6fd4f-e3d3-4012-9645-adc0816a2bbb",
             "13a0a700-21fb-42f8-9435-b3115a3f3541",
-            "fb1ef8b0-a9b0-4f4b-a0f3-843397e4c906",
-            "31ec1dec-e09b-454a-b47d-f1c006dc14d8",
+            "fc2a85fc-690c-4e44-8c07-3e60137b8a58",
             "6dce1f6e-9e38-4fae-b22f-c49965b5e201",
-            "84496d96-e271-4e5b-afa3-851e18a5986a",
+            "63ce8493-2c26-4deb-9626-82e547b47831",
             "8501dbcb-efc7-47db-956d-24c8eb91391b",
             "853a5465-5c71-49c0-b294-7ab8525c9417",
             "85625097-df03-4922-9b46-516461d9883a",
@@ -14348,18 +14352,18 @@ var userData =
             "55238c9c-5e27-4d1e-a31a-5d397e8b8c8a",
             "5337f128-8ca1-4cf8-9032-73ab63616c24",
             "51d7bbd1-69a2-4c12-9c05-274285ba0cd7",
-            "50faeeb7-afd2-459d-946c-94b9b9b88b5d",
             "6d764e44-57b6-46ac-90b2-1bb9de6e3e6e",
-            "4fc06678-bd5c-4915-a70e-5877f004f686",
-            "63ce8493-2c26-4deb-9626-82e547b47831",
-            "819a4b0e-41f6-4207-b1ea-9f699db82d9b",
+            "50faeeb7-afd2-459d-946c-94b9b9b88b5d",
+            "92b8ec28-1282-4113-9fb7-1e078996fa00",
+            "84496d96-e271-4e5b-afa3-851e18a5986a",
             "649bff75-da8d-47cb-8741-2cc11701b608",
+            "819a4b0e-41f6-4207-b1ea-9f699db82d9b",
             "70626c90-96eb-46d7-8eee-e6ce6fac68a5",
             "6d74d6f6-7717-4827-aa3e-de0d2b0b9129",
-            "6d210be2-50de-49f4-a533-8eb5fa0c6bbc",
             "71e93a1b-1e24-484c-8aaa-1685908ea0b4",
             "71fdace3-e962-4725-bef3-c7534943ac1a",
             "7310dd11-6a13-4b92-941c-73ffe21b759f",
+            "6d210be2-50de-49f4-a533-8eb5fa0c6bbc",
             "6cd5fb52-b137-448f-9203-ed74cd524e9e",
             "6c0f3d61-3046-48bd-88fd-5eac74f01306",
             "76574ec1-42df-4488-a511-b9f2d9290e5d",
@@ -14368,10 +14372,10 @@ var userData =
             "7bd73dc9-f406-4aca-815a-f69dbd9e51b6",
             "7d071686-ad50-456e-9079-00ef6b385a1c",
             "7d99fc2d-2728-454e-a8e7-8d173f0f710c",
-            "651632fe-874a-41f6-a379-f3896feb69ef",
             "80266d6e-e413-40f2-9f99-1e81c2b653d2",
-            "92b8ec28-1282-4113-9fb7-1e078996fa00",
+            "651632fe-874a-41f6-a379-f3896feb69ef",
             "93847607-3a88-46a1-8834-c75482290eb0",
+            "9450e816-e85f-4b34-b8ec-993b9daa1ede",
             "a99983bc-33c1-471d-baff-024d9b8774b3",
             "aa2711fd-7d14-45b1-9db9-838c5d855272",
             "3faa1091-47c1-4144-ae59-e0fbb8bc354c",
@@ -14379,30 +14383,30 @@ var userData =
             "3e9244a5-adfe-452f-b240-04214683d279",
             "3cbd4467-9e5e-4240-8579-f11c578edeb1",
             "3ae88663-19d9-4e13-8622-7986aaee9cbc",
-            "3ab9faee-ced5-47b5-8834-595749986640",
             "b03c99b8-1205-42bc-9631-be0be8f9458f",
             "b0a0ce28-450a-4866-9372-4f74632e2cf2",
-            "3ab06a37-44b3-46bc-8850-a3712a03bd4d",
+            "3ab9faee-ced5-47b5-8834-595749986640",
             "b1a4cb5c-7e80-4c50-aafa-2c5b40180835",
-            "36d54726-10e7-4691-8023-546c9b28923b",
+            "3ab06a37-44b3-46bc-8850-a3712a03bd4d",
             "b4ed62be-7552-4fd9-a029-9a8f32c4565f",
+            "36d54726-10e7-4691-8023-546c9b28923b",
             "1d41d4eb-b72f-42cf-a02c-e356edb5442e",
             "34a1c10a-a086-47b2-ac7f-994808188a63",
             "450cd83d-5f5e-42b7-b5d7-4c31c681e574",
-            "a5a57dd8-8dc5-4f83-8438-801321969d41",
             "451ec9df-8f4f-4be6-aa4d-ff1d50b6c829",
-            "9450e816-e85f-4b34-b8ec-993b9daa1ede",
-            "4bee903a-79bf-4992-ad58-5def2d3aa99f",
+            "a5a57dd8-8dc5-4f83-8438-801321969d41",
+            "4fc06678-bd5c-4915-a70e-5877f004f686",
             "9608be0e-147f-4302-9d99-4b95407dd19a",
             "97685845-70fe-48c4-80a5-1ef583426e80",
             "98b5a560-ecea-47c9-b9ae-1a1dd31e91ce",
             "99d2b728-2c5d-47da-a42a-ccd1b8949525",
             "9afdf642-4ea4-4bca-9207-2d1b08b72c22",
-            "4ae515b7-97b6-40a6-98d5-9822fa31de98",
+            "4bee903a-79bf-4992-ad58-5def2d3aa99f",
             "9b367456-4a64-488c-b6df-c7c0c26ce914",
+            "4ae515b7-97b6-40a6-98d5-9822fa31de98",
             "9de86b88-6632-40e8-b7d2-592fee970bd7",
-            "47fddf78-71fd-4d00-a70d-d0a745fdf7c7",
             "9f270605-375b-4f31-a3fd-6fa7d5c4cb98",
+            "47fddf78-71fd-4d00-a70d-d0a745fdf7c7",
             "a19ce969-d5d9-4498-ab56-7f310b472c09",
             "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
             "a35304b7-3da6-4345-97fe-3711cc2291a4",
@@ -23486,7 +23490,7 @@ var userData =
         "points": 7630,
         "skill": {
             "rank": 13,
-            "rating": 4814.92
+            "rating": 4815.07
         },
         "completions": {
             "rank": 25,
@@ -23534,10 +23538,10 @@ var userData =
             "e175a23e-7ed7-4ba9-a7c7-705cffbe6973": {
                 "points": 150
             },
-            "b5a4d99a-9344-4418-b3f7-e8cdc2e8986f": {
+            "30b7a3a7-460e-46b4-8ed6-3acba5585d2c": {
                 "points": 140
             },
-            "30b7a3a7-460e-46b4-8ed6-3acba5585d2c": {
+            "b5a4d99a-9344-4418-b3f7-e8cdc2e8986f": {
                 "points": 140
             },
             "1d41d4eb-b72f-42cf-a02c-e356edb5442e": {
@@ -23567,31 +23571,31 @@ var userData =
             "e4ed5073-d93d-4134-ab0b-b5a3ab316be4": {
                 "points": 70
             },
-            "6d210be2-50de-49f4-a533-8eb5fa0c6bbc": {
-                "points": 65
-            },
             "fcb2bef9-e847-4390-9c12-6315fa149e3f": {
                 "points": 65
             },
             "5b182dac-4009-4e25-a8f9-d75a1bc33568": {
                 "points": 65
             },
-            "bd4f1822-cb18-4929-a469-f378c5520214": {
+            "6d210be2-50de-49f4-a533-8eb5fa0c6bbc": {
                 "points": 65
             },
-            "66b12511-7552-4121-84d5-d60ac73efe23": {
-                "points": 60
+            "bd4f1822-cb18-4929-a469-f378c5520214": {
+                "points": 65
             },
             "db656089-8b3d-4050-83e1-6b7199be5d60": {
                 "points": 60
             },
-            "50d89c40-3346-4ec2-a83e-6417c8630b72": {
-                "points": 55
+            "66b12511-7552-4121-84d5-d60ac73efe23": {
+                "points": 60
             },
             "f5d6c619-aa00-41f9-a2cc-665bb11270ba": {
                 "points": 55
             },
-            "2c48916a-d8e6-45ba-a990-3bc55ea15355": {
+            "50d89c40-3346-4ec2-a83e-6417c8630b72": {
+                "points": 55
+            },
+            "765cba72-e2d4-4a37-ab6b-6dc5d52d98c8": {
                 "points": 50
             },
             "ec1f8e58-b184-496c-a9aa-678876d9dc7b": {
@@ -23600,37 +23604,37 @@ var userData =
             "d41ad53d-5994-4092-80ea-6172ab8fed8f": {
                 "points": 50
             },
-            "765cba72-e2d4-4a37-ab6b-6dc5d52d98c8": {
+            "2c48916a-d8e6-45ba-a990-3bc55ea15355": {
                 "points": 50
             },
             "d019971d-d4e4-4578-96bd-4dc991a9326b": {
                 "points": 45
             },
-            "38d014bd-e4d7-4fd8-917e-6ce986034565": {
-                "points": 40
-            },
-            "8342ba10-667e-4776-a343-840e3c659cdb": {
+            "9c5dd0bc-1a72-44e9-9fb9-f2dd70279432": {
                 "points": 40
             },
             "33b9dda2-03f8-4f50-8e93-349996e6b00a": {
                 "points": 40
             },
-            "09fbf7f1-f244-4d42-be42-69a77d360ec5": {
-                "points": 40
-            },
-            "e14c381f-b333-4792-9bb7-0439f3d34860": {
+            "8342ba10-667e-4776-a343-840e3c659cdb": {
                 "points": 40
             },
             "26184a07-46f8-439f-954e-74b050a891c4": {
                 "points": 40
             },
-            "9c5dd0bc-1a72-44e9-9fb9-f2dd70279432": {
+            "09fbf7f1-f244-4d42-be42-69a77d360ec5": {
                 "points": 40
             },
-            "d4f6a3ac-c123-4ee4-a409-e0e1d44a137f": {
-                "points": 35
+            "38d014bd-e4d7-4fd8-917e-6ce986034565": {
+                "points": 40
+            },
+            "e14c381f-b333-4792-9bb7-0439f3d34860": {
+                "points": 40
             },
             "0b47b11d-d98d-4e5b-8b39-4eb176843ba2": {
+                "points": 35
+            },
+            "d4f6a3ac-c123-4ee4-a409-e0e1d44a137f": {
                 "points": 35
             },
             "3f305891-7f81-43be-8aa4-a23bfa646cec": {
@@ -23639,43 +23643,28 @@ var userData =
             "eae35c55-f2b6-4696-a883-a117f20ec18a": {
                 "points": 30
             },
-            "4a9f7e74-2e61-46e6-b788-66a42b212d86": {
-                "points": 30
-            },
-            "4ae515b7-97b6-40a6-98d5-9822fa31de98": {
+            "25667c9b-98bb-4e42-826d-d97d3a2c74ea": {
                 "points": 30
             },
             "3262a4bd-50af-465b-babd-7c08f4d279fd": {
                 "points": 30
             },
-            "25667c9b-98bb-4e42-826d-d97d3a2c74ea": {
+            "4ae515b7-97b6-40a6-98d5-9822fa31de98": {
                 "points": 30
             },
-            "bd3b5df5-89e7-496d-b1b5-ca2503cf9921": {
-                "points": 25
+            "4a9f7e74-2e61-46e6-b788-66a42b212d86": {
+                "points": 30
             },
             "030deb49-fd46-4101-8b20-c5b11efc5499": {
-                "points": 25
-            },
-            "081c5f7d-b5c1-4f4d-9fa6-6eeafda71c20": {
-                "points": 25
-            },
-            "419fc861-8c46-456b-8936-f5916a31d462": {
-                "points": 25
-            },
-            "ddd9c722-8428-44ff-b4dd-ee29c11b28a4": {
-                "points": 25
-            },
-            "7632d9d3-8d02-4af6-932c-0d7b59842e48": {
                 "points": 25
             },
             "48be3857-aa89-4744-a91c-84cb1457ad71": {
                 "points": 25
             },
-            "c02ab048-9e97-4dc6-a93e-cad11ae6f613": {
+            "419fc861-8c46-456b-8936-f5916a31d462": {
                 "points": 25
             },
-            "a19ce969-d5d9-4498-ab56-7f310b472c09": {
+            "7632d9d3-8d02-4af6-932c-0d7b59842e48": {
                 "points": 25
             },
             "3a6ed67e-e16c-48d8-a98a-afc0d9d91aa4": {
@@ -23684,25 +23673,58 @@ var userData =
             "28977539-4671-4634-8683-b5a192bf0059": {
                 "points": 25
             },
+            "c02ab048-9e97-4dc6-a93e-cad11ae6f613": {
+                "points": 25
+            },
+            "a19ce969-d5d9-4498-ab56-7f310b472c09": {
+                "points": 25
+            },
+            "ddd9c722-8428-44ff-b4dd-ee29c11b28a4": {
+                "points": 25
+            },
+            "081c5f7d-b5c1-4f4d-9fa6-6eeafda71c20": {
+                "points": 25
+            },
             "06af14b9-161b-4d47-bf84-f028fe2a39ca": {
                 "points": 25
             },
-            "6a7528dc-0347-4e31-a21a-209abdbebb51": {
+            "bd3b5df5-89e7-496d-b1b5-ca2503cf9921": {
+                "points": 25
+            },
+            "d6edd54e-e5b6-443d-a576-09c5be1634a4": {
+                "points": 20
+            },
+            "d6f910bb-fcb4-429a-ba70-b2a1e5edc152": {
                 "points": 20
             },
             "e9b3ca3e-bdb4-4e49-86b3-305d7bc5b00f": {
                 "points": 20
             },
-            "6699e6ad-ac54-4af1-a592-142f48ceeb70": {
-                "points": 20
-            },
-            "678ee54f-fdd8-48f9-8ad6-286e3c9715b5": {
+            "e55d67c0-7198-4cfe-a06c-e6b29e695a0f": {
                 "points": 20
             },
             "c026c669-6f4d-4131-aa85-3e8740becfc3": {
                 "points": 20
             },
+            "85e5d2d8-bdd0-4df3-8a60-8bc6d01ac0d5": {
+                "points": 20
+            },
+            "a5a57dd8-8dc5-4f83-8438-801321969d41": {
+                "points": 20
+            },
+            "678ee54f-fdd8-48f9-8ad6-286e3c9715b5": {
+                "points": 20
+            },
             "b895c098-e2b1-4073-ba4c-e55fbd50d2b9": {
+                "points": 20
+            },
+            "6a7528dc-0347-4e31-a21a-209abdbebb51": {
+                "points": 20
+            },
+            "94441651-0630-44a1-a07b-626e5a4144f2": {
+                "points": 20
+            },
+            "6699e6ad-ac54-4af1-a592-142f48ceeb70": {
                 "points": 20
             },
             "4408b00f-eac4-4a5f-98f3-0ed3897e73a4": {
@@ -23711,127 +23733,79 @@ var userData =
             "38fe51b2-1a16-4ae6-a2df-42a89115b6b5": {
                 "points": 20
             },
-            "a5a57dd8-8dc5-4f83-8438-801321969d41": {
-                "points": 20
-            },
             "21f7d48b-7f70-4a34-8960-4d1320b28fc2": {
-                "points": 20
-            },
-            "d6f910bb-fcb4-429a-ba70-b2a1e5edc152": {
-                "points": 20
-            },
-            "e55d67c0-7198-4cfe-a06c-e6b29e695a0f": {
-                "points": 20
-            },
-            "d6edd54e-e5b6-443d-a576-09c5be1634a4": {
-                "points": 20
-            },
-            "94441651-0630-44a1-a07b-626e5a4144f2": {
-                "points": 20
-            },
-            "85e5d2d8-bdd0-4df3-8a60-8bc6d01ac0d5": {
                 "points": 20
             },
             "29788450-49ac-4254-916e-2f20564d58d7": {
                 "points": 20
             },
-            "283628ff-600e-4daa-8e80-e6c76766b039": {
-                "points": 15
-            },
             "633d7ddf-c346-42c1-a5d6-9666f2a05e49": {
-                "points": 15
-            },
-            "036b16db-e20b-4b51-a0bf-e3ecfb5b5e26": {
-                "points": 15
-            },
-            "0e001f7d-8448-4ca3-9442-c2e3423894cb": {
-                "points": 15
-            },
-            "2122531e-7f5a-4c96-a329-28c3f12aa94d": {
-                "points": 15
-            },
-            "2105b7d4-3612-4e55-9fff-765a7c986854": {
-                "points": 15
-            },
-            "4e7f25f5-47a1-496c-a3e7-ab4b06a03d4f": {
-                "points": 15
-            },
-            "a861fa8d-f313-44b2-afc2-43340602438b": {
-                "points": 15
-            },
-            "d227fc8d-cfc0-481f-b58c-266c95a927fd": {
-                "points": 15
-            },
-            "5dc49366-4bc0-45ea-886a-76bb50e64fae": {
-                "points": 15
-            },
-            "5d6f2e97-7218-4376-b14d-33f4f011f78f": {
-                "points": 15
-            },
-            "50f3310d-04b0-4619-9c43-d0aa689f1303": {
-                "points": 15
-            },
-            "51b213d9-0cfd-4bfe-bdcd-730d504aee24": {
-                "points": 15
-            },
-            "2e0a208c-fc31-447b-a96e-e01c3c4bf6fa": {
                 "points": 15
             },
             "387739c8-9a21-470c-be07-34768aa55be0": {
                 "points": 15
             },
+            "02b0f595-281d-41a4-93ba-98dc669c2c17": {
+                "points": 15
+            },
+            "036b16db-e20b-4b51-a0bf-e3ecfb5b5e26": {
+                "points": 15
+            },
+            "2105b7d4-3612-4e55-9fff-765a7c986854": {
+                "points": 15
+            },
+            "5d6f2e97-7218-4376-b14d-33f4f011f78f": {
+                "points": 15
+            },
+            "a861fa8d-f313-44b2-afc2-43340602438b": {
+                "points": 15
+            },
+            "2e0a208c-fc31-447b-a96e-e01c3c4bf6fa": {
+                "points": 15
+            },
+            "0e001f7d-8448-4ca3-9442-c2e3423894cb": {
+                "points": 15
+            },
+            "4e7f25f5-47a1-496c-a3e7-ab4b06a03d4f": {
+                "points": 15
+            },
+            "5dc49366-4bc0-45ea-886a-76bb50e64fae": {
+                "points": 15
+            },
             "566c0c0c-3cf3-4c42-8f57-75b42481647c": {
                 "points": 15
             },
-            "02b0f595-281d-41a4-93ba-98dc669c2c17": {
+            "51b213d9-0cfd-4bfe-bdcd-730d504aee24": {
+                "points": 15
+            },
+            "d227fc8d-cfc0-481f-b58c-266c95a927fd": {
                 "points": 15
             },
             "5866fb09-4b5e-41cf-88b6-ac53e0628b7f": {
                 "points": 15
             },
-            "d5b52d31-5dee-4f0b-9fa8-3c41c76c0063": {
-                "points": 10
+            "283628ff-600e-4daa-8e80-e6c76766b039": {
+                "points": 15
             },
-            "01c4fa87-42ec-41ab-9957-dc8dbec8e527": {
-                "points": 10
+            "50f3310d-04b0-4619-9c43-d0aa689f1303": {
+                "points": 15
             },
-            "d7e7a54e-78cb-4504-99c8-afa06a028920": {
-                "points": 10
+            "2122531e-7f5a-4c96-a329-28c3f12aa94d": {
+                "points": 15
             },
-            "f7b44384-96d2-43d0-b0d2-83169b621c73": {
-                "points": 10
-            },
-            "3f17a484-790f-4f15-860e-164585c93a75": {
-                "points": 10
-            },
-            "3b1bcce0-4491-4d54-80be-e228791bc27e": {
+            "d9512a9b-e89b-417c-9fa2-cc22396a5f72": {
                 "points": 10
             },
             "be30c038-87e7-42bb-a737-2b8babcdeec2": {
                 "points": 10
             },
-            "f8532223-4bd9-4da4-965b-d48aef58df94": {
-                "points": 10
-            },
             "00e18e29-db63-44a2-964a-2d51771a5ae3": {
-                "points": 10
-            },
-            "a9886977-b572-418e-808c-6d64cd7d8194": {
-                "points": 10
-            },
-            "d3e01c28-5320-499c-a8df-57c41a0597be": {
-                "points": 10
-            },
-            "b1a4cb5c-7e80-4c50-aafa-2c5b40180835": {
                 "points": 10
             },
             "b4a79b58-82e7-4e67-b811-ec4d30835f08": {
                 "points": 10
             },
-            "b5a46b96-0e23-43af-907f-78e813908d67": {
-                "points": 10
-            },
-            "b87adbf6-8114-4a6d-b756-dc580ee8468d": {
+            "26c67b0b-cbb6-40c5-a433-65e030d83c34": {
                 "points": 10
             },
             "1be7132e-148b-4a74-bd2f-e0d3f407246e": {
@@ -23840,115 +23814,148 @@ var userData =
             "d7ed54f8-8dac-497d-ae7b-a0f27bf31873": {
                 "points": 10
             },
-            "d9512a9b-e89b-417c-9fa2-cc22396a5f72": {
-                "points": 10
-            },
-            "68a54e83-a273-4b5f-967e-972175999a3e": {
-                "points": 10
-            },
-            "0c503c16-eadc-44a9-97a2-10ce32aab0ff": {
-                "points": 10
-            },
-            "51cf3c7e-0e64-45df-a0ec-3830db33dd11": {
-                "points": 10
-            },
-            "55238c9c-5e27-4d1e-a31a-5d397e8b8c8a": {
-                "points": 10
-            },
-            "0b1ecfc8-3e6a-428a-9118-6238135f0b23": {
-                "points": 10
-            },
-            "e3c308ea-6efc-4b98-9b44-6be55424f002": {
-                "points": 10
-            },
-            "5e24270b-d52d-436a-aa1f-e7e4946bdafe": {
-                "points": 10
-            },
-            "5c38966c-a509-46ec-b09a-8289bb8f655c": {
-                "points": 10
-            },
-            "26c67b0b-cbb6-40c5-a433-65e030d83c34": {
-                "points": 10
-            },
-            "79fafe6f-5c42-4aba-a020-9d97ded264ee": {
-                "points": 10
-            },
-            "f3e83a35-b65b-4ce6-8fc8-0e2633735861": {
+            "d7e7a54e-78cb-4504-99c8-afa06a028920": {
                 "points": 10
             },
             "2eb68ba5-37b4-447e-b015-1ffaaa64efb8": {
                 "points": 10
             },
+            "d5b52d31-5dee-4f0b-9fa8-3c41c76c0063": {
+                "points": 10
+            },
+            "a9886977-b572-418e-808c-6d64cd7d8194": {
+                "points": 10
+            },
+            "b87adbf6-8114-4a6d-b756-dc580ee8468d": {
+                "points": 10
+            },
+            "b5a46b96-0e23-43af-907f-78e813908d67": {
+                "points": 10
+            },
+            "b1a4cb5c-7e80-4c50-aafa-2c5b40180835": {
+                "points": 10
+            },
+            "d3e01c28-5320-499c-a8df-57c41a0597be": {
+                "points": 10
+            },
+            "51cf3c7e-0e64-45df-a0ec-3830db33dd11": {
+                "points": 10
+            },
+            "68a54e83-a273-4b5f-967e-972175999a3e": {
+                "points": 10
+            },
+            "f3e83a35-b65b-4ce6-8fc8-0e2633735861": {
+                "points": 10
+            },
+            "01c4fa87-42ec-41ab-9957-dc8dbec8e527": {
+                "points": 10
+            },
+            "5e24270b-d52d-436a-aa1f-e7e4946bdafe": {
+                "points": 10
+            },
+            "3b1bcce0-4491-4d54-80be-e228791bc27e": {
+                "points": 10
+            },
+            "5c38966c-a509-46ec-b09a-8289bb8f655c": {
+                "points": 10
+            },
+            "f7b44384-96d2-43d0-b0d2-83169b621c73": {
+                "points": 10
+            },
+            "f8532223-4bd9-4da4-965b-d48aef58df94": {
+                "points": 10
+            },
+            "55238c9c-5e27-4d1e-a31a-5d397e8b8c8a": {
+                "points": 10
+            },
+            "3f17a484-790f-4f15-860e-164585c93a75": {
+                "points": 10
+            },
             "6c0f3d61-3046-48bd-88fd-5eac74f01306": {
                 "points": 10
             },
-            "da7c5dc4-861a-4b46-b6fb-6f1a91185667": {
-                "points": 5
+            "79fafe6f-5c42-4aba-a020-9d97ded264ee": {
+                "points": 10
             },
-            "c93b650a-c7f9-41cd-a0b3-c21da98aa84a": {
-                "points": 5
+            "e3c308ea-6efc-4b98-9b44-6be55424f002": {
+                "points": 10
             },
-            "1a688b1e-0e6f-44ba-844f-8d49b4f190b5": {
-                "points": 5
+            "0c503c16-eadc-44a9-97a2-10ce32aab0ff": {
+                "points": 10
             },
-            "d16de42b-6caf-490b-a0db-57b54c2d95d6": {
+            "0b1ecfc8-3e6a-428a-9118-6238135f0b23": {
+                "points": 10
+            },
+            "fac259c0-8895-4560-94a9-f914ea557551": {
                 "points": 5
             },
             "c0d6be9e-5ba0-4cd8-b35c-ab9bbdd6baa9": {
                 "points": 5
             },
-            "fac259c0-8895-4560-94a9-f914ea557551": {
+            "1b6399d1-b078-4d4f-8e09-7257f43d165d": {
+                "points": 5
+            },
+            "d16de42b-6caf-490b-a0db-57b54c2d95d6": {
                 "points": 5
             },
             "dfd173bf-2875-4f43-8f31-7bf893900023": {
                 "points": 5
             },
-            "d189bd84-f8d8-49a1-ba5b-929e717b7a15": {
+            "f7952e04-0c79-4b94-9586-3e617dad45fb": {
                 "points": 5
             },
-            "0b7469ee-c181-449f-a860-479bdaeb60ee": {
+            "d189bd84-f8d8-49a1-ba5b-929e717b7a15": {
                 "points": 5
             },
             "f6462444-2797-4ad1-b9c6-839671a9e551": {
                 "points": 5
             },
-            "f11fa5a4-7c04-4cca-8c15-0f03abf8ede1": {
-                "points": 5
-            },
-            "f7952e04-0c79-4b94-9586-3e617dad45fb": {
-                "points": 5
-            },
-            "173687d2-fdca-4443-bd2a-6823a2e2c273": {
-                "points": 5
-            },
-            "0586a3e0-735d-4601-a301-40224973fe2d": {
+            "1bfa67c1-e30b-46e7-9e20-4d5608e99c13": {
                 "points": 5
             },
             "d301043e-b889-48b0-8658-c68087561b49": {
                 "points": 5
             },
+            "173687d2-fdca-4443-bd2a-6823a2e2c273": {
+                "points": 5
+            },
+            "da7c5dc4-861a-4b46-b6fb-6f1a91185667": {
+                "points": 5
+            },
+            "0b7469ee-c181-449f-a860-479bdaeb60ee": {
+                "points": 5
+            },
+            "0586a3e0-735d-4601-a301-40224973fe2d": {
+                "points": 5
+            },
+            "f11fa5a4-7c04-4cca-8c15-0f03abf8ede1": {
+                "points": 5
+            },
+            "1a688b1e-0e6f-44ba-844f-8d49b4f190b5": {
+                "points": 5
+            },
+            "56d0314e-a40a-4024-98d0-e05bb742ee6a": {
+                "points": 5
+            },
+            "31e57700-1182-4cfc-83cc-549f7fb85ecc": {
+                "points": 5
+            },
             "34c593d6-e8bd-4bd3-9fa0-73ea2258922f": {
+                "points": 5
+            },
+            "93847607-3a88-46a1-8834-c75482290eb0": {
+                "points": 5
+            },
+            "9279b845-d843-4325-a1f5-c2570778c7f9": {
                 "points": 5
             },
             "8a77237e-2293-4838-a297-5357e131fdde": {
                 "points": 5
             },
-            "6ddb8e2a-8a88-41be-b588-de5a276086c8": {
-                "points": 5
-            },
-            "5ad1ad21-86eb-42fb-ab1d-f66f6ea62ab2": {
-                "points": 5
-            },
-            "6700ac41-40c8-4ead-acc1-865e04917906": {
-                "points": 5
-            },
-            "6360b1aa-fbe6-4919-80be-846efe4ae060": {
-                "points": 5
-            },
             "35d705c9-5dc5-4857-a35e-998da34bd760": {
                 "points": 5
             },
-            "56d0314e-a40a-4024-98d0-e05bb742ee6a": {
+            "6ddb8e2a-8a88-41be-b588-de5a276086c8": {
                 "points": 5
             },
             "51d7bbd1-69a2-4c12-9c05-274285ba0cd7": {
@@ -23957,74 +23964,72 @@ var userData =
             "4095099a-70e2-4319-9822-0c76939f5bcd": {
                 "points": 5
             },
-            "50f1fbd3-aa45-44c7-87c3-94acad04523c": {
-                "points": 5
-            },
-            "2ace7fe2-a941-4b50-a0f7-ed56a6f0f6d6": {
+            "6700ac41-40c8-4ead-acc1-865e04917906": {
                 "points": 5
             },
             "4597fd09-c43c-4b7a-9a1b-14993eb01d70": {
                 "points": 5
             },
-            "31bfc2a7-3ed7-467a-a46e-15464c3ab44c": {
-                "points": 5
-            },
-            "31e57700-1182-4cfc-83cc-549f7fb85ecc": {
-                "points": 5
-            },
-            "9279b845-d843-4325-a1f5-c2570778c7f9": {
-                "points": 5
-            },
-            "93847607-3a88-46a1-8834-c75482290eb0": {
-                "points": 5
-            },
-            "1bfa67c1-e30b-46e7-9e20-4d5608e99c13": {
-                "points": 5
-            },
-            "a5252cda-034d-4ec4-8ccc-029817aef04a": {
-                "points": 5
-            },
             "46cea5ca-0787-494c-8cef-558f327b76b0": {
                 "points": 5
             },
-            "bea9282a-4185-4f44-8d94-2af8db936912": {
+            "6360b1aa-fbe6-4919-80be-846efe4ae060": {
+                "points": 5
+            },
+            "50f1fbd3-aa45-44c7-87c3-94acad04523c": {
+                "points": 5
+            },
+            "5ad1ad21-86eb-42fb-ab1d-f66f6ea62ab2": {
+                "points": 5
+            },
+            "c93b650a-c7f9-41cd-a0b3-c21da98aa84a": {
                 "points": 5
             },
             "b03095b5-63e9-4b53-8070-f4d484066ea3": {
                 "points": 5
             },
-            "b708fd70-da32-442e-876f-4bdbaec1e923": {
+            "31bfc2a7-3ed7-467a-a46e-15464c3ab44c": {
                 "points": 5
             },
-            "1b6399d1-b078-4d4f-8e09-7257f43d165d": {
+            "a5252cda-034d-4ec4-8ccc-029817aef04a": {
+                "points": 5
+            },
+            "bea9282a-4185-4f44-8d94-2af8db936912": {
+                "points": 5
+            },
+            "2ace7fe2-a941-4b50-a0f7-ed56a6f0f6d6": {
+                "points": 5
+            },
+            "b708fd70-da32-442e-876f-4bdbaec1e923": {
                 "points": 5
             }
         },
         "gamesNoPoints": [
-            "b95b6f0e-dd84-43cd-a483-66099b7604dc",
-            "2dd524ca-1c99-4a3d-bd6c-44a01279eb7f",
-            "1e9a0bcc-4211-4ec4-8e93-6cc275dab6db",
-            "2f6ee5c4-671e-46a1-86a2-2658c609246d",
             "515aeb2f-bee8-4a17-a4f3-e55016217e3e",
+            "b52c64a3-79ca-4b70-9b0d-39f7cc45c53b",
             "40849373-5f26-4115-93eb-e2645185480f",
-            "c79122bc-5f0a-46a8-acea-c6edcab8768e",
-            "bf95781c-7d08-4afb-b3c1-8d1791832b97",
-            "3ab06a37-44b3-46bc-8850-a3712a03bd4d",
-            "d89eac1b-d042-485b-9f92-7e20aa5bf337",
-            "529715f6-f17d-4f92-98e4-67c9f025ce30",
-            "1f276ebb-5b07-4ac5-af3c-b53a61480c86",
+            "b95b6f0e-dd84-43cd-a483-66099b7604dc",
+            "27578157-10b2-4f29-acee-452c2dc59477",
             "9885e972-2a91-4391-88dc-13c67f0a3c01",
+            "5b850aee-4ee8-43dd-8e6d-054f4d1666e1",
+            "c79122bc-5f0a-46a8-acea-c6edcab8768e",
+            "529715f6-f17d-4f92-98e4-67c9f025ce30",
+            "d89eac1b-d042-485b-9f92-7e20aa5bf337",
+            "70626c90-96eb-46d7-8eee-e6ce6fac68a5",
+            "2f6ee5c4-671e-46a1-86a2-2658c609246d",
             "da803a2c-69d5-4e66-aa40-d52ee38a873a",
-            "819a4b0e-41f6-4207-b1ea-9f699db82d9b",
-            "76574ec1-42df-4488-a511-b9f2d9290e5d",
             "1cce229f-3004-4d6c-89d1-fc8fd136c897",
+            "1e9a0bcc-4211-4ec4-8e93-6cc275dab6db",
+            "bf95781c-7d08-4afb-b3c1-8d1791832b97",
+            "1f276ebb-5b07-4ac5-af3c-b53a61480c86",
+            "2dd524ca-1c99-4a3d-bd6c-44a01279eb7f",
             "e1b61d7f-1ad8-46b1-86fc-20bd5f403978",
             "181f90a2-15ff-40b3-a41b-c861dc39f9e7",
-            "5b850aee-4ee8-43dd-8e6d-054f4d1666e1",
-            "0ade411b-db3d-42ad-a5e8-d9748e57f062",
-            "27578157-10b2-4f29-acee-452c2dc59477",
-            "b52c64a3-79ca-4b70-9b0d-39f7cc45c53b",
-            "e51888ca-756f-4b6f-a00e-1417ffcc8d0a"
+            "819a4b0e-41f6-4207-b1ea-9f699db82d9b",
+            "76574ec1-42df-4488-a511-b9f2d9290e5d",
+            "e51888ca-756f-4b6f-a00e-1417ffcc8d0a",
+            "3ab06a37-44b3-46bc-8850-a3712a03bd4d",
+            "0ade411b-db3d-42ad-a5e8-d9748e57f062"
         ]
     },
     "ac8c598c-dfa7-45ca-853b-9ca7fa631284": {
@@ -45172,10 +45177,10 @@ var userData =
     "f51c7511-e286-454f-93b0-2a4c48784278": {
         "name": "Kebarvu",
         "avatar": "https://avatars.steamstatic.com/9bdb6639ae0b08b54f20e8ef70c55e290239bd8c_full.jpg",
-        "points": 3945,
+        "points": 3955,
         "skill": {
             "rank": 64,
-            "rating": 2611.79
+            "rating": 2613.62
         },
         "completions": {
             "rank": 78,
@@ -45202,13 +45207,13 @@ var userData =
             "8f345c8a-4d83-4f6b-adef-086a015d467e": {
                 "points": 110
             },
-            "d28e20d0-b092-45c6-8c5b-25e448b09215": {
-                "points": 100
-            },
             "f572d3dd-20b2-4ef2-9dfb-067201c408fd": {
                 "points": 100
             },
             "49018728-d19c-48d7-b3cd-d60bfa3f1088": {
+                "points": 100
+            },
+            "d28e20d0-b092-45c6-8c5b-25e448b09215": {
                 "points": 100
             },
             "5d3e3747-a88c-4c8f-a320-d0dffdd23caf": {
@@ -45241,13 +45246,25 @@ var userData =
             "b94450d9-99a1-4139-abca-8cbb86493535": {
                 "points": 50
             },
-            "5c38966c-a509-46ec-b09a-8289bb8f655c": {
-                "points": 45
-            },
             "640ccbd6-4937-4cf1-a7ea-1f7dde259c8c": {
                 "points": 45
             },
+            "5c38966c-a509-46ec-b09a-8289bb8f655c": {
+                "points": 45
+            },
             "d43a1fda-b45a-464d-b5ef-8b9e5985223b": {
+                "points": 40
+            },
+            "031d6e17-ee00-4762-8cea-d4bb5419d14a": {
+                "points": 40
+            },
+            "e7b09b01-e52f-443e-97a3-cd1aac854b3f": {
+                "points": 40
+            },
+            "c8720214-3986-4720-b390-1b0279d30485": {
+                "points": 40
+            },
+            "26184a07-46f8-439f-954e-74b050a891c4": {
                 "points": 40
             },
             "09fbf7f1-f244-4d42-be42-69a77d360ec5": {
@@ -45256,76 +45273,67 @@ var userData =
             "7aa332da-f6ab-4583-a733-6a98b263fee0": {
                 "points": 40
             },
-            "e7b09b01-e52f-443e-97a3-cd1aac854b3f": {
-                "points": 40
-            },
-            "031d6e17-ee00-4762-8cea-d4bb5419d14a": {
-                "points": 40
-            },
-            "c8720214-3986-4720-b390-1b0279d30485": {
+            "6e6edb7f-6def-45d1-af53-8af86535282f": {
                 "points": 40
             },
             "66647036-1771-4f51-a233-ba6abf5aef32": {
                 "points": 40
             },
-            "6e6edb7f-6def-45d1-af53-8af86535282f": {
-                "points": 40
-            },
-            "26184a07-46f8-439f-954e-74b050a891c4": {
-                "points": 40
-            },
-            "57a65338-3b60-4a43-a44b-3d39563a24ba": {
+            "f5002235-3248-453d-93b8-b96736bb4712": {
                 "points": 35
             },
             "10bf9fae-37b9-4ef3-a39b-686edd4433ef": {
                 "points": 35
             },
-            "f5002235-3248-453d-93b8-b96736bb4712": {
+            "57a65338-3b60-4a43-a44b-3d39563a24ba": {
                 "points": 35
             },
-            "e3c308ea-6efc-4b98-9b44-6be55424f002": {
+            "dac3414d-7f7f-4903-a33b-eb6a13ffd032": {
                 "points": 30
             },
             "bb77e5e6-3121-4fc5-8b1d-b3d965bad952": {
                 "points": 30
             },
-            "dac3414d-7f7f-4903-a33b-eb6a13ffd032": {
-                "points": 30
-            },
             "91b63ab4-15a9-43f6-8997-fb542767356f": {
                 "points": 30
             },
-            "1d41d4eb-b72f-42cf-a02c-e356edb5442e": {
-                "points": 25
+            "e3c308ea-6efc-4b98-9b44-6be55424f002": {
+                "points": 30
             },
-            "0c10c492-c431-41fb-9fbf-89526130b3f4": {
-                "points": 25
-            },
-            "b4a79b58-82e7-4e67-b811-ec4d30835f08": {
+            "f721bd81-742f-407e-a330-9ae4d3619be3": {
                 "points": 25
             },
             "1b3b090a-625f-40a4-9c61-c5f73fa3f430": {
                 "points": 25
             },
-            "1b1be0c6-5088-4f26-8c1a-2b92a989efbe": {
+            "d48fe070-aaf4-46cc-8eb6-4471b110c4b9": {
                 "points": 25
             },
-            "8fa87bf9-55df-48bd-8412-f9cb9094f7ec": {
+            "1b1be0c6-5088-4f26-8c1a-2b92a989efbe": {
                 "points": 25
             },
             "85e5d2d8-bdd0-4df3-8a60-8bc6d01ac0d5": {
                 "points": 25
             },
-            "f721bd81-742f-407e-a330-9ae4d3619be3": {
+            "8fa87bf9-55df-48bd-8412-f9cb9094f7ec": {
                 "points": 25
             },
-            "d48fe070-aaf4-46cc-8eb6-4471b110c4b9": {
+            "b4a79b58-82e7-4e67-b811-ec4d30835f08": {
                 "points": 25
             },
-            "7918bc97-0c7b-48f9-b833-e9d781b91b95": {
+            "0c10c492-c431-41fb-9fbf-89526130b3f4": {
+                "points": 25
+            },
+            "1d41d4eb-b72f-42cf-a02c-e356edb5442e": {
+                "points": 25
+            },
+            "30ef9ce8-cf7b-4c82-8c15-17d4a20be5b7": {
                 "points": 20
             },
             "ab6f6ce4-97c7-4e3b-ac66-a0574e4ac062": {
+                "points": 20
+            },
+            "7918bc97-0c7b-48f9-b833-e9d781b91b95": {
                 "points": 20
             },
             "71fdace3-e962-4725-bef3-c7534943ac1a": {
@@ -45334,16 +45342,16 @@ var userData =
             "2f6ee5c4-671e-46a1-86a2-2658c609246d": {
                 "points": 20
             },
-            "50faeeb7-afd2-459d-946c-94b9b9b88b5d": {
-                "points": 20
-            },
-            "f4db0788-4f8a-40f3-aab4-a819c30317ee": {
+            "493bdf6a-3596-4f16-ac67-de8372682370": {
                 "points": 20
             },
             "c65c5160-1eeb-4ffe-bf59-891e4eb68579": {
                 "points": 20
             },
-            "5337f128-8ca1-4cf8-9032-73ab63616c24": {
+            "50faeeb7-afd2-459d-946c-94b9b9b88b5d": {
+                "points": 20
+            },
+            "f4db0788-4f8a-40f3-aab4-a819c30317ee": {
                 "points": 20
             },
             "b895c098-e2b1-4073-ba4c-e55fbd50d2b9": {
@@ -45352,37 +45360,16 @@ var userData =
             "c9dda468-5ade-4cbf-9ed2-3bdd3a0d5e68": {
                 "points": 20
             },
-            "30ef9ce8-cf7b-4c82-8c15-17d4a20be5b7": {
-                "points": 20
-            },
-            "493bdf6a-3596-4f16-ac67-de8372682370": {
+            "5337f128-8ca1-4cf8-9032-73ab63616c24": {
                 "points": 20
             },
             "bd925beb-28de-4411-877e-78f95305540c": {
                 "points": 20
             },
-            "59eec2ca-fc0a-4f4e-b652-5389f94ee3c2": {
-                "points": 15
-            },
-            "283628ff-600e-4daa-8e80-e6c76766b039": {
-                "points": 15
-            },
-            "51b213d9-0cfd-4bfe-bdcd-730d504aee24": {
-                "points": 15
-            },
             "4ae515b7-97b6-40a6-98d5-9822fa31de98": {
                 "points": 15
             },
             "37e2dea6-b6ef-4799-86b0-a3906c17eb85": {
-                "points": 15
-            },
-            "7632d9d3-8d02-4af6-932c-0d7b59842e48": {
-                "points": 15
-            },
-            "2105b7d4-3612-4e55-9fff-765a7c986854": {
-                "points": 15
-            },
-            "ac228995-b1eb-4a4f-bec5-d58cd2ee776f": {
                 "points": 15
             },
             "387739c8-9a21-470c-be07-34768aa55be0": {
@@ -45391,67 +45378,85 @@ var userData =
             "15d4f1f5-106c-4f0f-88fd-2447c5c311f2": {
                 "points": 15
             },
-            "4e7f25f5-47a1-496c-a3e7-ab4b06a03d4f": {
+            "2105b7d4-3612-4e55-9fff-765a7c986854": {
                 "points": 15
             },
-            "7dcb3557-802b-4531-89a8-763bdc9b3fad": {
+            "51b213d9-0cfd-4bfe-bdcd-730d504aee24": {
+                "points": 15
+            },
+            "ac228995-b1eb-4a4f-bec5-d58cd2ee776f": {
+                "points": 15
+            },
+            "283628ff-600e-4daa-8e80-e6c76766b039": {
                 "points": 15
             },
             "86ae9b31-be04-4de4-be4c-5d1ce70ca3a9": {
                 "points": 15
             },
-            "bb1fa551-7757-49d1-a3fd-be3aa9d6fa4c": {
+            "59eec2ca-fc0a-4f4e-b652-5389f94ee3c2": {
+                "points": 15
+            },
+            "4e7f25f5-47a1-496c-a3e7-ab4b06a03d4f": {
+                "points": 15
+            },
+            "7632d9d3-8d02-4af6-932c-0d7b59842e48": {
+                "points": 15
+            },
+            "7dcb3557-802b-4531-89a8-763bdc9b3fad": {
+                "points": 15
+            },
+            "5fd38c1a-c388-46a2-bc26-da4b83bb6cbb": {
                 "points": 10
             },
             "332b9275-2ece-4642-a846-89891e9f4e9c": {
                 "points": 10
             },
-            "ce8ac365-fdbc-4c86-8543-bab271fa4b17": {
-                "points": 10
-            },
-            "b18b698a-bcac-479b-9224-e4e8c322b2ea": {
-                "points": 10
-            },
-            "a82ce238-8a69-4f15-ba20-00e687de7adb": {
-                "points": 10
-            },
-            "4faaba0b-c835-4e53-91c6-619e562cd145": {
-                "points": 10
-            },
-            "3f469144-aa2e-448d-ade6-1c7a3bf9ec19": {
+            "60214de1-63fb-448c-bc8a-dbba1af5e769": {
                 "points": 10
             },
             "d699c43c-dee3-422e-a48f-0827db4afa3d": {
                 "points": 10
             },
+            "5505af90-03cd-4375-b135-0e45abc3ad6a": {
+                "points": 10
+            },
+            "b18b698a-bcac-479b-9224-e4e8c322b2ea": {
+                "points": 10
+            },
+            "3f469144-aa2e-448d-ade6-1c7a3bf9ec19": {
+                "points": 10
+            },
+            "4faaba0b-c835-4e53-91c6-619e562cd145": {
+                "points": 10
+            },
             "b7630e28-f5bd-4a90-8556-942bcdfbaf58": {
                 "points": 10
             },
-            "5fd38c1a-c388-46a2-bc26-da4b83bb6cbb": {
+            "bb1fa551-7757-49d1-a3fd-be3aa9d6fa4c": {
                 "points": 10
             },
             "d5b52d31-5dee-4f0b-9fa8-3c41c76c0063": {
                 "points": 10
             },
-            "60214de1-63fb-448c-bc8a-dbba1af5e769": {
+            "ce8ac365-fdbc-4c86-8543-bab271fa4b17": {
+                "points": 10
+            },
+            "a82ce238-8a69-4f15-ba20-00e687de7adb": {
                 "points": 10
             },
             "f51f5319-dff5-4b08-a1d1-65fd8e8e4e82": {
                 "points": 10
             },
-            "85a1c8c0-bf0e-485e-ac32-81d790a5582e": {
-                "points": 10
-            },
-            "278d11dd-b071-4f84-b230-7cca7f38cafc": {
-                "points": 10
-            },
             "e1b61d7f-1ad8-46b1-86fc-20bd5f403978": {
                 "points": 10
             },
-            "79030bec-fe1f-4367-8089-012de4c9602f": {
+            "0783e71a-eade-4803-a961-87ae7e277978": {
                 "points": 10
             },
             "f4e2b776-dc1b-4d75-bf12-6b9d688a9277": {
+                "points": 10
+            },
+            "915f593b-f92d-4b70-9637-889ed9dfb697": {
                 "points": 10
             },
             "7d99fc2d-2728-454e-a8e7-8d173f0f710c": {
@@ -45460,61 +45465,55 @@ var userData =
             "8501dbcb-efc7-47db-956d-24c8eb91391b": {
                 "points": 10
             },
-            "00e18e29-db63-44a2-964a-2d51771a5ae3": {
+            "278d11dd-b071-4f84-b230-7cca7f38cafc": {
                 "points": 10
             },
-            "915f593b-f92d-4b70-9637-889ed9dfb697": {
+            "79030bec-fe1f-4367-8089-012de4c9602f": {
                 "points": 10
             },
             "92b8ec28-1282-4113-9fb7-1e078996fa00": {
                 "points": 10
             },
-            "0783e71a-eade-4803-a961-87ae7e277978": {
+            "85a1c8c0-bf0e-485e-ac32-81d790a5582e": {
                 "points": 10
             },
-            "e835c13e-f294-4573-bfe3-d6c3cf904c2f": {
-                "points": 5
-            },
-            "46cea5ca-0787-494c-8cef-558f327b76b0": {
-                "points": 5
-            },
-            "81b955a8-1398-4c78-9892-088bb1bcab40": {
-                "points": 5
-            },
-            "d227fc8d-cfc0-481f-b58c-266c95a927fd": {
-                "points": 5
-            },
-            "81e9ab49-6e59-47d5-bc8e-036577c25a51": {
-                "points": 5
-            },
-            "1b6399d1-b078-4d4f-8e09-7257f43d165d": {
-                "points": 5
+            "00e18e29-db63-44a2-964a-2d51771a5ae3": {
+                "points": 10
             },
             "4217e27f-a6c9-4389-b219-8711a25b0886": {
-                "points": 5
-            },
-            "4095099a-70e2-4319-9822-0c76939f5bcd": {
-                "points": 5
-            },
-            "ef05016c-f34e-4aaf-bd54-68b454c0dea7": {
-                "points": 5
-            },
-            "633d7ddf-c346-42c1-a5d6-9666f2a05e49": {
-                "points": 5
-            },
-            "93847607-3a88-46a1-8834-c75482290eb0": {
-                "points": 5
-            },
-            "fac259c0-8895-4560-94a9-f914ea557551": {
-                "points": 5
-            },
-            "544e8a12-3cc5-4ce6-8018-dfa962f1fd45": {
                 "points": 5
             },
             "0ebb34ca-6415-4a12-9171-35d831a80c83": {
                 "points": 5
             },
+            "d301043e-b889-48b0-8658-c68087561b49": {
+                "points": 5
+            },
+            "d227fc8d-cfc0-481f-b58c-266c95a927fd": {
+                "points": 5
+            },
+            "4095099a-70e2-4319-9822-0c76939f5bcd": {
+                "points": 5
+            },
+            "deee7db2-1d09-4af9-962a-fe70281f4241": {
+                "points": 5
+            },
             "f41bff5d-ae5a-4338-bc19-a0a42939dcf2": {
+                "points": 5
+            },
+            "46cea5ca-0787-494c-8cef-558f327b76b0": {
+                "points": 5
+            },
+            "31e57700-1182-4cfc-83cc-549f7fb85ecc": {
+                "points": 5
+            },
+            "633d7ddf-c346-42c1-a5d6-9666f2a05e49": {
+                "points": 5
+            },
+            "ef05016c-f34e-4aaf-bd54-68b454c0dea7": {
+                "points": 5
+            },
+            "1b6399d1-b078-4d4f-8e09-7257f43d165d": {
                 "points": 5
             },
             "50f622cb-ee18-46f1-95d3-61198f831149": {
@@ -45523,40 +45522,46 @@ var userData =
             "f3bf16c1-88ee-47d0-b1a8-22f5e14117e7": {
                 "points": 5
             },
-            "56d0314e-a40a-4024-98d0-e05bb742ee6a": {
+            "81e9ab49-6e59-47d5-bc8e-036577c25a51": {
                 "points": 5
             },
-            "d301043e-b889-48b0-8658-c68087561b49": {
+            "81b955a8-1398-4c78-9892-088bb1bcab40": {
                 "points": 5
             },
-            "af48acfb-3599-47a1-998c-0fe702dd22e8": {
+            "e835c13e-f294-4573-bfe3-d6c3cf904c2f": {
                 "points": 5
             },
-            "287e2162-94a9-4aa6-86a1-c77408bce434": {
-                "points": 5
-            },
-            "35d705c9-5dc5-4857-a35e-998da34bd760": {
+            "544e8a12-3cc5-4ce6-8018-dfa962f1fd45": {
                 "points": 5
             },
             "6e2f3ac9-588f-40f9-b006-f9c91b1e55b4": {
                 "points": 5
             },
-            "d807b4a9-f957-444e-ab8e-2ea76a11cc17": {
+            "e223bcdd-30ff-424f-b4a8-267ab235f285": {
+                "points": 5
+            },
+            "287e2162-94a9-4aa6-86a1-c77408bce434": {
                 "points": 5
             },
             "31bfc2a7-3ed7-467a-a46e-15464c3ab44c": {
                 "points": 5
             },
-            "31e57700-1182-4cfc-83cc-549f7fb85ecc": {
+            "93847607-3a88-46a1-8834-c75482290eb0": {
+                "points": 5
+            },
+            "fac259c0-8895-4560-94a9-f914ea557551": {
+                "points": 5
+            },
+            "d807b4a9-f957-444e-ab8e-2ea76a11cc17": {
+                "points": 5
+            },
+            "af48acfb-3599-47a1-998c-0fe702dd22e8": {
+                "points": 5
+            },
+            "35d705c9-5dc5-4857-a35e-998da34bd760": {
                 "points": 5
             },
             "34c593d6-e8bd-4bd3-9fa0-73ea2258922f": {
-                "points": 5
-            },
-            "deee7db2-1d09-4af9-962a-fe70281f4241": {
-                "points": 5
-            },
-            "e223bcdd-30ff-424f-b4a8-267ab235f285": {
                 "points": 5
             },
             "71e93a1b-1e24-484c-8aaa-1685908ea0b4": {
@@ -45564,52 +45569,56 @@ var userData =
             },
             "a5df6091-89d8-404a-bba1-10e93550c292": {
                 "points": 5
+            },
+            "56d0314e-a40a-4024-98d0-e05bb742ee6a": {
+                "points": 5
             }
         },
         "gamesNoPoints": [
-            "b259f9d1-5efe-44a9-bf2d-df506ef654ff",
+            "9b367456-4a64-488c-b6df-c7c0c26ce914",
             "b8308e91-49fc-4fa1-9f02-a2efc113d647",
-            "9608be0e-147f-4302-9d99-4b95407dd19a",
-            "a59989ce-0420-46f9-8546-aad3750f34b7",
-            "b5634b13-11e2-47f3-94fe-2f908c0c31ae",
-            "9a78d14f-7e4a-4aa9-8488-54295f8c8a3b",
-            "a4fcfc21-bdb6-44dd-bbce-153ac073b49f",
             "b84c079f-d721-4baa-8d51-07876c632131",
-            "a774fef0-fb99-4f11-8cc5-ac39c9591220",
-            "ba80ac2a-186d-4b55-8981-d4bce6a34663",
-            "99d2b728-2c5d-47da-a42a-ccd1b8949525",
+            "bacd841e-3086-4d92-a355-67cf515ddeb5",
             "989b037e-7746-45a3-bf50-e86c190192a0",
             "971e23ef-f40f-4f50-aa9f-ba5ccf4e6d91",
+            "9608be0e-147f-4302-9d99-4b95407dd19a",
+            "99d2b728-2c5d-47da-a42a-ccd1b8949525",
             "9450e816-e85f-4b34-b8ec-993b9daa1ede",
             "b97a37a4-4aad-4e01-99e2-1c8bdb2fc5f5",
-            "a861fa8d-f313-44b2-afc2-43340602438b",
-            "aa2711fd-7d14-45b1-9db9-838c5d855272",
-            "9b367456-4a64-488c-b6df-c7c0c26ce914",
-            "b30d6b97-43d0-4a18-b620-cc2f631c986b",
-            "af0c4032-0b74-4ae0-965d-cf92ce22d0ce",
-            "9f270605-375b-4f31-a3fd-6fa7d5c4cb98",
-            "a088700a-9de9-4e92-9ecd-b2ecb9df66c9",
-            "af32673d-c3f2-4bac-b934-847250b12c81",
-            "b0a0ce28-450a-4866-9372-4f74632e2cf2",
-            "b03c99b8-1205-42bc-9631-be0be8f9458f",
-            "afb62d6a-ba07-4b0c-bd9a-df01c833bdf2",
-            "b02ef375-b497-497f-b254-80247634e1d6",
-            "b03095b5-63e9-4b53-8070-f4d484066ea3",
-            "9de86b88-6632-40e8-b7d2-592fee970bd7",
-            "adc160b3-6ef0-4c0d-ba00-dc693fffe336",
-            "9c6729e1-7044-4ed3-a5ac-e8f2eb2f6e3f",
-            "a1cedbb5-68ec-45ae-848d-1766bed33a8d",
-            "b6d65b4d-43e0-4547-9439-810f581b01fb",
+            "ba80ac2a-186d-4b55-8981-d4bce6a34663",
+            "9a78d14f-7e4a-4aa9-8488-54295f8c8a3b",
             "a4687062-7145-4a6d-859c-f72a53f509c5",
-            "b6c466f3-8a57-47f5-b135-ac296a4d8b5f",
+            "9c6729e1-7044-4ed3-a5ac-e8f2eb2f6e3f",
             "9d05f1c4-8170-4449-b2aa-01f810fca178",
-            "acb1548e-06f3-4df7-af3d-649ce484dadb",
-            "9d36a781-72fa-4529-ae78-bc14b5ae2f9b",
+            "b02ef375-b497-497f-b254-80247634e1d6",
+            "afb62d6a-ba07-4b0c-bd9a-df01c833bdf2",
+            "af32673d-c3f2-4bac-b934-847250b12c81",
+            "af0c4032-0b74-4ae0-965d-cf92ce22d0ce",
             "a3f590e7-261b-4ba6-8abf-198bd92c2ecc",
-            "9d88ce61-8497-4053-a9b7-a8f7a71acc80",
+            "adc160b3-6ef0-4c0d-ba00-dc693fffe336",
+            "acb1548e-06f3-4df7-af3d-649ce484dadb",
+            "f2c8d635-8d24-4ce8-a38e-69283b8fba7c",
+            "a4fcfc21-bdb6-44dd-bbce-153ac073b49f",
+            "a59989ce-0420-46f9-8546-aad3750f34b7",
+            "aa2711fd-7d14-45b1-9db9-838c5d855272",
+            "a774fef0-fb99-4f11-8cc5-ac39c9591220",
             "a334df34-f9e9-4dd3-bcd6-e1d2bf812230",
-            "bacd841e-3086-4d92-a355-67cf515ddeb5",
-            "da2d40fc-95ed-4eda-9492-dc50e85499b3",
+            "b03095b5-63e9-4b53-8070-f4d484066ea3",
+            "b03c99b8-1205-42bc-9631-be0be8f9458f",
+            "b6d65b4d-43e0-4547-9439-810f581b01fb",
+            "b6c466f3-8a57-47f5-b135-ac296a4d8b5f",
+            "b5634b13-11e2-47f3-94fe-2f908c0c31ae",
+            "9d36a781-72fa-4529-ae78-bc14b5ae2f9b",
+            "9d88ce61-8497-4053-a9b7-a8f7a71acc80",
+            "9de86b88-6632-40e8-b7d2-592fee970bd7",
+            "9f270605-375b-4f31-a3fd-6fa7d5c4cb98",
+            "b30d6b97-43d0-4a18-b620-cc2f631c986b",
+            "b259f9d1-5efe-44a9-bf2d-df506ef654ff",
+            "a088700a-9de9-4e92-9ecd-b2ecb9df66c9",
+            "b0a0ce28-450a-4866-9372-4f74632e2cf2",
+            "a1cedbb5-68ec-45ae-848d-1766bed33a8d",
+            "a861fa8d-f313-44b2-afc2-43340602438b",
+            "da6e41be-d29b-497e-9ca7-ebdc4c9a2d84",
             "e63469ee-64ba-4f85-9267-eeafe2c8d778",
             "e728297f-d814-4440-89ee-2da8dcf9851c",
             "e86e37c7-e88b-4ece-9cfc-a2c68a7db7e8",
@@ -45617,20 +45626,20 @@ var userData =
             "e927578c-7d73-47fc-9eed-ee37212a5157",
             "e9b3ca3e-bdb4-4e49-86b3-305d7bc5b00f",
             "ebe1cad0-4175-47b2-a80a-0d60acaa63db",
-            "ec0a8f17-0960-4b02-b0f5-70e345812c1c",
+            "ec0871f7-e388-4e01-9783-0f194e36ff09",
             "e5e4d649-ef15-4909-bd26-f19b6bce7706",
             "e542ce6d-c7da-4def-a8b2-0ef99989c9e6",
             "e5164ce6-6faf-4c0b-a427-2bce7c0c0663",
-            "da6e41be-d29b-497e-9ca7-ebdc4c9a2d84",
             "dad688bf-50f4-4294-a58d-b234c64598fd",
             "db6428e4-780d-4348-8ca7-78e6ffca8c3a",
             "dc9e2542-0e9d-448c-94cd-dc388826e419",
+            "c04662d6-fdcc-4b55-918b-f1d1eb0d25de",
             "df86f568-80f0-4961-8a06-dd6aa2277d37",
             "e1045fb5-0258-49d8-91c3-499f6e319a2f",
             "e2dba6b8-4115-40dc-bf7f-ace5f2dafe44",
             "e4a21579-7b21-45b0-81bd-1034db4315e9",
+            "ec0a8f17-0960-4b02-b0f5-70e345812c1c",
             "ec300564-5cb3-4e29-8c52-b97e76eff62f",
-            "ed562131-c414-4a72-9244-0b1fcf47d4cd",
             "f7952e04-0c79-4b94-9586-3e617dad45fb",
             "f9682057-5c46-4d44-ab30-62cbcbb0078f",
             "f9db2921-9f5b-445f-844a-ca03c0763c6b",
@@ -45642,18 +45651,17 @@ var userData =
             "f53c019a-7478-40ab-847b-75f74483cae0",
             "f52ddec4-89bd-4935-8668-1094f1e7dc5a",
             "f4056140-e09f-4e17-bdda-c09e7a423fc7",
+            "ed562131-c414-4a72-9244-0b1fcf47d4cd",
             "efc10f10-df8e-46b6-932a-d83d46019cfb",
             "f05f01b0-bc91-49c4-9c50-b428dfe692a0",
             "f10ddec9-49cc-43d2-8149-3e960eb7acd4",
             "f1b83556-cd52-48a7-9da6-e083cf058a1d",
             "f1bb81ad-953d-408c-8117-eef948cbdf65",
             "f2571e56-0b55-472d-a318-9c8775c4c5eb",
-            "f2c8d635-8d24-4ce8-a38e-69283b8fba7c",
             "f349949e-5606-48c8-b9a0-12a78d9ed71f",
             "ffb0d45a-9b6c-44d1-a6a4-adcdc2da8b84",
-            "d9d3c086-6020-4564-8aa0-85ff45996239",
+            "da2d40fc-95ed-4eda-9492-dc50e85499b3",
             "bcc69398-dfb1-44a6-89b2-248b101c7035",
-            "c4e82c1c-0ba0-4a84-9e95-86cb6db7e171",
             "c77a43b5-cd05-48c2-8f23-d7bc8e4d7e82",
             "c83937d2-7211-4223-a1fe-dc583236f38a",
             "c98bced4-e6d7-4034-8e85-5208d1487f8d",
@@ -45661,20 +45669,20 @@ var userData =
             "cbbbc23d-c2b9-4e91-99f2-0ac449eb32cb",
             "ccfba44e-850b-48dd-b73a-65bc64ef9d76",
             "cf5d020d-4a16-4fa0-bfcf-ffb728ae3c14",
+            "cfe4ec77-3469-42c3-9bf1-7574fa65817e",
+            "c4e82c1c-0ba0-4a84-9e95-86cb6db7e171",
             "c4dbc40a-3f0c-484c-a406-035e9b8eab24",
             "c2e7d1db-8f4e-4810-95aa-8b80511314b9",
-            "c22b0045-6a26-4e0c-9937-e5f5a3aee0d9",
             "bcf7387f-ece2-4614-a4d3-a0cf8a79e00e",
             "bd4f1822-cb18-4929-a469-f378c5520214",
             "bdba8d9b-7f96-45f4-aee7-4d34b2cc87d4",
             "bedaf17e-a054-4973-b2f6-71140fec4cbb",
             "bfe63068-5399-4617-8ffe-263d0cc4b601",
             "c02ab048-9e97-4dc6-a93e-cad11ae6f613",
-            "c04662d6-fdcc-4b55-918b-f1d1eb0d25de",
             "c0d6be9e-5ba0-4cd8-b35c-ab9bbdd6baa9",
-            "cfe4ec77-3469-42c3-9bf1-7574fa65817e",
+            "c22b0045-6a26-4e0c-9937-e5f5a3aee0d9",
             "d0816c59-df93-4609-9efb-6bb26cd4ea4f",
-            "d4a63dd5-1e76-4f60-925f-5b64b28f6e37",
+            "d189bd84-f8d8-49a1-ba5b-929e717b7a15",
             "d4f6a3ac-c123-4ee4-a409-e0e1d44a137f",
             "d5fa9983-ebaa-4faf-8c5a-f537c15c0f77",
             "d726f040-1556-41eb-831c-5c1e05799025",
@@ -45682,10 +45690,10 @@ var userData =
             "d8226935-eb6c-491f-aac2-d6db16691de7",
             "d89eac1b-d042-485b-9f92-7e20aa5bf337",
             "d8ac0211-8275-4736-aa86-54a70956ddf3",
+            "d9a10ee7-8363-4710-b6de-83554acf68e1",
+            "d4a63dd5-1e76-4f60-925f-5b64b28f6e37",
             "d43820d9-01ce-480a-aca4-3231e1ab24a5",
             "d415208e-0b56-43e5-a4fc-f8d350953cb9",
-            "d3e01c28-5320-499c-a8df-57c41a0597be",
-            "d189bd84-f8d8-49a1-ba5b-929e717b7a15",
             "d1b82b89-eb0a-4c9e-abed-c103973a578c",
             "d1ffc786-4077-4deb-9a3f-a7ef8a119165",
             "d24c8796-d7d0-4d99-be07-79720e57395d",
@@ -45693,8 +45701,8 @@ var userData =
             "d31aa34f-855c-4566-821d-79a3147aba94",
             "d388f449-1504-4b5b-a776-161f0bf2b2ef",
             "d3b7e30c-cbe5-4404-8013-d79ef7b624ff",
-            "d9a10ee7-8363-4710-b6de-83554acf68e1",
-            "90954c44-0e5c-433e-876f-a06f609d2b17",
+            "d3e01c28-5320-499c-a8df-57c41a0597be",
+            "d9d3c086-6020-4564-8aa0-85ff45996239",
             "26c67b0b-cbb6-40c5-a433-65e030d83c34",
             "2ede7bcf-66b2-4531-b396-c351f063e4ba",
             "2f7cfb3e-0c58-46f0-8f08-84ac39451abb",
@@ -45784,8 +45792,7 @@ var userData =
             "1bfa67c1-e30b-46e7-9e20-4d5608e99c13",
             "1d009b6d-1d85-41d1-b9ee-aeb5338581b1",
             "251e0184-1172-43b8-bc42-bcbffc5b3b4b",
-            "678ee54f-fdd8-48f9-8ad6-286e3c9715b5",
-            "6d0b175f-0e5c-440f-b6d7-6ad1562d5186",
+            "67cf79d8-601c-452e-9bdb-8df7044b75fd",
             "6d210be2-50de-49f4-a533-8eb5fa0c6bbc",
             "709839ad-9cd2-43ae-b880-9a75f049a0c8",
             "7149f02d-a4bf-44ca-a571-7a3eafa3b8b6",
@@ -45794,9 +45801,9 @@ var userData =
             "7304b139-2682-4cf8-b1e1-c773fff0fd73",
             "76574ec1-42df-4488-a511-b9f2d9290e5d",
             "7854630c-6075-4ee9-a7d7-ff74e04faa6a",
+            "7aed2d4c-b9b5-4a5a-b8cb-0d3820e28232",
+            "6d0b175f-0e5c-440f-b6d7-6ad1562d5186",
             "6cd5fb52-b137-448f-9203-ed74cd524e9e",
-            "6cadf0ed-5fe6-48bb-a290-afdc6b36774c",
-            "67cf79d8-601c-452e-9bdb-8df7044b75fd",
             "68a54e83-a273-4b5f-967e-972175999a3e",
             "6965bda7-e180-4294-870d-bcd8394e288d",
             "6981b2c6-209c-457f-9733-8cec6f9891ba",
@@ -45805,9 +45812,9 @@ var userData =
             "6bc41790-c17f-416a-b1d8-2422f76c303c",
             "6bd79f05-d56d-469d-a657-978d588c39fc",
             "6c0f3d61-3046-48bd-88fd-5eac74f01306",
-            "7aed2d4c-b9b5-4a5a-b8cb-0d3820e28232",
+            "6cadf0ed-5fe6-48bb-a290-afdc6b36774c",
             "7b40692a-c9cd-4540-9e47-6942fb02c321",
-            "89a5a76e-3c0a-47ac-945f-99e189e8fc0a",
+            "7bae13d3-e197-48c6-9582-c6fd19369a85",
             "8a6f7a68-c2f2-4df9-b798-a854dff09996",
             "8a77237e-2293-4838-a297-5357e131fdde",
             "8b57a61c-e33a-4bc3-a5c2-bb06967a5a8d",
@@ -45816,9 +45823,9 @@ var userData =
             "8d12964e-61a6-480f-bf62-e095950720a3",
             "8d34839e-5283-4f79-8a66-5780c2156bd9",
             "8dbcbd75-1add-4b8d-8f67-57d2dc5aa74d",
+            "8f312ee6-38f3-4661-ad28-79393fae123a",
+            "89a5a76e-3c0a-47ac-945f-99e189e8fc0a",
             "86e6b955-83dd-4007-a86c-1f243bc5a7e5",
-            "86723119-e5b6-4621-be5e-243b3785726f",
-            "7bae13d3-e197-48c6-9582-c6fd19369a85",
             "7c564583-401b-418e-85d7-705696a1d29d",
             "7e5a8aa2-944b-418c-a375-c8e37bcdef66",
             "80decc1f-bef9-40d7-92e5-6da7b26b5d83",
@@ -45827,8 +45834,9 @@ var userData =
             "82b12c4c-6142-4a6a-a534-29f3f1aaf980",
             "84496d96-e271-4e5b-afa3-851e18a5986a",
             "847d86f5-65c6-4f68-b5a7-ed0c8de895f4",
-            "8f312ee6-38f3-4661-ad28-79393fae123a",
-            "6734b594-d5c4-4522-b771-107d077ce9c5",
+            "86723119-e5b6-4621-be5e-243b3785726f",
+            "90954c44-0e5c-433e-876f-a06f609d2b17",
+            "678ee54f-fdd8-48f9-8ad6-286e3c9715b5",
             "46067c7f-8757-421f-be39-85e70d8ecf18",
             "50f1fbd3-aa45-44c7-87c3-94acad04523c",
             "50f3310d-04b0-4619-9c43-d0aa689f1303",
@@ -45852,7 +45860,6 @@ var userData =
             "4bee903a-79bf-4992-ad58-5def2d3aa99f",
             "543fd9c8-3f00-4bcf-a6e6-f5cd337e22a0",
             "549dd5b0-8583-41bd-b8f7-53a190c8e6ff",
-            "5a89f6cf-656d-4c5c-845f-ce0efd5a7c7a",
             "5dc49366-4bc0-45ea-886a-76bb50e64fae",
             "60163c66-c6f4-488c-b66d-5c94697c1db6",
             "61591deb-f0bb-4635-b8a6-d5552384ebbb",
@@ -45861,9 +45868,9 @@ var userData =
             "63fee656-c771-4ec6-8099-91e671ce8ded",
             "651051b5-6878-49d8-afa9-8c23c63ee518",
             "656aaa64-33bb-43f2-a9f6-cdadb678249a",
+            "66011c02-3adb-460b-b20b-98cc0bc6e55c",
+            "5a89f6cf-656d-4c5c-845f-ce0efd5a7c7a",
             "5899c831-4dfd-42ee-9be4-b690b07bfa70",
-            "5864387c-8447-408e-83cd-79982db7bdde",
-            "5505af90-03cd-4375-b135-0e45abc3ad6a",
             "55559190-b41f-4f2a-8d83-c0a11a85f264",
             "55f99820-f351-445a-8dae-23ea2e40588d",
             "563aa504-e33c-44e0-89d2-b354286a6bb3",
@@ -45872,7 +45879,8 @@ var userData =
             "56be6b0c-365c-4741-a60f-84743133a55a",
             "56f76b8d-a1c7-4f17-ab1d-ac9e2fefa90b",
             "572378f1-4415-4903-8c4d-a00dd623eebf",
-            "66011c02-3adb-460b-b20b-98cc0bc6e55c"
+            "5864387c-8447-408e-83cd-79982db7bdde",
+            "6734b594-d5c4-4522-b771-107d077ce9c5"
         ]
     },
     "e47db200-15af-48e1-819d-2742c7263648": {
@@ -58611,7 +58619,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/193b7f7cc0e846f0f6ea47d3725a407da460df2e_full.jpg",
         "points": 3070,
         "skill": {
-            "rank": 196,
+            "rank": 197,
             "rating": 1303.44
         },
         "completions": {
@@ -91504,7 +91512,7 @@ var userData =
             "rating": 1533.52
         },
         "completions": {
-            "rank": 607,
+            "rank": 608,
             "count": 13
         },
         "steamId": "76561198241395478",
@@ -93736,10 +93744,10 @@ var userData =
     "0bd567f5-30dd-478a-8748-650e7c90731a": {
         "name": "Emm",
         "avatar": "https://avatars.steamstatic.com/1e7db42a5cb52cd1f7b44264f9c51e8e5bf1d5c9_full.jpg",
-        "points": 1840,
+        "points": 1845,
         "skill": {
             "rank": 150,
-            "rating": 1604.92
+            "rating": 1605.95
         },
         "completions": {
             "rank": 732,
@@ -93763,10 +93771,10 @@ var userData =
             "3dd5dd44-94e6-4a79-b067-5890cd6f4d73": {
                 "points": 70
             },
-            "e1b61d7f-1ad8-46b1-86fc-20bd5f403978": {
+            "66b4a1be-b77e-4a2b-9872-ac695081e091": {
                 "points": 60
             },
-            "66b4a1be-b77e-4a2b-9872-ac695081e091": {
+            "e1b61d7f-1ad8-46b1-86fc-20bd5f403978": {
                 "points": 60
             },
             "13983ef6-551b-4b56-858a-878c14663746": {
@@ -93784,10 +93792,10 @@ var userData =
             "aa5cb522-9986-4e6b-90e9-61c0d31c040a": {
                 "points": 20
             },
-            "50faeeb7-afd2-459d-946c-94b9b9b88b5d": {
+            "b895c098-e2b1-4073-ba4c-e55fbd50d2b9": {
                 "points": 20
             },
-            "b895c098-e2b1-4073-ba4c-e55fbd50d2b9": {
+            "50faeeb7-afd2-459d-946c-94b9b9b88b5d": {
                 "points": 20
             },
             "7d071686-ad50-456e-9079-00ef6b385a1c": {
@@ -93808,40 +93816,43 @@ var userData =
             "2cb6825c-bc43-41f8-9ddc-2eb30739a55f": {
                 "points": 10
             },
-            "0a7ffb40-c98b-4478-a42e-2fce0cd90d95": {
-                "points": 10
-            },
-            "0e001f7d-8448-4ca3-9442-c2e3423894cb": {
-                "points": 10
-            },
             "68a54e83-a273-4b5f-967e-972175999a3e": {
                 "points": 10
             },
             "f349949e-5606-48c8-b9a0-12a78d9ed71f": {
                 "points": 10
             },
+            "0a7ffb40-c98b-4478-a42e-2fce0cd90d95": {
+                "points": 10
+            },
             "3f22c917-c087-41f9-9cf9-2f663b00d1b4": {
+                "points": 10
+            },
+            "0e001f7d-8448-4ca3-9442-c2e3423894cb": {
                 "points": 10
             },
             "c37c4d5d-5058-41a4-962b-d6ab0302d96e": {
                 "points": 5
             },
-            "1a2417bd-edcf-408d-a4a7-8968c80d5d64": {
-                "points": 5
-            },
             "dfd173bf-2875-4f43-8f31-7bf893900023": {
                 "points": 5
             },
-            "4597fd09-c43c-4b7a-9a1b-14993eb01d70": {
+            "c416132f-7098-435f-b752-523da1a3cda5": {
                 "points": 5
             },
-            "f4056140-e09f-4e17-bdda-c09e7a423fc7": {
+            "1a2417bd-edcf-408d-a4a7-8968c80d5d64": {
                 "points": 5
             },
             "0e6e530b-58c3-4525-8e2d-cebb00541d4a": {
                 "points": 5
             },
-            "c416132f-7098-435f-b752-523da1a3cda5": {
+            "f4056140-e09f-4e17-bdda-c09e7a423fc7": {
+                "points": 5
+            },
+            "4597fd09-c43c-4b7a-9a1b-14993eb01d70": {
+                "points": 5
+            },
+            "bc1af358-f54e-4f08-a197-762edebd2d57": {
                 "points": 5
             },
             "cacb7f38-f6a6-4fab-bf4f-b70d9a6ef21c": {
@@ -93849,40 +93860,39 @@ var userData =
             }
         },
         "gamesNoPoints": [
-            "ad735075-7b32-4275-abec-db88a6f78f9f",
-            "af99607e-c1a3-4d86-a688-e9b8041e5f9f",
-            "af0c4032-0b74-4ae0-965d-cf92ce22d0ce",
-            "ac0fab33-fa22-44be-adec-d3614e5192c7",
+            "9b367456-4a64-488c-b6df-c7c0c26ce914",
             "99d2b728-2c5d-47da-a42a-ccd1b8949525",
+            "9e2656bd-090a-43d4-992d-49511cd978b1",
             "9dda4581-5c83-4151-9bc2-cbb9f773a8c7",
             "9a457867-09f2-4fc7-9258-91359f3a74f5",
-            "9e2656bd-090a-43d4-992d-49511cd978b1",
-            "9b367456-4a64-488c-b6df-c7c0c26ce914",
-            "abdc4f98-18f1-4d1d-9f9b-4ad681cd0205",
-            "abca1d86-9702-4ff6-aa44-8a2e0cfa5cc2",
-            "aa2541f5-1df6-4770-b580-feba2ce7a80d",
-            "790590f1-b29b-4357-8e0f-51df2dde00ab",
-            "a8783c0a-ac89-4d33-ae1d-1b387c10bd42",
+            "ad735075-7b32-4275-abec-db88a6f78f9f",
             "a65afd14-3063-43af-bdc8-68040442331d",
-            "a45b68b5-6bb2-408b-94d6-a8eb2d945257",
-            "aa8cdb6a-2bdd-4a49-b1eb-3ba80312666f",
-            "a3092524-b7af-4bb3-b85a-bbbdaef37a5f",
-            "ab6f6ce4-97c7-4e3b-ac66-a0574e4ac062",
-            "a5a57dd8-8dc5-4f83-8438-801321969d41",
-            "a28536f3-626a-4aa3-85c1-543ad5ceef71",
-            "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
-            "a095da2a-05c7-419a-b4bd-9890bcb5b937",
+            "af0c4032-0b74-4ae0-965d-cf92ce22d0ce",
+            "af99607e-c1a3-4d86-a688-e9b8041e5f9f",
             "9e9d3cd1-d0e1-4ac8-8067-8c0cf596791d",
+            "ac0fab33-fa22-44be-adec-d3614e5192c7",
+            "a8783c0a-ac89-4d33-ae1d-1b387c10bd42",
+            "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
+            "aa8cdb6a-2bdd-4a49-b1eb-3ba80312666f",
+            "a5a57dd8-8dc5-4f83-8438-801321969d41",
+            "a45b68b5-6bb2-408b-94d6-a8eb2d945257",
+            "ab6f6ce4-97c7-4e3b-ac66-a0574e4ac062",
+            "abca1d86-9702-4ff6-aa44-8a2e0cfa5cc2",
+            "a3092524-b7af-4bb3-b85a-bbbdaef37a5f",
+            "a28536f3-626a-4aa3-85c1-543ad5ceef71",
+            "aa2541f5-1df6-4770-b580-feba2ce7a80d",
+            "abdc4f98-18f1-4d1d-9f9b-4ad681cd0205",
+            "a095da2a-05c7-419a-b4bd-9890bcb5b937",
             "98b5a560-ecea-47c9-b9ae-1a1dd31e91ce",
             "97594e7f-bde8-4f71-b4eb-32cd81675b66",
-            "7f4f39bb-7a08-477f-9fc8-ec8c92b7f6e1",
             "7d99fc2d-2728-454e-a8e7-8d173f0f710c",
+            "781af028-10e5-4e24-9f00-aa4cfdd7ed35",
             "7c27ea8d-ad3c-4a61-888b-6fe8519a0e2a",
             "7b40692a-c9cd-4540-9e47-6942fb02c321",
             "79fce65e-c900-4f33-8465-7af34d415f1d",
             "795a4d87-fd4a-4181-9e8c-aeb6427ee868",
             "7918284d-7325-4612-8882-32c20ad99fe2",
-            "781af028-10e5-4e24-9f00-aa4cfdd7ed35",
+            "790590f1-b29b-4357-8e0f-51df2dde00ab",
             "76b60daf-0df0-4855-a576-be5cb40e61a1",
             "7632d9d3-8d02-4af6-932c-0d7b59842e48",
             "742a51d5-e5f1-4d80-84fb-08bd0ea13a32",
@@ -93890,8 +93900,10 @@ var userData =
             "71e93a1b-1e24-484c-8aaa-1685908ea0b4",
             "6e2f3ac9-588f-40f9-b006-f9c91b1e55b4",
             "6dc2f22a-8761-4172-9491-c74e611448c4",
-            "971e23ef-f40f-4f50-aa9f-ba5ccf4e6d91",
+            "7f4f39bb-7a08-477f-9fc8-ec8c92b7f6e1",
             "8127e699-4f5e-4ddb-815a-1cc96e15a44d",
+            "82c2de7a-7c68-41d1-b7e6-c99a0acc15f1",
+            "971e23ef-f40f-4f50-aa9f-ba5ccf4e6d91",
             "963fb20d-8282-45aa-9e2c-e5bd7a1fedef",
             "95fa3a05-6beb-4ebc-8ec1-0c614293dfdd",
             "9450e816-e85f-4b34-b8ec-993b9daa1ede",
@@ -93906,10 +93918,8 @@ var userData =
             "8575702b-cd01-4139-a381-9eca9f2f9cbc",
             "849b5379-3bdc-4b4a-a786-f916c6ed2022",
             "84496d96-e271-4e5b-afa3-851e18a5986a",
-            "82c2de7a-7c68-41d1-b7e6-c99a0acc15f1",
             "6d764e44-57b6-46ac-90b2-1bb9de6e3e6e",
-            "b0a0ce28-450a-4866-9372-4f74632e2cf2",
-            "ff2f2dc7-aa47-4ec7-b16a-afeb405a66e8",
+            "fe6b2222-24d0-4c29-94a5-000eeb62dee2",
             "e8e6fd4f-e3d3-4012-9645-adc0816a2bbb",
             "e7b09b01-e52f-443e-97a3-cd1aac854b3f",
             "e65f151c-37d4-4ea6-aae7-18d78ba88d89",
@@ -93928,7 +93938,6 @@ var userData =
             "d726f040-1556-41eb-831c-5c1e05799025",
             "ec1f8e58-b184-496c-a9aa-678876d9dc7b",
             "f05f01b0-bc91-49c4-9c50-b428dfe692a0",
-            "fe6b2222-24d0-4c29-94a5-000eeb62dee2",
             "fe3319e1-e122-4154-aa4d-68e29b737606",
             "fd5b4a3a-d11f-4a59-9dd7-ddb94fe6e2ef",
             "f953f6bc-7d67-47f5-94d6-e7302da0fe1d",
@@ -93943,12 +93952,12 @@ var userData =
             "f4d85a0a-b909-4df1-9b32-7f95c2d826f7",
             "f28c6458-c4db-4ca2-868e-ecafd000b8ff",
             "f1eab776-645c-42d1-b640-244cbf4a590d",
+            "ff2f2dc7-aa47-4ec7-b16a-afeb405a66e8",
             "f10ddec9-49cc-43d2-8149-3e960eb7acd4",
             "d6edd54e-e5b6-443d-a576-09c5be1634a4",
             "d5863239-58a1-4f49-b8ac-4772d7a6fdc9",
             "bedaf17e-a054-4973-b2f6-71140fec4cbb",
             "bcf7387f-ece2-4614-a4d3-a0cf8a79e00e",
-            "bc1af358-f54e-4f08-a197-762edebd2d57",
             "b9b319ef-94f4-4801-ada4-f59db54a1b60",
             "b97a37a4-4aad-4e01-99e2-1c8bdb2fc5f5",
             "b95b6f0e-dd84-43cd-a483-66099b7604dc",
@@ -93962,6 +93971,7 @@ var userData =
             "b4a79b58-82e7-4e67-b811-ec4d30835f08",
             "b3e7f083-fc7d-459f-b564-850580aa4958",
             "b1e90e70-74a0-4ec3-83d1-6eae858d3729",
+            "b11d8153-0284-4596-b8fa-1d43ff5df428",
             "bff50fde-a66c-47ad-a683-98fce90d6306",
             "c11ca766-d7e2-4d88-b7f7-6bf9c296ab24",
             "d4a63dd5-1e76-4f60-925f-5b64b28f6e37",
@@ -93980,9 +93990,9 @@ var userData =
             "c3affeb9-1707-4ac8-bcd8-4102e251a31b",
             "c2b7c9a4-95cf-49ff-90df-be85c8f9f682",
             "c23a06b2-9fc7-49ed-9b34-05e012cdd19a",
-            "b11d8153-0284-4596-b8fa-1d43ff5df428",
-            "353df979-2889-4e20-8a00-05b4569ff469",
-            "28977539-4671-4634-8683-b5a192bf0059",
+            "b0a0ce28-450a-4866-9372-4f74632e2cf2",
+            "6d74d6f6-7717-4827-aa3e-de0d2b0b9129",
+            "34a1c10a-a086-47b2-ac7f-994808188a63",
             "28796337-1e83-4d42-aefa-04c79efb53d6",
             "26886cfe-0d0d-40d4-a429-34c53da254fa",
             "25879a34-4a15-429e-bb16-52069dfc47f1",
@@ -93998,9 +94008,9 @@ var userData =
             "1f67cb6d-926b-4af5-877e-73d3050d4684",
             "1f4e697e-61e0-446c-ad24-7d4436f59deb",
             "1e866995-6fec-452e-81ba-1e8f8594f4ea",
+            "1e2b4f12-228a-4786-8876-f04faba55134",
+            "28977539-4671-4634-8683-b5a192bf0059",
             "28c9d825-595c-4ed0-ab98-33cbc0785576",
-            "28f8bdc8-7a44-48f2-932e-47c58e57bff3",
-            "34a1c10a-a086-47b2-ac7f-994808188a63",
             "3427ac7d-17dc-43c3-a2dd-a91964588743",
             "33dad5f5-db18-408f-b85f-466cd20653c7",
             "334ed197-891b-40cb-b23d-8953130d4ab3",
@@ -94016,10 +94026,10 @@ var userData =
             "2c48916a-d8e6-45ba-a990-3bc55ea15355",
             "2a785e59-1fe8-49eb-b573-402c4b80d5d4",
             "29ddddcf-2420-4cff-8e93-491957d24880",
-            "1e2b4f12-228a-4786-8876-f04faba55134",
+            "28f8bdc8-7a44-48f2-932e-47c58e57bff3",
             "1e019628-b1d7-4b0c-9c6e-4927df4a1ae4",
             "1cce229f-3004-4d6c-89d1-fc8fd136c897",
-            "0de65d43-2497-450a-9089-a0b20552605a",
+            "1c84aedf-48e3-4e60-8e55-7bc5678e4992",
             "0c503c16-eadc-44a9-97a2-10ce32aab0ff",
             "0bfdd573-7819-4a3a-9a8b-ed1a42b261fc",
             "0ade411b-db3d-42ad-a5e8-d9748e57f062",
@@ -94028,6 +94038,7 @@ var userData =
             "0935082f-3189-4d1a-9230-d1ba41badffa",
             "0815306d-01e5-4030-9c3c-6d67570b89d1",
             "07f1f861-9e2a-4606-966d-bf2b9312348e",
+            "06da9a84-9187-4d6b-8882-6ec45e5ee7ae",
             "06af14b9-161b-4d47-bf84-f028fe2a39ca",
             "06772ab0-b680-4ca0-afd2-d7f21ce3fcdf",
             "06124772-8d53-412a-b2b1-c2fac5c66e7d",
@@ -94035,9 +94046,8 @@ var userData =
             "023cb554-ee6d-4775-ab78-301c802414f7",
             "00e18e29-db63-44a2-964a-2d51771a5ae3",
             "00ab8c97-c24b-4c9f-92ed-e3c5c0277a43",
+            "0de65d43-2497-450a-9089-a0b20552605a",
             "0fa1244a-8a02-4296-867a-4223fe4885d5",
-            "13a0a700-21fb-42f8-9435-b3115a3f3541",
-            "1c84aedf-48e3-4e60-8e55-7bc5678e4992",
             "1bf151af-123a-4c9c-a65d-aa2729fd5f9e",
             "1b3b090a-625f-40a4-9c61-c5f73fa3f430",
             "1b1be0c6-5088-4f26-8c1a-2b92a989efbe",
@@ -94053,10 +94063,10 @@ var userData =
             "15c76d0d-8105-4610-88f7-6aba244a386c",
             "14639c39-4d54-4537-b9df-b3f9e7f83442",
             "13ed1e64-45a2-4022-b780-4d7535a6c2ba",
+            "13a0a700-21fb-42f8-9435-b3115a3f3541",
             "006d7f9c-4e86-4f2f-9cb5-ddf4bfcdca55",
-            "359bcea6-42c1-4eaf-8410-011e2fec58c2",
-            "6d74d6f6-7717-4827-aa3e-de0d2b0b9129",
-            "5d268c17-5bd0-4eeb-b40f-adc3a0289072",
+            "353df979-2889-4e20-8a00-05b4569ff469",
+            "6cd5fb52-b137-448f-9203-ed74cd524e9e",
             "5b850aee-4ee8-43dd-8e6d-054f4d1666e1",
             "5ab3d9ae-a1e6-4606-b6a7-207b9c304ee7",
             "58bba60a-6d41-43d8-ba3e-58bd25de62d4",
@@ -94072,9 +94082,9 @@ var userData =
             "529715f6-f17d-4f92-98e4-67c9f025ce30",
             "4f4671a5-70e2-41c3-87dc-f93b67ae08c6",
             "4ec53840-b25e-4fb6-a043-9432e78c83b6",
+            "4ec1cf22-63bf-404c-b094-98e7c14892d4",
+            "5d268c17-5bd0-4eeb-b40f-adc3a0289072",
             "5d6f2e97-7218-4376-b14d-33f4f011f78f",
-            "60df6e90-e19f-419d-a870-b42eccbc7dd1",
-            "6cd5fb52-b137-448f-9203-ed74cd524e9e",
             "6bd79f05-d56d-469d-a657-978d588c39fc",
             "6bc41790-c17f-416a-b1d8-2422f76c303c",
             "6b161c1c-20f1-4e47-a951-d6cb48c7398a",
@@ -94090,10 +94100,10 @@ var userData =
             "6364af71-93b3-437d-8989-41cc74e597ec",
             "631f2d3d-a5f0-4e9f-a344-a0fc95537cfd",
             "61591deb-f0bb-4635-b8a6-d5552384ebbb",
-            "4ec1cf22-63bf-404c-b094-98e7c14892d4",
+            "60df6e90-e19f-419d-a870-b42eccbc7dd1",
             "4ebd3f97-a120-4961-89f4-ea1bd3de16cc",
             "4d4ff35b-dac3-4372-8272-15d0fbb14132",
-            "42f56cfc-11cf-4b5d-84a2-d7db709343d0",
+            "4d4d8d6a-afdd-4378-b250-1bf3c4d86c59",
             "41c40d2d-42e6-4c3b-9db9-c251c6194900",
             "3f469144-aa2e-448d-ade6-1c7a3bf9ec19",
             "3f305891-7f81-43be-8aa4-a23bfa646cec",
@@ -94109,9 +94119,9 @@ var userData =
             "3879e3c7-8467-466e-9037-c1f524c336b2",
             "387739c8-9a21-470c-be07-34768aa55be0",
             "3600d04d-f319-4763-be11-08fb24970c15",
+            "35d705c9-5dc5-4857-a35e-998da34bd760",
+            "42f56cfc-11cf-4b5d-84a2-d7db709343d0",
             "43d68032-5c98-4bec-8142-7b39e1bca64b",
-            "44db292a-ff55-4549-8708-5e256eb68636",
-            "4d4d8d6a-afdd-4378-b250-1bf3c4d86c59",
             "4cf3194e-d3e8-425c-8674-2bcf43f16ab8",
             "4bee903a-79bf-4992-ad58-5def2d3aa99f",
             "4b204d8e-2d76-4dd2-86fa-266bb56ab535",
@@ -94127,7 +94137,8 @@ var userData =
             "473fc1c0-fe8b-4049-93ad-f25af100d664",
             "46217abd-fa12-4ba1-8f3c-ff760a7d3917",
             "451fd27d-d7dd-4a37-a654-1849d5fa81ec",
-            "35d705c9-5dc5-4857-a35e-998da34bd760"
+            "44db292a-ff55-4549-8708-5e256eb68636",
+            "359bcea6-42c1-4eaf-8410-011e2fec58c2"
         ]
     },
     "4dd8b42d-29dd-4899-83d7-bfa032e5e47e": {
@@ -101871,10 +101882,10 @@ var userData =
     "6d4be4ed-e0c5-40a1-a7bb-fe7c6a4ed999": {
         "name": "morumoruja",
         "avatar": "https://avatars.steamstatic.com/21202efa57c934c6054452caa93d7214588d6f9f_full.jpg",
-        "points": 1675,
+        "points": 1685,
         "skill": {
-            "rank": 198,
-            "rating": 1300.22
+            "rank": 195,
+            "rating": 1306.13
         },
         "completions": {
             "rank": 166,
@@ -101889,10 +101900,10 @@ var userData =
             "49228d19-1573-48a0-a0fd-43b904029618": {
                 "points": 120
             },
-            "85a1c8c0-bf0e-485e-ac32-81d790a5582e": {
+            "6a2aa61b-8919-41c0-a0b6-6c0a68148524": {
                 "points": 100
             },
-            "6a2aa61b-8919-41c0-a0b6-6c0a68148524": {
+            "85a1c8c0-bf0e-485e-ac32-81d790a5582e": {
                 "points": 100
             },
             "43d68032-5c98-4bec-8142-7b39e1bca64b": {
@@ -101910,10 +101921,10 @@ var userData =
             "aa911d83-3b96-4141-b808-f6a23fa29489": {
                 "points": 50
             },
-            "34adb440-4ae5-4e56-8266-0d376b0cc042": {
+            "73b7bbf4-f872-46e6-bd75-b348737669aa": {
                 "points": 50
             },
-            "73b7bbf4-f872-46e6-bd75-b348737669aa": {
+            "34adb440-4ae5-4e56-8266-0d376b0cc042": {
                 "points": 50
             },
             "d019971d-d4e4-4578-96bd-4dc991a9326b": {
@@ -101922,23 +101933,23 @@ var userData =
             "529c285f-771d-4f16-9043-2be7cdf226f1": {
                 "points": 40
             },
-            "f005d504-a234-4523-82cb-0b4607f6e235": {
+            "ec85335b-e321-4d80-a0d8-09028e61fd1e": {
                 "points": 30
             },
-            "ec85335b-e321-4d80-a0d8-09028e61fd1e": {
+            "4b8efe4e-5b3e-4602-9c1a-dd68e4d62610": {
+                "points": 30
+            },
+            "f005d504-a234-4523-82cb-0b4607f6e235": {
                 "points": 30
             },
             "316118c4-2ea7-416e-a4c0-94bb21cc20f0": {
                 "points": 30
             },
-            "6078595e-f017-49bf-b962-d289a5e38001": {
-                "points": 25
-            },
             "81b955a8-1398-4c78-9892-088bb1bcab40": {
                 "points": 25
             },
-            "1e866995-6fec-452e-81ba-1e8f8594f4ea": {
-                "points": 20
+            "6078595e-f017-49bf-b962-d289a5e38001": {
+                "points": 25
             },
             "1a2417bd-edcf-408d-a4a7-8968c80d5d64": {
                 "points": 20
@@ -101946,95 +101957,86 @@ var userData =
             "f925b50c-54b7-459a-bbee-a7bb6ca8fbf7": {
                 "points": 20
             },
-            "4b8efe4e-5b3e-4602-9c1a-dd68e4d62610": {
+            "1e866995-6fec-452e-81ba-1e8f8594f4ea": {
                 "points": 20
             },
             "1007daa0-7424-4c8f-88b5-15e06693b842": {
                 "points": 20
             },
-            "46217abd-fa12-4ba1-8f3c-ff760a7d3917": {
-                "points": 15
-            },
-            "58f7e1e6-3248-40c2-b7be-5edabf6cdae1": {
+            "87b1ea5b-1e3e-4d72-a900-60b57f84e8f3": {
                 "points": 15
             },
             "b87adbf6-8114-4a6d-b756-dc580ee8468d": {
                 "points": 15
             },
-            "633d7ddf-c346-42c1-a5d6-9666f2a05e49": {
-                "points": 15
-            },
-            "51b213d9-0cfd-4bfe-bdcd-730d504aee24": {
-                "points": 15
-            },
-            "50f3310d-04b0-4619-9c43-d0aa689f1303": {
-                "points": 15
-            },
-            "87b1ea5b-1e3e-4d72-a900-60b57f84e8f3": {
+            "46217abd-fa12-4ba1-8f3c-ff760a7d3917": {
                 "points": 15
             },
             "8a596545-b656-4b22-bf91-8e25ce021f26": {
                 "points": 15
             },
-            "b35f483f-43f3-4787-afe8-7615c6f52282": {
-                "points": 15
-            },
             "65ae7665-90dd-4ba7-b05d-7f5fbe34cc69": {
                 "points": 15
             },
-            "3b3daf18-ff41-4c92-9432-1fe7b950f96d": {
-                "points": 10
+            "50f3310d-04b0-4619-9c43-d0aa689f1303": {
+                "points": 15
             },
-            "ce8ac365-fdbc-4c86-8543-bab271fa4b17": {
+            "51b213d9-0cfd-4bfe-bdcd-730d504aee24": {
+                "points": 15
+            },
+            "b35f483f-43f3-4787-afe8-7615c6f52282": {
+                "points": 15
+            },
+            "633d7ddf-c346-42c1-a5d6-9666f2a05e49": {
+                "points": 15
+            },
+            "58f7e1e6-3248-40c2-b7be-5edabf6cdae1": {
+                "points": 15
+            },
+            "b84c079f-d721-4baa-8d51-07876c632131": {
                 "points": 10
             },
             "d5b52d31-5dee-4f0b-9fa8-3c41c76c0063": {
                 "points": 10
             },
+            "3b3daf18-ff41-4c92-9432-1fe7b950f96d": {
+                "points": 10
+            },
             "417acf66-e743-4138-a67b-59058503e262": {
-                "points": 10
-            },
-            "b84c079f-d721-4baa-8d51-07876c632131": {
-                "points": 10
-            },
-            "b00d351b-53cd-4676-a872-aae961a81f96": {
-                "points": 10
-            },
-            "f4e2b776-dc1b-4d75-bf12-6b9d688a9277": {
-                "points": 10
-            },
-            "22177e06-2002-488a-8c90-fe3ff3849647": {
-                "points": 10
-            },
-            "e5b91554-215a-41b9-8974-e921044b2081": {
-                "points": 10
-            },
-            "eea34b2f-7755-49e9-89f4-35205617ed56": {
-                "points": 10
-            },
-            "1081ff4a-7f0d-4b36-97fe-d120c9f8a81b": {
-                "points": 10
-            },
-            "222dbb63-3e42-4bd8-9528-216dd1f82ffb": {
                 "points": 10
             },
             "9d1b327f-9642-4553-9ebe-427b4e810759": {
                 "points": 10
             },
+            "b00d351b-53cd-4676-a872-aae961a81f96": {
+                "points": 10
+            },
+            "ce8ac365-fdbc-4c86-8543-bab271fa4b17": {
+                "points": 10
+            },
+            "22177e06-2002-488a-8c90-fe3ff3849647": {
+                "points": 10
+            },
             "0c10c492-c431-41fb-9fbf-89526130b3f4": {
+                "points": 10
+            },
+            "222dbb63-3e42-4bd8-9528-216dd1f82ffb": {
+                "points": 10
+            },
+            "eea34b2f-7755-49e9-89f4-35205617ed56": {
+                "points": 10
+            },
+            "f4e2b776-dc1b-4d75-bf12-6b9d688a9277": {
                 "points": 10
             },
             "1e2b4f12-228a-4786-8876-f04faba55134": {
                 "points": 10
             },
-            "1cb060d9-d088-4ce3-b7f9-d7f29d589faf": {
-                "points": 5
+            "e5b91554-215a-41b9-8974-e921044b2081": {
+                "points": 10
             },
-            "0586a3e0-735d-4601-a301-40224973fe2d": {
-                "points": 5
-            },
-            "f7952e04-0c79-4b94-9586-3e617dad45fb": {
-                "points": 5
+            "1081ff4a-7f0d-4b36-97fe-d120c9f8a81b": {
+                "points": 10
             },
             "a5df6091-89d8-404a-bba1-10e93550c292": {
                 "points": 5
@@ -102042,13 +102044,16 @@ var userData =
             "ee570edc-b9b9-4f3a-be8d-61c99027a554": {
                 "points": 5
             },
-            "3e705a97-7fa6-4d97-801d-a199c4e80f99": {
-                "points": 5
-            },
             "da7c5dc4-861a-4b46-b6fb-6f1a91185667": {
                 "points": 5
             },
+            "1cb060d9-d088-4ce3-b7f9-d7f29d589faf": {
+                "points": 5
+            },
             "b708fd70-da32-442e-876f-4bdbaec1e923": {
+                "points": 5
+            },
+            "f7952e04-0c79-4b94-9586-3e617dad45fb": {
                 "points": 5
             },
             "d301043e-b889-48b0-8658-c68087561b49": {
@@ -102056,65 +102061,73 @@ var userData =
             },
             "39f6d210-1320-49ca-8038-964cc4fe4ad8": {
                 "points": 5
+            },
+            "3e705a97-7fa6-4d97-801d-a199c4e80f99": {
+                "points": 5
+            },
+            "0586a3e0-735d-4601-a301-40224973fe2d": {
+                "points": 5
             }
         },
         "gamesNoPoints": [
+            "aa2711fd-7d14-45b1-9db9-838c5d855272",
+            "f5002235-3248-453d-93b8-b96736bb4712",
+            "fc16a5f2-4378-4649-b053-b1cf6f6904c2",
+            "aea1d4db-a91c-440a-9cf5-7415fa36f280",
+            "9608be0e-147f-4302-9d99-4b95407dd19a",
+            "b090a072-6648-40b4-a1eb-bd46747351cb",
+            "e5164ce6-6faf-4c0b-a427-2bce7c0c0663",
             "94e05c0b-ff23-46b1-aca9-bae9058466a8",
             "93847607-3a88-46a1-8834-c75482290eb0",
-            "9608be0e-147f-4302-9d99-4b95407dd19a",
-            "b895c098-e2b1-4073-ba4c-e55fbd50d2b9",
-            "970f15f0-11d4-42f4-beb5-71b6626fd409",
-            "b090a072-6648-40b4-a1eb-bd46747351cb",
-            "a855e787-3bef-4473-bd5b-55be68ffa4e4",
-            "a59989ce-0420-46f9-8546-aad3750f34b7",
-            "a4fcfc21-bdb6-44dd-bbce-153ac073b49f",
-            "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
-            "a861fa8d-f313-44b2-afc2-43340602438b",
-            "a9886977-b572-418e-808c-6d64cd7d8194",
-            "aa2711fd-7d14-45b1-9db9-838c5d855272",
-            "a19ce969-d5d9-4498-ab56-7f310b472c09",
-            "aea1d4db-a91c-440a-9cf5-7415fa36f280",
-            "9a499ebf-1012-4524-a864-02b70a47ab46",
-            "9a457867-09f2-4fc7-9258-91359f3a74f5",
             "92c8c25e-67e2-4bb3-a666-77971669932b",
-            "b97a37a4-4aad-4e01-99e2-1c8bdb2fc5f5",
-            "bca5df9f-22ef-4bfa-9ebb-3edeb1759b78",
-            "d8226935-eb6c-491f-aac2-d6db16691de7",
-            "d8ac0211-8275-4736-aa86-54a70956ddf3",
-            "d94de3f2-12b5-49d8-a9d4-005796a1a890",
-            "dcd63490-9800-4ec4-a4ef-dd570240f7c3",
-            "e175a23e-7ed7-4ba9-a7c7-705cffbe6973",
-            "e17a963d-bc43-4286-98bf-bc9c43ab1d83",
-            "e4ed5073-d93d-4134-ab0b-b5a3ab316be4",
-            "e5164ce6-6faf-4c0b-a427-2bce7c0c0663",
-            "e7b09b01-e52f-443e-97a3-cd1aac854b3f",
-            "eae35c55-f2b6-4696-a883-a117f20ec18a",
-            "eaef9371-0dde-494f-be9a-faf3b1979ef5",
-            "ec1f8e58-b184-496c-a9aa-678876d9dc7b",
-            "f5002235-3248-453d-93b8-b96736bb4712",
-            "f5d6c619-aa00-41f9-a2cc-665bb11270ba",
+            "9a499ebf-1012-4524-a864-02b70a47ab46",
+            "a9886977-b572-418e-808c-6d64cd7d8194",
             "f7b44384-96d2-43d0-b0d2-83169b621c73",
-            "d7ed54f8-8dac-497d-ae7b-a0f27bf31873",
-            "d6f910bb-fcb4-429a-ba70-b2a1e5edc152",
-            "d4fca671-ce6d-4679-bb7b-00e1b8696cbc",
-            "c0d6be9e-5ba0-4cd8-b35c-ab9bbdd6baa9",
-            "c4dbc40a-3f0c-484c-a406-035e9b8eab24",
-            "c7e76b63-5a5a-46dc-8b22-e2b571a19940",
-            "c835878a-f73e-4049-9eb2-7653c5525767",
-            "c8906347-17c6-4712-9e4f-b57fb8e591ac",
-            "c98bced4-e6d7-4034-8e85-5208d1487f8d",
-            "cf176ebc-d223-47b4-82c4-50ecaaf9fa5b",
+            "a19ce969-d5d9-4498-ab56-7f310b472c09",
+            "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
+            "a4fcfc21-bdb6-44dd-bbce-153ac073b49f",
+            "a59989ce-0420-46f9-8546-aad3750f34b7",
+            "9a457867-09f2-4fc7-9258-91359f3a74f5",
+            "a855e787-3bef-4473-bd5b-55be68ffa4e4",
+            "970f15f0-11d4-42f4-beb5-71b6626fd409",
+            "f5d6c619-aa00-41f9-a2cc-665bb11270ba",
+            "a861fa8d-f313-44b2-afc2-43340602438b",
+            "ec1f8e58-b184-496c-a9aa-678876d9dc7b",
+            "eaef9371-0dde-494f-be9a-faf3b1979ef5",
             "cf5d020d-4a16-4fa0-bfcf-ffb728ae3c14",
             "d5fa9983-ebaa-4faf-8c5a-f537c15c0f77",
+            "d94de3f2-12b5-49d8-a9d4-005796a1a890",
+            "d8ac0211-8275-4736-aa86-54a70956ddf3",
             "d16de42b-6caf-490b-a0db-57b54c2d95d6",
             "d1c998a5-e9f3-477d-988a-745dfd59af00",
+            "d8226935-eb6c-491f-aac2-d6db16691de7",
             "d28e20d0-b092-45c6-8c5b-25e448b09215",
             "d3e01c28-5320-499c-a8df-57c41a0597be",
             "d415208e-0b56-43e5-a4fc-f8d350953cb9",
             "d4f6a3ac-c123-4ee4-a409-e0e1d44a137f",
-            "fc16a5f2-4378-4649-b053-b1cf6f6904c2",
+            "d4fca671-ce6d-4679-bb7b-00e1b8696cbc",
+            "d7ed54f8-8dac-497d-ae7b-a0f27bf31873",
+            "dcd63490-9800-4ec4-a4ef-dd570240f7c3",
+            "e175a23e-7ed7-4ba9-a7c7-705cffbe6973",
+            "cf176ebc-d223-47b4-82c4-50ecaaf9fa5b",
+            "eae35c55-f2b6-4696-a883-a117f20ec18a",
+            "b895c098-e2b1-4073-ba4c-e55fbd50d2b9",
+            "e7b09b01-e52f-443e-97a3-cd1aac854b3f",
+            "b97a37a4-4aad-4e01-99e2-1c8bdb2fc5f5",
+            "bca5df9f-22ef-4bfa-9ebb-3edeb1759b78",
+            "c0d6be9e-5ba0-4cd8-b35c-ab9bbdd6baa9",
+            "c4dbc40a-3f0c-484c-a406-035e9b8eab24",
+            "c7e76b63-5a5a-46dc-8b22-e2b571a19940",
+            "c835878a-f73e-4049-9eb2-7653c5525767",
+            "e4ed5073-d93d-4134-ab0b-b5a3ab316be4",
+            "c8906347-17c6-4712-9e4f-b57fb8e591ac",
+            "c98bced4-e6d7-4034-8e85-5208d1487f8d",
+            "e17a963d-bc43-4286-98bf-bc9c43ab1d83",
+            "d6f910bb-fcb4-429a-ba70-b2a1e5edc152",
+            "91d550fd-2214-4787-b02b-2894118e6e41",
             "025d2bfa-8a1b-4a48-9b3c-62ba34f88a09",
             "25667c9b-98bb-4e42-826d-d97d3a2c74ea",
+            "26184a07-46f8-439f-954e-74b050a891c4",
             "283628ff-600e-4daa-8e80-e6c76766b039",
             "28977539-4671-4634-8683-b5a192bf0059",
             "2e0a208c-fc31-447b-a96e-e01c3c4bf6fa",
@@ -102130,7 +102143,6 @@ var userData =
             "3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d",
             "3b1bcce0-4491-4d54-80be-e228791bc27e",
             "3d999d03-139f-4c0f-9f38-c133fb20efda",
-            "3f17a484-790f-4f15-860e-164585c93a75",
             "2344f80a-d718-4300-ac4c-797e126f097c",
             "1f710a58-25f6-4f40-aab1-efa9c88874c5",
             "02976ae0-6ab9-4b3e-84d2-93c3221459c2",
@@ -102150,8 +102162,9 @@ var userData =
             "1d41d4eb-b72f-42cf-a02c-e356edb5442e",
             "00e18e29-db63-44a2-964a-2d51771a5ae3",
             "1f67cb6d-926b-4af5-877e-73d3050d4684",
+            "3f17a484-790f-4f15-860e-164585c93a75",
             "3f305891-7f81-43be-8aa4-a23bfa646cec",
-            "4217e27f-a6c9-4389-b219-8711a25b0886",
+            "68a54e83-a273-4b5f-967e-972175999a3e",
             "6b161c1c-20f1-4e47-a951-d6cb48c7398a",
             "71a9ee46-e8ff-4736-9c37-275536a9fec4",
             "71e93a1b-1e24-484c-8aaa-1685908ea0b4",
@@ -102168,9 +102181,9 @@ var userData =
             "8a6f7a68-c2f2-4df9-b798-a854dff09996",
             "8c6551c6-e391-46c6-a028-db438c2e6ef0",
             "8d5a813c-c647-42ea-9cbd-ae7e7b141e41",
-            "91419d6e-9a44-4990-8b5e-30abdc71c90b",
-            "68a54e83-a273-4b5f-967e-972175999a3e",
             "67c55dc9-3856-4d3d-829a-6dec2715a96a",
+            "678ee54f-fdd8-48f9-8ad6-286e3c9715b5",
+            "4217e27f-a6c9-4389-b219-8711a25b0886",
             "463f2415-71d9-4ccb-8569-86f623401530",
             "4ae515b7-97b6-40a6-98d5-9822fa31de98",
             "4f5f309e-3875-461d-b883-a710046e5581",
@@ -102187,8 +102200,7 @@ var userData =
             "63e55914-961c-4bc5-bcd8-530f94b6e50a",
             "640ccbd6-4937-4cf1-a7ea-1f7dde259c8c",
             "67572fba-5a2b-45fe-ad40-2a8ff2dd7f26",
-            "678ee54f-fdd8-48f9-8ad6-286e3c9715b5",
-            "91d550fd-2214-4787-b02b-2894118e6e41"
+            "91419d6e-9a44-4990-8b5e-30abdc71c90b"
         ]
     },
     "61d340af-0879-41a6-bef4-07d503e25ec1": {
@@ -109029,7 +109041,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b3f6bbeb136e568c7e99301157b4ac54118acbae_full.jpg",
         "points": 1550,
         "skill": {
-            "rank": 197,
+            "rank": 198,
             "rating": 1300.45
         },
         "completions": {
@@ -110042,31 +110054,31 @@ var userData =
             "90675a65-03e1-4bdf-ba97-68f47cd8d30a": {
                 "points": 40
             },
-            "6b161c1c-20f1-4e47-a951-d6cb48c7398a": {
-                "points": 35
-            },
             "d4f6a3ac-c123-4ee4-a409-e0e1d44a137f": {
                 "points": 35
             },
-            "f005d504-a234-4523-82cb-0b4607f6e235": {
-                "points": 30
+            "6b161c1c-20f1-4e47-a951-d6cb48c7398a": {
+                "points": 35
             },
             "251e0184-1172-43b8-bc42-bcbffc5b3b4b": {
                 "points": 30
             },
-            "6078595e-f017-49bf-b962-d289a5e38001": {
-                "points": 25
+            "f005d504-a234-4523-82cb-0b4607f6e235": {
+                "points": 30
             },
             "aa2711fd-7d14-45b1-9db9-838c5d855272": {
+                "points": 25
+            },
+            "6078595e-f017-49bf-b962-d289a5e38001": {
                 "points": 25
             },
             "f5002235-3248-453d-93b8-b96736bb4712": {
                 "points": 20
             },
-            "4408b00f-eac4-4a5f-98f3-0ed3897e73a4": {
+            "b895c098-e2b1-4073-ba4c-e55fbd50d2b9": {
                 "points": 20
             },
-            "b895c098-e2b1-4073-ba4c-e55fbd50d2b9": {
+            "4408b00f-eac4-4a5f-98f3-0ed3897e73a4": {
                 "points": 20
             },
             "7149f02d-a4bf-44ca-a571-7a3eafa3b8b6": {
@@ -110086,36 +110098,37 @@ var userData =
             }
         },
         "gamesNoPoints": [
-            "fb1ef8b0-a9b0-4f4b-a0f3-843397e4c906",
-            "98efcdf2-ab5b-40f2-a9a2-928724a5e31f",
-            "970f15f0-11d4-42f4-beb5-71b6626fd409",
-            "a3f590e7-261b-4ba6-8abf-198bd92c2ecc",
             "b7630e28-f5bd-4a90-8556-942bcdfbaf58",
-            "e7b09b01-e52f-443e-97a3-cd1aac854b3f",
-            "b91662b1-1b77-4b85-b6a1-5a7aff9d8ce0",
-            "c2b7c9a4-95cf-49ff-90df-be85c8f9f682",
-            "c77a43b5-cd05-48c2-8f23-d7bc8e4d7e82",
-            "316118c4-2ea7-416e-a4c0-94bb21cc20f0",
             "b8a5558a-2545-458f-947c-230aad511953",
+            "00ba2cbf-b243-4444-8958-f665c98972b6",
+            "970f15f0-11d4-42f4-beb5-71b6626fd409",
+            "98efcdf2-ab5b-40f2-a9a2-928724a5e31f",
+            "c77a43b5-cd05-48c2-8f23-d7bc8e4d7e82",
+            "a3f590e7-261b-4ba6-8abf-198bd92c2ecc",
+            "fb1ef8b0-a9b0-4f4b-a0f3-843397e4c906",
+            "c2b7c9a4-95cf-49ff-90df-be85c8f9f682",
+            "b91662b1-1b77-4b85-b6a1-5a7aff9d8ce0",
+            "e7b09b01-e52f-443e-97a3-cd1aac854b3f",
             "87b1ea5b-1e3e-4d72-a900-60b57f84e8f3",
-            "1613e135-ccaa-4270-abcf-3902e9a472eb",
-            "1b1be0c6-5088-4f26-8c1a-2b92a989efbe",
-            "222dbb63-3e42-4bd8-9528-216dd1f82ffb",
-            "39fa3467-ce89-44d9-b316-f3440520e020",
-            "3abab330-f9dd-40ce-9454-1ea0410ef1c9",
-            "3b1bcce0-4491-4d54-80be-e228791bc27e",
             "3c570bec-43ab-4829-b91b-a6b5c528c119",
+            "3b1bcce0-4491-4d54-80be-e228791bc27e",
+            "3abab330-f9dd-40ce-9454-1ea0410ef1c9",
+            "39fa3467-ce89-44d9-b316-f3440520e020",
+            "316118c4-2ea7-416e-a4c0-94bb21cc20f0",
+            "222dbb63-3e42-4bd8-9528-216dd1f82ffb",
+            "1b1be0c6-5088-4f26-8c1a-2b92a989efbe",
+            "181f90a2-15ff-40b3-a41b-c861dc39f9e7",
             "3e4a1ff5-e8bc-482a-8854-e382ca769c52",
             "3f00f07d-ae63-4668-a90e-ce8630c917f2",
-            "49228d19-1573-48a0-a0fd-43b904029618",
-            "493bdf6a-3596-4f16-ac67-de8372682370",
-            "4f4671a5-70e2-41c3-87dc-f93b67ae08c6",
-            "53c26804-b44a-410d-8474-266f6b482b01",
-            "6abf7a67-82ad-4843-95e1-38f51fda347c",
-            "6ee27dff-9805-46f9-b828-5bb9fdfa1fc3",
-            "742a51d5-e5f1-4d80-84fb-08bd0ea13a32",
             "79247a42-1309-495a-bf19-7028940bbace",
-            "00ba2cbf-b243-4444-8958-f665c98972b6"
+            "742a51d5-e5f1-4d80-84fb-08bd0ea13a32",
+            "6ee27dff-9805-46f9-b828-5bb9fdfa1fc3",
+            "6abf7a67-82ad-4843-95e1-38f51fda347c",
+            "53c26804-b44a-410d-8474-266f6b482b01",
+            "4f4671a5-70e2-41c3-87dc-f93b67ae08c6",
+            "493bdf6a-3596-4f16-ac67-de8372682370",
+            "49228d19-1573-48a0-a0fd-43b904029618",
+            "1613e135-ccaa-4270-abcf-3902e9a472eb"
         ]
     },
     "4e4305e2-e144-4ac7-af74-8033e5dca09c": {
@@ -115266,7 +115279,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/7cd66be974cf3827c26e8b86a38c1d092cc1752d_full.jpg",
         "points": 1455,
         "skill": {
-            "rank": 195,
+            "rank": 196,
             "rating": 1303.69
         },
         "completions": {
@@ -117249,7 +117262,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/dbffa1eaaa605bb6f2fd5e16d015c10dd4d5cb5f_full.jpg",
         "points": 1435,
         "skill": {
-            "rank": 305,
+            "rank": 306,
             "rating": 938.018
         },
         "completions": {
@@ -117441,7 +117454,7 @@ var userData =
             "rating": 1221.04
         },
         "completions": {
-            "rank": 611,
+            "rank": 612,
             "count": 13
         },
         "steamId": "76561198831626153",
@@ -118748,6 +118761,223 @@ var userData =
             "3e705a97-7fa6-4d97-801d-a199c4e80f99"
         ]
     },
+    "c19e9b0d-cdf8-4261-9b16-6867362b1d81": {
+        "name": "Whatsapp Valimar (G.A)",
+        "avatar": "https://avatars.steamstatic.com/610b9752670aaec82214f6b70657ff88b7a28ebd_full.jpg",
+        "points": 1425,
+        "skill": {
+            "rank": 237,
+            "rating": 1149.76
+        },
+        "completions": {
+            "rank": 372,
+            "count": 22
+        },
+        "steamId": "76561198357977098",
+        "retroId": "N/A",
+        "gamesPoints": {
+            "2f6ee5c4-671e-46a1-86a2-2658c609246d": {
+                "points": 350
+            },
+            "b6d65b4d-43e0-4547-9439-810f581b01fb": {
+                "points": 180
+            },
+            "3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d": {
+                "points": 80
+            },
+            "be895e91-9503-4d71-af30-0b558f0a5c72": {
+                "points": 80
+            },
+            "86e01ceb-2f0c-4ba7-8789-595d24cd53b1": {
+                "points": 55
+            },
+            "13983ef6-551b-4b56-858a-878c14663746": {
+                "points": 50
+            },
+            "23dfa792-591a-4f55-99ae-1c34180b22c8": {
+                "points": 45
+            },
+            "c79122bc-5f0a-46a8-acea-c6edcab8768e": {
+                "points": 45
+            },
+            "222dbb63-3e42-4bd8-9528-216dd1f82ffb": {
+                "points": 40
+            },
+            "c23a06b2-9fc7-49ed-9b34-05e012cdd19a": {
+                "points": 35
+            },
+            "0b47b11d-d98d-4e5b-8b39-4eb176843ba2": {
+                "points": 35
+            },
+            "f9e8d2a5-80b1-453b-874b-3621e2e97d71": {
+                "points": 35
+            },
+            "25667c9b-98bb-4e42-826d-d97d3a2c74ea": {
+                "points": 30
+            },
+            "b97a37a4-4aad-4e01-99e2-1c8bdb2fc5f5": {
+                "points": 25
+            },
+            "d48fe070-aaf4-46cc-8eb6-4471b110c4b9": {
+                "points": 25
+            },
+            "e28f6d20-4d96-4e90-8b18-5bb49d369370": {
+                "points": 20
+            },
+            "e7b09b01-e52f-443e-97a3-cd1aac854b3f": {
+                "points": 20
+            },
+            "85e5d2d8-bdd0-4df3-8a60-8bc6d01ac0d5": {
+                "points": 20
+            },
+            "ded6ecc6-23ce-4965-91d0-d4504206976e": {
+                "points": 20
+            },
+            "f5002235-3248-453d-93b8-b96736bb4712": {
+                "points": 20
+            },
+            "ec1f8e58-b184-496c-a9aa-678876d9dc7b": {
+                "points": 20
+            },
+            "4ec1cf22-63bf-404c-b094-98e7c14892d4": {
+                "points": 15
+            },
+            "46217abd-fa12-4ba1-8f3c-ff760a7d3917": {
+                "points": 15
+            },
+            "2d1e8f62-de86-45a4-878b-7a6ca0522ebc": {
+                "points": 15
+            },
+            "c8906347-17c6-4712-9e4f-b57fb8e591ac": {
+                "points": 15
+            },
+            "15d4f1f5-106c-4f0f-88fd-2447c5c311f2": {
+                "points": 15
+            },
+            "56310e0d-1a01-4a88-b540-496b4a1efe21": {
+                "points": 10
+            },
+            "ce8ac365-fdbc-4c86-8543-bab271fa4b17": {
+                "points": 10
+            },
+            "971e23ef-f40f-4f50-aa9f-ba5ccf4e6d91": {
+                "points": 10
+            },
+            "5fd38c1a-c388-46a2-bc26-da4b83bb6cbb": {
+                "points": 10
+            },
+            "6734b594-d5c4-4522-b771-107d077ce9c5": {
+                "points": 10
+            },
+            "f349949e-5606-48c8-b9a0-12a78d9ed71f": {
+                "points": 10
+            },
+            "1e866995-6fec-452e-81ba-1e8f8594f4ea": {
+                "points": 10
+            },
+            "0ade411b-db3d-42ad-a5e8-d9748e57f062": {
+                "points": 10
+            },
+            "5e24270b-d52d-436a-aa1f-e7e4946bdafe": {
+                "points": 10
+            },
+            "8a9c8f92-d732-4b5d-bbc2-e31e758b530e": {
+                "points": 5
+            },
+            "cf3b5e1d-9b28-4571-9e0a-1f7c76822cb2": {
+                "points": 5
+            },
+            "2eca1b87-caf9-4967-be6b-9a52522f976d": {
+                "points": 5
+            },
+            "d227fc8d-cfc0-481f-b58c-266c95a927fd": {
+                "points": 5
+            },
+            "35d705c9-5dc5-4857-a35e-998da34bd760": {
+                "points": 5
+            },
+            "c11ca766-d7e2-4d88-b7f7-6bf9c296ab24": {
+                "points": 5
+            }
+        },
+        "gamesNoPoints": [
+            "c02ab048-9e97-4dc6-a93e-cad11ae6f613",
+            "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
+            "a4525844-9b42-4b2b-ba36-4888ef14974c",
+            "a99983bc-33c1-471d-baff-024d9b8774b3",
+            "ac228995-b1eb-4a4f-bec5-d58cd2ee776f",
+            "bacd841e-3086-4d92-a355-67cf515ddeb5",
+            "b11d8153-0284-4596-b8fa-1d43ff5df428",
+            "b4f611f8-60ff-4d7d-b2b8-b173333d7ea1",
+            "b8a5558a-2545-458f-947c-230aad511953",
+            "b52c64a3-79ca-4b70-9b0d-39f7cc45c53b",
+            "c2b7c9a4-95cf-49ff-90df-be85c8f9f682",
+            "f92a34e3-4b1e-4f4c-87d1-a16aed8ee8a0",
+            "f8532223-4bd9-4da4-965b-d48aef58df94",
+            "f4be3b08-5c6e-4551-b964-b072d2c7a5d2",
+            "f243c055-9657-4e64-8e64-492d27f03e1f",
+            "f8517c43-8de2-4e71-89d2-f0065dee36fa",
+            "e3c308ea-6efc-4b98-9b44-6be55424f002",
+            "e235fb6a-3b7e-42be-ab03-b5834719d9a9",
+            "e223bcdd-30ff-424f-b4a8-267ab235f285",
+            "e1045fb5-0258-49d8-91c3-499f6e319a2f",
+            "dcc5d1ff-675d-44f6-8411-88cb6dc513f1",
+            "dc7b88d0-c4af-4807-b8bb-b96a5889eaa0",
+            "d89eac1b-d042-485b-9f92-7e20aa5bf337",
+            "d807b4a9-f957-444e-ab8e-2ea76a11cc17",
+            "d415208e-0b56-43e5-a4fc-f8d350953cb9",
+            "cd381922-1863-478b-b886-94b30ceb3158",
+            "c9dda468-5ade-4cbf-9ed2-3bdd3a0d5e68",
+            "fb7117dc-1648-43b5-9b91-37b9199edce5",
+            "97594e7f-bde8-4f71-b4eb-32cd81675b66",
+            "07f6197a-add1-4a77-b3e0-5ff5b577f1c7",
+            "2e0a208c-fc31-447b-a96e-e01c3c4bf6fa",
+            "395a38ab-1202-4feb-9210-cee1c8ddeb7b",
+            "00731d5c-6db8-4f90-99a8-66d3871c9f35",
+            "3b1bcce0-4491-4d54-80be-e228791bc27e",
+            "419fc861-8c46-456b-8936-f5916a31d462",
+            "451fd27d-d7dd-4a37-a654-1849d5fa81ec",
+            "4597fd09-c43c-4b7a-9a1b-14993eb01d70",
+            "492bafd5-851f-45ed-9d17-126ac4d43e6a",
+            "4f4671a5-70e2-41c3-87dc-f93b67ae08c6",
+            "2c48916a-d8e6-45ba-a990-3bc55ea15355",
+            "2330b737-ee21-4c36-a282-e3730553d457",
+            "2122531e-7f5a-4c96-a329-28c3f12aa94d",
+            "0bfdd573-7819-4a3a-9a8b-ed1a42b261fc",
+            "0caef657-87fb-48a7-a964-1b84d7931cc2",
+            "0e001f7d-8448-4ca3-9442-c2e3423894cb",
+            "13ed1e64-45a2-4022-b780-4d7535a6c2ba",
+            "172a248a-1d49-4380-80a8-3810c340252d",
+            "1f67cb6d-926b-4af5-877e-73d3050d4684",
+            "1f710a58-25f6-4f40-aab1-efa9c88874c5",
+            "20389b02-9741-4456-afcf-f605bcf90075",
+            "21144d8d-c943-4130-8349-6e768220cfc9",
+            "50d89c40-3346-4ec2-a83e-6417c8630b72",
+            "544e8a12-3cc5-4ce6-8018-dfa962f1fd45",
+            "6d74d6f6-7717-4827-aa3e-de0d2b0b9129",
+            "71e93a1b-1e24-484c-8aaa-1685908ea0b4",
+            "7281733e-4b55-4eab-8478-2b22ba95ed12",
+            "790590f1-b29b-4357-8e0f-51df2dde00ab",
+            "7918284d-7325-4612-8882-32c20ad99fe2",
+            "7b40692a-c9cd-4540-9e47-6942fb02c321",
+            "7f4f39bb-7a08-477f-9fc8-ec8c92b7f6e1",
+            "847d86f5-65c6-4f68-b5a7-ed0c8de895f4",
+            "8d12964e-61a6-480f-bf62-e095950720a3",
+            "6b5832bb-74ab-4c09-b20e-aad4afbd8e5c",
+            "6b382135-0a8c-4dba-b225-230a83940825",
+            "6b161c1c-20f1-4e47-a951-d6cb48c7398a",
+            "557c467d-243c-4179-9fc9-6256f3cc071a",
+            "58025692-ffe1-4996-8bae-dade878e8868",
+            "5ad1ad21-86eb-42fb-ab1d-f66f6ea62ab2",
+            "5d268c17-5bd0-4eeb-b40f-adc3a0289072",
+            "6391af2f-26d4-44eb-a685-aeb3575f6825",
+            "656aaa64-33bb-43f2-a9f6-cdadb678249a",
+            "676db75b-a0ff-4bb2-9d89-857bc748df83",
+            "68a54e83-a273-4b5f-967e-972175999a3e",
+            "6981b2c6-209c-457f-9733-8cec6f9891ba",
+            "9450e816-e85f-4b34-b8ec-993b9daa1ede"
+        ]
+    },
     "e9fcbaa0-9191-487d-aff8-768ef3073fc7": {
         "name": "Ozouni",
         "avatar": "https://avatars.steamstatic.com/cc2e39ea0ea1adddfec384e9b7f376a4201fa25f_full.jpg",
@@ -119479,219 +119709,6 @@ var userData =
             "4ae515b7-97b6-40a6-98d5-9822fa31de98",
             "493bdf6a-3596-4f16-ac67-de8372682370",
             "3e1590ab-b0d5-4995-9904-a532b658ab10"
-        ]
-    },
-    "c19e9b0d-cdf8-4261-9b16-6867362b1d81": {
-        "name": "Whatsapp Valimar (G.A)",
-        "avatar": "https://avatars.steamstatic.com/610b9752670aaec82214f6b70657ff88b7a28ebd_full.jpg",
-        "points": 1410,
-        "skill": {
-            "rank": 237,
-            "rating": 1138.9
-        },
-        "completions": {
-            "rank": 372,
-            "count": 22
-        },
-        "steamId": "76561198357977098",
-        "retroId": "N/A",
-        "gamesPoints": {
-            "2f6ee5c4-671e-46a1-86a2-2658c609246d": {
-                "points": 350
-            },
-            "b6d65b4d-43e0-4547-9439-810f581b01fb": {
-                "points": 180
-            },
-            "3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d": {
-                "points": 80
-            },
-            "be895e91-9503-4d71-af30-0b558f0a5c72": {
-                "points": 80
-            },
-            "86e01ceb-2f0c-4ba7-8789-595d24cd53b1": {
-                "points": 55
-            },
-            "13983ef6-551b-4b56-858a-878c14663746": {
-                "points": 50
-            },
-            "c79122bc-5f0a-46a8-acea-c6edcab8768e": {
-                "points": 45
-            },
-            "23dfa792-591a-4f55-99ae-1c34180b22c8": {
-                "points": 45
-            },
-            "222dbb63-3e42-4bd8-9528-216dd1f82ffb": {
-                "points": 40
-            },
-            "f9e8d2a5-80b1-453b-874b-3621e2e97d71": {
-                "points": 35
-            },
-            "c23a06b2-9fc7-49ed-9b34-05e012cdd19a": {
-                "points": 35
-            },
-            "0b47b11d-d98d-4e5b-8b39-4eb176843ba2": {
-                "points": 35
-            },
-            "25667c9b-98bb-4e42-826d-d97d3a2c74ea": {
-                "points": 30
-            },
-            "d48fe070-aaf4-46cc-8eb6-4471b110c4b9": {
-                "points": 25
-            },
-            "b97a37a4-4aad-4e01-99e2-1c8bdb2fc5f5": {
-                "points": 25
-            },
-            "85e5d2d8-bdd0-4df3-8a60-8bc6d01ac0d5": {
-                "points": 20
-            },
-            "e28f6d20-4d96-4e90-8b18-5bb49d369370": {
-                "points": 20
-            },
-            "f5002235-3248-453d-93b8-b96736bb4712": {
-                "points": 20
-            },
-            "e7b09b01-e52f-443e-97a3-cd1aac854b3f": {
-                "points": 20
-            },
-            "ec1f8e58-b184-496c-a9aa-678876d9dc7b": {
-                "points": 20
-            },
-            "ded6ecc6-23ce-4965-91d0-d4504206976e": {
-                "points": 20
-            },
-            "c8906347-17c6-4712-9e4f-b57fb8e591ac": {
-                "points": 15
-            },
-            "4ec1cf22-63bf-404c-b094-98e7c14892d4": {
-                "points": 15
-            },
-            "46217abd-fa12-4ba1-8f3c-ff760a7d3917": {
-                "points": 15
-            },
-            "2d1e8f62-de86-45a4-878b-7a6ca0522ebc": {
-                "points": 15
-            },
-            "5e24270b-d52d-436a-aa1f-e7e4946bdafe": {
-                "points": 10
-            },
-            "1e866995-6fec-452e-81ba-1e8f8594f4ea": {
-                "points": 10
-            },
-            "56310e0d-1a01-4a88-b540-496b4a1efe21": {
-                "points": 10
-            },
-            "f349949e-5606-48c8-b9a0-12a78d9ed71f": {
-                "points": 10
-            },
-            "ce8ac365-fdbc-4c86-8543-bab271fa4b17": {
-                "points": 10
-            },
-            "971e23ef-f40f-4f50-aa9f-ba5ccf4e6d91": {
-                "points": 10
-            },
-            "5fd38c1a-c388-46a2-bc26-da4b83bb6cbb": {
-                "points": 10
-            },
-            "6734b594-d5c4-4522-b771-107d077ce9c5": {
-                "points": 10
-            },
-            "0ade411b-db3d-42ad-a5e8-d9748e57f062": {
-                "points": 10
-            },
-            "cf3b5e1d-9b28-4571-9e0a-1f7c76822cb2": {
-                "points": 5
-            },
-            "c11ca766-d7e2-4d88-b7f7-6bf9c296ab24": {
-                "points": 5
-            },
-            "35d705c9-5dc5-4857-a35e-998da34bd760": {
-                "points": 5
-            },
-            "d227fc8d-cfc0-481f-b58c-266c95a927fd": {
-                "points": 5
-            },
-            "2eca1b87-caf9-4967-be6b-9a52522f976d": {
-                "points": 5
-            },
-            "8a9c8f92-d732-4b5d-bbc2-e31e758b530e": {
-                "points": 5
-            }
-        },
-        "gamesNoPoints": [
-            "b8a5558a-2545-458f-947c-230aad511953",
-            "b11d8153-0284-4596-b8fa-1d43ff5df428",
-            "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
-            "c02ab048-9e97-4dc6-a93e-cad11ae6f613",
-            "b4f611f8-60ff-4d7d-b2b8-b173333d7ea1",
-            "b52c64a3-79ca-4b70-9b0d-39f7cc45c53b",
-            "bacd841e-3086-4d92-a355-67cf515ddeb5",
-            "ac228995-b1eb-4a4f-bec5-d58cd2ee776f",
-            "a99983bc-33c1-471d-baff-024d9b8774b3",
-            "a4525844-9b42-4b2b-ba36-4888ef14974c",
-            "c2b7c9a4-95cf-49ff-90df-be85c8f9f682",
-            "f8532223-4bd9-4da4-965b-d48aef58df94",
-            "f8517c43-8de2-4e71-89d2-f0065dee36fa",
-            "f4be3b08-5c6e-4551-b964-b072d2c7a5d2",
-            "f243c055-9657-4e64-8e64-492d27f03e1f",
-            "e3c308ea-6efc-4b98-9b44-6be55424f002",
-            "e235fb6a-3b7e-42be-ab03-b5834719d9a9",
-            "e223bcdd-30ff-424f-b4a8-267ab235f285",
-            "e1045fb5-0258-49d8-91c3-499f6e319a2f",
-            "dcc5d1ff-675d-44f6-8411-88cb6dc513f1",
-            "dc7b88d0-c4af-4807-b8bb-b96a5889eaa0",
-            "d89eac1b-d042-485b-9f92-7e20aa5bf337",
-            "fb7117dc-1648-43b5-9b91-37b9199edce5",
-            "d415208e-0b56-43e5-a4fc-f8d350953cb9",
-            "cd381922-1863-478b-b886-94b30ceb3158",
-            "d807b4a9-f957-444e-ab8e-2ea76a11cc17",
-            "c9dda468-5ade-4cbf-9ed2-3bdd3a0d5e68",
-            "f92a34e3-4b1e-4f4c-87d1-a16aed8ee8a0",
-            "00731d5c-6db8-4f90-99a8-66d3871c9f35",
-            "2e0a208c-fc31-447b-a96e-e01c3c4bf6fa",
-            "395a38ab-1202-4feb-9210-cee1c8ddeb7b",
-            "3b1bcce0-4491-4d54-80be-e228791bc27e",
-            "419fc861-8c46-456b-8936-f5916a31d462",
-            "451fd27d-d7dd-4a37-a654-1849d5fa81ec",
-            "4597fd09-c43c-4b7a-9a1b-14993eb01d70",
-            "492bafd5-851f-45ed-9d17-126ac4d43e6a",
-            "4f4671a5-70e2-41c3-87dc-f93b67ae08c6",
-            "50d89c40-3346-4ec2-a83e-6417c8630b72",
-            "2c48916a-d8e6-45ba-a990-3bc55ea15355",
-            "2330b737-ee21-4c36-a282-e3730553d457",
-            "2122531e-7f5a-4c96-a329-28c3f12aa94d",
-            "0bfdd573-7819-4a3a-9a8b-ed1a42b261fc",
-            "0caef657-87fb-48a7-a964-1b84d7931cc2",
-            "0e001f7d-8448-4ca3-9442-c2e3423894cb",
-            "13ed1e64-45a2-4022-b780-4d7535a6c2ba",
-            "172a248a-1d49-4380-80a8-3810c340252d",
-            "1f67cb6d-926b-4af5-877e-73d3050d4684",
-            "1f710a58-25f6-4f40-aab1-efa9c88874c5",
-            "20389b02-9741-4456-afcf-f605bcf90075",
-            "21144d8d-c943-4130-8349-6e768220cfc9",
-            "544e8a12-3cc5-4ce6-8018-dfa962f1fd45",
-            "557c467d-243c-4179-9fc9-6256f3cc071a",
-            "71e93a1b-1e24-484c-8aaa-1685908ea0b4",
-            "7281733e-4b55-4eab-8478-2b22ba95ed12",
-            "790590f1-b29b-4357-8e0f-51df2dde00ab",
-            "7918284d-7325-4612-8882-32c20ad99fe2",
-            "7b40692a-c9cd-4540-9e47-6942fb02c321",
-            "7f4f39bb-7a08-477f-9fc8-ec8c92b7f6e1",
-            "847d86f5-65c6-4f68-b5a7-ed0c8de895f4",
-            "8d12964e-61a6-480f-bf62-e095950720a3",
-            "9450e816-e85f-4b34-b8ec-993b9daa1ede",
-            "6d74d6f6-7717-4827-aa3e-de0d2b0b9129",
-            "6b5832bb-74ab-4c09-b20e-aad4afbd8e5c",
-            "6b382135-0a8c-4dba-b225-230a83940825",
-            "58025692-ffe1-4996-8bae-dade878e8868",
-            "5ad1ad21-86eb-42fb-ab1d-f66f6ea62ab2",
-            "5d268c17-5bd0-4eeb-b40f-adc3a0289072",
-            "6391af2f-26d4-44eb-a685-aeb3575f6825",
-            "656aaa64-33bb-43f2-a9f6-cdadb678249a",
-            "676db75b-a0ff-4bb2-9d89-857bc748df83",
-            "68a54e83-a273-4b5f-967e-972175999a3e",
-            "6981b2c6-209c-457f-9733-8cec6f9891ba",
-            "6b161c1c-20f1-4e47-a951-d6cb48c7398a",
-            "97594e7f-bde8-4f71-b4eb-32cd81675b66"
         ]
     },
     "9b1fcdbd-3c3d-4154-b658-3d6feec51cab": {
@@ -126134,6 +126151,272 @@ var userData =
             "56f76b8d-a1c7-4f17-ab1d-ac9e2fefa90b"
         ]
     },
+    "d5f8ba52-44a7-40e8-ac39-e222950939a0": {
+        "name": "stankonia",
+        "avatar": "https://avatars.steamstatic.com/0bbf1ab6eeade2cb4d88a0ee7259e3e5f28873d6_full.jpg",
+        "points": 1310,
+        "skill": {
+            "rank": 305,
+            "rating": 940.197
+        },
+        "completions": {
+            "rank": 425,
+            "count": 19
+        },
+        "steamId": "76561198252725720",
+        "retroId": "N/A",
+        "gamesPoints": {
+            "5d268c17-5bd0-4eeb-b40f-adc3a0289072": {
+                "points": 200
+            },
+            "1613e135-ccaa-4270-abcf-3902e9a472eb": {
+                "points": 120
+            },
+            "b91662b1-1b77-4b85-b6a1-5a7aff9d8ce0": {
+                "points": 85
+            },
+            "b7630e28-f5bd-4a90-8556-942bcdfbaf58": {
+                "points": 60
+            },
+            "dc7b88d0-c4af-4807-b8bb-b96a5889eaa0": {
+                "points": 55
+            },
+            "30ef9ce8-cf7b-4c82-8c15-17d4a20be5b7": {
+                "points": 55
+            },
+            "c4e82c1c-0ba0-4a84-9e95-86cb6db7e171": {
+                "points": 50
+            },
+            "9c977e06-8888-4f5b-9c93-fec996c3683f": {
+                "points": 50
+            },
+            "23dfa792-591a-4f55-99ae-1c34180b22c8": {
+                "points": 45
+            },
+            "1f67cb6d-926b-4af5-877e-73d3050d4684": {
+                "points": 45
+            },
+            "640ccbd6-4937-4cf1-a7ea-1f7dde259c8c": {
+                "points": 45
+            },
+            "60214de1-63fb-448c-bc8a-dbba1af5e769": {
+                "points": 40
+            },
+            "373d7e88-04ad-42f5-9a87-8e91858f20e9": {
+                "points": 40
+            },
+            "be2d8cce-e169-4585-aded-f76adba7bfc2": {
+                "points": 30
+            },
+            "15d4f1f5-106c-4f0f-88fd-2447c5c311f2": {
+                "points": 30
+            },
+            "3f00f07d-ae63-4668-a90e-ce8630c917f2": {
+                "points": 30
+            },
+            "f721bd81-742f-407e-a330-9ae4d3619be3": {
+                "points": 25
+            },
+            "7d0aae8e-6d89-490d-9ef4-ae9ad428cc4a": {
+                "points": 25
+            },
+            "3a6ed67e-e16c-48d8-a98a-afc0d9d91aa4": {
+                "points": 25
+            },
+            "2f907622-a2be-450d-a2aa-9a5ac1818b7f": {
+                "points": 20
+            },
+            "b895c098-e2b1-4073-ba4c-e55fbd50d2b9": {
+                "points": 20
+            },
+            "85e5d2d8-bdd0-4df3-8a60-8bc6d01ac0d5": {
+                "points": 20
+            },
+            "bb08f5c7-ac2c-4ba5-a101-14299a5826b5": {
+                "points": 15
+            },
+            "25667c9b-98bb-4e42-826d-d97d3a2c74ea": {
+                "points": 15
+            },
+            "1ec3cc07-7b89-42d2-8ca5-c2dbcb1abc13": {
+                "points": 15
+            },
+            "06af14b9-161b-4d47-bf84-f028fe2a39ca": {
+                "points": 15
+            },
+            "ac228995-b1eb-4a4f-bec5-d58cd2ee776f": {
+                "points": 10
+            },
+            "1e866995-6fec-452e-81ba-1e8f8594f4ea": {
+                "points": 10
+            },
+            "a2f42487-5b7f-4427-bbb3-cd7a047d6031": {
+                "points": 10
+            },
+            "847d86f5-65c6-4f68-b5a7-ed0c8de895f4": {
+                "points": 10
+            },
+            "0e001f7d-8448-4ca3-9442-c2e3423894cb": {
+                "points": 10
+            },
+            "0a7ffb40-c98b-4478-a42e-2fce0cd90d95": {
+                "points": 10
+            },
+            "3b1bcce0-4491-4d54-80be-e228791bc27e": {
+                "points": 10
+            },
+            "68a54e83-a273-4b5f-967e-972175999a3e": {
+                "points": 10
+            },
+            "2330b737-ee21-4c36-a282-e3730553d457": {
+                "points": 10
+            },
+            "6bc41790-c17f-416a-b1d8-2422f76c303c": {
+                "points": 10
+            },
+            "2f07787d-e2e3-45f7-959e-7fbc8dabcb1c": {
+                "points": 5
+            },
+            "c83937d2-7211-4223-a1fe-dc583236f38a": {
+                "points": 5
+            },
+            "43ddf3a2-9905-4c4f-ae0b-01e761e1372a": {
+                "points": 5
+            },
+            "4217e27f-a6c9-4389-b219-8711a25b0886": {
+                "points": 5
+            },
+            "b8a5558a-2545-458f-947c-230aad511953": {
+                "points": 5
+            },
+            "dfd173bf-2875-4f43-8f31-7bf893900023": {
+                "points": 5
+            },
+            "ec1f8e58-b184-496c-a9aa-678876d9dc7b": {
+                "points": 5
+            }
+        },
+        "gamesNoPoints": [
+            "a59989ce-0420-46f9-8546-aad3750f34b7",
+            "a774fef0-fb99-4f11-8cc5-ac39c9591220",
+            "bdf6da4e-bf27-4a40-bce8-4a9c60831b6f",
+            "9885e972-2a91-4391-88dc-13c67f0a3c01",
+            "b3e7f083-fc7d-459f-b564-850580aa4958",
+            "bf95781c-7d08-4afb-b3c1-8d1791832b97",
+            "adad0535-2c3a-413f-a2b3-fb67f0ad7728",
+            "c02ab048-9e97-4dc6-a93e-cad11ae6f613",
+            "a48cbaa2-a0b4-4f28-b711-0bf5c85af610",
+            "b4f611f8-60ff-4d7d-b2b8-b173333d7ea1",
+            "bacd841e-3086-4d92-a355-67cf515ddeb5",
+            "98efcdf2-ab5b-40f2-a9a2-928724a5e31f",
+            "b2ca529b-1661-4bf7-849e-f95efe3859fd",
+            "b5c37089-55a1-4cd5-81d4-1202bf2d649b",
+            "9a457867-09f2-4fc7-9258-91359f3a74f5",
+            "53c4e85f-4e43-4d51-823e-cabe21302e88",
+            "a5a57dd8-8dc5-4f83-8438-801321969d41",
+            "9dfff5f2-479b-48fc-aee1-a19cc28db7a5",
+            "c37c4d5d-5058-41a4-962b-d6ab0302d96e",
+            "ddd9c722-8428-44ff-b4dd-ee29c11b28a4",
+            "e1b61d7f-1ad8-46b1-86fc-20bd5f403978",
+            "e235fb6a-3b7e-42be-ab03-b5834719d9a9",
+            "e3c308ea-6efc-4b98-9b44-6be55424f002",
+            "e51888ca-756f-4b6f-a00e-1417ffcc8d0a",
+            "e54077f4-c233-415f-8cd4-e32aaab4a86d",
+            "e5a1b221-67c4-4ade-9e29-fa1a3e072e6d",
+            "e7b09b01-e52f-443e-97a3-cd1aac854b3f",
+            "ea5c1827-79de-466d-82aa-f5b5e256c524",
+            "f0215f83-f990-4a87-901f-309d8faab396",
+            "f10ddec9-49cc-43d2-8149-3e960eb7acd4",
+            "f349949e-5606-48c8-b9a0-12a78d9ed71f",
+            "f51f5319-dff5-4b08-a1d1-65fd8e8e4e82",
+            "f572d3dd-20b2-4ef2-9dfb-067201c408fd",
+            "f5911e24-699d-4cc1-a1cf-735d0f362e59",
+            "dcc5d1ff-675d-44f6-8411-88cb6dc513f1",
+            "dbb075b3-a4cf-46ca-ae81-db8a8fee0a20",
+            "c79122bc-5f0a-46a8-acea-c6edcab8768e",
+            "c8720214-3986-4720-b390-1b0279d30485",
+            "c8906347-17c6-4712-9e4f-b57fb8e591ac",
+            "c98bced4-e6d7-4034-8e85-5208d1487f8d",
+            "ceeb091a-405b-40b0-a436-3337d90859a2",
+            "cf5d020d-4a16-4fa0-bfcf-ffb728ae3c14",
+            "fe6b2222-24d0-4c29-94a5-000eeb62dee2",
+            "d227fc8d-cfc0-481f-b58c-266c95a927fd",
+            "d6071c8c-5043-4733-83b1-fe6941f536f8",
+            "d6edd54e-e5b6-443d-a576-09c5be1634a4",
+            "d726f040-1556-41eb-831c-5c1e05799025",
+            "d7a3d2ca-c07f-4aca-b3c2-dac8736795ce",
+            "d89eac1b-d042-485b-9f92-7e20aa5bf337",
+            "d9a10ee7-8363-4710-b6de-83554acf68e1",
+            "dac3414d-7f7f-4903-a33b-eb6a13ffd032",
+            "f8532223-4bd9-4da4-965b-d48aef58df94",
+            "01078398-a4ae-45b8-81df-75c2c950a05e",
+            "2594b0b7-2198-41b4-97f4-ad8469bc5dd2",
+            "282eac56-698b-41ee-a53d-7e44c38abeb5",
+            "28f8bdc8-7a44-48f2-932e-47c58e57bff3",
+            "29fa4641-6af7-4758-83b2-0cfadb34e344",
+            "2f1bd762-f732-4148-bb79-d94283881040",
+            "2f6ee5c4-671e-46a1-86a2-2658c609246d",
+            "2fd3b039-1434-4d7d-a22a-5900358fae70",
+            "31bfc2a7-3ed7-467a-a46e-15464c3ab44c",
+            "35d705c9-5dc5-4857-a35e-998da34bd760",
+            "36d54726-10e7-4691-8023-546c9b28923b",
+            "395a38ab-1202-4feb-9210-cee1c8ddeb7b",
+            "39f6d210-1320-49ca-8038-964cc4fe4ad8",
+            "3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d",
+            "3b3472f0-374a-495e-a175-ebee3de910a7",
+            "2282102c-cca7-46bd-b3b3-07c850bda822",
+            "22177e06-2002-488a-8c90-fe3ff3849647",
+            "2122531e-7f5a-4c96-a329-28c3f12aa94d",
+            "01206a9d-7c9d-4b43-ab2d-ccf1822b7b17",
+            "023cb554-ee6d-4775-ab78-301c802414f7",
+            "06124772-8d53-412a-b2b1-c2fac5c66e7d",
+            "0815306d-01e5-4030-9c3c-6d67570b89d1",
+            "0ade411b-db3d-42ad-a5e8-d9748e57f062",
+            "0c10c492-c431-41fb-9fbf-89526130b3f4",
+            "13983ef6-551b-4b56-858a-878c14663746",
+            "172a248a-1d49-4380-80a8-3810c340252d",
+            "181f90a2-15ff-40b3-a41b-c861dc39f9e7",
+            "1e019628-b1d7-4b0c-9c6e-4927df4a1ae4",
+            "1e2b4f12-228a-4786-8876-f04faba55134",
+            "1f710a58-25f6-4f40-aab1-efa9c88874c5",
+            "20000e35-317d-4f7e-aeb7-6f7c900e0272",
+            "20389b02-9741-4456-afcf-f605bcf90075",
+            "40849373-5f26-4115-93eb-e2645185480f",
+            "44ae7921-c340-433d-b425-a736405585bb",
+            "650d2593-b879-4bbc-9abb-985e63c06d46",
+            "65ae7665-90dd-4ba7-b05d-7f5fbe34cc69",
+            "6b161c1c-20f1-4e47-a951-d6cb48c7398a",
+            "6d74d6f6-7717-4827-aa3e-de0d2b0b9129",
+            "6d764e44-57b6-46ac-90b2-1bb9de6e3e6e",
+            "71e93a1b-1e24-484c-8aaa-1685908ea0b4",
+            "725b36e1-3d73-4d1e-b8a6-4373895d79cb",
+            "7632d9d3-8d02-4af6-932c-0d7b59842e48",
+            "790590f1-b29b-4357-8e0f-51df2dde00ab",
+            "7f4f39bb-7a08-477f-9fc8-ec8c92b7f6e1",
+            "845397fe-4f40-422c-b735-f6a8ca724d7d",
+            "869b0b40-e4c8-404e-8648-0b4ec86a55ed",
+            "8be1c49f-982f-49c6-b742-8ac3b84fc05a",
+            "913e64a8-1279-4d8b-90ba-f02fabe780e7",
+            "64bfa238-9f21-494e-954a-b4ca5210499f",
+            "633d7ddf-c346-42c1-a5d6-9666f2a05e49",
+            "631f2d3d-a5f0-4e9f-a344-a0fc95537cfd",
+            "451fd27d-d7dd-4a37-a654-1849d5fa81ec",
+            "46217abd-fa12-4ba1-8f3c-ff760a7d3917",
+            "480c39b3-97f4-4dc6-8571-902b42496ec2",
+            "4bee903a-79bf-4992-ad58-5def2d3aa99f",
+            "4f4671a5-70e2-41c3-87dc-f93b67ae08c6",
+            "4faaba0b-c835-4e53-91c6-619e562cd145",
+            "557c467d-243c-4179-9fc9-6256f3cc071a",
+            "56310e0d-1a01-4a88-b540-496b4a1efe21",
+            "56be6b0c-365c-4741-a60f-84743133a55a",
+            "56d0314e-a40a-4024-98d0-e05bb742ee6a",
+            "5852f4f5-40f0-41b8-a594-9417d8332b1d",
+            "5899c831-4dfd-42ee-9be4-b690b07bfa70",
+            "5ad5712d-30c5-488f-82f2-42faace9e07a",
+            "5c38966c-a509-46ec-b09a-8289bb8f655c",
+            "97594e7f-bde8-4f71-b4eb-32cd81675b66"
+        ]
+    },
     "edbc8a18-d694-4abb-ac27-961472d67034": {
         "name": "Fatal",
         "avatar": "https://avatars.steamstatic.com/057a6958bb5b6c8465e0698655171cecb819d216_full.jpg",
@@ -126989,269 +127272,6 @@ var userData =
             "51cca7e6-dcad-40da-88d7-1ea0d592d5b2",
             "524aa273-cd38-41eb-bcb2-a20dc1d39428",
             "5d268c17-5bd0-4eeb-b40f-adc3a0289072"
-        ]
-    },
-    "d5f8ba52-44a7-40e8-ac39-e222950939a0": {
-        "name": "stankonia",
-        "avatar": "https://avatars.steamstatic.com/0bbf1ab6eeade2cb4d88a0ee7259e3e5f28873d6_full.jpg",
-        "points": 1300,
-        "skill": {
-            "rank": 306,
-            "rating": 936.541
-        },
-        "completions": {
-            "rank": 425,
-            "count": 19
-        },
-        "steamId": "76561198252725720",
-        "retroId": "N/A",
-        "gamesPoints": {
-            "5d268c17-5bd0-4eeb-b40f-adc3a0289072": {
-                "points": 200
-            },
-            "1613e135-ccaa-4270-abcf-3902e9a472eb": {
-                "points": 120
-            },
-            "b91662b1-1b77-4b85-b6a1-5a7aff9d8ce0": {
-                "points": 85
-            },
-            "b7630e28-f5bd-4a90-8556-942bcdfbaf58": {
-                "points": 60
-            },
-            "dc7b88d0-c4af-4807-b8bb-b96a5889eaa0": {
-                "points": 55
-            },
-            "30ef9ce8-cf7b-4c82-8c15-17d4a20be5b7": {
-                "points": 55
-            },
-            "c4e82c1c-0ba0-4a84-9e95-86cb6db7e171": {
-                "points": 50
-            },
-            "9c977e06-8888-4f5b-9c93-fec996c3683f": {
-                "points": 50
-            },
-            "1f67cb6d-926b-4af5-877e-73d3050d4684": {
-                "points": 45
-            },
-            "640ccbd6-4937-4cf1-a7ea-1f7dde259c8c": {
-                "points": 45
-            },
-            "23dfa792-591a-4f55-99ae-1c34180b22c8": {
-                "points": 45
-            },
-            "60214de1-63fb-448c-bc8a-dbba1af5e769": {
-                "points": 40
-            },
-            "373d7e88-04ad-42f5-9a87-8e91858f20e9": {
-                "points": 40
-            },
-            "15d4f1f5-106c-4f0f-88fd-2447c5c311f2": {
-                "points": 30
-            },
-            "be2d8cce-e169-4585-aded-f76adba7bfc2": {
-                "points": 30
-            },
-            "3f00f07d-ae63-4668-a90e-ce8630c917f2": {
-                "points": 30
-            },
-            "f721bd81-742f-407e-a330-9ae4d3619be3": {
-                "points": 25
-            },
-            "3a6ed67e-e16c-48d8-a98a-afc0d9d91aa4": {
-                "points": 25
-            },
-            "7d0aae8e-6d89-490d-9ef4-ae9ad428cc4a": {
-                "points": 25
-            },
-            "85e5d2d8-bdd0-4df3-8a60-8bc6d01ac0d5": {
-                "points": 20
-            },
-            "2f907622-a2be-450d-a2aa-9a5ac1818b7f": {
-                "points": 20
-            },
-            "b895c098-e2b1-4073-ba4c-e55fbd50d2b9": {
-                "points": 20
-            },
-            "1ec3cc07-7b89-42d2-8ca5-c2dbcb1abc13": {
-                "points": 15
-            },
-            "06af14b9-161b-4d47-bf84-f028fe2a39ca": {
-                "points": 15
-            },
-            "25667c9b-98bb-4e42-826d-d97d3a2c74ea": {
-                "points": 15
-            },
-            "bb08f5c7-ac2c-4ba5-a101-14299a5826b5": {
-                "points": 15
-            },
-            "1e866995-6fec-452e-81ba-1e8f8594f4ea": {
-                "points": 10
-            },
-            "0e001f7d-8448-4ca3-9442-c2e3423894cb": {
-                "points": 10
-            },
-            "3b1bcce0-4491-4d54-80be-e228791bc27e": {
-                "points": 10
-            },
-            "68a54e83-a273-4b5f-967e-972175999a3e": {
-                "points": 10
-            },
-            "847d86f5-65c6-4f68-b5a7-ed0c8de895f4": {
-                "points": 10
-            },
-            "2330b737-ee21-4c36-a282-e3730553d457": {
-                "points": 10
-            },
-            "6bc41790-c17f-416a-b1d8-2422f76c303c": {
-                "points": 10
-            },
-            "ac228995-b1eb-4a4f-bec5-d58cd2ee776f": {
-                "points": 10
-            },
-            "a2f42487-5b7f-4427-bbb3-cd7a047d6031": {
-                "points": 10
-            },
-            "c83937d2-7211-4223-a1fe-dc583236f38a": {
-                "points": 5
-            },
-            "4217e27f-a6c9-4389-b219-8711a25b0886": {
-                "points": 5
-            },
-            "b8a5558a-2545-458f-947c-230aad511953": {
-                "points": 5
-            },
-            "ec1f8e58-b184-496c-a9aa-678876d9dc7b": {
-                "points": 5
-            },
-            "dfd173bf-2875-4f43-8f31-7bf893900023": {
-                "points": 5
-            },
-            "43ddf3a2-9905-4c4f-ae0b-01e761e1372a": {
-                "points": 5
-            },
-            "2f07787d-e2e3-45f7-959e-7fbc8dabcb1c": {
-                "points": 5
-            }
-        },
-        "gamesNoPoints": [
-            "98efcdf2-ab5b-40f2-a9a2-928724a5e31f",
-            "bf95781c-7d08-4afb-b3c1-8d1791832b97",
-            "9885e972-2a91-4391-88dc-13c67f0a3c01",
-            "9a457867-09f2-4fc7-9258-91359f3a74f5",
-            "bdf6da4e-bf27-4a40-bce8-4a9c60831b6f",
-            "9dfff5f2-479b-48fc-aee1-a19cc28db7a5",
-            "adad0535-2c3a-413f-a2b3-fb67f0ad7728",
-            "b4f611f8-60ff-4d7d-b2b8-b173333d7ea1",
-            "bacd841e-3086-4d92-a355-67cf515ddeb5",
-            "a48cbaa2-a0b4-4f28-b711-0bf5c85af610",
-            "a59989ce-0420-46f9-8546-aad3750f34b7",
-            "a5a57dd8-8dc5-4f83-8438-801321969d41",
-            "a774fef0-fb99-4f11-8cc5-ac39c9591220",
-            "b2ca529b-1661-4bf7-849e-f95efe3859fd",
-            "b3e7f083-fc7d-459f-b564-850580aa4958",
-            "b5c37089-55a1-4cd5-81d4-1202bf2d649b",
-            "c02ab048-9e97-4dc6-a93e-cad11ae6f613",
-            "c37c4d5d-5058-41a4-962b-d6ab0302d96e",
-            "ddd9c722-8428-44ff-b4dd-ee29c11b28a4",
-            "e1b61d7f-1ad8-46b1-86fc-20bd5f403978",
-            "e235fb6a-3b7e-42be-ab03-b5834719d9a9",
-            "e3c308ea-6efc-4b98-9b44-6be55424f002",
-            "e51888ca-756f-4b6f-a00e-1417ffcc8d0a",
-            "e54077f4-c233-415f-8cd4-e32aaab4a86d",
-            "e5a1b221-67c4-4ade-9e29-fa1a3e072e6d",
-            "e7b09b01-e52f-443e-97a3-cd1aac854b3f",
-            "ea5c1827-79de-466d-82aa-f5b5e256c524",
-            "f0215f83-f990-4a87-901f-309d8faab396",
-            "f10ddec9-49cc-43d2-8149-3e960eb7acd4",
-            "f349949e-5606-48c8-b9a0-12a78d9ed71f",
-            "f51f5319-dff5-4b08-a1d1-65fd8e8e4e82",
-            "f572d3dd-20b2-4ef2-9dfb-067201c408fd",
-            "f5911e24-699d-4cc1-a1cf-735d0f362e59",
-            "dcc5d1ff-675d-44f6-8411-88cb6dc513f1",
-            "dbb075b3-a4cf-46ca-ae81-db8a8fee0a20",
-            "c79122bc-5f0a-46a8-acea-c6edcab8768e",
-            "c8720214-3986-4720-b390-1b0279d30485",
-            "c8906347-17c6-4712-9e4f-b57fb8e591ac",
-            "c98bced4-e6d7-4034-8e85-5208d1487f8d",
-            "ceeb091a-405b-40b0-a436-3337d90859a2",
-            "cf5d020d-4a16-4fa0-bfcf-ffb728ae3c14",
-            "fe6b2222-24d0-4c29-94a5-000eeb62dee2",
-            "d227fc8d-cfc0-481f-b58c-266c95a927fd",
-            "d6071c8c-5043-4733-83b1-fe6941f536f8",
-            "d6edd54e-e5b6-443d-a576-09c5be1634a4",
-            "d726f040-1556-41eb-831c-5c1e05799025",
-            "d7a3d2ca-c07f-4aca-b3c2-dac8736795ce",
-            "d89eac1b-d042-485b-9f92-7e20aa5bf337",
-            "d9a10ee7-8363-4710-b6de-83554acf68e1",
-            "dac3414d-7f7f-4903-a33b-eb6a13ffd032",
-            "f8532223-4bd9-4da4-965b-d48aef58df94",
-            "97594e7f-bde8-4f71-b4eb-32cd81675b66",
-            "01078398-a4ae-45b8-81df-75c2c950a05e",
-            "2594b0b7-2198-41b4-97f4-ad8469bc5dd2",
-            "282eac56-698b-41ee-a53d-7e44c38abeb5",
-            "28f8bdc8-7a44-48f2-932e-47c58e57bff3",
-            "29fa4641-6af7-4758-83b2-0cfadb34e344",
-            "2f1bd762-f732-4148-bb79-d94283881040",
-            "2f6ee5c4-671e-46a1-86a2-2658c609246d",
-            "2fd3b039-1434-4d7d-a22a-5900358fae70",
-            "31bfc2a7-3ed7-467a-a46e-15464c3ab44c",
-            "35d705c9-5dc5-4857-a35e-998da34bd760",
-            "36d54726-10e7-4691-8023-546c9b28923b",
-            "395a38ab-1202-4feb-9210-cee1c8ddeb7b",
-            "39f6d210-1320-49ca-8038-964cc4fe4ad8",
-            "3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d",
-            "3b3472f0-374a-495e-a175-ebee3de910a7",
-            "2282102c-cca7-46bd-b3b3-07c850bda822",
-            "22177e06-2002-488a-8c90-fe3ff3849647",
-            "2122531e-7f5a-4c96-a329-28c3f12aa94d",
-            "01206a9d-7c9d-4b43-ab2d-ccf1822b7b17",
-            "023cb554-ee6d-4775-ab78-301c802414f7",
-            "06124772-8d53-412a-b2b1-c2fac5c66e7d",
-            "0815306d-01e5-4030-9c3c-6d67570b89d1",
-            "0ade411b-db3d-42ad-a5e8-d9748e57f062",
-            "0c10c492-c431-41fb-9fbf-89526130b3f4",
-            "13983ef6-551b-4b56-858a-878c14663746",
-            "172a248a-1d49-4380-80a8-3810c340252d",
-            "181f90a2-15ff-40b3-a41b-c861dc39f9e7",
-            "1e019628-b1d7-4b0c-9c6e-4927df4a1ae4",
-            "1e2b4f12-228a-4786-8876-f04faba55134",
-            "1f710a58-25f6-4f40-aab1-efa9c88874c5",
-            "20000e35-317d-4f7e-aeb7-6f7c900e0272",
-            "20389b02-9741-4456-afcf-f605bcf90075",
-            "40849373-5f26-4115-93eb-e2645185480f",
-            "44ae7921-c340-433d-b425-a736405585bb",
-            "64bfa238-9f21-494e-954a-b4ca5210499f",
-            "650d2593-b879-4bbc-9abb-985e63c06d46",
-            "65ae7665-90dd-4ba7-b05d-7f5fbe34cc69",
-            "6b161c1c-20f1-4e47-a951-d6cb48c7398a",
-            "6d74d6f6-7717-4827-aa3e-de0d2b0b9129",
-            "6d764e44-57b6-46ac-90b2-1bb9de6e3e6e",
-            "71e93a1b-1e24-484c-8aaa-1685908ea0b4",
-            "725b36e1-3d73-4d1e-b8a6-4373895d79cb",
-            "7632d9d3-8d02-4af6-932c-0d7b59842e48",
-            "790590f1-b29b-4357-8e0f-51df2dde00ab",
-            "7f4f39bb-7a08-477f-9fc8-ec8c92b7f6e1",
-            "845397fe-4f40-422c-b735-f6a8ca724d7d",
-            "869b0b40-e4c8-404e-8648-0b4ec86a55ed",
-            "8be1c49f-982f-49c6-b742-8ac3b84fc05a",
-            "633d7ddf-c346-42c1-a5d6-9666f2a05e49",
-            "631f2d3d-a5f0-4e9f-a344-a0fc95537cfd",
-            "5c38966c-a509-46ec-b09a-8289bb8f655c",
-            "451fd27d-d7dd-4a37-a654-1849d5fa81ec",
-            "46217abd-fa12-4ba1-8f3c-ff760a7d3917",
-            "480c39b3-97f4-4dc6-8571-902b42496ec2",
-            "4bee903a-79bf-4992-ad58-5def2d3aa99f",
-            "4f4671a5-70e2-41c3-87dc-f93b67ae08c6",
-            "4faaba0b-c835-4e53-91c6-619e562cd145",
-            "53c4e85f-4e43-4d51-823e-cabe21302e88",
-            "557c467d-243c-4179-9fc9-6256f3cc071a",
-            "56310e0d-1a01-4a88-b540-496b4a1efe21",
-            "56be6b0c-365c-4741-a60f-84743133a55a",
-            "56d0314e-a40a-4024-98d0-e05bb742ee6a",
-            "5852f4f5-40f0-41b8-a594-9417d8332b1d",
-            "5899c831-4dfd-42ee-9be4-b690b07bfa70",
-            "5ad5712d-30c5-488f-82f2-42faace9e07a",
-            "913e64a8-1279-4d8b-90ba-f02fabe780e7"
         ]
     },
     "e4371afd-22ee-49c4-9b1b-6affb9a5d17c": {
@@ -130220,7 +130240,7 @@ var userData =
             "rating": 1159.73
         },
         "completions": {
-            "rank": 614,
+            "rank": 615,
             "count": 13
         },
         "steamId": "76561198091175728",
@@ -149741,7 +149761,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/d8284f7758920c1bf9eef05c0e45e6481b75175d_full.jpg",
         "points": 1005,
         "skill": {
-            "rank": 482,
+            "rank": 483,
             "rating": 634.309
         },
         "completions": {
@@ -155335,7 +155355,7 @@ var userData =
             "rating": 882.235
         },
         "completions": {
-            "rank": 1246,
+            "rank": 1247,
             "count": 5
         },
         "steamId": "76561197996962161",
@@ -155437,7 +155457,7 @@ var userData =
             "rating": 856.035
         },
         "completions": {
-            "rank": 629,
+            "rank": 630,
             "count": 12
         },
         "steamId": "76561198188102031",
@@ -156658,7 +156678,7 @@ var userData =
             "rating": 841.835
         },
         "completions": {
-            "rank": 1370,
+            "rank": 1371,
             "count": 4
         },
         "steamId": "76561198015250652",
@@ -158845,7 +158865,7 @@ var userData =
             "rating": 725.376
         },
         "completions": {
-            "rank": 608,
+            "rank": 609,
             "count": 13
         },
         "steamId": "76561198064024744",
@@ -159244,7 +159264,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/1e9261f3714fa9aad4bc9a76d077f35a2943cb5e_full.jpg",
         "points": 890,
         "skill": {
-            "rank": 479,
+            "rank": 480,
             "rating": 637.014
         },
         "completions": {
@@ -163908,7 +163928,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2206872afaa0e4b0a65c3021f1de60f55ffc29ac_full.jpg",
         "points": 845,
         "skill": {
-            "rank": 476,
+            "rank": 477,
             "rating": 641.11
         },
         "completions": {
@@ -167377,7 +167397,7 @@ var userData =
             "rating": 730.789
         },
         "completions": {
-            "rank": 630,
+            "rank": 631,
             "count": 12
         },
         "steamId": "76561198829805761",
@@ -167716,7 +167736,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/0e756ce7479ac5a177b05e57f122ee9144671c8a_full.jpg",
         "points": 805,
         "skill": {
-            "rank": 477,
+            "rank": 478,
             "rating": 638.91
         },
         "completions": {
@@ -174487,7 +174507,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/d245377026b28db39b729b025e24c7663bf344af_full.jpg",
         "points": 765,
         "skill": {
-            "rank": 485,
+            "rank": 486,
             "rating": 633.42
         },
         "completions": {
@@ -176593,7 +176613,7 @@ var userData =
             "rating": 656.564
         },
         "completions": {
-            "rank": 1257,
+            "rank": 1258,
             "count": 4
         },
         "steamId": "76561198027257246",
@@ -176712,7 +176732,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/49226649494f60e74c4268d56bcc125e349ae59c_full.jpg",
         "points": 745,
         "skill": {
-            "rank": 478,
+            "rank": 479,
             "rating": 637.421
         },
         "completions": {
@@ -177579,7 +177599,7 @@ var userData =
             "rating": 723.005
         },
         "completions": {
-            "rank": 1342,
+            "rank": 1343,
             "count": 4
         },
         "steamId": "76561198413734136",
@@ -178731,7 +178751,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/c74b9aba1213a308fe7d5dd76c695b64c28aa17f_full.jpg",
         "points": 735,
         "skill": {
-            "rank": 481,
+            "rank": 482,
             "rating": 634.89
         },
         "completions": {
@@ -179788,11 +179808,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/17747d11d6b1a7a0a2cee6bfef2fd99437519895_full.jpg",
         "points": 725,
         "skill": {
-            "rank": 475,
+            "rank": 476,
             "rating": 642.442
         },
         "completions": {
-            "rank": 627,
+            "rank": 628,
             "count": 12
         },
         "steamId": "76561199550408807",
@@ -180108,7 +180128,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b6f1b1acc12a56e0829e8c482336c4c3fac9206e_full.jpg",
         "points": 720,
         "skill": {
-            "rank": 474,
+            "rank": 475,
             "rating": 645.556
         },
         "completions": {
@@ -184146,7 +184166,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/34ec98edaccce6ae30f13dfedd659b0d162d220a_full.jpg",
         "points": 690,
         "skill": {
-            "rank": 662,
+            "rank": 663,
             "rating": 468.272
         },
         "completions": {
@@ -184736,7 +184756,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/d2726e2b3d27fc2e0d4e62de54f948b27c0f9c97_full.jpg",
         "points": 690,
         "skill": {
-            "rank": 484,
+            "rank": 485,
             "rating": 633.518
         },
         "completions": {
@@ -185761,7 +185781,7 @@ var userData =
             "rating": 608.587
         },
         "completions": {
-            "rank": 625,
+            "rank": 626,
             "count": 13
         },
         "steamId": "76561198289370639",
@@ -186011,7 +186031,7 @@ var userData =
             "rating": 533.118
         },
         "completions": {
-            "rank": 612,
+            "rank": 613,
             "count": 13
         },
         "steamId": "76561198423028542",
@@ -187672,6 +187692,95 @@ var userData =
             "07f1f861-9e2a-4606-966d-bf2b9312348e"
         ]
     },
+    "d6c11a95-e4d7-4435-9a12-91496b464e50": {
+        "name": "polymorphs",
+        "avatar": "https://avatars.steamstatic.com/b31b971014d8bd8e48449cc789c5da98470eb177_full.jpg",
+        "points": 665,
+        "skill": {
+            "rank": 474,
+            "rating": 645.61
+        },
+        "completions": {
+            "rank": 1240,
+            "count": 5
+        },
+        "steamId": "76561198336102907",
+        "retroId": "N/A",
+        "gamesPoints": {
+            "aa2711fd-7d14-45b1-9db9-838c5d855272": {
+                "points": 375
+            },
+            "4faaba0b-c835-4e53-91c6-619e562cd145": {
+                "points": 150
+            },
+            "30b7a3a7-460e-46b4-8ed6-3acba5585d2c": {
+                "points": 75
+            },
+            "48be3857-aa89-4744-a91c-84cb1457ad71": {
+                "points": 25
+            },
+            "b895c098-e2b1-4073-ba4c-e55fbd50d2b9": {
+                "points": 20
+            },
+            "d5fa9983-ebaa-4faf-8c5a-f537c15c0f77": {
+                "points": 10
+            },
+            "2122531e-7f5a-4c96-a329-28c3f12aa94d": {
+                "points": 5
+            },
+            "4597fd09-c43c-4b7a-9a1b-14993eb01d70": {
+                "points": 5
+            }
+        },
+        "gamesNoPoints": [
+            "c026c669-6f4d-4131-aa85-3e8740becfc3",
+            "bd3b5df5-89e7-496d-b1b5-ca2503cf9921",
+            "93847607-3a88-46a1-8834-c75482290eb0",
+            "a59989ce-0420-46f9-8546-aad3750f34b7",
+            "b2061008-ed4c-45e5-9e53-3528b28095c1",
+            "971e23ef-f40f-4f50-aa9f-ba5ccf4e6d91",
+            "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
+            "a774fef0-fb99-4f11-8cc5-ac39c9591220",
+            "fd5b4a3a-d11f-4a59-9dd7-ddb94fe6e2ef",
+            "c8906347-17c6-4712-9e4f-b57fb8e591ac",
+            "fcb2bef9-e847-4390-9c12-6315fa149e3f",
+            "fac259c0-8895-4560-94a9-f914ea557551",
+            "f572d3dd-20b2-4ef2-9dfb-067201c408fd",
+            "f5002235-3248-453d-93b8-b96736bb4712",
+            "f10ddec9-49cc-43d2-8149-3e960eb7acd4",
+            "e7b09b01-e52f-443e-97a3-cd1aac854b3f",
+            "e1b61d7f-1ad8-46b1-86fc-20bd5f403978",
+            "dcc5d1ff-675d-44f6-8411-88cb6dc513f1",
+            "cf18fbe3-95bd-4252-bf3c-2f8938f9b597",
+            "c98bced4-e6d7-4034-8e85-5208d1487f8d",
+            "92c8c25e-67e2-4bb3-a666-77971669932b",
+            "87b1ea5b-1e3e-4d72-a900-60b57f84e8f3",
+            "7918284d-7325-4612-8882-32c20ad99fe2",
+            "3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d",
+            "374d4bf9-c2f8-4032-aa54-5c11194287ab",
+            "3600d04d-f319-4763-be11-08fb24970c15",
+            "35d705c9-5dc5-4857-a35e-998da34bd760",
+            "28977539-4671-4634-8683-b5a192bf0059",
+            "21f58fea-75de-4064-ae4e-38077f538cb8",
+            "1f67cb6d-926b-4af5-877e-73d3050d4684",
+            "15e19c86-8a9b-409a-9f21-1da650e1b94c",
+            "13ed1e64-45a2-4022-b780-4d7535a6c2ba",
+            "0e001f7d-8448-4ca3-9442-c2e3423894cb",
+            "3ad152d0-13e1-4e5c-b4b0-a59f3911a316",
+            "3b1bcce0-4491-4d54-80be-e228791bc27e",
+            "6d74d6f6-7717-4827-aa3e-de0d2b0b9129",
+            "6d0b175f-0e5c-440f-b6d7-6ad1562d5186",
+            "6b382135-0a8c-4dba-b225-230a83940825",
+            "6b161c1c-20f1-4e47-a951-d6cb48c7398a",
+            "69c28740-3189-4de7-8c5b-cf805f12ac22",
+            "67c55dc9-3856-4d3d-829a-6dec2715a96a",
+            "5c38966c-a509-46ec-b09a-8289bb8f655c",
+            "557c467d-243c-4179-9fc9-6256f3cc071a",
+            "4b204d8e-2d76-4dd2-86fa-266bb56ab535",
+            "493bdf6a-3596-4f16-ac67-de8372682370",
+            "081c5f7d-b5c1-4f4d-9fa6-6eeafda71c20"
+        ]
+    },
     "30abb3c5-b7a3-4471-b715-5c4fb6df223b": {
         "name": "Hodgkin_taro",
         "avatar": "https://avatars.steamstatic.com/625f8f87fd6b3d62c5ed672ca5d35883fa2f09ff_full.jpg",
@@ -188096,7 +188205,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/3847f2cb9ab2c24a694e93a77b4e3c23863d06f9_full.jpg",
         "points": 660,
         "skill": {
-            "rank": 483,
+            "rank": 484,
             "rating": 634
         },
         "steamId": "76561198820766621",
@@ -188487,7 +188596,7 @@ var userData =
             "rating": 623.551
         },
         "completions": {
-            "rank": 1291,
+            "rank": 1292,
             "count": 4
         },
         "steamId": "76561199080602244",
@@ -189470,7 +189579,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/e41d360da50735719b964d0c086f2362279f943a_full.jpg",
         "points": 650,
         "skill": {
-            "rank": 486,
+            "rank": 487,
             "rating": 629.385
         },
         "completions": {
@@ -189549,7 +189658,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/c2299675b49c65c92ec676f406bc020088552f9b_full.jpg",
         "points": 650,
         "skill": {
-            "rank": 656,
+            "rank": 657,
             "rating": 470.522
         },
         "completions": {
@@ -189950,7 +190059,7 @@ var userData =
             "rating": 624.63
         },
         "completions": {
-            "rank": 1271,
+            "rank": 1272,
             "count": 4
         },
         "steamId": "76561198116176712",
@@ -190291,7 +190400,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6889e542266ff1eca9c32d7f405a723a0e19f756_full.jpg",
         "points": 645,
         "skill": {
-            "rank": 480,
+            "rank": 481,
             "rating": 636.845
         },
         "completions": {
@@ -191270,7 +191379,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f5b7ae9a6a3d2f897b5c6a4ebad6ed73462e96f3_full.jpg",
         "points": 640,
         "skill": {
-            "rank": 663,
+            "rank": 664,
             "rating": 468.01
         },
         "completions": {
@@ -192614,7 +192723,7 @@ var userData =
             "rating": 568.263
         },
         "completions": {
-            "rank": 610,
+            "rank": 611,
             "count": 13
         },
         "steamId": "76561199427805170",
@@ -192677,93 +192786,6 @@ var userData =
         },
         "gamesNoPoints": [
             "68a54e83-a273-4b5f-967e-972175999a3e"
-        ]
-    },
-    "d6c11a95-e4d7-4435-9a12-91496b464e50": {
-        "name": "polymorphs",
-        "avatar": "https://avatars.steamstatic.com/b31b971014d8bd8e48449cc789c5da98470eb177_full.jpg",
-        "points": 640,
-        "skill": {
-            "rank": 487,
-            "rating": 627.345
-        },
-        "completions": {
-            "rank": 1417,
-            "count": 4
-        },
-        "steamId": "76561198336102907",
-        "retroId": "N/A",
-        "gamesPoints": {
-            "aa2711fd-7d14-45b1-9db9-838c5d855272": {
-                "points": 375
-            },
-            "4faaba0b-c835-4e53-91c6-619e562cd145": {
-                "points": 150
-            },
-            "30b7a3a7-460e-46b4-8ed6-3acba5585d2c": {
-                "points": 75
-            },
-            "b895c098-e2b1-4073-ba4c-e55fbd50d2b9": {
-                "points": 20
-            },
-            "d5fa9983-ebaa-4faf-8c5a-f537c15c0f77": {
-                "points": 10
-            },
-            "4597fd09-c43c-4b7a-9a1b-14993eb01d70": {
-                "points": 5
-            },
-            "2122531e-7f5a-4c96-a329-28c3f12aa94d": {
-                "points": 5
-            }
-        },
-        "gamesNoPoints": [
-            "a59989ce-0420-46f9-8546-aad3750f34b7",
-            "bd3b5df5-89e7-496d-b1b5-ca2503cf9921",
-            "92c8c25e-67e2-4bb3-a666-77971669932b",
-            "93847607-3a88-46a1-8834-c75482290eb0",
-            "971e23ef-f40f-4f50-aa9f-ba5ccf4e6d91",
-            "b2061008-ed4c-45e5-9e53-3528b28095c1",
-            "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
-            "a774fef0-fb99-4f11-8cc5-ac39c9591220",
-            "fd5b4a3a-d11f-4a59-9dd7-ddb94fe6e2ef",
-            "c026c669-6f4d-4131-aa85-3e8740becfc3",
-            "c8906347-17c6-4712-9e4f-b57fb8e591ac",
-            "fcb2bef9-e847-4390-9c12-6315fa149e3f",
-            "fac259c0-8895-4560-94a9-f914ea557551",
-            "f572d3dd-20b2-4ef2-9dfb-067201c408fd",
-            "f5002235-3248-453d-93b8-b96736bb4712",
-            "f10ddec9-49cc-43d2-8149-3e960eb7acd4",
-            "e7b09b01-e52f-443e-97a3-cd1aac854b3f",
-            "e1b61d7f-1ad8-46b1-86fc-20bd5f403978",
-            "dcc5d1ff-675d-44f6-8411-88cb6dc513f1",
-            "cf18fbe3-95bd-4252-bf3c-2f8938f9b597",
-            "c98bced4-e6d7-4034-8e85-5208d1487f8d",
-            "87b1ea5b-1e3e-4d72-a900-60b57f84e8f3",
-            "7918284d-7325-4612-8882-32c20ad99fe2",
-            "3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d",
-            "374d4bf9-c2f8-4032-aa54-5c11194287ab",
-            "3600d04d-f319-4763-be11-08fb24970c15",
-            "35d705c9-5dc5-4857-a35e-998da34bd760",
-            "28977539-4671-4634-8683-b5a192bf0059",
-            "21f58fea-75de-4064-ae4e-38077f538cb8",
-            "1f67cb6d-926b-4af5-877e-73d3050d4684",
-            "15e19c86-8a9b-409a-9f21-1da650e1b94c",
-            "13ed1e64-45a2-4022-b780-4d7535a6c2ba",
-            "0e001f7d-8448-4ca3-9442-c2e3423894cb",
-            "3ad152d0-13e1-4e5c-b4b0-a59f3911a316",
-            "3b1bcce0-4491-4d54-80be-e228791bc27e",
-            "48be3857-aa89-4744-a91c-84cb1457ad71",
-            "6d74d6f6-7717-4827-aa3e-de0d2b0b9129",
-            "6d0b175f-0e5c-440f-b6d7-6ad1562d5186",
-            "6b382135-0a8c-4dba-b225-230a83940825",
-            "6b161c1c-20f1-4e47-a951-d6cb48c7398a",
-            "69c28740-3189-4de7-8c5b-cf805f12ac22",
-            "67c55dc9-3856-4d3d-829a-6dec2715a96a",
-            "5c38966c-a509-46ec-b09a-8289bb8f655c",
-            "557c467d-243c-4179-9fc9-6256f3cc071a",
-            "4b204d8e-2d76-4dd2-86fa-266bb56ab535",
-            "493bdf6a-3596-4f16-ac67-de8372682370",
-            "081c5f7d-b5c1-4f4d-9fa6-6eeafda71c20"
         ]
     },
     "dad8778a-de14-424e-a487-9f078ce95284": {
@@ -198170,7 +198192,7 @@ var userData =
             "rating": 553.018
         },
         "completions": {
-            "rank": 1274,
+            "rank": 1275,
             "count": 4
         },
         "steamId": "76561199162174868",
@@ -200452,7 +200474,7 @@ var userData =
             "rating": 544.923
         },
         "completions": {
-            "rank": 613,
+            "rank": 614,
             "count": 13
         },
         "steamId": "76561199823358628",
@@ -200529,7 +200551,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/e80d0135946e6f4101a25e2e2414307f8fb1a799_full.jpg",
         "points": 585,
         "skill": {
-            "rank": 651,
+            "rank": 652,
             "rating": 473.932
         },
         "completions": {
@@ -201209,12 +201231,137 @@ var userData =
             "ff2f2dc7-aa47-4ec7-b16a-afeb405a66e8"
         ]
     },
+    "1213366f-7fe8-4eb6-b85f-461d431601d1": {
+        "name": "MrSpiderPlay",
+        "avatar": "https://avatars.steamstatic.com/73e1b2f647550f66f90b4f5a224ac078025c8472_full.jpg",
+        "points": 575,
+        "skill": {
+            "rank": 651,
+            "rating": 473.959
+        },
+        "completions": {
+            "rank": 434,
+            "count": 18
+        },
+        "steamId": "76561198386614829",
+        "retroId": "N/A",
+        "gamesPoints": {
+            "2d159713-6aa9-4a8c-a0af-45db7a020f93": {
+                "points": 80
+            },
+            "bedaf17e-a054-4973-b2f6-71140fec4cbb": {
+                "points": 70
+            },
+            "1f67cb6d-926b-4af5-877e-73d3050d4684": {
+                "points": 45
+            },
+            "0993071e-dafa-49fb-8351-e7fa2b0d6aa8": {
+                "points": 40
+            },
+            "6cadf0ed-5fe6-48bb-a290-afdc6b36774c": {
+                "points": 30
+            },
+            "00731d5c-6db8-4f90-99a8-66d3871c9f35": {
+                "points": 30
+            },
+            "560f90ca-7cc0-421e-8082-41cd3e178827": {
+                "points": 30
+            },
+            "e3c308ea-6efc-4b98-9b44-6be55424f002": {
+                "points": 30
+            },
+            "b895c098-e2b1-4073-ba4c-e55fbd50d2b9": {
+                "points": 20
+            },
+            "ec821a86-585f-4434-b135-7aaaf5e80d8e": {
+                "points": 20
+            },
+            "bd925beb-28de-4411-877e-78f95305540c": {
+                "points": 20
+            },
+            "2f6ee5c4-671e-46a1-86a2-2658c609246d": {
+                "points": 20
+            },
+            "1e866995-6fec-452e-81ba-1e8f8594f4ea": {
+                "points": 20
+            },
+            "2105b7d4-3612-4e55-9fff-765a7c986854": {
+                "points": 15
+            },
+            "ff73f8f0-e5c6-4c90-9702-add88b698e03": {
+                "points": 15
+            },
+            "4bee903a-79bf-4992-ad58-5def2d3aa99f": {
+                "points": 10
+            },
+            "6f60a578-2524-4d07-8db6-2f7a85d63f6d": {
+                "points": 10
+            },
+            "d5b52d31-5dee-4f0b-9fa8-3c41c76c0063": {
+                "points": 10
+            },
+            "d3e01c28-5320-499c-a8df-57c41a0597be": {
+                "points": 10
+            },
+            "00e18e29-db63-44a2-964a-2d51771a5ae3": {
+                "points": 10
+            },
+            "173bfcb4-e0e8-4e9e-a5b3-3f23dafac53e": {
+                "points": 5
+            },
+            "deee7db2-1d09-4af9-962a-fe70281f4241": {
+                "points": 5
+            },
+            "31bfc2a7-3ed7-467a-a46e-15464c3ab44c": {
+                "points": 5
+            },
+            "4597fd09-c43c-4b7a-9a1b-14993eb01d70": {
+                "points": 5
+            },
+            "35d705c9-5dc5-4857-a35e-998da34bd760": {
+                "points": 5
+            },
+            "f41bff5d-ae5a-4338-bc19-a0a42939dcf2": {
+                "points": 5
+            },
+            "2bdc089e-1eec-4825-95c1-52a6ef6e9860": {
+                "points": 5
+            },
+            "4217e27f-a6c9-4389-b219-8711a25b0886": {
+                "points": 5
+            }
+        },
+        "gamesNoPoints": [
+            "e7b09b01-e52f-443e-97a3-cd1aac854b3f",
+            "cce5c583-fb66-47b5-8368-1bd7ee09bd4e",
+            "c835878a-f73e-4049-9eb2-7653c5525767",
+            "f572d3dd-20b2-4ef2-9dfb-067201c408fd",
+            "f52ddec4-89bd-4935-8668-1094f1e7dc5a",
+            "f9db2921-9f5b-445f-844a-ca03c0763c6b",
+            "e3da0adb-f7c4-430d-ac57-7b7c47367328",
+            "b1a4cb5c-7e80-4c50-aafa-2c5b40180835",
+            "2330b737-ee21-4c36-a282-e3730553d457",
+            "374d4bf9-c2f8-4032-aa54-5c11194287ab",
+            "3bcc3f66-4bfd-47c0-ab69-94c10ee0ca35",
+            "516a6e62-65a9-4722-847e-44e14b6b7a8a",
+            "549dd5b0-8583-41bd-b8f7-53a190c8e6ff",
+            "58bba60a-6d41-43d8-ba3e-58bd25de62d4",
+            "621420e5-2d70-422b-8187-a4049bbaf9ba",
+            "66011c02-3adb-460b-b20b-98cc0bc6e55c",
+            "66647036-1771-4f51-a233-ba6abf5aef32",
+            "7304b139-2682-4cf8-b1e1-c773fff0fd73",
+            "989b037e-7746-45a3-bf50-e86c190192a0",
+            "9de86b88-6632-40e8-b7d2-592fee970bd7",
+            "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
+            "13ed1e64-45a2-4022-b780-4d7535a6c2ba"
+        ]
+    },
     "40590165-1e58-4d4c-88ba-5b4923ba7f29": {
         "name": "BOROVik357",
         "avatar": "https://avatars.steamstatic.com/f1dd63ac8f434ea9b4c2eae29bc0bd0021826176_full.jpg",
         "points": 575,
         "skill": {
-            "rank": 660,
+            "rank": 661,
             "rating": 469.045
         },
         "completions": {
@@ -203107,7 +203254,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/15c3f9c062d1b20b77879473b6a4d8334d31307a_full.jpg",
         "points": 570,
         "skill": {
-            "rank": 665,
+            "rank": 666,
             "rating": 465.147
         },
         "completions": {
@@ -203415,7 +203562,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f5c1a183fb6aa47741a120b6c2937c65dd8830a0_full.jpg",
         "points": 570,
         "skill": {
-            "rank": 657,
+            "rank": 658,
             "rating": 470.344
         },
         "completions": {
@@ -203457,127 +203604,6 @@ var userData =
             }
         },
         "gamesNoPoints": []
-    },
-    "1213366f-7fe8-4eb6-b85f-461d431601d1": {
-        "name": "MrSpiderPlay",
-        "avatar": "https://avatars.steamstatic.com/73e1b2f647550f66f90b4f5a224ac078025c8472_full.jpg",
-        "points": 565,
-        "skill": {
-            "rank": 666,
-            "rating": 464.909
-        },
-        "completions": {
-            "rank": 434,
-            "count": 18
-        },
-        "steamId": "76561198386614829",
-        "retroId": "N/A",
-        "gamesPoints": {
-            "2d159713-6aa9-4a8c-a0af-45db7a020f93": {
-                "points": 80
-            },
-            "bedaf17e-a054-4973-b2f6-71140fec4cbb": {
-                "points": 70
-            },
-            "1f67cb6d-926b-4af5-877e-73d3050d4684": {
-                "points": 45
-            },
-            "0993071e-dafa-49fb-8351-e7fa2b0d6aa8": {
-                "points": 40
-            },
-            "560f90ca-7cc0-421e-8082-41cd3e178827": {
-                "points": 30
-            },
-            "00731d5c-6db8-4f90-99a8-66d3871c9f35": {
-                "points": 30
-            },
-            "6cadf0ed-5fe6-48bb-a290-afdc6b36774c": {
-                "points": 30
-            },
-            "e3c308ea-6efc-4b98-9b44-6be55424f002": {
-                "points": 30
-            },
-            "2f6ee5c4-671e-46a1-86a2-2658c609246d": {
-                "points": 20
-            },
-            "b895c098-e2b1-4073-ba4c-e55fbd50d2b9": {
-                "points": 20
-            },
-            "1e866995-6fec-452e-81ba-1e8f8594f4ea": {
-                "points": 20
-            },
-            "bd925beb-28de-4411-877e-78f95305540c": {
-                "points": 20
-            },
-            "ec821a86-585f-4434-b135-7aaaf5e80d8e": {
-                "points": 20
-            },
-            "ff73f8f0-e5c6-4c90-9702-add88b698e03": {
-                "points": 15
-            },
-            "2105b7d4-3612-4e55-9fff-765a7c986854": {
-                "points": 15
-            },
-            "00e18e29-db63-44a2-964a-2d51771a5ae3": {
-                "points": 10
-            },
-            "d5b52d31-5dee-4f0b-9fa8-3c41c76c0063": {
-                "points": 10
-            },
-            "6f60a578-2524-4d07-8db6-2f7a85d63f6d": {
-                "points": 10
-            },
-            "d3e01c28-5320-499c-a8df-57c41a0597be": {
-                "points": 10
-            },
-            "deee7db2-1d09-4af9-962a-fe70281f4241": {
-                "points": 5
-            },
-            "4597fd09-c43c-4b7a-9a1b-14993eb01d70": {
-                "points": 5
-            },
-            "35d705c9-5dc5-4857-a35e-998da34bd760": {
-                "points": 5
-            },
-            "173bfcb4-e0e8-4e9e-a5b3-3f23dafac53e": {
-                "points": 5
-            },
-            "f41bff5d-ae5a-4338-bc19-a0a42939dcf2": {
-                "points": 5
-            },
-            "4217e27f-a6c9-4389-b219-8711a25b0886": {
-                "points": 5
-            },
-            "2bdc089e-1eec-4825-95c1-52a6ef6e9860": {
-                "points": 5
-            },
-            "31bfc2a7-3ed7-467a-a46e-15464c3ab44c": {
-                "points": 5
-            }
-        },
-        "gamesNoPoints": [
-            "f9db2921-9f5b-445f-844a-ca03c0763c6b",
-            "c835878a-f73e-4049-9eb2-7653c5525767",
-            "e7b09b01-e52f-443e-97a3-cd1aac854b3f",
-            "f572d3dd-20b2-4ef2-9dfb-067201c408fd",
-            "f52ddec4-89bd-4935-8668-1094f1e7dc5a",
-            "e3da0adb-f7c4-430d-ac57-7b7c47367328",
-            "cce5c583-fb66-47b5-8368-1bd7ee09bd4e",
-            "b1a4cb5c-7e80-4c50-aafa-2c5b40180835",
-            "2330b737-ee21-4c36-a282-e3730553d457",
-            "374d4bf9-c2f8-4032-aa54-5c11194287ab",
-            "3bcc3f66-4bfd-47c0-ab69-94c10ee0ca35",
-            "4bee903a-79bf-4992-ad58-5def2d3aa99f",
-            "516a6e62-65a9-4722-847e-44e14b6b7a8a",
-            "549dd5b0-8583-41bd-b8f7-53a190c8e6ff",
-            "58bba60a-6d41-43d8-ba3e-58bd25de62d4",
-            "621420e5-2d70-422b-8187-a4049bbaf9ba",
-            "66011c02-3adb-460b-b20b-98cc0bc6e55c",
-            "66647036-1771-4f51-a233-ba6abf5aef32",
-            "9de86b88-6632-40e8-b7d2-592fee970bd7",
-            "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
-            "13ed1e64-45a2-4022-b780-4d7535a6c2ba"
-        ]
     },
     "26291022-b591-43df-8a7a-42dab43f81e6": {
         "name": "\u3042\u3058\u30af\u30ed",
@@ -203714,7 +203740,7 @@ var userData =
             "rating": 525.918
         },
         "completions": {
-            "rank": 1295,
+            "rank": 1296,
             "count": 4
         },
         "steamId": "76561198264760380",
@@ -204889,7 +204915,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/dfc8eb29eb9300016c2626c06b480421b2b02ef4_full.jpg",
         "points": 555,
         "skill": {
-            "rank": 661,
+            "rank": 662,
             "rating": 468.946
         },
         "completions": {
@@ -206019,7 +206045,7 @@ var userData =
             "rating": 405.982
         },
         "completions": {
-            "rank": 605,
+            "rank": 606,
             "count": 13
         },
         "steamId": "76561198852865719",
@@ -207719,7 +207745,7 @@ var userData =
             "rating": 520.345
         },
         "completions": {
-            "rank": 1412,
+            "rank": 1413,
             "count": 4
         },
         "steamId": "76561199022947988",
@@ -209303,7 +209329,7 @@ var userData =
             "rating": 332.378
         },
         "completions": {
-            "rank": 623,
+            "rank": 624,
             "count": 13
         },
         "steamId": "76561198125889400",
@@ -209487,7 +209513,7 @@ var userData =
             "rating": 478.079
         },
         "completions": {
-            "rank": 626,
+            "rank": 627,
             "count": 12
         },
         "steamId": "76561198292104370",
@@ -210317,7 +210343,7 @@ var userData =
             "rating": 490.603
         },
         "completions": {
-            "rank": 1411,
+            "rank": 1412,
             "count": 4
         },
         "steamId": "76561198451296972",
@@ -211148,7 +211174,7 @@ var userData =
             "rating": 503.076
         },
         "completions": {
-            "rank": 1354,
+            "rank": 1355,
             "count": 4
         },
         "steamId": "76561199493070715",
@@ -211611,7 +211637,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/1c6a5930f9dc02efa6e6b207a19c619fdd944dfe_full.jpg",
         "points": 520,
         "skill": {
-            "rank": 654,
+            "rank": 655,
             "rating": 471.81
         },
         "completions": {
@@ -212227,7 +212253,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/49b9f717f17d0c493003f35cd4b112aa25c84051_full.jpg",
         "points": 515,
         "skill": {
-            "rank": 655,
+            "rank": 656,
             "rating": 470.718
         },
         "completions": {
@@ -218141,7 +218167,7 @@ var userData =
             "rating": 405.43
         },
         "completions": {
-            "rank": 604,
+            "rank": 605,
             "count": 13
         },
         "steamId": "76561199174145149",
@@ -218557,7 +218583,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8b9c9c64a7b043b57ce219a1397e6907583f7277_full.jpg",
         "points": 500,
         "skill": {
-            "rank": 653,
+            "rank": 654,
             "rating": 473.89
         },
         "completions": {
@@ -218883,7 +218909,7 @@ var userData =
             "rating": 482.906
         },
         "completions": {
-            "rank": 1414,
+            "rank": 1415,
             "count": 4
         },
         "steamId": "76561198399615955",
@@ -221183,7 +221209,7 @@ var userData =
             "rating": 487.671
         },
         "completions": {
-            "rank": 1413,
+            "rank": 1414,
             "count": 4
         },
         "steamId": "76561198888526940",
@@ -221534,11 +221560,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/0b47d14d81f7c9d7e37974cb55f96e0aca1af6d4_full.jpg",
         "points": 485,
         "skill": {
-            "rank": 652,
+            "rank": 653,
             "rating": 473.89
         },
         "completions": {
-            "rank": 1346,
+            "rank": 1347,
             "count": 4
         },
         "steamId": "76561199239151840",
@@ -221986,7 +222012,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/00aefba32fc12634ac3c694bcd42f884d2ea5c23_full.jpg",
         "points": 485,
         "skill": {
-            "rank": 658,
+            "rank": 659,
             "rating": 470.25
         },
         "completions": {
@@ -222359,7 +222385,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/545c6104a691e907976cad2854c58ef3ea9fb4f6_full.jpg",
         "points": 485,
         "skill": {
-            "rank": 664,
+            "rank": 665,
             "rating": 465.541
         },
         "completions": {
@@ -222987,7 +223013,7 @@ var userData =
             "rating": 458.14
         },
         "completions": {
-            "rank": 1367,
+            "rank": 1368,
             "count": 4
         },
         "steamId": "76561198427222381",
@@ -223613,7 +223639,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/47dab4158233d4b1be20230e15d0fb2f6d732760_full.jpg",
         "points": 475,
         "skill": {
-            "rank": 659,
+            "rank": 660,
             "rating": 469.6
         },
         "completions": {
@@ -224524,7 +224550,7 @@ var userData =
             "rating": 421.704
         },
         "completions": {
-            "rank": 1262,
+            "rank": 1263,
             "count": 4
         },
         "steamId": "76561198174183035",
@@ -227566,7 +227592,7 @@ var userData =
             "rating": 373.561
         },
         "completions": {
-            "rank": 632,
+            "rank": 633,
             "count": 12
         },
         "steamId": "76561198074034128",
@@ -227742,7 +227768,7 @@ var userData =
             "rating": 438.495
         },
         "completions": {
-            "rank": 1356,
+            "rank": 1357,
             "count": 4
         },
         "steamId": "76561198129072007",
@@ -227825,7 +227851,7 @@ var userData =
             "rating": 420.001
         },
         "completions": {
-            "rank": 1379,
+            "rank": 1380,
             "count": 4
         },
         "steamId": "76561198109838339",
@@ -228272,7 +228298,7 @@ var userData =
             "rating": 451.171
         },
         "completions": {
-            "rank": 1297,
+            "rank": 1298,
             "count": 4
         },
         "steamId": "76561198283503871",
@@ -228346,7 +228372,7 @@ var userData =
             "rating": 411.803
         },
         "completions": {
-            "rank": 1378,
+            "rank": 1379,
             "count": 4
         },
         "steamId": "76561198067595229",
@@ -230374,7 +230400,7 @@ var userData =
             "rating": 410.699
         },
         "completions": {
-            "rank": 1388,
+            "rank": 1389,
             "count": 4
         },
         "steamId": "76561198994864362",
@@ -230801,7 +230827,7 @@ var userData =
             "rating": 436.045
         },
         "completions": {
-            "rank": 1281,
+            "rank": 1282,
             "count": 4
         },
         "steamId": "76561198177408590",
@@ -231337,7 +231363,7 @@ var userData =
             "rating": 419.851
         },
         "completions": {
-            "rank": 1290,
+            "rank": 1291,
             "count": 4
         },
         "steamId": "76561198799204107",
@@ -231959,7 +231985,7 @@ var userData =
             "rating": 330.786
         },
         "completions": {
-            "rank": 620,
+            "rank": 621,
             "count": 13
         },
         "steamId": "76561197984677546",
@@ -232313,7 +232339,7 @@ var userData =
             "rating": 391.801
         },
         "completions": {
-            "rank": 1305,
+            "rank": 1306,
             "count": 4
         },
         "steamId": "76561198090257382",
@@ -233093,7 +233119,7 @@ var userData =
             "rating": 363.098
         },
         "completions": {
-            "rank": 615,
+            "rank": 616,
             "count": 13
         },
         "steamId": "76561198144566753",
@@ -233274,7 +233300,7 @@ var userData =
             "rating": 399.521
         },
         "completions": {
-            "rank": 622,
+            "rank": 623,
             "count": 13
         },
         "steamId": "76561199404152717",
@@ -233363,7 +233389,7 @@ var userData =
             "rating": 384.797
         },
         "completions": {
-            "rank": 1306,
+            "rank": 1307,
             "count": 4
         },
         "steamId": "76561198112979780",
@@ -235528,7 +235554,7 @@ var userData =
             "rating": 308.92
         },
         "completions": {
-            "rank": 617,
+            "rank": 618,
             "count": 13
         },
         "steamId": "76561198276985211",
@@ -240111,7 +240137,7 @@ var userData =
             "rating": 341.458
         },
         "completions": {
-            "rank": 1249,
+            "rank": 1250,
             "count": 5
         },
         "steamId": "76561199118769492",
@@ -241502,7 +241528,7 @@ var userData =
             "rating": 322.231
         },
         "completions": {
-            "rank": 618,
+            "rank": 619,
             "count": 13
         },
         "steamId": "76561198110940624",
@@ -246265,7 +246291,7 @@ var userData =
             "rating": 354.801
         },
         "completions": {
-            "rank": 1242,
+            "rank": 1243,
             "count": 5
         },
         "steamId": "76561199012464790",
@@ -249182,7 +249208,7 @@ var userData =
             "rating": 346.103
         },
         "completions": {
-            "rank": 1381,
+            "rank": 1382,
             "count": 4
         },
         "steamId": "76561199051400100",
@@ -249270,7 +249296,7 @@ var userData =
             "rating": 356.04
         },
         "completions": {
-            "rank": 1398,
+            "rank": 1399,
             "count": 4
         },
         "steamId": "76561198084669235",
@@ -249404,7 +249430,7 @@ var userData =
             "rating": 294.722
         },
         "completions": {
-            "rank": 621,
+            "rank": 622,
             "count": 13
         },
         "steamId": "76561198885725150",
@@ -251296,7 +251322,7 @@ var userData =
             "rating": 274.595
         },
         "completions": {
-            "rank": 631,
+            "rank": 632,
             "count": 12
         },
         "steamId": "76561198103020538",
@@ -253218,7 +253244,7 @@ var userData =
             "rating": 352
         },
         "completions": {
-            "rank": 1333,
+            "rank": 1334,
             "count": 4
         },
         "steamId": "76561198310332880",
@@ -253884,7 +253910,7 @@ var userData =
             "rating": 274.251
         },
         "completions": {
-            "rank": 606,
+            "rank": 607,
             "count": 13
         },
         "steamId": "76561199062301938",
@@ -256747,7 +256773,7 @@ var userData =
             "rating": 285.483
         },
         "completions": {
-            "rank": 1316,
+            "rank": 1317,
             "count": 4
         },
         "steamId": "76561198042969608",
@@ -257523,7 +257549,7 @@ var userData =
             "rating": 312.69
         },
         "completions": {
-            "rank": 1298,
+            "rank": 1299,
             "count": 4
         },
         "steamId": "76561199072913744",
@@ -258156,7 +258182,7 @@ var userData =
             "rating": 318.431
         },
         "completions": {
-            "rank": 1363,
+            "rank": 1364,
             "count": 4
         },
         "steamId": "76561198110371611",
@@ -262043,7 +262069,7 @@ var userData =
             "rating": 296.9
         },
         "completions": {
-            "rank": 1343,
+            "rank": 1344,
             "count": 4
         },
         "steamId": "76561198152852062",
@@ -262487,7 +262513,7 @@ var userData =
             "rating": 283.707
         },
         "completions": {
-            "rank": 619,
+            "rank": 620,
             "count": 13
         },
         "steamId": "76561198239314564",
@@ -262710,7 +262736,7 @@ var userData =
             "rating": 322.026
         },
         "completions": {
-            "rank": 1410,
+            "rank": 1411,
             "count": 4
         },
         "steamId": "76561199002395712",
@@ -263612,7 +263638,7 @@ var userData =
             "rating": 306.273
         },
         "completions": {
-            "rank": 1284,
+            "rank": 1285,
             "count": 4
         },
         "steamId": "76561199080232065",
@@ -263747,7 +263773,7 @@ var userData =
             "rating": 287.043
         },
         "completions": {
-            "rank": 1325,
+            "rank": 1326,
             "count": 4
         },
         "steamId": "76561198856215465",
@@ -265920,7 +265946,7 @@ var userData =
             "rating": 251.602
         },
         "completions": {
-            "rank": 1403,
+            "rank": 1404,
             "count": 4
         },
         "steamId": "76561198318859986",
@@ -269841,7 +269867,7 @@ var userData =
             "rating": 275.005
         },
         "completions": {
-            "rank": 1286,
+            "rank": 1287,
             "count": 4
         },
         "steamId": "76561198945256881",
@@ -272076,7 +272102,7 @@ var userData =
             "rating": 287.171
         },
         "completions": {
-            "rank": 1357,
+            "rank": 1358,
             "count": 4
         },
         "steamId": "76561198255189811",
@@ -272205,7 +272231,7 @@ var userData =
             "rating": 289.1
         },
         "completions": {
-            "rank": 1361,
+            "rank": 1362,
             "count": 4
         },
         "steamId": "76561199121372147",
@@ -274248,7 +274274,7 @@ var userData =
             "rating": 270.7
         },
         "completions": {
-            "rank": 1263,
+            "rank": 1264,
             "count": 4
         },
         "steamId": "76561198057137276",
@@ -275218,7 +275244,7 @@ var userData =
             "rating": 262.316
         },
         "completions": {
-            "rank": 1312,
+            "rank": 1313,
             "count": 4
         },
         "steamId": "76561198373009254",
@@ -279276,7 +279302,7 @@ var userData =
             "rating": 268.745
         },
         "completions": {
-            "rank": 1391,
+            "rank": 1392,
             "count": 4
         },
         "steamId": "76561198299360986",
@@ -281109,7 +281135,7 @@ var userData =
             "rating": 225.329
         },
         "completions": {
-            "rank": 628,
+            "rank": 629,
             "count": 12
         },
         "steamId": "76561198453663783",
@@ -282045,7 +282071,7 @@ var userData =
             "rating": 261.295
         },
         "completions": {
-            "rank": 1375,
+            "rank": 1376,
             "count": 4
         },
         "steamId": "76561198025201912",
@@ -285294,7 +285320,7 @@ var userData =
             "rating": 249.045
         },
         "completions": {
-            "rank": 1245,
+            "rank": 1246,
             "count": 5
         },
         "steamId": "76561198154400406",
@@ -285464,7 +285490,7 @@ var userData =
             "rating": 200.115
         },
         "completions": {
-            "rank": 624,
+            "rank": 625,
             "count": 13
         },
         "steamId": "76561198116940784",
@@ -285647,7 +285673,7 @@ var userData =
             "rating": 247.985
         },
         "completions": {
-            "rank": 1301,
+            "rank": 1302,
             "count": 4
         },
         "steamId": "76561199196429820",
@@ -285728,7 +285754,7 @@ var userData =
             "rating": 193.422
         },
         "completions": {
-            "rank": 633,
+            "rank": 634,
             "count": 12
         },
         "steamId": "76561198058211957",
@@ -290457,7 +290483,7 @@ var userData =
             "rating": 201.771
         },
         "completions": {
-            "rank": 1247,
+            "rank": 1248,
             "count": 5
         },
         "steamId": "76561198058255976",
@@ -290748,7 +290774,7 @@ var userData =
             "rating": 230.14
         },
         "completions": {
-            "rank": 1275,
+            "rank": 1276,
             "count": 4
         },
         "steamId": "76561199171485258",
@@ -291378,7 +291404,7 @@ var userData =
             "rating": 230.661
         },
         "completions": {
-            "rank": 1365,
+            "rank": 1366,
             "count": 4
         },
         "steamId": "76561198875204749",
@@ -292557,7 +292583,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/c74f800a3662c5e4a7d9b8142932d575f8b3d597_full.jpg",
         "points": 245,
         "skill": {
-            "rank": 1327,
+            "rank": 1328,
             "rating": 197.184
         },
         "completions": {
@@ -296415,7 +296441,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a41301d4b9e1d39dda8f88f1c057b74f846482c7_full.jpg",
         "points": 235,
         "skill": {
-            "rank": 1328,
+            "rank": 1329,
             "rating": 196.888
         },
         "completions": {
@@ -298131,7 +298157,7 @@ var userData =
             "rating": 217.94
         },
         "completions": {
-            "rank": 1279,
+            "rank": 1280,
             "count": 4
         },
         "steamId": "76561198798302326",
@@ -298648,7 +298674,7 @@ var userData =
             "rating": 218.77
         },
         "completions": {
-            "rank": 1323,
+            "rank": 1324,
             "count": 4
         },
         "steamId": "76561199565565764",
@@ -298864,7 +298890,7 @@ var userData =
             "rating": 188.007
         },
         "completions": {
-            "rank": 1344,
+            "rank": 1345,
             "count": 4
         },
         "steamId": "76561198325338059",
@@ -299607,7 +299633,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/85db7637a3d3e33c8fcdc1f46bb4e71c1a723e89_full.jpg",
         "points": 230,
         "skill": {
-            "rank": 1331,
+            "rank": 1332,
             "rating": 195.527
         },
         "completions": {
@@ -300934,7 +300960,7 @@ var userData =
             "rating": 201.079
         },
         "completions": {
-            "rank": 1319,
+            "rank": 1320,
             "count": 4
         },
         "steamId": "76561198414289691",
@@ -302593,7 +302619,7 @@ var userData =
             "rating": 204.441
         },
         "completions": {
-            "rank": 1392,
+            "rank": 1393,
             "count": 4
         },
         "steamId": "76561198287362307",
@@ -302798,7 +302824,7 @@ var userData =
             "rating": 188.296
         },
         "completions": {
-            "rank": 616,
+            "rank": 617,
             "count": 13
         },
         "steamId": "76561198192591726",
@@ -303417,7 +303443,7 @@ var userData =
             "rating": 209.965
         },
         "completions": {
-            "rank": 1404,
+            "rank": 1405,
             "count": 4
         },
         "steamId": "76561198054281416",
@@ -303863,7 +303889,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/51169500abcf7007e57cbf76e28ff635ba9b6ac5_full.jpg",
         "points": 220,
         "skill": {
-            "rank": 1332,
+            "rank": 1333,
             "rating": 195.415
         },
         "steamId": "76561198841777977",
@@ -304229,7 +304255,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/47e5ae9e12a77b7c79066933d5ff9f52536c9e96_full.jpg",
         "points": 220,
         "skill": {
-            "rank": 1339,
+            "rank": 1340,
             "rating": 194.11
         },
         "completions": {
@@ -304968,7 +304994,7 @@ var userData =
             "rating": 206.915
         },
         "completions": {
-            "rank": 1340,
+            "rank": 1341,
             "count": 4
         },
         "steamId": "76561198179787742",
@@ -305103,7 +305129,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/359e976108fe6a3b81a6344d5835f3b53e5f164f_full.jpg",
         "points": 220,
         "skill": {
-            "rank": 1337,
+            "rank": 1338,
             "rating": 194.279
         },
         "completions": {
@@ -305317,7 +305343,7 @@ var userData =
             "rating": 217.5
         },
         "completions": {
-            "rank": 1407,
+            "rank": 1408,
             "count": 4
         },
         "steamId": "76561198429731429",
@@ -305505,7 +305531,7 @@ var userData =
         "avatar": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/73/73287f1e4ac249261ff33b8f70714ff8f555dd57_full.jpg",
         "points": 220,
         "skill": {
-            "rank": 1329,
+            "rank": 1330,
             "rating": 196.258
         },
         "completions": {
@@ -306473,7 +306499,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/1d8c0749b02576aacaf9b1af4da0d7cd4e896161_full.jpg",
         "points": 215,
         "skill": {
-            "rank": 1340,
+            "rank": 1341,
             "rating": 194.048
         },
         "completions": {
@@ -306586,6 +306612,159 @@ var userData =
             "00e18e29-db63-44a2-964a-2d51771a5ae3"
         ]
     },
+    "6d1f12a3-7006-4925-a977-077ebe268244": {
+        "name": "icicle",
+        "avatar": "https://avatars.steamstatic.com/098273a401d543c6598227eba52c73d51558d08c_full.jpg",
+        "points": 215,
+        "skill": {
+            "rank": 1326,
+            "rating": 197.575
+        },
+        "completions": {
+            "rank": 1336,
+            "count": 4
+        },
+        "steamId": "76561198081557437",
+        "retroId": "N/A",
+        "gamesPoints": {
+            "dc7b88d0-c4af-4807-b8bb-b96a5889eaa0": {
+                "points": 50
+            },
+            "b02ef375-b497-497f-b254-80247634e1d6": {
+                "points": 25
+            },
+            "1abf89db-7a49-4493-a866-ad6bb3f403b5": {
+                "points": 15
+            },
+            "c8720214-3986-4720-b390-1b0279d30485": {
+                "points": 15
+            },
+            "f5002235-3248-453d-93b8-b96736bb4712": {
+                "points": 15
+            },
+            "18f5b9b3-4cd6-4930-82b2-3f732b351038": {
+                "points": 15
+            },
+            "06af14b9-161b-4d47-bf84-f028fe2a39ca": {
+                "points": 15
+            },
+            "0c10c492-c431-41fb-9fbf-89526130b3f4": {
+                "points": 10
+            },
+            "22177e06-2002-488a-8c90-fe3ff3849647": {
+                "points": 10
+            },
+            "c02ab048-9e97-4dc6-a93e-cad11ae6f613": {
+                "points": 10
+            },
+            "0e001f7d-8448-4ca3-9442-c2e3423894cb": {
+                "points": 10
+            },
+            "1e866995-6fec-452e-81ba-1e8f8594f4ea": {
+                "points": 10
+            },
+            "4b13250d-c782-4d95-b22e-f25cb17c106f": {
+                "points": 5
+            },
+            "918dc588-b5e3-4c7b-86cc-423e8bb16417": {
+                "points": 5
+            },
+            "a5df6091-89d8-404a-bba1-10e93550c292": {
+                "points": 5
+            }
+        },
+        "gamesNoPoints": [
+            "bb1fa551-7757-49d1-a3fd-be3aa9d6fa4c",
+            "bcc69398-dfb1-44a6-89b2-248b101c7035",
+            "bcf7387f-ece2-4614-a4d3-a0cf8a79e00e",
+            "bd8772bd-8508-402f-b77c-debfca28a48b",
+            "8c92197d-249b-4446-8636-c758779463a9",
+            "bdf6da4e-bf27-4a40-bce8-4a9c60831b6f",
+            "ba3b5d7a-12fd-419d-9e81-980703cb810a",
+            "b94450d9-99a1-4139-abca-8cbb86493535",
+            "b8a5558a-2545-458f-947c-230aad511953",
+            "93847607-3a88-46a1-8834-c75482290eb0",
+            "971e23ef-f40f-4f50-aa9f-ba5ccf4e6d91",
+            "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
+            "a6b31a51-a8bb-4571-adb8-8f7c47804ec0",
+            "aea1d4db-a91c-440a-9cf5-7415fa36f280",
+            "8aa24a57-015d-4e7c-a937-c7ade09b499e",
+            "b4a79b58-82e7-4e67-b811-ec4d30835f08",
+            "b5cfb737-310f-4427-8ea4-2674687a5c4a",
+            "a8783c0a-ac89-4d33-ae1d-1b387c10bd42",
+            "c98bced4-e6d7-4034-8e85-5208d1487f8d",
+            "e927578c-7d73-47fc-9eed-ee37212a5157",
+            "ec1f8e58-b184-496c-a9aa-678876d9dc7b",
+            "f005d504-a234-4523-82cb-0b4607f6e235",
+            "f10ddec9-49cc-43d2-8149-3e960eb7acd4",
+            "f1efad3d-6da5-4c8c-b64a-288e04734425",
+            "f2571e56-0b55-472d-a318-9c8775c4c5eb",
+            "f349949e-5606-48c8-b9a0-12a78d9ed71f",
+            "fcb2bef9-e847-4390-9c12-6315fa149e3f",
+            "f8532223-4bd9-4da4-965b-d48aef58df94",
+            "e8e6fd4f-e3d3-4012-9645-adc0816a2bbb",
+            "e5e4d649-ef15-4909-bd26-f19b6bce7706",
+            "e5b91554-215a-41b9-8974-e921044b2081",
+            "cacb7f38-f6a6-4fab-bf4f-b70d9a6ef21c",
+            "cbd13d9b-2118-40db-9f70-114b3a10f86b",
+            "d189bd84-f8d8-49a1-ba5b-929e717b7a15",
+            "d89eac1b-d042-485b-9f92-7e20aa5bf337",
+            "d9a10ee7-8363-4710-b6de-83554acf68e1",
+            "da803a2c-69d5-4e66-aa40-d52ee38a873a",
+            "dc9e2542-0e9d-448c-94cd-dc388826e419",
+            "deee7db2-1d09-4af9-962a-fe70281f4241",
+            "e1b61d7f-1ad8-46b1-86fc-20bd5f403978",
+            "fc7fbe60-d534-41c6-a566-76eadc6767e1",
+            "006d7f9c-4e86-4f2f-9cb5-ddf4bfcdca55",
+            "33dad5f5-db18-408f-b85f-466cd20653c7",
+            "35d705c9-5dc5-4857-a35e-998da34bd760",
+            "395a38ab-1202-4feb-9210-cee1c8ddeb7b",
+            "3ad152d0-13e1-4e5c-b4b0-a59f3911a316",
+            "3e705a97-7fa6-4d97-801d-a199c4e80f99",
+            "3f469144-aa2e-448d-ade6-1c7a3bf9ec19",
+            "4217e27f-a6c9-4389-b219-8711a25b0886",
+            "43d68032-5c98-4bec-8142-7b39e1bca64b",
+            "463f2415-71d9-4ccb-8569-86f623401530",
+            "473fc1c0-fe8b-4049-93ad-f25af100d664",
+            "31bfc2a7-3ed7-467a-a46e-15464c3ab44c",
+            "30b7a3a7-460e-46b4-8ed6-3acba5585d2c",
+            "07f1f861-9e2a-4606-966d-bf2b9312348e",
+            "1613e135-ccaa-4270-abcf-3902e9a472eb",
+            "1f710a58-25f6-4f40-aab1-efa9c88874c5",
+            "20389b02-9741-4456-afcf-f605bcf90075",
+            "2122531e-7f5a-4c96-a329-28c3f12aa94d",
+            "222dbb63-3e42-4bd8-9528-216dd1f82ffb",
+            "2330b737-ee21-4c36-a282-e3730553d457",
+            "251e0184-1172-43b8-bc42-bcbffc5b3b4b",
+            "25667c9b-98bb-4e42-826d-d97d3a2c74ea",
+            "28977539-4671-4634-8683-b5a192bf0059",
+            "4ae515b7-97b6-40a6-98d5-9822fa31de98",
+            "4b204d8e-2d76-4dd2-86fa-266bb56ab535",
+            "6bc41790-c17f-416a-b1d8-2422f76c303c",
+            "7149f02d-a4bf-44ca-a571-7a3eafa3b8b6",
+            "7281733e-4b55-4eab-8478-2b22ba95ed12",
+            "742a51d5-e5f1-4d80-84fb-08bd0ea13a32",
+            "7632d9d3-8d02-4af6-932c-0d7b59842e48",
+            "79247a42-1309-495a-bf19-7028940bbace",
+            "7b40692a-c9cd-4540-9e47-6942fb02c321",
+            "7d0aae8e-6d89-490d-9ef4-ae9ad428cc4a",
+            "8575702b-cd01-4139-a381-9eca9f2f9cbc",
+            "85a1c8c0-bf0e-485e-ac32-81d790a5582e",
+            "6b161c1c-20f1-4e47-a951-d6cb48c7398a",
+            "68a54e83-a273-4b5f-967e-972175999a3e",
+            "4d2aff40-2cf5-4e3a-b9b4-7d7a6586c2bd",
+            "544e8a12-3cc5-4ce6-8018-dfa962f1fd45",
+            "566c0c0c-3cf3-4c42-8f57-75b42481647c",
+            "56be6b0c-365c-4741-a60f-84743133a55a",
+            "572378f1-4415-4903-8c4d-a00dd623eebf",
+            "61591deb-f0bb-4635-b8a6-d5552384ebbb",
+            "631f2d3d-a5f0-4e9f-a344-a0fc95537cfd",
+            "66b4a1be-b77e-4a2b-9872-ac695081e091",
+            "67c55dc9-3856-4d3d-829a-6dec2715a96a",
+            "67cf79d8-601c-452e-9bdb-8df7044b75fd",
+            "85e5d2d8-bdd0-4df3-8a60-8bc6d01ac0d5"
+        ]
+    },
     "7016959d-9cb6-4d4c-a133-3eeebc5df332": {
         "name": "r",
         "avatar": "https://avatars.steamstatic.com/e52d41c663400f819d7af387c4e77adb25f5fee9_full.jpg",
@@ -306595,7 +306774,7 @@ var userData =
             "rating": 187.151
         },
         "completions": {
-            "rank": 1337,
+            "rank": 1338,
             "count": 4
         },
         "steamId": "76561197978089483",
@@ -307128,7 +307307,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/75c85b1b5ae7122cdbc54ebb7e6e279e3a242f97_full.jpg",
         "points": 210,
         "skill": {
-            "rank": 1333,
+            "rank": 1334,
             "rating": 195.323
         },
         "completions": {
@@ -307210,7 +307389,7 @@ var userData =
             "rating": 197.89
         },
         "completions": {
-            "rank": 1280,
+            "rank": 1281,
             "count": 4
         },
         "steamId": "76561198048938167",
@@ -307325,7 +307504,7 @@ var userData =
         "avatar": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/d8/d88a69376f7bbbf46adaf8d64a34e060b2a414c9_full.jpg",
         "points": 210,
         "skill": {
-            "rank": 1336,
+            "rank": 1337,
             "rating": 194.51
         },
         "completions": {
@@ -307374,157 +307553,6 @@ var userData =
             "1f710a58-25f6-4f40-aab1-efa9c88874c5",
             "1e866995-6fec-452e-81ba-1e8f8594f4ea",
             "ed562131-c414-4a72-9244-0b1fcf47d4cd"
-        ]
-    },
-    "6d1f12a3-7006-4925-a977-077ebe268244": {
-        "name": "icicle",
-        "avatar": "https://avatars.steamstatic.com/098273a401d543c6598227eba52c73d51558d08c_full.jpg",
-        "points": 210,
-        "skill": {
-            "rank": 1342,
-            "rating": 193.525
-        },
-        "completions": {
-            "rank": 1335,
-            "count": 4
-        },
-        "steamId": "76561198081557437",
-        "retroId": "N/A",
-        "gamesPoints": {
-            "dc7b88d0-c4af-4807-b8bb-b96a5889eaa0": {
-                "points": 50
-            },
-            "b02ef375-b497-497f-b254-80247634e1d6": {
-                "points": 25
-            },
-            "1abf89db-7a49-4493-a866-ad6bb3f403b5": {
-                "points": 15
-            },
-            "c8720214-3986-4720-b390-1b0279d30485": {
-                "points": 15
-            },
-            "f5002235-3248-453d-93b8-b96736bb4712": {
-                "points": 15
-            },
-            "18f5b9b3-4cd6-4930-82b2-3f732b351038": {
-                "points": 15
-            },
-            "06af14b9-161b-4d47-bf84-f028fe2a39ca": {
-                "points": 15
-            },
-            "0c10c492-c431-41fb-9fbf-89526130b3f4": {
-                "points": 10
-            },
-            "1e866995-6fec-452e-81ba-1e8f8594f4ea": {
-                "points": 10
-            },
-            "0e001f7d-8448-4ca3-9442-c2e3423894cb": {
-                "points": 10
-            },
-            "c02ab048-9e97-4dc6-a93e-cad11ae6f613": {
-                "points": 10
-            },
-            "22177e06-2002-488a-8c90-fe3ff3849647": {
-                "points": 10
-            },
-            "a5df6091-89d8-404a-bba1-10e93550c292": {
-                "points": 5
-            },
-            "4b13250d-c782-4d95-b22e-f25cb17c106f": {
-                "points": 5
-            }
-        },
-        "gamesNoPoints": [
-            "bb1fa551-7757-49d1-a3fd-be3aa9d6fa4c",
-            "bcc69398-dfb1-44a6-89b2-248b101c7035",
-            "ba3b5d7a-12fd-419d-9e81-980703cb810a",
-            "bcf7387f-ece2-4614-a4d3-a0cf8a79e00e",
-            "8c92197d-249b-4446-8636-c758779463a9",
-            "bd8772bd-8508-402f-b77c-debfca28a48b",
-            "bdf6da4e-bf27-4a40-bce8-4a9c60831b6f",
-            "b94450d9-99a1-4139-abca-8cbb86493535",
-            "b8a5558a-2545-458f-947c-230aad511953",
-            "918dc588-b5e3-4c7b-86cc-423e8bb16417",
-            "93847607-3a88-46a1-8834-c75482290eb0",
-            "971e23ef-f40f-4f50-aa9f-ba5ccf4e6d91",
-            "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
-            "a6b31a51-a8bb-4571-adb8-8f7c47804ec0",
-            "aea1d4db-a91c-440a-9cf5-7415fa36f280",
-            "8aa24a57-015d-4e7c-a937-c7ade09b499e",
-            "b4a79b58-82e7-4e67-b811-ec4d30835f08",
-            "b5cfb737-310f-4427-8ea4-2674687a5c4a",
-            "a8783c0a-ac89-4d33-ae1d-1b387c10bd42",
-            "c98bced4-e6d7-4034-8e85-5208d1487f8d",
-            "e927578c-7d73-47fc-9eed-ee37212a5157",
-            "ec1f8e58-b184-496c-a9aa-678876d9dc7b",
-            "f005d504-a234-4523-82cb-0b4607f6e235",
-            "f10ddec9-49cc-43d2-8149-3e960eb7acd4",
-            "f1efad3d-6da5-4c8c-b64a-288e04734425",
-            "f2571e56-0b55-472d-a318-9c8775c4c5eb",
-            "f349949e-5606-48c8-b9a0-12a78d9ed71f",
-            "fcb2bef9-e847-4390-9c12-6315fa149e3f",
-            "f8532223-4bd9-4da4-965b-d48aef58df94",
-            "e8e6fd4f-e3d3-4012-9645-adc0816a2bbb",
-            "e5e4d649-ef15-4909-bd26-f19b6bce7706",
-            "e5b91554-215a-41b9-8974-e921044b2081",
-            "cacb7f38-f6a6-4fab-bf4f-b70d9a6ef21c",
-            "cbd13d9b-2118-40db-9f70-114b3a10f86b",
-            "d189bd84-f8d8-49a1-ba5b-929e717b7a15",
-            "d89eac1b-d042-485b-9f92-7e20aa5bf337",
-            "d9a10ee7-8363-4710-b6de-83554acf68e1",
-            "da803a2c-69d5-4e66-aa40-d52ee38a873a",
-            "dc9e2542-0e9d-448c-94cd-dc388826e419",
-            "deee7db2-1d09-4af9-962a-fe70281f4241",
-            "e1b61d7f-1ad8-46b1-86fc-20bd5f403978",
-            "fc7fbe60-d534-41c6-a566-76eadc6767e1",
-            "006d7f9c-4e86-4f2f-9cb5-ddf4bfcdca55",
-            "33dad5f5-db18-408f-b85f-466cd20653c7",
-            "35d705c9-5dc5-4857-a35e-998da34bd760",
-            "395a38ab-1202-4feb-9210-cee1c8ddeb7b",
-            "3ad152d0-13e1-4e5c-b4b0-a59f3911a316",
-            "3e705a97-7fa6-4d97-801d-a199c4e80f99",
-            "3f469144-aa2e-448d-ade6-1c7a3bf9ec19",
-            "4217e27f-a6c9-4389-b219-8711a25b0886",
-            "43d68032-5c98-4bec-8142-7b39e1bca64b",
-            "463f2415-71d9-4ccb-8569-86f623401530",
-            "473fc1c0-fe8b-4049-93ad-f25af100d664",
-            "31bfc2a7-3ed7-467a-a46e-15464c3ab44c",
-            "30b7a3a7-460e-46b4-8ed6-3acba5585d2c",
-            "07f1f861-9e2a-4606-966d-bf2b9312348e",
-            "1613e135-ccaa-4270-abcf-3902e9a472eb",
-            "1f710a58-25f6-4f40-aab1-efa9c88874c5",
-            "20389b02-9741-4456-afcf-f605bcf90075",
-            "2122531e-7f5a-4c96-a329-28c3f12aa94d",
-            "222dbb63-3e42-4bd8-9528-216dd1f82ffb",
-            "2330b737-ee21-4c36-a282-e3730553d457",
-            "251e0184-1172-43b8-bc42-bcbffc5b3b4b",
-            "25667c9b-98bb-4e42-826d-d97d3a2c74ea",
-            "28977539-4671-4634-8683-b5a192bf0059",
-            "4ae515b7-97b6-40a6-98d5-9822fa31de98",
-            "4b204d8e-2d76-4dd2-86fa-266bb56ab535",
-            "6bc41790-c17f-416a-b1d8-2422f76c303c",
-            "7149f02d-a4bf-44ca-a571-7a3eafa3b8b6",
-            "7281733e-4b55-4eab-8478-2b22ba95ed12",
-            "742a51d5-e5f1-4d80-84fb-08bd0ea13a32",
-            "7632d9d3-8d02-4af6-932c-0d7b59842e48",
-            "79247a42-1309-495a-bf19-7028940bbace",
-            "7b40692a-c9cd-4540-9e47-6942fb02c321",
-            "7d0aae8e-6d89-490d-9ef4-ae9ad428cc4a",
-            "8575702b-cd01-4139-a381-9eca9f2f9cbc",
-            "85a1c8c0-bf0e-485e-ac32-81d790a5582e",
-            "6b161c1c-20f1-4e47-a951-d6cb48c7398a",
-            "68a54e83-a273-4b5f-967e-972175999a3e",
-            "4d2aff40-2cf5-4e3a-b9b4-7d7a6586c2bd",
-            "544e8a12-3cc5-4ce6-8018-dfa962f1fd45",
-            "566c0c0c-3cf3-4c42-8f57-75b42481647c",
-            "56be6b0c-365c-4741-a60f-84743133a55a",
-            "572378f1-4415-4903-8c4d-a00dd623eebf",
-            "61591deb-f0bb-4635-b8a6-d5552384ebbb",
-            "631f2d3d-a5f0-4e9f-a344-a0fc95537cfd",
-            "66b4a1be-b77e-4a2b-9872-ac695081e091",
-            "67c55dc9-3856-4d3d-829a-6dec2715a96a",
-            "67cf79d8-601c-452e-9bdb-8df7044b75fd",
-            "85e5d2d8-bdd0-4df3-8a60-8bc6d01ac0d5"
         ]
     },
     "7f3d1d3b-a7ee-4a8e-b0c1-b30a318c2861": {
@@ -308234,7 +308262,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/91cddab028cfd20915ea403163dd024ac22e2d50_full.jpg",
         "points": 210,
         "skill": {
-            "rank": 1334,
+            "rank": 1335,
             "rating": 195.318
         },
         "completions": {
@@ -309481,7 +309509,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8226d8217df5c6df692e3a7aa711a53fde2b0f4d_full.jpg",
         "points": 205,
         "skill": {
-            "rank": 1341,
+            "rank": 1342,
             "rating": 193.856
         },
         "completions": {
@@ -310437,7 +310465,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6a1c9d83e6d499f543a8ab6421fcab45b26f285b_full.jpg",
         "points": 205,
         "skill": {
-            "rank": 1436,
+            "rank": 1437,
             "rating": 172.946
         },
         "completions": {
@@ -310632,7 +310660,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/7e5638b89aacd5727379e0a3d9b6472dfb91bdcf_full.jpg",
         "points": 205,
         "skill": {
-            "rank": 1326,
+            "rank": 1327,
             "rating": 197.295
         },
         "completions": {
@@ -311228,7 +311256,7 @@ var userData =
             "rating": 183.746
         },
         "completions": {
-            "rank": 1282,
+            "rank": 1283,
             "count": 4
         },
         "steamId": "76561198119141966",
@@ -311398,7 +311426,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/fff82c76c466ebd2a137e8e318fb6677580ffc43_full.jpg",
         "points": 200,
         "skill": {
-            "rank": 1335,
+            "rank": 1336,
             "rating": 194.6
         },
         "completions": {
@@ -312914,7 +312942,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/4aac5a984fced6c53ce805973288315eaee6424b_full.jpg",
         "points": 200,
         "skill": {
-            "rank": 1338,
+            "rank": 1339,
             "rating": 194.245
         },
         "completions": {
@@ -313832,7 +313860,7 @@ var userData =
             "rating": 193.2
         },
         "completions": {
-            "rank": 1393,
+            "rank": 1394,
             "count": 4
         },
         "steamId": "76561198060290707",
@@ -314044,7 +314072,7 @@ var userData =
             "rating": 150.552
         },
         "completions": {
-            "rank": 1402,
+            "rank": 1403,
             "count": 4
         },
         "steamId": "76561198003692756",
@@ -314377,7 +314405,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/c85126d8709fe59b8144cadfcfc5ce0fcc071121_full.jpg",
         "points": 200,
         "skill": {
-            "rank": 1330,
+            "rank": 1331,
             "rating": 195.6
         },
         "completions": {
@@ -315731,7 +315759,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fdb13c75064ab4fa81906e7df730c210bdcb395b_full.jpg",
         "points": 195,
         "skill": {
-            "rank": 1437,
+            "rank": 1438,
             "rating": 172.931
         },
         "completions": {
@@ -316347,6 +316375,132 @@ var userData =
             "6d764e44-57b6-46ac-90b2-1bb9de6e3e6e"
         ]
     },
+    "63fe798b-45eb-41cc-9688-281b31f672fb": {
+        "name": "Guimartins2209",
+        "avatar": "https://avatars.steamstatic.com/720e5001447fd36b8356691920f974f53e92d65e_full.jpg",
+        "points": 195,
+        "skill": {
+            "rank": 1426,
+            "rating": 175.086
+        },
+        "completions": {
+            "rank": 604,
+            "count": 13
+        },
+        "steamId": "76561198799613579",
+        "retroId": "Guiimartins2209",
+        "gamesPoints": {
+            "ea50306a-12d2-4654-889d-b37ea20407bc": {
+                "points": 25
+            },
+            "f2571e56-0b55-472d-a318-9c8775c4c5eb": {
+                "points": 25
+            },
+            "7632d9d3-8d02-4af6-932c-0d7b59842e48": {
+                "points": 25
+            },
+            "2282102c-cca7-46bd-b3b3-07c850bda822": {
+                "points": 20
+            },
+            "ec1f8e58-b184-496c-a9aa-678876d9dc7b": {
+                "points": 20
+            },
+            "d48fe070-aaf4-46cc-8eb6-4471b110c4b9": {
+                "points": 15
+            },
+            "dbb075b3-a4cf-46ca-ae81-db8a8fee0a20": {
+                "points": 10
+            },
+            "7b40692a-c9cd-4540-9e47-6942fb02c321": {
+                "points": 10
+            },
+            "be30c038-87e7-42bb-a737-2b8babcdeec2": {
+                "points": 10
+            },
+            "03627781-543e-4d33-bf1e-bc2e53088083": {
+                "points": 10
+            },
+            "4597fd09-c43c-4b7a-9a1b-14993eb01d70": {
+                "points": 5
+            },
+            "cfbcee8c-3bf0-4a0b-8a3a-e295bb991a08": {
+                "points": 5
+            },
+            "970ecb86-18be-45c2-85be-15bdc7cfc358": {
+                "points": 5
+            },
+            "e3da0adb-f7c4-430d-ac57-7b7c47367328": {
+                "points": 5
+            },
+            "173687d2-fdca-4443-bd2a-6823a2e2c273": {
+                "points": 5
+            }
+        },
+        "gamesNoPoints": [
+            "d5b52d31-5dee-4f0b-9fa8-3c41c76c0063",
+            "b5c37089-55a1-4cd5-81d4-1202bf2d649b",
+            "e51888ca-756f-4b6f-a00e-1417ffcc8d0a",
+            "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
+            "99d2b728-2c5d-47da-a42a-ccd1b8949525",
+            "989b037e-7746-45a3-bf50-e86c190192a0",
+            "851ac2b3-eb04-409e-be71-af5f0b822e5b",
+            "849b5379-3bdc-4b4a-a786-f916c6ed2022",
+            "847d86f5-65c6-4f68-b5a7-ed0c8de895f4",
+            "819a4b0e-41f6-4207-b1ea-9f699db82d9b",
+            "ebe1cad0-4175-47b2-a80a-0d60acaa63db",
+            "b9348eaf-fd4e-4e7f-a9fc-6f378ec33775",
+            "b95b6f0e-dd84-43cd-a483-66099b7604dc",
+            "bb1fa551-7757-49d1-a3fd-be3aa9d6fa4c",
+            "d89eac1b-d042-485b-9f92-7e20aa5bf337",
+            "db6ad89c-2c33-4c35-b57e-f1df7ed97966",
+            "f8532223-4bd9-4da4-965b-d48aef58df94",
+            "cce5c583-fb66-47b5-8368-1bd7ee09bd4e",
+            "c83937d2-7211-4223-a1fe-dc583236f38a",
+            "c835878a-f73e-4049-9eb2-7653c5525767",
+            "dc7b88d0-c4af-4807-b8bb-b96a5889eaa0",
+            "c02ab048-9e97-4dc6-a93e-cad11ae6f613",
+            "bedaf17e-a054-4973-b2f6-71140fec4cbb",
+            "bb77e5e6-3121-4fc5-8b1d-b3d965bad952",
+            "c2b7c9a4-95cf-49ff-90df-be85c8f9f682",
+            "b1aeb3eb-71d9-4159-903f-c32e349ffc81",
+            "7e5a8aa2-944b-418c-a375-c8e37bcdef66",
+            "715c5d98-ba02-45a3-a115-8bbb26c40c5a",
+            "2ef84e31-28e2-4b2e-8c97-e4a613d3389a",
+            "2e3c52e8-ef4e-4722-bbbc-653d10a495a5",
+            "2330b737-ee21-4c36-a282-e3730553d457",
+            "222dbb63-3e42-4bd8-9528-216dd1f82ffb",
+            "22177e06-2002-488a-8c90-fe3ff3849647",
+            "21144d8d-c943-4130-8349-6e768220cfc9",
+            "1f710a58-25f6-4f40-aab1-efa9c88874c5",
+            "1f67cb6d-926b-4af5-877e-73d3050d4684",
+            "1e866995-6fec-452e-81ba-1e8f8594f4ea",
+            "1d41d4eb-b72f-42cf-a02c-e356edb5442e",
+            "1d009b6d-1d85-41d1-b9ee-aeb5338581b1",
+            "15d4f1f5-106c-4f0f-88fd-2447c5c311f2",
+            "1411c2b3-d1c0-4d60-8b9c-d10e4d954898",
+            "13ed1e64-45a2-4022-b780-4d7535a6c2ba",
+            "0993071e-dafa-49fb-8351-e7fa2b0d6aa8",
+            "31bfc2a7-3ed7-467a-a46e-15464c3ab44c",
+            "32e57fc5-c04e-442f-b29b-3d90c999407d",
+            "35d705c9-5dc5-4857-a35e-998da34bd760",
+            "6b382135-0a8c-4dba-b225-230a83940825",
+            "6b161c1c-20f1-4e47-a951-d6cb48c7398a",
+            "68a54e83-a273-4b5f-967e-972175999a3e",
+            "6734b594-d5c4-4522-b771-107d077ce9c5",
+            "66b12511-7552-4121-84d5-d60ac73efe23",
+            "5d413ab9-5a78-4f6b-a897-e223a48847bc",
+            "5ad1ad21-86eb-42fb-ab1d-f66f6ea62ab2",
+            "59eec2ca-fc0a-4f4e-b652-5389f94ee3c2",
+            "55559190-b41f-4f2a-8d83-c0a11a85f264",
+            "4faaba0b-c835-4e53-91c6-619e562cd145",
+            "4ebd3f97-a120-4961-89f4-ea1bd3de16cc",
+            "4e7f25f5-47a1-496c-a3e7-ab4b06a03d4f",
+            "3aa4a76f-2c49-436a-89df-20151640da8a",
+            "3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d",
+            "395a38ab-1202-4feb-9210-cee1c8ddeb7b",
+            "01078398-a4ae-45b8-81df-75c2c950a05e"
+        ]
+    },
     "6e755ff5-5786-4cda-b956-821b19931787": {
         "name": "DANIIL_\u041f\u0415\u0420\u0424\u041e\u0420\u0410\u0422\u041e\u0420",
         "avatar": "https://avatars.steamstatic.com/178ff100849f6b1d3e6e85523845fbb25f259cd5_full.jpg",
@@ -316590,7 +316744,7 @@ var userData =
             "rating": 165.856
         },
         "completions": {
-            "rank": 1374,
+            "rank": 1375,
             "count": 4
         },
         "steamId": "76561198058320562",
@@ -317154,7 +317308,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6622beca8f51ccbea35205f0db47f4208c63af42_full.jpg",
         "points": 195,
         "skill": {
-            "rank": 1442,
+            "rank": 1443,
             "rating": 171.107
         },
         "completions": {
@@ -318053,11 +318207,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/d24d668ece02d706eeb144185268cfa8cee711db_full.jpg",
         "points": 190,
         "skill": {
-            "rank": 1426,
+            "rank": 1427,
             "rating": 174.951
         },
         "completions": {
-            "rank": 1255,
+            "rank": 1256,
             "count": 4
         },
         "steamId": "76561198195479473",
@@ -318566,7 +318720,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/c98492996b9be0b1a960371fc8933d3a2d89a00f_full.jpg",
         "points": 190,
         "skill": {
-            "rank": 1441,
+            "rank": 1442,
             "rating": 171.251
         },
         "completions": {
@@ -319450,129 +319604,6 @@ var userData =
             "5d268c17-5bd0-4eeb-b40f-adc3a0289072"
         ]
     },
-    "63fe798b-45eb-41cc-9688-281b31f672fb": {
-        "name": "Guimartins2209",
-        "avatar": "https://avatars.steamstatic.com/720e5001447fd36b8356691920f974f53e92d65e_full.jpg",
-        "points": 190,
-        "skill": {
-            "rank": 1443,
-            "rating": 170.586
-        },
-        "completions": {
-            "rank": 634,
-            "count": 12
-        },
-        "steamId": "76561198799613579",
-        "retroId": "Guiimartins2209",
-        "gamesPoints": {
-            "7632d9d3-8d02-4af6-932c-0d7b59842e48": {
-                "points": 25
-            },
-            "f2571e56-0b55-472d-a318-9c8775c4c5eb": {
-                "points": 25
-            },
-            "ea50306a-12d2-4654-889d-b37ea20407bc": {
-                "points": 25
-            },
-            "ec1f8e58-b184-496c-a9aa-678876d9dc7b": {
-                "points": 20
-            },
-            "2282102c-cca7-46bd-b3b3-07c850bda822": {
-                "points": 20
-            },
-            "d48fe070-aaf4-46cc-8eb6-4471b110c4b9": {
-                "points": 15
-            },
-            "dbb075b3-a4cf-46ca-ae81-db8a8fee0a20": {
-                "points": 10
-            },
-            "7b40692a-c9cd-4540-9e47-6942fb02c321": {
-                "points": 10
-            },
-            "be30c038-87e7-42bb-a737-2b8babcdeec2": {
-                "points": 10
-            },
-            "03627781-543e-4d33-bf1e-bc2e53088083": {
-                "points": 10
-            },
-            "cfbcee8c-3bf0-4a0b-8a3a-e295bb991a08": {
-                "points": 5
-            },
-            "4597fd09-c43c-4b7a-9a1b-14993eb01d70": {
-                "points": 5
-            },
-            "970ecb86-18be-45c2-85be-15bdc7cfc358": {
-                "points": 5
-            },
-            "e3da0adb-f7c4-430d-ac57-7b7c47367328": {
-                "points": 5
-            }
-        },
-        "gamesNoPoints": [
-            "b95b6f0e-dd84-43cd-a483-66099b7604dc",
-            "819a4b0e-41f6-4207-b1ea-9f699db82d9b",
-            "b9348eaf-fd4e-4e7f-a9fc-6f378ec33775",
-            "b5c37089-55a1-4cd5-81d4-1202bf2d649b",
-            "847d86f5-65c6-4f68-b5a7-ed0c8de895f4",
-            "b1aeb3eb-71d9-4159-903f-c32e349ffc81",
-            "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
-            "99d2b728-2c5d-47da-a42a-ccd1b8949525",
-            "849b5379-3bdc-4b4a-a786-f916c6ed2022",
-            "851ac2b3-eb04-409e-be71-af5f0b822e5b",
-            "989b037e-7746-45a3-bf50-e86c190192a0",
-            "bb1fa551-7757-49d1-a3fd-be3aa9d6fa4c",
-            "bb77e5e6-3121-4fc5-8b1d-b3d965bad952",
-            "ebe1cad0-4175-47b2-a80a-0d60acaa63db",
-            "e51888ca-756f-4b6f-a00e-1417ffcc8d0a",
-            "dc7b88d0-c4af-4807-b8bb-b96a5889eaa0",
-            "db6ad89c-2c33-4c35-b57e-f1df7ed97966",
-            "d89eac1b-d042-485b-9f92-7e20aa5bf337",
-            "d5b52d31-5dee-4f0b-9fa8-3c41c76c0063",
-            "cce5c583-fb66-47b5-8368-1bd7ee09bd4e",
-            "c83937d2-7211-4223-a1fe-dc583236f38a",
-            "c835878a-f73e-4049-9eb2-7653c5525767",
-            "c2b7c9a4-95cf-49ff-90df-be85c8f9f682",
-            "c02ab048-9e97-4dc6-a93e-cad11ae6f613",
-            "bedaf17e-a054-4973-b2f6-71140fec4cbb",
-            "f8532223-4bd9-4da4-965b-d48aef58df94",
-            "7e5a8aa2-944b-418c-a375-c8e37bcdef66",
-            "59eec2ca-fc0a-4f4e-b652-5389f94ee3c2",
-            "2e3c52e8-ef4e-4722-bbbc-653d10a495a5",
-            "2330b737-ee21-4c36-a282-e3730553d457",
-            "222dbb63-3e42-4bd8-9528-216dd1f82ffb",
-            "22177e06-2002-488a-8c90-fe3ff3849647",
-            "21144d8d-c943-4130-8349-6e768220cfc9",
-            "1f710a58-25f6-4f40-aab1-efa9c88874c5",
-            "1f67cb6d-926b-4af5-877e-73d3050d4684",
-            "1e866995-6fec-452e-81ba-1e8f8594f4ea",
-            "1d41d4eb-b72f-42cf-a02c-e356edb5442e",
-            "1d009b6d-1d85-41d1-b9ee-aeb5338581b1",
-            "173687d2-fdca-4443-bd2a-6823a2e2c273",
-            "15d4f1f5-106c-4f0f-88fd-2447c5c311f2",
-            "1411c2b3-d1c0-4d60-8b9c-d10e4d954898",
-            "13ed1e64-45a2-4022-b780-4d7535a6c2ba",
-            "0993071e-dafa-49fb-8351-e7fa2b0d6aa8",
-            "2ef84e31-28e2-4b2e-8c97-e4a613d3389a",
-            "31bfc2a7-3ed7-467a-a46e-15464c3ab44c",
-            "32e57fc5-c04e-442f-b29b-3d90c999407d",
-            "715c5d98-ba02-45a3-a115-8bbb26c40c5a",
-            "6b382135-0a8c-4dba-b225-230a83940825",
-            "6b161c1c-20f1-4e47-a951-d6cb48c7398a",
-            "68a54e83-a273-4b5f-967e-972175999a3e",
-            "6734b594-d5c4-4522-b771-107d077ce9c5",
-            "66b12511-7552-4121-84d5-d60ac73efe23",
-            "5d413ab9-5a78-4f6b-a897-e223a48847bc",
-            "5ad1ad21-86eb-42fb-ab1d-f66f6ea62ab2",
-            "55559190-b41f-4f2a-8d83-c0a11a85f264",
-            "4faaba0b-c835-4e53-91c6-619e562cd145",
-            "4ebd3f97-a120-4961-89f4-ea1bd3de16cc",
-            "4e7f25f5-47a1-496c-a3e7-ab4b06a03d4f",
-            "3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d",
-            "395a38ab-1202-4feb-9210-cee1c8ddeb7b",
-            "35d705c9-5dc5-4857-a35e-998da34bd760",
-            "01078398-a4ae-45b8-81df-75c2c950a05e"
-        ]
-    },
     "6650e7f7-d308-440f-9277-cb7edc92fb2b": {
         "name": "2intense",
         "avatar": "https://avatars.steamstatic.com/298a86ee89d5ed9e313c6573697012667b7e7c6d_full.jpg",
@@ -319897,7 +319928,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/cf2fd46756ce2fff5d1ed0d2616000bc1b4f9790_full.jpg",
         "points": 190,
         "skill": {
-            "rank": 1427,
+            "rank": 1428,
             "rating": 174.561
         },
         "completions": {
@@ -320243,11 +320274,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/d3710eaf669d1c603f1894839c6eb84f8edb8a47_full.jpg",
         "points": 190,
         "skill": {
-            "rank": 1438,
+            "rank": 1439,
             "rating": 172.805
         },
         "completions": {
-            "rank": 1385,
+            "rank": 1386,
             "count": 4
         },
         "steamId": "76561198119826935",
@@ -320296,7 +320327,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/31d8fb7edfe4c0cde2f92bda170843f75f58454e_full.jpg",
         "points": 190,
         "skill": {
-            "rank": 1439,
+            "rank": 1440,
             "rating": 172.453
         },
         "completions": {
@@ -320453,7 +320484,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2ae63c46b323b5a14e0e13af94154e1260b1d446_full.jpg",
         "points": 190,
         "skill": {
-            "rank": 1434,
+            "rank": 1435,
             "rating": 173.296
         },
         "completions": {
@@ -321205,7 +321236,7 @@ var userData =
             "rating": 157.656
         },
         "completions": {
-            "rank": 1309,
+            "rank": 1310,
             "count": 4
         },
         "steamId": "76561198044364469",
@@ -321811,7 +321842,7 @@ var userData =
             "rating": 143.531
         },
         "completions": {
-            "rank": 609,
+            "rank": 610,
             "count": 13
         },
         "steamId": "76561198076146750",
@@ -322586,7 +322617,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/4f7bcfd19d6cfaec1b48a8d5b6512100e46b3059_full.jpg",
         "points": 185,
         "skill": {
-            "rank": 1428,
+            "rank": 1429,
             "rating": 174.451
         },
         "completions": {
@@ -322778,7 +322809,7 @@ var userData =
             "rating": 181.05
         },
         "completions": {
-            "rank": 1396,
+            "rank": 1397,
             "count": 4
         },
         "steamId": "76561198052046639",
@@ -322844,7 +322875,7 @@ var userData =
             "rating": 164.32
         },
         "completions": {
-            "rank": 1400,
+            "rank": 1401,
             "count": 4
         },
         "steamId": "76561198141669091",
@@ -323104,7 +323135,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b534844018994571c304b9c51f3979cbc2ff7259_full.jpg",
         "points": 185,
         "skill": {
-            "rank": 1440,
+            "rank": 1441,
             "rating": 172.28
         },
         "completions": {
@@ -323502,7 +323533,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/4e266e60505317a5947627e048dafd99ad97d188_full.jpg",
         "points": 185,
         "skill": {
-            "rank": 1430,
+            "rank": 1431,
             "rating": 173.626
         },
         "completions": {
@@ -323673,7 +323704,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a38a6bed1db38e7af8102ba213b505012757124f_full.jpg",
         "points": 180,
         "skill": {
-            "rank": 1431,
+            "rank": 1432,
             "rating": 173.6
         },
         "completions": {
@@ -323804,7 +323835,7 @@ var userData =
             "rating": 128.795
         },
         "completions": {
-            "rank": 1283,
+            "rank": 1284,
             "count": 4
         },
         "steamId": "76561198313901889",
@@ -324594,7 +324625,7 @@ var userData =
             "rating": 169.501
         },
         "completions": {
-            "rank": 1362,
+            "rank": 1363,
             "count": 4
         },
         "steamId": "76561199506678521",
@@ -325293,7 +325324,7 @@ var userData =
             "rating": 148.44
         },
         "completions": {
-            "rank": 1254,
+            "rank": 1255,
             "count": 5
         },
         "steamId": "76561198040176307",
@@ -325624,7 +325655,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/e123051ffc4f07e73737d58c17e3bee71366fc34_full.jpg",
         "points": 175,
         "skill": {
-            "rank": 1435,
+            "rank": 1436,
             "rating": 173.05
         },
         "completions": {
@@ -325740,7 +325771,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/37de399ad4a80b24b677861113fa13d3d3c7e22a_full.jpg",
         "points": 175,
         "skill": {
-            "rank": 1429,
+            "rank": 1430,
             "rating": 174
         },
         "completions": {
@@ -326120,7 +326151,7 @@ var userData =
             "rating": 165.75
         },
         "completions": {
-            "rank": 1401,
+            "rank": 1402,
             "count": 4
         },
         "steamId": "76561198075304418",
@@ -326188,7 +326219,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/28bc771103b8e32583c94338f9448548cffc3c93_full.jpg",
         "points": 175,
         "skill": {
-            "rank": 1432,
+            "rank": 1433,
             "rating": 173.5
         },
         "completions": {
@@ -326260,7 +326291,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/4aac5a984fced6c53ce805973288315eaee6424b_full.jpg",
         "points": 175,
         "skill": {
-            "rank": 1433,
+            "rank": 1434,
             "rating": 173.5
         },
         "completions": {
@@ -327098,7 +327129,7 @@ var userData =
             "rating": 155.196
         },
         "completions": {
-            "rank": 1313,
+            "rank": 1314,
             "count": 4
         },
         "steamId": "76561198029486813",
@@ -327388,7 +327419,7 @@ var userData =
             "rating": 160.585
         },
         "completions": {
-            "rank": 1338,
+            "rank": 1339,
             "count": 4
         },
         "steamId": "76561198112734213",
@@ -329023,7 +329054,7 @@ var userData =
             "rating": 157.44
         },
         "completions": {
-            "rank": 1307,
+            "rank": 1308,
             "count": 4
         },
         "steamId": "76561199000320357",
@@ -329430,7 +329461,7 @@ var userData =
             "rating": 144.154
         },
         "completions": {
-            "rank": 1341,
+            "rank": 1342,
             "count": 4
         },
         "steamId": "76561198130294665",
@@ -332494,7 +332525,7 @@ var userData =
             "rating": 157
         },
         "completions": {
-            "rank": 1269,
+            "rank": 1270,
             "count": 4
         },
         "steamId": "76561198276317396",
@@ -334982,7 +335013,7 @@ var userData =
             "rating": 151.695
         },
         "completions": {
-            "rank": 1256,
+            "rank": 1257,
             "count": 4
         },
         "steamId": "76561198103263570",
@@ -335024,7 +335055,7 @@ var userData =
             "rating": 148.88
         },
         "completions": {
-            "rank": 1260,
+            "rank": 1261,
             "count": 4
         },
         "steamId": "76561199000558498",
@@ -337281,7 +337312,7 @@ var userData =
             "rating": 150.1
         },
         "completions": {
-            "rank": 1390,
+            "rank": 1391,
             "count": 4
         },
         "steamId": "76561198942611662",
@@ -337663,7 +337694,7 @@ var userData =
             "rating": 151.1
         },
         "completions": {
-            "rank": 1415,
+            "rank": 1416,
             "count": 4
         },
         "steamId": "76561197995381657",
@@ -338266,8 +338297,8 @@ var userData =
         ]
     },
     "28f49a21-d9cc-4ac9-8f18-6a026a6bbf44": {
-        "name": "~\u0421\u0443\u0433\u0442\u0430\u043d~ Sugtan",
-        "avatar": "https://avatars.steamstatic.com/47b10ff77fcf50d4e7e21398ff47fe540ba69cb8_full.jpg",
+        "name": "\u304a\u3093\u3076\u306b\u3060\u3063\u3053\u52e2(#^.^#)",
+        "avatar": "https://avatars.steamstatic.com/7b8aefe729074c0fe2ca4737fa77486aeb16e86e_full.jpg",
         "points": 150,
         "skill": {
             "rank": 1553,
@@ -342736,7 +342767,7 @@ var userData =
             "rating": 139.1
         },
         "completions": {
-            "rank": 1277,
+            "rank": 1278,
             "count": 4
         },
         "steamId": "76561198846409182",
@@ -342813,7 +342844,7 @@ var userData =
             "rating": 130.818
         },
         "completions": {
-            "rank": 1303,
+            "rank": 1304,
             "count": 4
         },
         "steamId": "76561198044048161",
@@ -344068,7 +344099,7 @@ var userData =
             "rating": 134.99
         },
         "completions": {
-            "rank": 1352,
+            "rank": 1353,
             "count": 4
         },
         "steamId": "76561198276996917",
@@ -344758,7 +344789,7 @@ var userData =
             "rating": 134.721
         },
         "completions": {
-            "rank": 1397,
+            "rank": 1398,
             "count": 4
         },
         "steamId": "76561198116146759",
@@ -345686,7 +345717,7 @@ var userData =
             "rating": 121.157
         },
         "completions": {
-            "rank": 1250,
+            "rank": 1251,
             "count": 5
         },
         "steamId": "76561198176964233",
@@ -346055,7 +346086,7 @@ var userData =
             "rating": 134.6
         },
         "completions": {
-            "rank": 1266,
+            "rank": 1267,
             "count": 4
         },
         "steamId": "76561198149241622",
@@ -347164,7 +347195,7 @@ var userData =
             "rating": 129.94
         },
         "completions": {
-            "rank": 1336,
+            "rank": 1337,
             "count": 4
         },
         "steamId": "76561199174008776",
@@ -347321,7 +347352,7 @@ var userData =
             "rating": 135.1
         },
         "completions": {
-            "rank": 1345,
+            "rank": 1346,
             "count": 4
         },
         "steamId": "76561199200872015",
@@ -347393,7 +347424,7 @@ var userData =
             "rating": 133.475
         },
         "completions": {
-            "rank": 1355,
+            "rank": 1356,
             "count": 4
         },
         "steamId": "76561198263572865",
@@ -347545,7 +347576,7 @@ var userData =
             "rating": 129.135
         },
         "completions": {
-            "rank": 1359,
+            "rank": 1360,
             "count": 4
         },
         "steamId": "76561199169648648",
@@ -348804,7 +348835,7 @@ var userData =
             "rating": 133.745
         },
         "completions": {
-            "rank": 1251,
+            "rank": 1252,
             "count": 5
         },
         "steamId": "76561198022004891",
@@ -349076,7 +349107,7 @@ var userData =
             "rating": 116.208
         },
         "completions": {
-            "rank": 1272,
+            "rank": 1273,
             "count": 4
         },
         "steamId": "76561198076588169",
@@ -351165,7 +351196,7 @@ var userData =
             "rating": 131.55
         },
         "completions": {
-            "rank": 1244,
+            "rank": 1245,
             "count": 5
         },
         "steamId": "76561198037059654",
@@ -351448,7 +351479,7 @@ var userData =
             "rating": 125.845
         },
         "completions": {
-            "rank": 1253,
+            "rank": 1254,
             "count": 5
         },
         "steamId": "76561199076831045",
@@ -351737,7 +351768,7 @@ var userData =
             "rating": 108.512
         },
         "completions": {
-            "rank": 1270,
+            "rank": 1271,
             "count": 4
         },
         "steamId": "76561198078250460",
@@ -353104,7 +353135,7 @@ var userData =
             "rating": 126.195
         },
         "completions": {
-            "rank": 1308,
+            "rank": 1309,
             "count": 4
         },
         "steamId": "76561198136441803",
@@ -353326,7 +353357,7 @@ var userData =
             "rating": 123.1
         },
         "completions": {
-            "rank": 1311,
+            "rank": 1312,
             "count": 4
         },
         "steamId": "76561198317361715",
@@ -353552,7 +353583,7 @@ var userData =
             "rating": 123.2
         },
         "completions": {
-            "rank": 1321,
+            "rank": 1322,
             "count": 4
         },
         "steamId": "76561198125399128",
@@ -355343,7 +355374,7 @@ var userData =
             "rating": 114.271
         },
         "completions": {
-            "rank": 1259,
+            "rank": 1260,
             "count": 4
         },
         "steamId": "76561198116551539",
@@ -356595,7 +356626,7 @@ var userData =
             "rating": 114.771
         },
         "completions": {
-            "rank": 1294,
+            "rank": 1295,
             "count": 4
         },
         "steamId": "76561199208017962",
@@ -357274,7 +357305,7 @@ var userData =
             "rating": 118.525
         },
         "completions": {
-            "rank": 1324,
+            "rank": 1325,
             "count": 4
         },
         "steamId": "76561198065967429",
@@ -357428,7 +357459,7 @@ var userData =
             "rating": 110.003
         },
         "completions": {
-            "rank": 1331,
+            "rank": 1332,
             "count": 4
         },
         "steamId": "76561198217881139",
@@ -358101,7 +358132,7 @@ var userData =
             "rating": 117.245
         },
         "completions": {
-            "rank": 1348,
+            "rank": 1349,
             "count": 4
         },
         "steamId": "76561199070994921",
@@ -358774,7 +358805,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/73fa830f8fb6be1a04501dde01300d4815ee46ac_full.jpg",
         "points": 125,
         "skill": {
-            "rank": 2072,
+            "rank": 2074,
             "rating": 79.688
         },
         "steamId": "76561198117412852",
@@ -358908,7 +358939,7 @@ var userData =
             "rating": 114.271
         },
         "completions": {
-            "rank": 1389,
+            "rank": 1390,
             "count": 4
         },
         "steamId": "76561199168370482",
@@ -359865,7 +359896,7 @@ var userData =
             "rating": 116.6
         },
         "completions": {
-            "rank": 1293,
+            "rank": 1294,
             "count": 4
         },
         "steamId": "76561198017348763",
@@ -361508,7 +361539,7 @@ var userData =
             "rating": 106.551
         },
         "completions": {
-            "rank": 1366,
+            "rank": 1367,
             "count": 4
         },
         "steamId": "76561198146742574",
@@ -361627,7 +361658,7 @@ var userData =
             "rating": 113.15
         },
         "completions": {
-            "rank": 1368,
+            "rank": 1369,
             "count": 4
         },
         "steamId": "76561198872156581",
@@ -362312,7 +362343,7 @@ var userData =
             "rating": 113.525
         },
         "completions": {
-            "rank": 1399,
+            "rank": 1400,
             "count": 4
         },
         "steamId": "76561198833074265",
@@ -362370,7 +362401,7 @@ var userData =
             "rating": 114.05
         },
         "completions": {
-            "rank": 1406,
+            "rank": 1407,
             "count": 4
         },
         "steamId": "76561199016572121",
@@ -363195,7 +363226,7 @@ var userData =
             "rating": 109.245
         },
         "completions": {
-            "rank": 1261,
+            "rank": 1262,
             "count": 4
         },
         "steamId": "76561198118646691",
@@ -364465,7 +364496,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a41301d4b9e1d39dda8f88f1c057b74f846482c7_full.jpg",
         "points": 115,
         "skill": {
-            "rank": 2034,
+            "rank": 2035,
             "rating": 84.0927
         },
         "completions": {
@@ -364633,7 +364664,7 @@ var userData =
             "rating": 106.171
         },
         "completions": {
-            "rank": 1314,
+            "rank": 1315,
             "count": 4
         },
         "steamId": "76561198436179113",
@@ -367008,7 +367039,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/46f87c87323a9ee516f8587873bd0bc71807e4f9_full.jpg",
         "points": 110,
         "skill": {
-            "rank": 2045,
+            "rank": 2047,
             "rating": 82.6556
         },
         "completions": {
@@ -367204,7 +367235,7 @@ var userData =
             "rating": 99.478
         },
         "completions": {
-            "rank": 1265,
+            "rank": 1266,
             "count": 4
         },
         "steamId": "76561198256096617",
@@ -370360,7 +370391,7 @@ var userData =
             "rating": 98.8655
         },
         "completions": {
-            "rank": 1360,
+            "rank": 1361,
             "count": 4
         },
         "steamId": "76561198076670290",
@@ -370618,7 +370649,7 @@ var userData =
             "rating": 103.2
         },
         "completions": {
-            "rank": 1364,
+            "rank": 1365,
             "count": 4
         },
         "steamId": "76561198019645459",
@@ -372269,7 +372300,7 @@ var userData =
             "rating": 97.9035
         },
         "completions": {
-            "rank": 1240,
+            "rank": 1241,
             "count": 5
         },
         "steamId": "76561198865891192",
@@ -372327,7 +372358,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8d5445f21689544119630b57257649a8affbc9f7_full.jpg",
         "points": 110,
         "skill": {
-            "rank": 2073,
+            "rank": 2075,
             "rating": 79.5927
         },
         "completions": {
@@ -372948,7 +372979,7 @@ var userData =
             "rating": 107.195
         },
         "completions": {
-            "rank": 1252,
+            "rank": 1253,
             "count": 5
         },
         "steamId": "76561198133704810",
@@ -374510,7 +374541,7 @@ var userData =
             "rating": 101.6
         },
         "completions": {
-            "rank": 1329,
+            "rank": 1330,
             "count": 4
         },
         "steamId": "76561198869136441",
@@ -374989,7 +375020,7 @@ var userData =
             "rating": 94.6255
         },
         "completions": {
-            "rank": 1372,
+            "rank": 1373,
             "count": 4
         },
         "steamId": "76561199167748162",
@@ -375765,7 +375796,7 @@ var userData =
             "rating": 97.75
         },
         "completions": {
-            "rank": 1395,
+            "rank": 1396,
             "count": 4
         },
         "steamId": "76561198056683542",
@@ -376772,7 +376803,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/70c7f510a0683aa83e8f6dfc9c96002b908bf891_full.jpg",
         "points": 100,
         "skill": {
-            "rank": 2022,
+            "rank": 2023,
             "rating": 85.5984
         },
         "completions": {
@@ -376978,7 +377009,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg",
         "points": 100,
         "skill": {
-            "rank": 2097,
+            "rank": 2098,
             "rating": 78.0569
         },
         "completions": {
@@ -377288,6 +377319,222 @@ var userData =
             "f41bff5d-ae5a-4338-bc19-a0a42939dcf2"
         ]
     },
+    "67b0dc98-e809-4b96-93d4-e141b15d5494": {
+        "name": "GrumpyJak908TTV",
+        "avatar": "https://avatars.steamstatic.com/9369852486ef1143d9453f0164c8ef35a7103a48_full.jpg",
+        "points": 100,
+        "skill": {
+            "rank": 2019,
+            "rating": 85.8302
+        },
+        "completions": {
+            "rank": 966,
+            "count": 7
+        },
+        "steamId": "76561198382435358",
+        "retroId": "GrumpyJak908TTV",
+        "gamesPoints": {
+            "511d2ddd-c6b1-48ec-9ec2-f5597b3f131c": {
+                "points": 15
+            },
+            "0a7ffb40-c98b-4478-a42e-2fce0cd90d95": {
+                "points": 10
+            },
+            "9885e972-2a91-4391-88dc-13c67f0a3c01": {
+                "points": 10
+            },
+            "68a54e83-a273-4b5f-967e-972175999a3e": {
+                "points": 10
+            },
+            "ac228995-b1eb-4a4f-bec5-d58cd2ee776f": {
+                "points": 10
+            },
+            "03627781-543e-4d33-bf1e-bc2e53088083": {
+                "points": 10
+            },
+            "40849373-5f26-4115-93eb-e2645185480f": {
+                "points": 5
+            },
+            "5e57393b-c95a-44c5-807b-ed0c8db8066a": {
+                "points": 5
+            },
+            "4597fd09-c43c-4b7a-9a1b-14993eb01d70": {
+                "points": 5
+            },
+            "43ddf3a2-9905-4c4f-ae0b-01e761e1372a": {
+                "points": 5
+            },
+            "e5a1b221-67c4-4ade-9e29-fa1a3e072e6d": {
+                "points": 5
+            },
+            "d227fc8d-cfc0-481f-b58c-266c95a927fd": {
+                "points": 5
+            },
+            "f11fa5a4-7c04-4cca-8c15-0f03abf8ede1": {
+                "points": 5
+            }
+        },
+        "gamesNoPoints": [
+            "8fa87bf9-55df-48bd-8412-f9cb9094f7ec",
+            "ac0fab33-fa22-44be-adec-d3614e5192c7",
+            "85e5d2d8-bdd0-4df3-8a60-8bc6d01ac0d5",
+            "acb39d1f-e5d3-4aff-8c87-445e68e33eb6",
+            "b2ca529b-1661-4bf7-849e-f95efe3859fd",
+            "845397fe-4f40-422c-b735-f6a8ca724d7d",
+            "b94450d9-99a1-4139-abca-8cbb86493535",
+            "b97a37a4-4aad-4e01-99e2-1c8bdb2fc5f5",
+            "81ce0fce-af1d-4ab9-bdce-2bb1c62554b7",
+            "7b40692a-c9cd-4540-9e47-6942fb02c321",
+            "b5c37089-55a1-4cd5-81d4-1202bf2d649b",
+            "b9bc0425-8162-48b7-86e9-4d1b85bc0477",
+            "bb1fa551-7757-49d1-a3fd-be3aa9d6fa4c",
+            "bcc69398-dfb1-44a6-89b2-248b101c7035",
+            "bd4f1822-cb18-4929-a469-f378c5520214",
+            "a869566f-8a74-443d-a710-92cddbf206d1",
+            "a4fcfc21-bdb6-44dd-bbce-153ac073b49f",
+            "9da48765-df04-4164-a800-1ac9ef601f10",
+            "92803a46-5dbe-4db0-bd9f-b36dc7b63426",
+            "9589524c-9ee6-4b20-86b2-9a715a8878f7",
+            "9608be0e-147f-4302-9d99-4b95407dd19a",
+            "970ecb86-18be-45c2-85be-15bdc7cfc358",
+            "847d86f5-65c6-4f68-b5a7-ed0c8de895f4",
+            "8d12964e-61a6-480f-bf62-e095950720a3",
+            "971e23ef-f40f-4f50-aa9f-ba5ccf4e6d91",
+            "8a9c8f92-d732-4b5d-bbc2-e31e758b530e",
+            "99d2b728-2c5d-47da-a42a-ccd1b8949525",
+            "9a457867-09f2-4fc7-9258-91359f3a74f5",
+            "869b0b40-e4c8-404e-8648-0b4ec86a55ed",
+            "9f270605-375b-4f31-a3fd-6fa7d5c4cb98",
+            "a29b9402-f55f-4650-b520-c1a35751424e",
+            "a3092524-b7af-4bb3-b85a-bbbdaef37a5f",
+            "a43b5ec1-bc33-4130-ba6e-0d3141d22d14",
+            "bedaf17e-a054-4973-b2f6-71140fec4cbb",
+            "fc2a85fc-690c-4e44-8c07-3e60137b8a58",
+            "e8e6fd4f-e3d3-4012-9645-adc0816a2bbb",
+            "e5b91554-215a-41b9-8974-e921044b2081",
+            "e54077f4-c233-415f-8cd4-e32aaab4a86d",
+            "e51888ca-756f-4b6f-a00e-1417ffcc8d0a",
+            "e3da0adb-f7c4-430d-ac57-7b7c47367328",
+            "ddf046b5-50ac-4af6-9e96-ac07b26ebfb6",
+            "dcc5d1ff-675d-44f6-8411-88cb6dc513f1",
+            "dbb075b3-a4cf-46ca-ae81-db8a8fee0a20",
+            "ec1f8e58-b184-496c-a9aa-678876d9dc7b",
+            "ec4172f6-8262-4146-8924-19a6b37e9f4e",
+            "f082d3be-6633-4c32-a7ea-870edac5aeb9",
+            "fa3112dd-e6ec-4406-8cbd-9c2bc9f1221d",
+            "f9417583-4d74-46e4-8472-9365bc694297",
+            "f5911e24-699d-4cc1-a1cf-735d0f362e59",
+            "f53c019a-7478-40ab-847b-75f74483cae0",
+            "f5002235-3248-453d-93b8-b96736bb4712",
+            "f243c055-9657-4e64-8e64-492d27f03e1f",
+            "f1eab776-645c-42d1-b640-244cbf4a590d",
+            "ff2f2dc7-aa47-4ec7-b16a-afeb405a66e8",
+            "db856d1f-deac-4797-88a4-2f6310037dfd",
+            "db6ad89c-2c33-4c35-b57e-f1df7ed97966",
+            "c8906347-17c6-4712-9e4f-b57fb8e591ac",
+            "c83937d2-7211-4223-a1fe-dc583236f38a",
+            "c80abf9a-253e-4ec3-ad3a-5fc655355ff1",
+            "c65c5160-1eeb-4ffe-bf59-891e4eb68579",
+            "c4dbc40a-3f0c-484c-a406-035e9b8eab24",
+            "c23a06b2-9fc7-49ed-9b34-05e012cdd19a",
+            "c11ca766-d7e2-4d88-b7f7-6bf9c296ab24",
+            "c026c669-6f4d-4131-aa85-3e8740becfc3",
+            "c94a0769-2ea6-42bb-9e50-d766080e1bd8",
+            "cdcc1402-4bae-4552-b07c-62f70590d263",
+            "ceeb091a-405b-40b0-a436-3337d90859a2",
+            "d89eac1b-d042-485b-9f92-7e20aa5bf337",
+            "d807b4a9-f957-444e-ab8e-2ea76a11cc17",
+            "d5eb5c07-2a2e-4312-ae4b-d2c393400d06",
+            "d5b52d31-5dee-4f0b-9fa8-3c41c76c0063",
+            "d48fe070-aaf4-46cc-8eb6-4471b110c4b9",
+            "d43820d9-01ce-480a-aca4-3231e1ab24a5",
+            "d1ffc786-4077-4deb-9a3f-a7ef8a119165",
+            "d189bd84-f8d8-49a1-ba5b-929e717b7a15",
+            "bf95781c-7d08-4afb-b3c1-8d1791832b97",
+            "77b8b06f-c84f-47d4-b0ac-a9af136178ed",
+            "01078398-a4ae-45b8-81df-75c2c950a05e",
+            "2282102c-cca7-46bd-b3b3-07c850bda822",
+            "222dbb63-3e42-4bd8-9528-216dd1f82ffb",
+            "21f7d48b-7f70-4a34-8960-4d1320b28fc2",
+            "21144d8d-c943-4130-8349-6e768220cfc9",
+            "1f710a58-25f6-4f40-aab1-efa9c88874c5",
+            "1f67cb6d-926b-4af5-877e-73d3050d4684",
+            "1e9a0bcc-4211-4ec4-8e93-6cc275dab6db",
+            "1e866995-6fec-452e-81ba-1e8f8594f4ea",
+            "2330b737-ee21-4c36-a282-e3730553d457",
+            "23dfa792-591a-4f55-99ae-1c34180b22c8",
+            "31bfc2a7-3ed7-467a-a46e-15464c3ab44c",
+            "31a5f285-37fc-4038-a61f-19b4c43050fa",
+            "30fc3451-ad90-4603-b33e-4606c4783ba5",
+            "2f6ee5c4-671e-46a1-86a2-2658c609246d",
+            "2dd524ca-1c99-4a3d-bd6c-44a01279eb7f",
+            "2d5e9fc7-5eb0-4e5e-ba5d-cd0f31ed7fe5",
+            "27dc641b-d670-458a-a9aa-a19f8314465d",
+            "25667c9b-98bb-4e42-826d-d97d3a2c74ea",
+            "1e8565aa-b9f2-4b41-9578-22e4c2a5436b",
+            "1cb060d9-d088-4ce3-b7f9-d7f29d589faf",
+            "06af14b9-161b-4d47-bf84-f028fe2a39ca",
+            "06124772-8d53-412a-b2b1-c2fac5c66e7d",
+            "0576f721-9be1-4f9d-b296-6cb4627caf51",
+            "04bd6f98-7896-4cbf-8812-2082c786a497",
+            "036b16db-e20b-4b51-a0bf-e3ecfb5b5e26",
+            "02efdfd7-887f-45d2-bf7b-c8bc5698dfb0",
+            "01f6fc76-20b8-4de8-a8bd-19b19172d011",
+            "01206a9d-7c9d-4b43-ab2d-ccf1822b7b17",
+            "0993071e-dafa-49fb-8351-e7fa2b0d6aa8",
+            "0b47b11d-d98d-4e5b-8b39-4eb176843ba2",
+            "1610d344-22f1-498c-96be-00b4528afb66",
+            "15e7e8bf-dbd9-4e72-bb3a-585fa509da32",
+            "15464275-f27a-4c8e-b11a-474df3f4f8f0",
+            "13ed1e64-45a2-4022-b780-4d7535a6c2ba",
+            "13a0a700-21fb-42f8-9435-b3115a3f3541",
+            "139c7833-9ca9-47c4-a9b5-c03bd8d34f62",
+            "13169c98-ea9c-4055-b9aa-045f4a3b51e3",
+            "0e001f7d-8448-4ca3-9442-c2e3423894cb",
+            "31c0cea6-9d6b-45fb-be0d-6cec0c3faffa",
+            "3238d1e7-a0d6-4a08-9c80-c0584b02a6bd",
+            "33919e7d-e394-4b2a-9f5c-c4934e94555c",
+            "633d7ddf-c346-42c1-a5d6-9666f2a05e49",
+            "629e1cf8-eb2e-482e-a933-2a45a1ba4306",
+            "5e24270b-d52d-436a-aa1f-e7e4946bdafe",
+            "5bd04a9d-76a9-40c3-8890-3f4231372e65",
+            "5b850aee-4ee8-43dd-8e6d-054f4d1666e1",
+            "5ad5712d-30c5-488f-82f2-42faace9e07a",
+            "58bba60a-6d41-43d8-ba3e-58bd25de62d4",
+            "5852f4f5-40f0-41b8-a594-9417d8332b1d",
+            "66011c02-3adb-460b-b20b-98cc0bc6e55c",
+            "683ca5f4-e633-4d40-b3c0-068c7cf8f4fb",
+            "76b60daf-0df0-4855-a576-be5cb40e61a1",
+            "7149f02d-a4bf-44ca-a571-7a3eafa3b8b6",
+            "6d764e44-57b6-46ac-90b2-1bb9de6e3e6e",
+            "6d74d6f6-7717-4827-aa3e-de0d2b0b9129",
+            "6bd79f05-d56d-469d-a657-978d588c39fc",
+            "6b59c0ef-4973-4766-85c9-7a04ae185204",
+            "6b382135-0a8c-4dba-b225-230a83940825",
+            "6b161c1c-20f1-4e47-a951-d6cb48c7398a",
+            "56be6b0c-365c-4741-a60f-84743133a55a",
+            "5665cd78-b3e5-4627-9d92-214c2d317e47",
+            "3bcd5433-a359-4252-b503-c4574c1f02be",
+            "3b3472f0-374a-495e-a175-ebee3de910a7",
+            "3aa4a76f-2c49-436a-89df-20151640da8a",
+            "3a66bf02-7891-4bda-b1cb-9dd000895c52",
+            "3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d",
+            "37770c9d-2600-44f9-aecf-436958019de8",
+            "36d54726-10e7-4691-8023-546c9b28923b",
+            "34a1c10a-a086-47b2-ac7f-994808188a63",
+            "45ce6fec-ae6d-4af6-bace-2f5a06db11db",
+            "46442df4-6ac4-4b6a-96e6-45e92dd7949e",
+            "557c467d-243c-4179-9fc9-6256f3cc071a",
+            "4ec1cf22-63bf-404c-b094-98e7c14892d4",
+            "4e7f25f5-47a1-496c-a3e7-ab4b06a03d4f",
+            "4cb96c41-ed6c-4364-9f3d-abf1552ad9f2",
+            "4b087341-f8b8-45ad-b3c5-ec579d0cc954",
+            "4ac81312-f142-4fdf-b461-0ed989b070c1",
+            "493bdf6a-3596-4f16-ac67-de8372682370",
+            "492bafd5-851f-45ed-9d17-126ac4d43e6a",
+            "7727645c-ac96-4314-93d4-fe0ef83487cc"
+        ]
+    },
     "6e3caf4b-42c0-461a-bc7a-f0ed50b0c25d": {
         "name": "Some Dude",
         "avatar": "https://avatars.steamstatic.com/131256864516e08cf9e689f5c6132b25e77366a6_full.jpg",
@@ -377352,7 +377599,7 @@ var userData =
             "rating": 92.795
         },
         "completions": {
-            "rank": 1339,
+            "rank": 1340,
             "count": 4
         },
         "steamId": "76561199472688806",
@@ -377847,11 +378094,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/0129ebaaf7b410ae74fb59311631a3b830d5e2c1_full.jpg",
         "points": 100,
         "skill": {
-            "rank": 2105,
+            "rank": 2106,
             "rating": 77.7995
         },
         "completions": {
-            "rank": 1349,
+            "rank": 1350,
             "count": 4
         },
         "steamId": "76561198428261375",
@@ -378386,7 +378633,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/cacc5cc3338b404ac0b470afff1c72c7d3bbec2f_full.jpg",
         "points": 100,
         "skill": {
-            "rank": 2056,
+            "rank": 2059,
             "rating": 81.4046
         },
         "completions": {
@@ -378981,11 +379228,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b83fe9ea64a28553401ec2513a07237982113bd0_full.jpg",
         "points": 100,
         "skill": {
-            "rank": 2019,
+            "rank": 2020,
             "rating": 85.8302
         },
         "completions": {
-            "rank": 1380,
+            "rank": 1381,
             "count": 4
         },
         "steamId": "76561199275467811",
@@ -379263,7 +379510,7 @@ var userData =
             "rating": 88.951
         },
         "completions": {
-            "rank": 1386,
+            "rank": 1387,
             "count": 4
         },
         "steamId": "76561198062811472",
@@ -379474,7 +379721,7 @@ var userData =
             "rating": 94.6
         },
         "completions": {
-            "rank": 1387,
+            "rank": 1388,
             "count": 4
         },
         "steamId": "76561199053418371",
@@ -379580,7 +379827,7 @@ var userData =
             "rating": 92.0755
         },
         "completions": {
-            "rank": 1405,
+            "rank": 1406,
             "count": 4
         },
         "steamId": "76561198000030995",
@@ -379865,7 +380112,7 @@ var userData =
             "rating": 95.745
         },
         "completions": {
-            "rank": 1241,
+            "rank": 1242,
             "count": 5
         },
         "steamId": "76561199767736362",
@@ -380011,7 +380258,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/e8ae2dee43fcee9d264f0b5470a2463ebc996ef7_full.jpg",
         "points": 100,
         "skill": {
-            "rank": 2036,
+            "rank": 2037,
             "rating": 83.7557
         },
         "completions": {
@@ -380126,7 +380373,7 @@ var userData =
         "avatar": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/d0/d0ba9f5e37e73916fd3e0a6d2b47ae09b1ee644d_full.jpg",
         "points": 100,
         "skill": {
-            "rank": 2059,
+            "rank": 2062,
             "rating": 80.9046
         },
         "completions": {
@@ -380725,7 +380972,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/403d9adcf979660d01f019f4e00d115dba0fb833_full.jpg",
         "points": 95,
         "skill": {
-            "rank": 2039,
+            "rank": 2041,
             "rating": 83.4155
         },
         "completions": {
@@ -380931,7 +381178,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f097e084eb25152d2fa0b593c9dca9bd060d125f_full.jpg",
         "points": 95,
         "skill": {
-            "rank": 2020,
+            "rank": 2021,
             "rating": 85.6705
         },
         "completions": {
@@ -381063,7 +381310,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/752752cd98b821f50f2392ed0b8fa528d526c536_full.jpg",
         "points": 95,
         "skill": {
-            "rank": 2032,
+            "rank": 2033,
             "rating": 84.6229
         },
         "steamId": "76561199093426206",
@@ -381553,7 +381800,7 @@ var userData =
             "rating": 90.15
         },
         "completions": {
-            "rank": 1318,
+            "rank": 1319,
             "count": 4
         },
         "steamId": "76561198400789523",
@@ -381947,7 +382194,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9b9817ec21d0bbf5b889a9b6f08763e1cb42ef9f_full.jpg",
         "points": 95,
         "skill": {
-            "rank": 2042,
+            "rank": 2044,
             "rating": 82.9035
         },
         "completions": {
@@ -382283,220 +382530,6 @@ var userData =
             "00ba2cbf-b243-4444-8958-f665c98972b6"
         ]
     },
-    "67b0dc98-e809-4b96-93d4-e141b15d5494": {
-        "name": "GrumpyJak908TTV",
-        "avatar": "https://avatars.steamstatic.com/9369852486ef1143d9453f0164c8ef35a7103a48_full.jpg",
-        "points": 95,
-        "skill": {
-            "rank": 2060,
-            "rating": 80.8302
-        },
-        "completions": {
-            "rank": 966,
-            "count": 7
-        },
-        "steamId": "76561198382435358",
-        "retroId": "GrumpyJak908TTV",
-        "gamesPoints": {
-            "511d2ddd-c6b1-48ec-9ec2-f5597b3f131c": {
-                "points": 15
-            },
-            "0a7ffb40-c98b-4478-a42e-2fce0cd90d95": {
-                "points": 10
-            },
-            "68a54e83-a273-4b5f-967e-972175999a3e": {
-                "points": 10
-            },
-            "ac228995-b1eb-4a4f-bec5-d58cd2ee776f": {
-                "points": 10
-            },
-            "9885e972-2a91-4391-88dc-13c67f0a3c01": {
-                "points": 10
-            },
-            "03627781-543e-4d33-bf1e-bc2e53088083": {
-                "points": 10
-            },
-            "f11fa5a4-7c04-4cca-8c15-0f03abf8ede1": {
-                "points": 5
-            },
-            "40849373-5f26-4115-93eb-e2645185480f": {
-                "points": 5
-            },
-            "4597fd09-c43c-4b7a-9a1b-14993eb01d70": {
-                "points": 5
-            },
-            "43ddf3a2-9905-4c4f-ae0b-01e761e1372a": {
-                "points": 5
-            },
-            "d227fc8d-cfc0-481f-b58c-266c95a927fd": {
-                "points": 5
-            },
-            "e5a1b221-67c4-4ade-9e29-fa1a3e072e6d": {
-                "points": 5
-            }
-        },
-        "gamesNoPoints": [
-            "a869566f-8a74-443d-a710-92cddbf206d1",
-            "a4fcfc21-bdb6-44dd-bbce-153ac073b49f",
-            "970ecb86-18be-45c2-85be-15bdc7cfc358",
-            "ac0fab33-fa22-44be-adec-d3614e5192c7",
-            "acb39d1f-e5d3-4aff-8c87-445e68e33eb6",
-            "b2ca529b-1661-4bf7-849e-f95efe3859fd",
-            "bedaf17e-a054-4973-b2f6-71140fec4cbb",
-            "bd4f1822-cb18-4929-a469-f378c5520214",
-            "bcc69398-dfb1-44a6-89b2-248b101c7035",
-            "bb1fa551-7757-49d1-a3fd-be3aa9d6fa4c",
-            "b9bc0425-8162-48b7-86e9-4d1b85bc0477",
-            "b5c37089-55a1-4cd5-81d4-1202bf2d649b",
-            "b97a37a4-4aad-4e01-99e2-1c8bdb2fc5f5",
-            "b94450d9-99a1-4139-abca-8cbb86493535",
-            "a43b5ec1-bc33-4130-ba6e-0d3141d22d14",
-            "a3092524-b7af-4bb3-b85a-bbbdaef37a5f",
-            "8d12964e-61a6-480f-bf62-e095950720a3",
-            "845397fe-4f40-422c-b735-f6a8ca724d7d",
-            "8a9c8f92-d732-4b5d-bbc2-e31e758b530e",
-            "869b0b40-e4c8-404e-8648-0b4ec86a55ed",
-            "85e5d2d8-bdd0-4df3-8a60-8bc6d01ac0d5",
-            "847d86f5-65c6-4f68-b5a7-ed0c8de895f4",
-            "81ce0fce-af1d-4ab9-bdce-2bb1c62554b7",
-            "7b40692a-c9cd-4540-9e47-6942fb02c321",
-            "8fa87bf9-55df-48bd-8412-f9cb9094f7ec",
-            "92803a46-5dbe-4db0-bd9f-b36dc7b63426",
-            "a29b9402-f55f-4650-b520-c1a35751424e",
-            "9f270605-375b-4f31-a3fd-6fa7d5c4cb98",
-            "9da48765-df04-4164-a800-1ac9ef601f10",
-            "9a457867-09f2-4fc7-9258-91359f3a74f5",
-            "99d2b728-2c5d-47da-a42a-ccd1b8949525",
-            "971e23ef-f40f-4f50-aa9f-ba5ccf4e6d91",
-            "9608be0e-147f-4302-9d99-4b95407dd19a",
-            "9589524c-9ee6-4b20-86b2-9a715a8878f7",
-            "77b8b06f-c84f-47d4-b0ac-a9af136178ed",
-            "fc2a85fc-690c-4e44-8c07-3e60137b8a58",
-            "e8e6fd4f-e3d3-4012-9645-adc0816a2bbb",
-            "e5b91554-215a-41b9-8974-e921044b2081",
-            "e54077f4-c233-415f-8cd4-e32aaab4a86d",
-            "e51888ca-756f-4b6f-a00e-1417ffcc8d0a",
-            "e3da0adb-f7c4-430d-ac57-7b7c47367328",
-            "ddf046b5-50ac-4af6-9e96-ac07b26ebfb6",
-            "dcc5d1ff-675d-44f6-8411-88cb6dc513f1",
-            "dbb075b3-a4cf-46ca-ae81-db8a8fee0a20",
-            "ec1f8e58-b184-496c-a9aa-678876d9dc7b",
-            "ec4172f6-8262-4146-8924-19a6b37e9f4e",
-            "f082d3be-6633-4c32-a7ea-870edac5aeb9",
-            "fa3112dd-e6ec-4406-8cbd-9c2bc9f1221d",
-            "f9417583-4d74-46e4-8472-9365bc694297",
-            "f5911e24-699d-4cc1-a1cf-735d0f362e59",
-            "f53c019a-7478-40ab-847b-75f74483cae0",
-            "f5002235-3248-453d-93b8-b96736bb4712",
-            "f243c055-9657-4e64-8e64-492d27f03e1f",
-            "f1eab776-645c-42d1-b640-244cbf4a590d",
-            "ff2f2dc7-aa47-4ec7-b16a-afeb405a66e8",
-            "db856d1f-deac-4797-88a4-2f6310037dfd",
-            "db6ad89c-2c33-4c35-b57e-f1df7ed97966",
-            "c8906347-17c6-4712-9e4f-b57fb8e591ac",
-            "c83937d2-7211-4223-a1fe-dc583236f38a",
-            "c80abf9a-253e-4ec3-ad3a-5fc655355ff1",
-            "c65c5160-1eeb-4ffe-bf59-891e4eb68579",
-            "c4dbc40a-3f0c-484c-a406-035e9b8eab24",
-            "c23a06b2-9fc7-49ed-9b34-05e012cdd19a",
-            "c11ca766-d7e2-4d88-b7f7-6bf9c296ab24",
-            "c026c669-6f4d-4131-aa85-3e8740becfc3",
-            "c94a0769-2ea6-42bb-9e50-d766080e1bd8",
-            "cdcc1402-4bae-4552-b07c-62f70590d263",
-            "ceeb091a-405b-40b0-a436-3337d90859a2",
-            "d89eac1b-d042-485b-9f92-7e20aa5bf337",
-            "d807b4a9-f957-444e-ab8e-2ea76a11cc17",
-            "d5eb5c07-2a2e-4312-ae4b-d2c393400d06",
-            "d5b52d31-5dee-4f0b-9fa8-3c41c76c0063",
-            "d48fe070-aaf4-46cc-8eb6-4471b110c4b9",
-            "d43820d9-01ce-480a-aca4-3231e1ab24a5",
-            "d1ffc786-4077-4deb-9a3f-a7ef8a119165",
-            "d189bd84-f8d8-49a1-ba5b-929e717b7a15",
-            "bf95781c-7d08-4afb-b3c1-8d1791832b97",
-            "3238d1e7-a0d6-4a08-9c80-c0584b02a6bd",
-            "2330b737-ee21-4c36-a282-e3730553d457",
-            "2282102c-cca7-46bd-b3b3-07c850bda822",
-            "222dbb63-3e42-4bd8-9528-216dd1f82ffb",
-            "21f7d48b-7f70-4a34-8960-4d1320b28fc2",
-            "21144d8d-c943-4130-8349-6e768220cfc9",
-            "1f710a58-25f6-4f40-aab1-efa9c88874c5",
-            "1f67cb6d-926b-4af5-877e-73d3050d4684",
-            "1e9a0bcc-4211-4ec4-8e93-6cc275dab6db",
-            "23dfa792-591a-4f55-99ae-1c34180b22c8",
-            "25667c9b-98bb-4e42-826d-d97d3a2c74ea",
-            "31c0cea6-9d6b-45fb-be0d-6cec0c3faffa",
-            "31bfc2a7-3ed7-467a-a46e-15464c3ab44c",
-            "31a5f285-37fc-4038-a61f-19b4c43050fa",
-            "30fc3451-ad90-4603-b33e-4606c4783ba5",
-            "2f6ee5c4-671e-46a1-86a2-2658c609246d",
-            "2dd524ca-1c99-4a3d-bd6c-44a01279eb7f",
-            "2d5e9fc7-5eb0-4e5e-ba5d-cd0f31ed7fe5",
-            "27dc641b-d670-458a-a9aa-a19f8314465d",
-            "1e866995-6fec-452e-81ba-1e8f8594f4ea",
-            "1e8565aa-b9f2-4b41-9578-22e4c2a5436b",
-            "1cb060d9-d088-4ce3-b7f9-d7f29d589faf",
-            "06af14b9-161b-4d47-bf84-f028fe2a39ca",
-            "06124772-8d53-412a-b2b1-c2fac5c66e7d",
-            "0576f721-9be1-4f9d-b296-6cb4627caf51",
-            "04bd6f98-7896-4cbf-8812-2082c786a497",
-            "036b16db-e20b-4b51-a0bf-e3ecfb5b5e26",
-            "02efdfd7-887f-45d2-bf7b-c8bc5698dfb0",
-            "01f6fc76-20b8-4de8-a8bd-19b19172d011",
-            "01206a9d-7c9d-4b43-ab2d-ccf1822b7b17",
-            "0993071e-dafa-49fb-8351-e7fa2b0d6aa8",
-            "0b47b11d-d98d-4e5b-8b39-4eb176843ba2",
-            "1610d344-22f1-498c-96be-00b4528afb66",
-            "15e7e8bf-dbd9-4e72-bb3a-585fa509da32",
-            "15464275-f27a-4c8e-b11a-474df3f4f8f0",
-            "13ed1e64-45a2-4022-b780-4d7535a6c2ba",
-            "13a0a700-21fb-42f8-9435-b3115a3f3541",
-            "139c7833-9ca9-47c4-a9b5-c03bd8d34f62",
-            "13169c98-ea9c-4055-b9aa-045f4a3b51e3",
-            "0e001f7d-8448-4ca3-9442-c2e3423894cb",
-            "01078398-a4ae-45b8-81df-75c2c950a05e",
-            "7727645c-ac96-4314-93d4-fe0ef83487cc",
-            "633d7ddf-c346-42c1-a5d6-9666f2a05e49",
-            "629e1cf8-eb2e-482e-a933-2a45a1ba4306",
-            "5e57393b-c95a-44c5-807b-ed0c8db8066a",
-            "5e24270b-d52d-436a-aa1f-e7e4946bdafe",
-            "5bd04a9d-76a9-40c3-8890-3f4231372e65",
-            "5b850aee-4ee8-43dd-8e6d-054f4d1666e1",
-            "5ad5712d-30c5-488f-82f2-42faace9e07a",
-            "58bba60a-6d41-43d8-ba3e-58bd25de62d4",
-            "66011c02-3adb-460b-b20b-98cc0bc6e55c",
-            "683ca5f4-e633-4d40-b3c0-068c7cf8f4fb",
-            "76b60daf-0df0-4855-a576-be5cb40e61a1",
-            "7149f02d-a4bf-44ca-a571-7a3eafa3b8b6",
-            "6d764e44-57b6-46ac-90b2-1bb9de6e3e6e",
-            "6d74d6f6-7717-4827-aa3e-de0d2b0b9129",
-            "6bd79f05-d56d-469d-a657-978d588c39fc",
-            "6b59c0ef-4973-4766-85c9-7a04ae185204",
-            "6b382135-0a8c-4dba-b225-230a83940825",
-            "6b161c1c-20f1-4e47-a951-d6cb48c7398a",
-            "5852f4f5-40f0-41b8-a594-9417d8332b1d",
-            "56be6b0c-365c-4741-a60f-84743133a55a",
-            "5665cd78-b3e5-4627-9d92-214c2d317e47",
-            "3bcd5433-a359-4252-b503-c4574c1f02be",
-            "3b3472f0-374a-495e-a175-ebee3de910a7",
-            "3aa4a76f-2c49-436a-89df-20151640da8a",
-            "3a66bf02-7891-4bda-b1cb-9dd000895c52",
-            "3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d",
-            "37770c9d-2600-44f9-aecf-436958019de8",
-            "36d54726-10e7-4691-8023-546c9b28923b",
-            "34a1c10a-a086-47b2-ac7f-994808188a63",
-            "45ce6fec-ae6d-4af6-bace-2f5a06db11db",
-            "46442df4-6ac4-4b6a-96e6-45e92dd7949e",
-            "557c467d-243c-4179-9fc9-6256f3cc071a",
-            "4ec1cf22-63bf-404c-b094-98e7c14892d4",
-            "4e7f25f5-47a1-496c-a3e7-ab4b06a03d4f",
-            "4cb96c41-ed6c-4364-9f3d-abf1552ad9f2",
-            "4b087341-f8b8-45ad-b3c5-ec579d0cc954",
-            "4ac81312-f142-4fdf-b461-0ed989b070c1",
-            "493bdf6a-3596-4f16-ac67-de8372682370",
-            "492bafd5-851f-45ed-9d17-126ac4d43e6a",
-            "33919e7d-e394-4b2a-9f5c-c4934e94555c"
-        ]
-    },
     "7334eb5f-6fba-44b2-b094-8a5151a1aaa4": {
         "name": "Lettever",
         "avatar": "https://avatars.steamstatic.com/b448c559d589cd171f49b3a24772b0a8955de10d_full.jpg",
@@ -382627,7 +382660,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/c84c02de182b3c48cd6996073d955c6d3a8f9312_full.jpg",
         "points": 95,
         "skill": {
-            "rank": 2023,
+            "rank": 2024,
             "rating": 85.2205
         },
         "completions": {
@@ -383038,7 +383071,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/dddc65430432d7ef1403e826a2c74e69279e3890_full.jpg",
         "points": 95,
         "skill": {
-            "rank": 2091,
+            "rank": 2093,
             "rating": 78.5131
         },
         "completions": {
@@ -383546,7 +383579,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/513e89d89c7057b28285f540b5c9387a3ac2815f_full.jpg",
         "points": 95,
         "skill": {
-            "rank": 2043,
+            "rank": 2045,
             "rating": 82.9035
         },
         "completions": {
@@ -383900,7 +383933,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/0b608343fb08eab78914d79c1d9e78c717df6845_full.jpg",
         "points": 95,
         "skill": {
-            "rank": 2096,
+            "rank": 2097,
             "rating": 78.0631
         },
         "completions": {
@@ -383997,7 +384030,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/661db3a1ff611c7c3da9af36ee758a3f1b3744cb_full.jpg",
         "points": 95,
         "skill": {
-            "rank": 2048,
+            "rank": 2051,
             "rating": 82.4035
         },
         "completions": {
@@ -384063,7 +384096,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/97e463a36f2693f6158631fb69c4074694019c20_full.jpg",
         "points": 95,
         "skill": {
-            "rank": 2106,
+            "rank": 2107,
             "rating": 77.2203
         },
         "completions": {
@@ -384158,6 +384191,119 @@ var userData =
             "56be6b0c-365c-4741-a60f-84743133a55a",
             "6bc41790-c17f-416a-b1d8-2422f76c303c",
             "f5002235-3248-453d-93b8-b96736bb4712"
+        ]
+    },
+    "defc0fb4-a29e-43d3-90d8-933b87253435": {
+        "name": "bekonek09",
+        "avatar": "https://avatars.steamstatic.com/3e7fa82d331c950cc2dffca68c4e0f723849cff0_full.jpg",
+        "points": 95,
+        "skill": {
+            "rank": 2048,
+            "rating": 82.5874
+        },
+        "completions": {
+            "rank": 1422,
+            "count": 4
+        },
+        "steamId": "76561199274214812",
+        "retroId": "bekonek09",
+        "gamesPoints": {
+            "1e866995-6fec-452e-81ba-1e8f8594f4ea": {
+                "points": 10
+            },
+            "76ee4be2-007a-4df5-a452-a4fb040553e1": {
+                "points": 10
+            },
+            "68a54e83-a273-4b5f-967e-972175999a3e": {
+                "points": 10
+            },
+            "7d99fc2d-2728-454e-a8e7-8d173f0f710c": {
+                "points": 10
+            },
+            "50d89c40-3346-4ec2-a83e-6417c8630b72": {
+                "points": 10
+            },
+            "d807b4a9-f957-444e-ab8e-2ea76a11cc17": {
+                "points": 5
+            },
+            "35d705c9-5dc5-4857-a35e-998da34bd760": {
+                "points": 5
+            },
+            "7632d9d3-8d02-4af6-932c-0d7b59842e48": {
+                "points": 5
+            },
+            "21144d8d-c943-4130-8349-6e768220cfc9": {
+                "points": 5
+            },
+            "28f8bdc8-7a44-48f2-932e-47c58e57bff3": {
+                "points": 5
+            },
+            "f2571e56-0b55-472d-a318-9c8775c4c5eb": {
+                "points": 5
+            },
+            "2122531e-7f5a-4c96-a329-28c3f12aa94d": {
+                "points": 5
+            },
+            "15d4f1f5-106c-4f0f-88fd-2447c5c311f2": {
+                "points": 5
+            },
+            "ec1f8e58-b184-496c-a9aa-678876d9dc7b": {
+                "points": 5
+            }
+        },
+        "gamesNoPoints": [
+            "dcc5d1ff-675d-44f6-8411-88cb6dc513f1",
+            "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
+            "99d2b728-2c5d-47da-a42a-ccd1b8949525",
+            "989b037e-7746-45a3-bf50-e86c190192a0",
+            "8d2a6abf-3307-40f4-9156-f3ae3a52aa5c",
+            "85e5d2d8-bdd0-4df3-8a60-8bc6d01ac0d5",
+            "790590f1-b29b-4357-8e0f-51df2dde00ab",
+            "f51f5319-dff5-4b08-a1d1-65fd8e8e4e82",
+            "fc2a85fc-690c-4e44-8c07-3e60137b8a58",
+            "a5252cda-034d-4ec4-8ccc-029817aef04a",
+            "ac228995-b1eb-4a4f-bec5-d58cd2ee776f",
+            "b6d65b4d-43e0-4547-9439-810f581b01fb",
+            "dc7b88d0-c4af-4807-b8bb-b96a5889eaa0",
+            "d89eac1b-d042-485b-9f92-7e20aa5bf337",
+            "e7b09b01-e52f-443e-97a3-cd1aac854b3f",
+            "d5b52d31-5dee-4f0b-9fa8-3c41c76c0063",
+            "c9dda468-5ade-4cbf-9ed2-3bdd3a0d5e68",
+            "ea5c1827-79de-466d-82aa-f5b5e256c524",
+            "c835878a-f73e-4049-9eb2-7653c5525767",
+            "bedaf17e-a054-4973-b2f6-71140fec4cbb",
+            "b8a5558a-2545-458f-947c-230aad511953",
+            "b895c098-e2b1-4073-ba4c-e55fbd50d2b9",
+            "c98bced4-e6d7-4034-8e85-5208d1487f8d",
+            "71e93a1b-1e24-484c-8aaa-1685908ea0b4",
+            "374d4bf9-c2f8-4032-aa54-5c11194287ab",
+            "31bfc2a7-3ed7-467a-a46e-15464c3ab44c",
+            "2f6ee5c4-671e-46a1-86a2-2658c609246d",
+            "2ede7bcf-66b2-4531-b396-c351f063e4ba",
+            "2c48916a-d8e6-45ba-a990-3bc55ea15355",
+            "222dbb63-3e42-4bd8-9528-216dd1f82ffb",
+            "22177e06-2002-488a-8c90-fe3ff3849647",
+            "00e18e29-db63-44a2-964a-2d51771a5ae3",
+            "2105b7d4-3612-4e55-9fff-765a7c986854",
+            "1f67cb6d-926b-4af5-877e-73d3050d4684",
+            "172a248a-1d49-4380-80a8-3810c340252d",
+            "0993071e-dafa-49fb-8351-e7fa2b0d6aa8",
+            "3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d",
+            "3dd5dd44-94e6-4a79-b067-5890cd6f4d73",
+            "4217e27f-a6c9-4389-b219-8711a25b0886",
+            "6b161c1c-20f1-4e47-a951-d6cb48c7398a",
+            "640ccbd6-4937-4cf1-a7ea-1f7dde259c8c",
+            "5e9eb60f-5d3c-499e-826d-738ec2860a03",
+            "58bba60a-6d41-43d8-ba3e-58bd25de62d4",
+            "58025692-ffe1-4996-8bae-dade878e8868",
+            "56d0314e-a40a-4024-98d0-e05bb742ee6a",
+            "56be6b0c-365c-4741-a60f-84743133a55a",
+            "557c467d-243c-4179-9fc9-6256f3cc071a",
+            "4ebd3f97-a120-4961-89f4-ea1bd3de16cc",
+            "4bee903a-79bf-4992-ad58-5def2d3aa99f",
+            "4ae515b7-97b6-40a6-98d5-9822fa31de98",
+            "4597fd09-c43c-4b7a-9a1b-14993eb01d70",
+            "02efdfd7-887f-45d2-bf7b-c8bc5698dfb0"
         ]
     },
     "e7176142-fdef-467d-847d-cc4fe59bde77": {
@@ -384275,7 +384421,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/bf3ce18f689e2b9396c7be1809644ec1190ae9f8_full.jpg",
         "points": 95,
         "skill": {
-            "rank": 2120,
+            "rank": 2121,
             "rating": 75.7203
         },
         "steamId": "76561198826003277",
@@ -384515,7 +384661,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6796cf53d1b12f7e70b34f2d02f69a41e1de3d81_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2035,
+            "rank": 2036,
             "rating": 83.795
         },
         "completions": {
@@ -384646,7 +384792,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/46def3165d6dc90d316b540906436c574a8505bc_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2033,
+            "rank": 2034,
             "rating": 84.4755
         },
         "completions": {
@@ -384797,7 +384943,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/e9c8e1559c68c53c5775fc6cdfb67ee0da47b390_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2114,
+            "rank": 2115,
             "rating": 76.3302
         },
         "completions": {
@@ -384867,7 +385013,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f38653333b4803ae16c44d624d7a5028d730716a_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2021,
+            "rank": 2022,
             "rating": 85.6
         },
         "completions": {
@@ -385175,7 +385321,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2c9f9121bda50b9bfa9427ed407279cf3fb7d30c_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2092,
+            "rank": 2094,
             "rating": 78.501
         },
         "completions": {
@@ -385218,7 +385364,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f3ba85215e183130c99b08340ca5290ceef1dd66_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2026,
+            "rank": 2027,
             "rating": 85.1
         },
         "completions": {
@@ -385594,11 +385740,11 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/5f6f18d72cd3351ec6dc82288be39aa8ba737187_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2024,
+            "rank": 2025,
             "rating": 85.195
         },
         "completions": {
-            "rank": 1300,
+            "rank": 1301,
             "count": 4
         },
         "steamId": "76561198449319082",
@@ -385655,7 +385801,7 @@ var userData =
             "rating": 88.05
         },
         "completions": {
-            "rank": 1302,
+            "rank": 1303,
             "count": 4
         },
         "steamId": "76561198116410525",
@@ -385833,7 +385979,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/782a4ac50013695d3fedad7032780e9b830f906a_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2052,
+            "rank": 2055,
             "rating": 81.94
         },
         "completions": {
@@ -385876,7 +386022,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/26151ad56b0029a604dfc7abd2d2611fdadf2bf1_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2049,
+            "rank": 2052,
             "rating": 82.1705
         },
         "completions": {
@@ -385984,7 +386130,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8d6c09d72d568880cfa478cd72b73f64affcbac9_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2053,
+            "rank": 2056,
             "rating": 81.6705
         },
         "completions": {
@@ -386094,7 +386240,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b33e7ded65f9a06a0990dbd06bfaf9e16127d311_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2044,
+            "rank": 2046,
             "rating": 82.89
         },
         "completions": {
@@ -386158,7 +386304,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a104f2923b6879f458dedc0a2bee74c5986e2a60_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2199,
+            "rank": 2200,
             "rating": 69.0618
         },
         "steamId": "76561198788947841",
@@ -386248,7 +386394,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9ef3c281a817dd1346935bb554e97963c8e7951f_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2127,
+            "rank": 2128,
             "rating": 75.4059
         },
         "completions": {
@@ -386337,7 +386483,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2066,
+            "rank": 2068,
             "rating": 80.1229
         },
         "completions": {
@@ -386435,7 +386581,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b5acfa1c6f8f13f0e81a951874716d87ba53c67a_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2064,
+            "rank": 2066,
             "rating": 80.451
         },
         "completions": {
@@ -386615,7 +386761,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/3b30fe6b8dfa367aaa69df5134071c6286a0b8fa_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2244,
+            "rank": 2245,
             "rating": 65.994
         },
         "completions": {
@@ -386733,7 +386879,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/11b746c71d4413b1327663f9cbac0c0d2aadf932_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2025,
+            "rank": 2026,
             "rating": 85.15
         },
         "completions": {
@@ -387244,7 +387390,7 @@ var userData =
             "rating": 87.55
         },
         "completions": {
-            "rank": 1384,
+            "rank": 1385,
             "count": 4
         },
         "steamId": "76561199163446484",
@@ -387631,7 +387777,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/4e4b2efeead1eb0c9d02eccd07313d3b90608520_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2200,
+            "rank": 2201,
             "rating": 69.0618
         },
         "completions": {
@@ -388053,7 +388199,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/4f2a770dbe3f8072b8859420c214dbe3f940447e_full.jpg",
         "points": 90,
         "skill": {
-            "rank": 2143,
+            "rank": 2144,
             "rating": 74.2216
         },
         "completions": {
@@ -388426,115 +388572,6 @@ var userData =
             "081c5f7d-b5c1-4f4d-9fa6-6eeafda71c20"
         ]
     },
-    "defc0fb4-a29e-43d3-90d8-933b87253435": {
-        "name": "bekonek09",
-        "avatar": "https://avatars.steamstatic.com/3e7fa82d331c950cc2dffca68c4e0f723849cff0_full.jpg",
-        "points": 90,
-        "skill": {
-            "rank": 2095,
-            "rating": 78.4155
-        },
-        "completions": {
-            "rank": 1422,
-            "count": 4
-        },
-        "steamId": "76561199274214812",
-        "retroId": "bekonek09",
-        "gamesPoints": {
-            "68a54e83-a273-4b5f-967e-972175999a3e": {
-                "points": 10
-            },
-            "76ee4be2-007a-4df5-a452-a4fb040553e1": {
-                "points": 10
-            },
-            "7d99fc2d-2728-454e-a8e7-8d173f0f710c": {
-                "points": 10
-            },
-            "1e866995-6fec-452e-81ba-1e8f8594f4ea": {
-                "points": 10
-            },
-            "50d89c40-3346-4ec2-a83e-6417c8630b72": {
-                "points": 10
-            },
-            "35d705c9-5dc5-4857-a35e-998da34bd760": {
-                "points": 5
-            },
-            "7632d9d3-8d02-4af6-932c-0d7b59842e48": {
-                "points": 5
-            },
-            "d807b4a9-f957-444e-ab8e-2ea76a11cc17": {
-                "points": 5
-            },
-            "28f8bdc8-7a44-48f2-932e-47c58e57bff3": {
-                "points": 5
-            },
-            "2122531e-7f5a-4c96-a329-28c3f12aa94d": {
-                "points": 5
-            },
-            "ec1f8e58-b184-496c-a9aa-678876d9dc7b": {
-                "points": 5
-            },
-            "21144d8d-c943-4130-8349-6e768220cfc9": {
-                "points": 5
-            },
-            "f2571e56-0b55-472d-a318-9c8775c4c5eb": {
-                "points": 5
-            }
-        },
-        "gamesNoPoints": [
-            "e7b09b01-e52f-443e-97a3-cd1aac854b3f",
-            "a1a9a09d-e490-4312-be20-b360f3f5fb2a",
-            "99d2b728-2c5d-47da-a42a-ccd1b8949525",
-            "989b037e-7746-45a3-bf50-e86c190192a0",
-            "8d2a6abf-3307-40f4-9156-f3ae3a52aa5c",
-            "85e5d2d8-bdd0-4df3-8a60-8bc6d01ac0d5",
-            "790590f1-b29b-4357-8e0f-51df2dde00ab",
-            "f51f5319-dff5-4b08-a1d1-65fd8e8e4e82",
-            "fc2a85fc-690c-4e44-8c07-3e60137b8a58",
-            "a5252cda-034d-4ec4-8ccc-029817aef04a",
-            "b6d65b4d-43e0-4547-9439-810f581b01fb",
-            "dcc5d1ff-675d-44f6-8411-88cb6dc513f1",
-            "dc7b88d0-c4af-4807-b8bb-b96a5889eaa0",
-            "d89eac1b-d042-485b-9f92-7e20aa5bf337",
-            "d5b52d31-5dee-4f0b-9fa8-3c41c76c0063",
-            "c9dda468-5ade-4cbf-9ed2-3bdd3a0d5e68",
-            "ea5c1827-79de-466d-82aa-f5b5e256c524",
-            "c835878a-f73e-4049-9eb2-7653c5525767",
-            "bedaf17e-a054-4973-b2f6-71140fec4cbb",
-            "b8a5558a-2545-458f-947c-230aad511953",
-            "b895c098-e2b1-4073-ba4c-e55fbd50d2b9",
-            "c98bced4-e6d7-4034-8e85-5208d1487f8d",
-            "71e93a1b-1e24-484c-8aaa-1685908ea0b4",
-            "6b161c1c-20f1-4e47-a951-d6cb48c7398a",
-            "374d4bf9-c2f8-4032-aa54-5c11194287ab",
-            "00e18e29-db63-44a2-964a-2d51771a5ae3",
-            "31bfc2a7-3ed7-467a-a46e-15464c3ab44c",
-            "2f6ee5c4-671e-46a1-86a2-2658c609246d",
-            "2ede7bcf-66b2-4531-b396-c351f063e4ba",
-            "2c48916a-d8e6-45ba-a990-3bc55ea15355",
-            "222dbb63-3e42-4bd8-9528-216dd1f82ffb",
-            "22177e06-2002-488a-8c90-fe3ff3849647",
-            "2105b7d4-3612-4e55-9fff-765a7c986854",
-            "1f67cb6d-926b-4af5-877e-73d3050d4684",
-            "172a248a-1d49-4380-80a8-3810c340252d",
-            "0993071e-dafa-49fb-8351-e7fa2b0d6aa8",
-            "3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d",
-            "3dd5dd44-94e6-4a79-b067-5890cd6f4d73",
-            "640ccbd6-4937-4cf1-a7ea-1f7dde259c8c",
-            "5e9eb60f-5d3c-499e-826d-738ec2860a03",
-            "58bba60a-6d41-43d8-ba3e-58bd25de62d4",
-            "58025692-ffe1-4996-8bae-dade878e8868",
-            "56d0314e-a40a-4024-98d0-e05bb742ee6a",
-            "56be6b0c-365c-4741-a60f-84743133a55a",
-            "557c467d-243c-4179-9fc9-6256f3cc071a",
-            "4ebd3f97-a120-4961-89f4-ea1bd3de16cc",
-            "4bee903a-79bf-4992-ad58-5def2d3aa99f",
-            "4ae515b7-97b6-40a6-98d5-9822fa31de98",
-            "4597fd09-c43c-4b7a-9a1b-14993eb01d70",
-            "4217e27f-a6c9-4389-b219-8711a25b0886",
-            "02efdfd7-887f-45d2-bf7b-c8bc5698dfb0"
-        ]
-    },
     "ea998f1d-7bcf-418d-9ce2-d5dbcf5d5620": {
         "name": "cryomaniac",
         "avatar": "https://avatars.steamstatic.com/3a507c2ce1aa4405e2e2c02d00148bf91fb43896_full.jpg",
@@ -388639,7 +388676,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fdd4a6524a74c007e60827245806b62badb11e0a_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2065,
+            "rank": 2067,
             "rating": 80.245
         },
         "completions": {
@@ -388764,7 +388801,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6a41ed2de7209cc4e35e35e7ea1908c877272696_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2100,
+            "rank": 2101,
             "rating": 78.0255
         },
         "completions": {
@@ -388829,7 +388866,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b78a9d8cc2375446a791d592c66d04590ae31b46_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2062,
+            "rank": 2064,
             "rating": 80.6
         },
         "completions": {
@@ -388928,7 +388965,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/997e3a5c536864a4f50a13cdb3b2db58c6306fae_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2271,
+            "rank": 2272,
             "rating": 64.0618
         },
         "completions": {
@@ -389025,7 +389062,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/af1cf9cf15be50bc6eda5a5c35bb1698bbf77ecd_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2027,
+            "rank": 2028,
             "rating": 85
         },
         "completions": {
@@ -389064,7 +389101,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f3d05db4d8557efbcdbfb337f4176abe9fcb5c1b_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2089,
+            "rank": 2091,
             "rating": 78.5255
         },
         "completions": {
@@ -389147,7 +389184,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f8e3ab7039f5166e4f25be6d5f9868e53dc1847d_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2138,
+            "rank": 2139,
             "rating": 74.501
         },
         "completions": {
@@ -389407,7 +389444,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/993cc1b9fb8e6726f22a05fbcfbfe47dc65e56b2_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2115,
+            "rank": 2116,
             "rating": 76.1705
         },
         "completions": {
@@ -389585,7 +389622,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8930684d144bf3d0f8d280e07409fef7f851f617_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2128,
+            "rank": 2129,
             "rating": 75.2205
         },
         "completions": {
@@ -389735,7 +389772,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/e3512e285a4bda590ce0cfd309d45629ea1cc1c6_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2047,
+            "rank": 2050,
             "rating": 82.5
         },
         "completions": {
@@ -389949,7 +389986,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/d0f1a0a92b9152c1cc54c79b418aa00d9ea034fc_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2028,
+            "rank": 2029,
             "rating": 85
         },
         "steamId": "76561199225452375",
@@ -389983,7 +390020,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/3057b5a77faee5c26798a083d2d198cf3bcc3b1a_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2175,
+            "rank": 2176,
             "rating": 71.0607
         },
         "completions": {
@@ -390320,7 +390357,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/bf96880893b4b425fb49363c7c5f33a329f14d54_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2061,
+            "rank": 2063,
             "rating": 80.745
         },
         "completions": {
@@ -390385,7 +390422,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8779d12d1f81c04a703d28f6985df1a74634e749_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2037,
+            "rank": 2038,
             "rating": 83.5
         },
         "completions": {
@@ -390413,11 +390450,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/26e5377b9c7756b6f8052eadb564ec5344ecdcda_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2116,
+            "rank": 2117,
             "rating": 76.1255
         },
         "completions": {
-            "rank": 1327,
+            "rank": 1328,
             "count": 4
         },
         "steamId": "76561198044122234",
@@ -390665,7 +390702,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/3604ac34b47c87e187d151f22aa17e107253ce34_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2087,
+            "rank": 2089,
             "rating": 78.9755
         },
         "completions": {
@@ -390737,11 +390774,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/752eb38c3b0bc6f74708ec2c3d44d00bda41edde_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2040,
+            "rank": 2042,
             "rating": 83
         },
         "completions": {
-            "rank": 1330,
+            "rank": 1331,
             "count": 4
         },
         "steamId": "76561199103187455",
@@ -390873,7 +390910,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/c481a8dcfc18f188b08eb5f834fc28cbbaec00e6_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2046,
+            "rank": 2049,
             "rating": 82.55
         },
         "steamId": "76561198341050581",
@@ -390916,7 +390953,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/c4a46a01d7b2aad6321b75ea50375b75ed563714_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2088,
+            "rank": 2090,
             "rating": 78.9755
         },
         "completions": {
@@ -391422,7 +391459,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/7fc38e484295641d3f5880a3103b926541c5507c_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2057,
+            "rank": 2060,
             "rating": 81.05
         },
         "completions": {
@@ -391469,12 +391506,51 @@ var userData =
             "374d4bf9-c2f8-4032-aa54-5c11194287ab"
         ]
     },
+    "75c895db-9aa4-43cc-9676-4a9278218a5f": {
+        "name": "chocolatJP",
+        "avatar": "https://avatars.steamstatic.com/7fa03c799a140cfd3f7c50eef31f064c5ed9a9b3_full.jpg",
+        "points": 85,
+        "skill": {
+            "rank": 2039,
+            "rating": 83.5
+        },
+        "steamId": "76561198833500699",
+        "retroId": "N/A",
+        "gamesPoints": {
+            "aa2711fd-7d14-45b1-9db9-838c5d855272": {
+                "points": 60
+            },
+            "ac228995-b1eb-4a4f-bec5-d58cd2ee776f": {
+                "points": 10
+            },
+            "0e001f7d-8448-4ca3-9442-c2e3423894cb": {
+                "points": 10
+            },
+            "4217e27f-a6c9-4389-b219-8711a25b0886": {
+                "points": 5
+            }
+        },
+        "gamesNoPoints": [
+            "00e18e29-db63-44a2-964a-2d51771a5ae3",
+            "dfab379a-eae1-4735-a281-e82485801baf",
+            "970ecb86-18be-45c2-85be-15bdc7cfc358",
+            "6a2aa61b-8919-41c0-a0b6-6c0a68148524",
+            "3b3472f0-374a-495e-a175-ebee3de910a7",
+            "3aa4a76f-2c49-436a-89df-20151640da8a",
+            "35d705c9-5dc5-4857-a35e-998da34bd760",
+            "2282102c-cca7-46bd-b3b3-07c850bda822",
+            "0a7ffb40-c98b-4478-a42e-2fce0cd90d95",
+            "06af14b9-161b-4d47-bf84-f028fe2a39ca",
+            "01206a9d-7c9d-4b43-ab2d-ccf1822b7b17",
+            "f7b44384-96d2-43d0-b0d2-83169b621c73"
+        ]
+    },
     "8d78687d-38ef-4197-8873-4f4e4a9a27e1": {
         "name": "\u306d\u3051",
         "avatar": "https://avatars.steamstatic.com/5b8825b34c5d77b00c3a18897f2f1175fa0e0e57_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2104,
+            "rank": 2105,
             "rating": 77.89
         },
         "steamId": "76561198106652989",
@@ -391526,7 +391602,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ec4bf8e1ce812a5d7c0ba8e86a35f25c3a0d8651_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2058,
+            "rank": 2061,
             "rating": 81
         },
         "steamId": "76561199594117900",
@@ -391558,11 +391634,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/07935eb58c5b48279c863aa7f909bfbf4990ad00_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2090,
+            "rank": 2092,
             "rating": 78.5255
         },
         "completions": {
-            "rank": 1383,
+            "rank": 1384,
             "count": 4
         },
         "steamId": "76561198883268749",
@@ -391673,7 +391749,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/e4c5e2ab869df41657cb2108f0d01723d0ba7ba7_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2055,
+            "rank": 2058,
             "rating": 81.55
         },
         "steamId": "76561199167848061",
@@ -391727,7 +391803,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/63ee04119de42b1e6b4d5b14debe31674b05334b_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2041,
+            "rank": 2043,
             "rating": 83
         },
         "steamId": "76561198155270470",
@@ -391836,7 +391912,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/73373bdbaf1aa228374458ab4b8702a6d1c7356f_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2038,
+            "rank": 2040,
             "rating": 83.5
         },
         "steamId": "76561198402943680",
@@ -391908,7 +391984,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/bf61bd28cb23cca7e0cfca81b16bd25818a4d6ef_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2113,
+            "rank": 2114,
             "rating": 76.478
         },
         "completions": {
@@ -391981,7 +392057,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/de52db84bc7643b8d1576765e2ec77941bd0ea52_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2251,
+            "rank": 2252,
             "rating": 65.4546
         },
         "steamId": "76561198799326565",
@@ -392070,7 +392146,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/04a515ccd0f44ed4ad976dffc7ad90e91f9c9ea5_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2051,
+            "rank": 2054,
             "rating": 82
         },
         "completions": {
@@ -392107,11 +392183,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/566b12032e229ccf7ad11ceae31c36054c5bfb47_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2076,
+            "rank": 2078,
             "rating": 79.245
         },
         "completions": {
-            "rank": 1243,
+            "rank": 1244,
             "count": 5
         },
         "steamId": "76561198058131660",
@@ -392241,7 +392317,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ed6a1d3cc1eac724482b1d445c33255d2f7ef297_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2050,
+            "rank": 2053,
             "rating": 82.05
         },
         "steamId": "76561198048600991",
@@ -392297,7 +392373,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b8b43cfd1adaf5c73cca3339578311f731923bd7_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2172,
+            "rank": 2173,
             "rating": 71.5607
         },
         "completions": {
@@ -392559,7 +392635,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/19a0350b1d55b8d1622e1d712172a839524de3ff_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2029,
+            "rank": 2030,
             "rating": 85
         },
         "steamId": "76561198803649627",
@@ -392599,7 +392675,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9b05820ef0518eb3451c5b471b85f3fc053ddb06_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2030,
+            "rank": 2031,
             "rating": 85
         },
         "completions": {
@@ -392650,7 +392726,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/693a703757c06d3cb4537f2698d4075f251ab781_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2031,
+            "rank": 2032,
             "rating": 85
         },
         "completions": {
@@ -392681,7 +392757,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6896e7a72224b7392b68e9c98593573005d81694_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2054,
+            "rank": 2057,
             "rating": 81.6
         },
         "completions": {
@@ -392768,7 +392844,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/65b072014c78bd0f3b363d2849ebcd6b282228cb_full.jpg",
         "points": 85,
         "skill": {
-            "rank": 2063,
+            "rank": 2065,
             "rating": 80.55
         },
         "completions": {
@@ -392888,7 +392964,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2098,
+            "rank": 2099,
             "rating": 78.05
         },
         "completions": {
@@ -392922,7 +392998,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/e4bcaaf686f93a1f4fcd353873854c750811651d_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2155,
+            "rank": 2156,
             "rating": 72.7205
         },
         "completions": {
@@ -392984,7 +393060,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/0a032e9fc0e61aac323f33d2cfd198d13c5ef508_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2074,
+            "rank": 2076,
             "rating": 79.5
         },
         "completions": {
@@ -393033,7 +393109,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8a84a8f557327379888bc7f88487205ae74f832b_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2316,
+            "rank": 2317,
             "rating": 61.4046
         },
         "steamId": "76561198087514789",
@@ -393116,11 +393192,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/08d5d778296de2398bb5d0d9745b59fec0113e0c_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2117,
+            "rank": 2118,
             "rating": 76.1
         },
         "completions": {
-            "rank": 1276,
+            "rank": 1277,
             "count": 4
         },
         "steamId": "76561197995828394",
@@ -393363,7 +393439,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/4efe1e4699f427f3dac9a9bf9d66c9968d91db66_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2108,
+            "rank": 2109,
             "rating": 77.05
         },
         "completions": {
@@ -393519,7 +393595,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/4f12a1569fe30491fef7015364232b58067368bc_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2077,
+            "rank": 2079,
             "rating": 79
         },
         "completions": {
@@ -393579,7 +393655,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2b1bdc540b9cb1ed5f7a85e85004c5e2ce66f17e_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2124,
+            "rank": 2125,
             "rating": 75.6
         },
         "completions": {
@@ -393626,7 +393702,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b1ec1e5e51c7c2852db3200701f697f264f53f71_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2118,
+            "rank": 2119,
             "rating": 76.1
         },
         "completions": {
@@ -393720,7 +393796,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/07f9917be0811a1a91e2dcc77e335f4a72a1639c_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2125,
+            "rank": 2126,
             "rating": 75.6
         },
         "completions": {
@@ -393768,11 +393844,11 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/f3b47332b153e7393dc0811901a407b870e8c684_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2067,
+            "rank": 2069,
             "rating": 80
         },
         "completions": {
-            "rank": 1292,
+            "rank": 1293,
             "count": 4
         },
         "steamId": "76561198093594122",
@@ -394167,7 +394243,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/e6f7b03f2ba3ada3c3a3158b652c9c4419407ccb_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2078,
+            "rank": 2080,
             "rating": 79
         },
         "completions": {
@@ -394482,7 +394558,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/87f8ed9eb0491c1f93df2c0e01497deb92c963e1_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2068,
+            "rank": 2070,
             "rating": 80
         },
         "completions": {
@@ -394522,7 +394598,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/3b34e50285784cf86826315433c0dd9b12bd3201_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2166,
+            "rank": 2167,
             "rating": 71.94
         },
         "completions": {
@@ -394599,7 +394675,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2f64f85b18abd05e68f38330f7a832e9867ba5e2_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2069,
+            "rank": 2071,
             "rating": 80
         },
         "steamId": "76561198148871520",
@@ -394634,7 +394710,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/cc9f0523013fefaaaad6bc3eab3288163a90aac3_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2171,
+            "rank": 2172,
             "rating": 71.5755
         },
         "completions": {
@@ -394765,7 +394841,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fd814cd4f7266841f51318edddf81250187bef08_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2158,
+            "rank": 2159,
             "rating": 72.5255
         },
         "completions": {
@@ -394838,7 +394914,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/57ab02eeec52abb4329dcb3858061e65efbc7a4f_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2111,
+            "rank": 2112,
             "rating": 76.6
         },
         "steamId": "76561198060954969",
@@ -394867,11 +394943,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/76bd7141f4e0cfea218f8cca1ef0bca4ba90921a_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2121,
+            "rank": 2122,
             "rating": 75.695
         },
         "completions": {
-            "rank": 1315,
+            "rank": 1316,
             "count": 4
         },
         "steamId": "76561198213441021",
@@ -394920,7 +394996,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ff63daab8a9a590e1f538f3c6f283f9c49763b3f_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2101,
+            "rank": 2102,
             "rating": 78
         },
         "completions": {
@@ -395004,7 +395080,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/38dc7b9efd69d12e483aa5a6c450fc62a38a4399_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2079,
+            "rank": 2081,
             "rating": 79
         },
         "completions": {
@@ -395065,7 +395141,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fe0368f379ad390819ee8d340a43896a057c1a85_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2112,
+            "rank": 2113,
             "rating": 76.55
         },
         "completions": {
@@ -395165,7 +395241,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/909ba7f4812ef6588fd467b8e585c3fc1d90aaf1_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2152,
+            "rank": 2153,
             "rating": 73.39
         },
         "completions": {
@@ -395203,7 +395279,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/4dca0e40b7c550ad9245c823b39bee4d7d4a4aa5_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2233,
+            "rank": 2234,
             "rating": 66.8559
         },
         "completions": {
@@ -395306,7 +395382,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9aa0b1a9b748669c0e21bedde70c0ab67e0d1c2f_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2157,
+            "rank": 2158,
             "rating": 72.5755
         },
         "completions": {
@@ -395458,11 +395534,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/949faf9f664f1d164bf12d3dce92752432e2d5f2_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2242,
+            "rank": 2243,
             "rating": 66.0607
         },
         "completions": {
-            "rank": 1328,
+            "rank": 1329,
             "count": 4
         },
         "steamId": "76561198157234778",
@@ -395562,7 +395638,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8cd7f9a9091ff23b8961f1c46ab22f986c271062_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2137,
+            "rank": 2138,
             "rating": 74.745
         },
         "completions": {
@@ -395618,7 +395694,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/739aa83a29b4ef48a85058fd6398638f9ac76d96_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2289,
+            "rank": 2290,
             "rating": 63.0631
         },
         "completions": {
@@ -395707,11 +395783,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ce063e963b83993d6ac6bff8e4aa259cf8da91bc_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2136,
+            "rank": 2137,
             "rating": 74.845
         },
         "completions": {
-            "rank": 1351,
+            "rank": 1352,
             "count": 4
         },
         "steamId": "76561198203372341",
@@ -395826,7 +395902,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/1396efe72ba4e55e97cfc030a777ea9d8bde70ed_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2093,
+            "rank": 2095,
             "rating": 78.5
         },
         "completions": {
@@ -395892,7 +395968,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2c6be004f0539bec65e48ced70e9dab9592421ca_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2080,
+            "rank": 2082,
             "rating": 79
         },
         "completions": {
@@ -395937,7 +396013,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f097e084eb25152d2fa0b593c9dca9bd060d125f_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2177,
+            "rank": 2178,
             "rating": 70.451
         },
         "completions": {
@@ -395992,7 +396068,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/778b28b6fb9935281bf7aae435aa6b940932fa65_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2075,
+            "rank": 2077,
             "rating": 79.5
         },
         "completions": {
@@ -396040,7 +396116,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/c09fdc7e874f5b47417c6d8630b11b2804863397_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2081,
+            "rank": 2083,
             "rating": 79
         },
         "steamId": "76561198380577239",
@@ -396075,7 +396151,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/3e16fe21a6a113833e8e5dc06292aa3e2f51c659_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2102,
+            "rank": 2103,
             "rating": 78
         },
         "completions": {
@@ -396164,7 +396240,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/1f17919bce92169aad92137e8b6a5b02cf84779d_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2082,
+            "rank": 2084,
             "rating": 79
         },
         "completions": {
@@ -396386,7 +396462,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/51c3ba94a7fcbe429936b084080571f43ab2ca7b_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2083,
+            "rank": 2085,
             "rating": 79
         },
         "completions": {
@@ -396438,7 +396514,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9575a8ad9cb9d833d893372ca142bbcc3e0bbd4c_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2103,
+            "rank": 2104,
             "rating": 78
         },
         "steamId": "76561199151898933",
@@ -396470,7 +396546,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f99c66a94340a7571710e7c31efe996cce8dc717_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2109,
+            "rank": 2110,
             "rating": 77.05
         },
         "completions": {
@@ -396528,7 +396604,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/1b5055cb1066a69ad824b46e8375a1d78726574b_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2084,
+            "rank": 2086,
             "rating": 79
         },
         "steamId": "76561198009970077",
@@ -396595,7 +396671,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6f1af132fe5d0794365e6394e102fc64c8c43040_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2151,
+            "rank": 2152,
             "rating": 73.49
         },
         "completions": {
@@ -396665,7 +396741,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/beedfb69b6a4db380558415f6df264b89ff8ad56_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2167,
+            "rank": 2168,
             "rating": 71.94
         },
         "steamId": "76561198408317668",
@@ -396701,7 +396777,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/dcc842540aede4b5e7d0963bd59ce22c7c406802_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2122,
+            "rank": 2123,
             "rating": 75.65
         },
         "steamId": "76561199177926522",
@@ -396748,7 +396824,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/7fbab9bb9e64fea4d608a8cddab000c1f87ea55a_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2099,
+            "rank": 2100,
             "rating": 78.05
         },
         "completions": {
@@ -397298,7 +397374,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/715fc2e8599c553ddc479811d1dcc02cd6aed40f_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2085,
+            "rank": 2087,
             "rating": 79
         },
         "steamId": "76561197998028449",
@@ -397388,7 +397464,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/df13ce4d69514cd8bc208e6bb02dfa6d6321d955_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2119,
+            "rank": 2120,
             "rating": 76.1
         },
         "completions": {
@@ -397442,7 +397518,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/6150de5e0aa8a8aaf2b28a53623e51c5222b6d43_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2094,
+            "rank": 2096,
             "rating": 78.5
         },
         "steamId": "76561198318543235",
@@ -397484,7 +397560,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/dd31a395345172a43da256243e4d21a204d09371_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2086,
+            "rank": 2088,
             "rating": 79
         },
         "completions": {
@@ -397516,7 +397592,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/85841ad2b425164f6b1eb6ac5cf695cb4edc06d2_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2107,
+            "rank": 2108,
             "rating": 77.195
         },
         "completions": {
@@ -397579,7 +397655,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/824a99727a27d7b143a5ffe3e44f7e9c731e2dde_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2110,
+            "rank": 2111,
             "rating": 77
         },
         "completions": {
@@ -397646,7 +397722,7 @@ var userData =
         "avatar": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/20/20736f65ff430105cdbd2e45e58a6df6a4c8ac45_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2070,
+            "rank": 2072,
             "rating": 80
         },
         "completions": {
@@ -397677,7 +397753,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/d178278da832ddf408f7dbbf44d2f0798aca8472_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2142,
+            "rank": 2143,
             "rating": 74.39
         },
         "completions": {
@@ -397752,7 +397828,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/01696d2a81105df42794d701f9ab49fcd236ef5c_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2211,
+            "rank": 2212,
             "rating": 68.4035
         },
         "completions": {
@@ -397808,7 +397884,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/4676daf9271cf62acf47cbc811468bbff83bffe9_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2212,
+            "rank": 2213,
             "rating": 68.4035
         },
         "completions": {
@@ -397870,7 +397946,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/70507213a367c07151c109888199593a3237e02d_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2126,
+            "rank": 2127,
             "rating": 75.6
         },
         "completions": {
@@ -398055,7 +398131,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6273f0ee345d70649ab0dca94aef4c25fbe4a7e9_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2123,
+            "rank": 2124,
             "rating": 75.65
         },
         "completions": {
@@ -398154,7 +398230,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/16672565620c861e3f7bfc853c05270020afb35b_full.jpg",
         "points": 80,
         "skill": {
-            "rank": 2071,
+            "rank": 2073,
             "rating": 80
         },
         "steamId": "76561198834389533",
@@ -398189,7 +398265,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/e83454b416bf424485f74f604d7dbd92d6c6711b_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2255,
+            "rank": 2256,
             "rating": 65.1229
         },
         "completions": {
@@ -398583,7 +398659,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/1a1f4914100b76ed1e3afc3b02973981ce767966_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2139,
+            "rank": 2140,
             "rating": 74.5
         },
         "completions": {
@@ -398767,7 +398843,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/3d2b233a5498e7e9f728c3b54bc498d3442fa36d_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2129,
+            "rank": 2130,
             "rating": 75
         },
         "steamId": "76561198070297827",
@@ -398794,7 +398870,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/0c27badca1257ba36b1b25cee3396ae095ae1e98_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2144,
+            "rank": 2145,
             "rating": 74
         },
         "completions": {
@@ -398834,7 +398910,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2e8d12fa9cc2c75ee9bc04ca0695e548855ab224_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2153,
+            "rank": 2154,
             "rating": 73.05
         },
         "completions": {
@@ -398901,7 +398977,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/d1d0f88cd66cef2f5e4bf7cd30a24a53f145bc11_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2270,
+            "rank": 2271,
             "rating": 64.173
         },
         "completions": {
@@ -399009,7 +399085,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/94b71512450aeeb27b16400754140c7b4a32ecae_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2213,
+            "rank": 2214,
             "rating": 68.295
         },
         "steamId": "76561198313343680",
@@ -399060,7 +399136,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2c47289a00b83be7dc8ba6026e033a260601fc7a_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2130,
+            "rank": 2131,
             "rating": 75
         },
         "steamId": "76561198283002647",
@@ -399100,7 +399176,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/829adbbb89f5caa399b0e33a4b050316381a69ea_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2168,
+            "rank": 2169,
             "rating": 71.695
         },
         "completions": {
@@ -399162,7 +399238,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/79b9ca8216fa615ae32216277e380cb0bdfb0421_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2154,
+            "rank": 2155,
             "rating": 73.05
         },
         "steamId": "76561198396035885",
@@ -399203,7 +399279,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/239f4b33fb15ff4a69431de2f9991dea32cc602a_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2256,
+            "rank": 2257,
             "rating": 65.1229
         },
         "completions": {
@@ -399313,7 +399389,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/cef888b4197307d948208ede3837a850644deacd_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2220,
+            "rank": 2221,
             "rating": 67.7205
         },
         "completions": {
@@ -399362,7 +399438,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9ff856f0176110645c1df55c02336e6a81f5ea81_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2149,
+            "rank": 2150,
             "rating": 73.5
         },
         "completions": {
@@ -399410,7 +399486,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/57e0fc1667840dd696a55e58b7ab4c8d633cb73e_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2131,
+            "rank": 2132,
             "rating": 75
         },
         "completions": {
@@ -399461,7 +399537,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a1b9090bef3e6b2d91d5c28318289fe5b3712ca7_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2210,
+            "rank": 2211,
             "rating": 68.44
         },
         "completions": {
@@ -399518,7 +399594,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8e5bff670231f474a745708cb937d83752705b76_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2148,
+            "rank": 2149,
             "rating": 73.55
         },
         "completions": {
@@ -399617,11 +399693,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ef2859edc6b6bf7c16c0fe2734de835ea69a7117_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2205,
+            "rank": 2206,
             "rating": 68.795
         },
         "completions": {
-            "rank": 1326,
+            "rank": 1327,
             "count": 4
         },
         "steamId": "76561198107809824",
@@ -399699,7 +399775,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/71b1a71f0d35652e5064d76a07eb295a94640900_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2169,
+            "rank": 2170,
             "rating": 71.6
         },
         "steamId": "76561198069712057",
@@ -399839,7 +399915,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/edea68afd57a75255af47916521ba7b4bd0174c1_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2163,
+            "rank": 2164,
             "rating": 72
         },
         "steamId": "76561199330096388",
@@ -399886,7 +399962,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2299,
+            "rank": 2300,
             "rating": 62.7802
         },
         "completions": {
@@ -399959,11 +400035,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/e42c37a3354a4363ae6f7a9e240c6aa8fb3135b3_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2156,
+            "rank": 2157,
             "rating": 72.6
         },
         "completions": {
-            "rank": 1334,
+            "rank": 1335,
             "count": 4
         },
         "steamId": "76561199558038977",
@@ -400004,7 +400080,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2132,
+            "rank": 2133,
             "rating": 75
         },
         "completions": {
@@ -400040,7 +400116,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/326275157f295868c3fa8456d516a77b8c5b9046_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2145,
+            "rank": 2146,
             "rating": 74
         },
         "steamId": "76561198272470379",
@@ -400072,7 +400148,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/3e7fa82d331c950cc2dffca68c4e0f723849cff0_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2164,
+            "rank": 2165,
             "rating": 72
         },
         "steamId": "76561198133399867",
@@ -400144,7 +400220,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/4efc5d1f41e787da0e0f8d6275a4d8fca13d764e_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2176,
+            "rank": 2177,
             "rating": 70.745
         },
         "completions": {
@@ -400188,7 +400264,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/b5c2662342143e3a9af86f3bccd940ff43ac754e_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2150,
+            "rank": 2151,
             "rating": 73.5
         },
         "completions": {
@@ -400328,7 +400404,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/5ec70c5d811285077bf790033a432e5efd536358_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2284,
+            "rank": 2285,
             "rating": 63.4035
         },
         "steamId": "76561198260134309",
@@ -400444,7 +400520,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2e68726568c6d19374898f76be3b7f99f7a4b7f4_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2252,
+            "rank": 2253,
             "rating": 65.451
         },
         "completions": {
@@ -400503,7 +400579,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6e60dadc061abc1977a53a4a90aa307d839cf9b1_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2226,
+            "rank": 2227,
             "rating": 67.1705
         },
         "completions": {
@@ -401035,7 +401111,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/4783cec1239c3d37a7bb2b1e09170e7d44b00294_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2306,
+            "rank": 2307,
             "rating": 62.4534
         },
         "steamId": "76561198135490567",
@@ -401149,7 +401225,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/bba614e296382ee92e09be5277ad2894b5e84d92_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2146,
+            "rank": 2147,
             "rating": 74
         },
         "steamId": "76561199403895805",
@@ -401217,7 +401293,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9a085aa4d53980083c86fedcada9e00f65e037c4_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2197,
+            "rank": 2198,
             "rating": 69.4755
         },
         "completions": {
@@ -401300,7 +401376,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b1ff0b2b268e7ac995047e4b5c4bec92c10d29a7_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2217,
+            "rank": 2218,
             "rating": 68.0255
         },
         "completions": {
@@ -401399,7 +401475,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/3b55fdeb863cf26e3b0d9747b7466ecdb30dda01_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2174,
+            "rank": 2175,
             "rating": 71.1
         },
         "completions": {
@@ -401476,7 +401552,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9f1ebc1efed83c55f4442d6268b48f54d87e3f98_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2329,
+            "rank": 2330,
             "rating": 60.1107
         },
         "completions": {
@@ -401550,7 +401626,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/85ee384bec86399cc79728cbde046516fa704b23_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2170,
+            "rank": 2171,
             "rating": 71.6
         },
         "completions": {
@@ -401605,7 +401681,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/16f40fa352c0811adb06d3d74a3644a132098739_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2160,
+            "rank": 2161,
             "rating": 72.05
         },
         "completions": {
@@ -402124,7 +402200,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/4765a87621b8f8a8e5fd4896571f8d3175af33fe_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2159,
+            "rank": 2160,
             "rating": 72.1
         },
         "completions": {
@@ -402171,7 +402247,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2ee22d857f944ba710782874f6d17833c9092bd6_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2133,
+            "rank": 2134,
             "rating": 75
         },
         "completions": {
@@ -402233,7 +402309,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/44b52d61da46c267d2e79a21c16415d9eba5068f_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2140,
+            "rank": 2141,
             "rating": 74.5
         },
         "completions": {
@@ -402416,7 +402492,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f58ee3077be400af6fa1900813b9f0ecde32617f_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2287,
+            "rank": 2288,
             "rating": 63.2802
         },
         "completions": {
@@ -402614,7 +402690,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/7f6a3dc61a66206d1d28fcbbc876962061a10000_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2134,
+            "rank": 2135,
             "rating": 75
         },
         "steamId": "76561199061375061",
@@ -402658,7 +402734,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8e76e97eb6c97f17d98ee7bf8c9e8ee9db1e4557_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2161,
+            "rank": 2162,
             "rating": 72.05
         },
         "completions": {
@@ -402730,7 +402806,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/92eb9de6f79ab52cc299c9611f9d8668908fc18f_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2221,
+            "rank": 2222,
             "rating": 67.6705
         },
         "completions": {
@@ -402921,7 +402997,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f51cf6a27f329180d34e9260258f46c683fd7581_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2178,
+            "rank": 2179,
             "rating": 70.15
         },
         "steamId": "76561198162709531",
@@ -402986,7 +403062,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/23ba6545a6769691eed7016ef5479ed99a4485c5_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2147,
+            "rank": 2148,
             "rating": 74
         },
         "completions": {
@@ -403021,7 +403097,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ebe9128e4832d1747ee06ebd1e35cbcd52490f21_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2162,
+            "rank": 2163,
             "rating": 72.05
         },
         "completions": {
@@ -403106,7 +403182,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/99b015c41ac7b7ab1581d6dd1c5ab0a5dc83f889_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2135,
+            "rank": 2136,
             "rating": 75
         },
         "completions": {
@@ -403161,7 +403237,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/86d13142aa0f0581660f20ad7c0506d211bf378b_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2141,
+            "rank": 2142,
             "rating": 74.5
         },
         "completions": {
@@ -403196,7 +403272,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/114a5816705e5a194208ad78828ff7c2c480d6d7_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2198,
+            "rank": 2199,
             "rating": 69.39
         },
         "completions": {
@@ -403254,7 +403330,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fb8a7d6ecb418fad1264c08aa95661652212b607_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2320,
+            "rank": 2321,
             "rating": 61.0607
         },
         "completions": {
@@ -403398,7 +403474,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/360236e555049f204b12d3a8685a3b9b9764ebfe_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2165,
+            "rank": 2166,
             "rating": 72
         },
         "completions": {
@@ -403539,7 +403615,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/04d3461ddc25a7aeec0c32d8e85ba6efb4521b13_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2227,
+            "rank": 2228,
             "rating": 67.1705
         },
         "steamId": "76561198277156889",
@@ -403613,7 +403689,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/5d2363f35345a081b5f26f48e8acd94fabb6c1a6_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2325,
+            "rank": 2326,
             "rating": 60.4059
         },
         "steamId": "76561198037861575",
@@ -403695,7 +403771,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/058ae3e47991e53f8d134f6abf6b8d2e0105083f_full.jpg",
         "points": 75,
         "skill": {
-            "rank": 2173,
+            "rank": 2174,
             "rating": 71.55
         },
         "completions": {
@@ -403858,7 +403934,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/712e6d1d781fd4a5919f7c4d05402046dbc5d9d5_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2206,
+            "rank": 2207,
             "rating": 68.5
         },
         "completions": {
@@ -403900,7 +403976,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/884a127433adec2347dbd03167b08c175a65ff84_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2190,
+            "rank": 2191,
             "rating": 69.5
         },
         "steamId": "76561199847635492",
@@ -403961,11 +404037,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9fdf2323b7088e0cc2cc8bb0986c82528a949c20_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2214,
+            "rank": 2215,
             "rating": 68.05
         },
         "completions": {
-            "rank": 1258,
+            "rank": 1259,
             "count": 4
         },
         "steamId": "76561199014385618",
@@ -404083,7 +404159,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/7e81738f2b66dc7d8d3ce9b6ace2795474bab41c_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2253,
+            "rank": 2254,
             "rating": 65.245
         },
         "completions": {
@@ -404196,7 +404272,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/0e96fd1da4c91017a7c1de980d6361b139e6831d_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2228,
+            "rank": 2229,
             "rating": 67.145
         },
         "completions": {
@@ -404514,7 +404590,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b4dbf09d7241e818fd2897e2b21809fcb6671d63_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2179,
+            "rank": 2180,
             "rating": 70
         },
         "steamId": "76561199164761366",
@@ -404547,7 +404623,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/da30241def33fad6261a7996dbd3aa5609faf44e_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2201,
+            "rank": 2202,
             "rating": 69
         },
         "completions": {
@@ -404583,7 +404659,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/3daaa1bcaf23f0cbbe5b93672a406945a047db2b_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2237,
+            "rank": 2238,
             "rating": 66.1
         },
         "completions": {
@@ -404738,7 +404814,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8df2eb277910e127a095d7fd8250adde3a3db448_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2307,
+            "rank": 2308,
             "rating": 62.1705
         },
         "steamId": "76561199106187461",
@@ -404791,7 +404867,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/c3eec9c24cc40150ba73220aa3ef112c81c931f8_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2218,
+            "rank": 2219,
             "rating": 68
         },
         "completions": {
@@ -404858,7 +404934,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ae658ab9ecff65ac8fa7ce0cf1b239cb8a51cc66_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2238,
+            "rank": 2239,
             "rating": 66.1
         },
         "completions": {
@@ -404928,7 +405004,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/e7b34e7c4315472ea9634935b6ddb7530e2d60e7_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2180,
+            "rank": 2181,
             "rating": 70
         },
         "completions": {
@@ -404951,7 +405027,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/7f5adc1999e2cc3e61785d5841f64e53a4c0b3ed_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2246,
+            "rank": 2247,
             "rating": 65.695
         },
         "completions": {
@@ -405077,7 +405153,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/91b35d38c0126708db87776ddad5a062463da067_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2181,
+            "rank": 2182,
             "rating": 70
         },
         "completions": {
@@ -405120,7 +405196,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/26d45987724d74f179fb42c39d49fedc98cec0e7_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2222,
+            "rank": 2223,
             "rating": 67.55
         },
         "completions": {
@@ -405179,7 +405255,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/871f4db581c06e14f3195fc4b0b1163f95a31fa9_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2207,
+            "rank": 2208,
             "rating": 68.5
         },
         "completions": {
@@ -405235,7 +405311,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/c25046eb79224555831a37b190c338a14beed440_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2191,
+            "rank": 2192,
             "rating": 69.5
         },
         "steamId": "76561198120299244",
@@ -405315,7 +405391,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/7a0b4f180e1c3f117e6308a7022face6631cb863_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2202,
+            "rank": 2203,
             "rating": 69
         },
         "completions": {
@@ -405345,7 +405421,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2182,
+            "rank": 2183,
             "rating": 70
         },
         "steamId": "76561199380004775",
@@ -405368,7 +405444,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/d3eb39d70f297a4191bea908797cd7972a77ad86_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2183,
+            "rank": 2184,
             "rating": 70
         },
         "completions": {
@@ -405401,7 +405477,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/40b86297462399f4a32e8b78edfbd16b8819e099_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2234,
+            "rank": 2235,
             "rating": 66.6
         },
         "steamId": "76561198025660782",
@@ -405459,7 +405535,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/3f47c3634c822270cbccf23f4cb4fcf2272e23d1_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2269,
+            "rank": 2270,
             "rating": 64.39
         },
         "steamId": "76561198081298006",
@@ -405536,7 +405612,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9b28a91bd2bdca5166ea3be09e3760e6efdd83f0_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2184,
+            "rank": 2185,
             "rating": 70
         },
         "completions": {
@@ -405637,7 +405713,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9b8edf5bf974e395b3019e7e7d19742a576db5c3_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2250,
+            "rank": 2251,
             "rating": 65.6
         },
         "completions": {
@@ -405820,7 +405896,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/3f47c3634c822270cbccf23f4cb4fcf2272e23d1_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2314,
+            "rank": 2315,
             "rating": 61.6705
         },
         "completions": {
@@ -405923,7 +405999,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/dccfa650a18d214a26e754b2ec5e173b07fda248_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2285,
+            "rank": 2286,
             "rating": 63.39
         },
         "completions": {
@@ -406017,7 +406093,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ff5fefeebfbf4d9599466bfff4ec736f27c72645_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2315,
+            "rank": 2316,
             "rating": 61.585
         },
         "completions": {
@@ -406104,7 +406180,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/5e3f362319de1b545d9410d6d0a28c06dd735ba1_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2265,
+            "rank": 2266,
             "rating": 64.9755
         },
         "completions": {
@@ -406204,7 +406280,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/527680b059b3637302f733039f8c4cd44fca5e6c_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2192,
+            "rank": 2193,
             "rating": 69.5
         },
         "completions": {
@@ -406275,7 +406351,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/e11aff0a717ebc83f1274809fab4d47327b14fdd_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2394,
+            "rank": 2395,
             "rating": 56.5607
         },
         "completions": {
@@ -406348,7 +406424,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/13c20f36005671d099649c6174a392854f0ddac9_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2219,
+            "rank": 2220,
             "rating": 68
         },
         "steamId": "76561198806185329",
@@ -406430,7 +406506,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/7e9632f7d1db834765ea0440eca3cdcabe867a5b_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2185,
+            "rank": 2186,
             "rating": 70
         },
         "steamId": "76561198232827188",
@@ -406484,7 +406560,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2224,
+            "rank": 2225,
             "rating": 67.5
         },
         "completions": {
@@ -406511,7 +406587,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/c1eb3896dfae9a807b5ed389596f780b8e8b935f_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2193,
+            "rank": 2194,
             "rating": 69.5
         },
         "completions": {
@@ -406554,11 +406630,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/18222eaf915f850c46a5eb99a0d8f81110ee71ad_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2308,
+            "rank": 2309,
             "rating": 62.1705
         },
         "completions": {
-            "rank": 1322,
+            "rank": 1323,
             "count": 4
         },
         "steamId": "76561198179569262",
@@ -406655,7 +406731,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ea8705da87b0b43594630c0fdff8fa92f71ff909_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2186,
+            "rank": 2187,
             "rating": 70
         },
         "steamId": "76561198181672298",
@@ -406706,7 +406782,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/1b56872be347d8f8cc723300c30513be6203fb2d_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2288,
+            "rank": 2289,
             "rating": 63.1974
         },
         "completions": {
@@ -406876,7 +406952,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2f37361679d07e98e5786d40e74fcb00321a9ee5_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2215,
+            "rank": 2216,
             "rating": 68.05
         },
         "completions": {
@@ -406938,7 +407014,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9f0ffa122ebd29e121449993bb48dc7b5653f1a2_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2194,
+            "rank": 2195,
             "rating": 69.5
         },
         "completions": {
@@ -407073,7 +407149,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/dfe57858e1bbdf070722eec97708d8c4e3d08524_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2249,
+            "rank": 2250,
             "rating": 65.65
         },
         "completions": {
@@ -407161,7 +407237,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/edd881f7e80dbcf564cb7ac421ab595263431a2e_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2216,
+            "rank": 2217,
             "rating": 68.05
         },
         "steamId": "76561198039474879",
@@ -407238,7 +407314,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/abadf611db37ed1c3afc754e77f9e809d72bb2de_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2266,
+            "rank": 2267,
             "rating": 64.745
         },
         "completions": {
@@ -407280,11 +407356,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8d9e08e43d8915076f4f82a67461c98a2b0e1948_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2235,
+            "rank": 2236,
             "rating": 66.6
         },
         "completions": {
-            "rank": 1350,
+            "rank": 1351,
             "count": 4
         },
         "steamId": "76561198025114149",
@@ -407471,7 +407547,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fad8c495823a1da91687809ad9514a939cc8af60_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2300,
+            "rank": 2301,
             "rating": 62.6705
         },
         "completions": {
@@ -407671,7 +407747,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/922b7c441c33e35f761d44f706f315ede53f7d25_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2203,
+            "rank": 2204,
             "rating": 69
         },
         "steamId": "76561198298853344",
@@ -407718,7 +407794,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/9bc0fc848f87c7316dc9505e610ec51751956793_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2313,
+            "rank": 2314,
             "rating": 61.8424
         },
         "steamId": "76561198119946992",
@@ -407770,7 +407846,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/39043a466da1645b13d26f211f59ffb4b57b89cd_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2281,
+            "rank": 2282,
             "rating": 63.795
         },
         "completions": {
@@ -407840,7 +407916,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ed7eb6cbd0455471e0a11cc6a06b43e36b59c383_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2187,
+            "rank": 2188,
             "rating": 70
         },
         "completions": {
@@ -407899,11 +407975,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a2b865c346ae0541e138f9c17349235dff636748_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2239,
+            "rank": 2240,
             "rating": 66.1
         },
         "completions": {
-            "rank": 1358,
+            "rank": 1359,
             "count": 4
         },
         "steamId": "76561198263734175",
@@ -407958,7 +408034,7 @@ var userData =
         "avatar": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/d6/d6b7ab73a1017632fd8c4802e22a1dc6f6a37460_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2240,
+            "rank": 2241,
             "rating": 66.1
         },
         "completions": {
@@ -408050,7 +408126,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/5076cb4b31180b9fb9b6520693e7906f4c89b8ba_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2232,
+            "rank": 2233,
             "rating": 67
         },
         "completions": {
@@ -408090,7 +408166,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/eb0bc3293d218adb5f283ced3533fbc43bc351d5_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2241,
+            "rank": 2242,
             "rating": 66.1
         },
         "completions": {
@@ -408331,7 +408407,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9cf396a0da9cb87d7faefe58feeae7acf6e2b363_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2188,
+            "rank": 2189,
             "rating": 70
         },
         "steamId": "76561198238000336",
@@ -408414,7 +408490,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f39fd199ba6ca12c1f26d118705bb4e785ec9b37_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2229,
+            "rank": 2230,
             "rating": 67.1
         },
         "steamId": "76561198377316866",
@@ -408537,11 +408613,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/01d8615f4c589199db04b17771a095e739861ddf_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2364,
+            "rank": 2365,
             "rating": 58.9035
         },
         "completions": {
-            "rank": 1373,
+            "rank": 1374,
             "count": 4
         },
         "steamId": "76561198064330460",
@@ -408671,7 +408747,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/c35fd6dded29d3c4ffe46bef2871cf8683fb5af2_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2204,
+            "rank": 2205,
             "rating": 69
         },
         "completions": {
@@ -408741,11 +408817,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f09c96d6c86218a86aa40e6723b6f23067cbd903_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2223,
+            "rank": 2224,
             "rating": 67.55
         },
         "completions": {
-            "rank": 1377,
+            "rank": 1378,
             "count": 4
         },
         "steamId": "76561199085024170",
@@ -408832,7 +408908,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/c0d8b4ffb6ad8ee75bf47c266c24359e8627c30a_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2225,
+            "rank": 2226,
             "rating": 67.5
         },
         "steamId": "76561198851559234",
@@ -408869,7 +408945,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/397fdc373af287c1f263c3f51aaeb9b97db0e529_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2301,
+            "rank": 2302,
             "rating": 62.6705
         },
         "completions": {
@@ -408954,7 +409030,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/3f857e92dd620dd5baae5c7059fab876bfd6b93a_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2236,
+            "rank": 2237,
             "rating": 66.6
         },
         "steamId": "76561198208221020",
@@ -409026,7 +409102,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9a6c2df1971879d39d981c7dede86926205eaf00_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2231,
+            "rank": 2232,
             "rating": 67.05
         },
         "completions": {
@@ -409094,7 +409170,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ceb4b82f3af1727be159264c398a9dc201997848_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2208,
+            "rank": 2209,
             "rating": 68.5
         },
         "steamId": "76561199004507125",
@@ -409131,7 +409207,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b63106e0b3ff74de48230b14dbc298a1c71beb4b_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2421,
+            "rank": 2422,
             "rating": 54.5131
         },
         "completions": {
@@ -409372,7 +409448,7 @@ var userData =
         "avatar": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/b0/b0a0cb6cb08b57b0de2d138e7527660681fa1a71_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2286,
+            "rank": 2287,
             "rating": 63.39
         },
         "completions": {
@@ -409424,7 +409500,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a41301d4b9e1d39dda8f88f1c057b74f846482c7_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2326,
+            "rank": 2327,
             "rating": 60.3547
         },
         "completions": {
@@ -409486,7 +409562,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/45278256e98893415bd81f75d8f0760b960fc566_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2254,
+            "rank": 2255,
             "rating": 65.245
         },
         "completions": {
@@ -409554,7 +409630,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/dcb43f6b31b047caed00cf39b8bd296ca115e639_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2245,
+            "rank": 2246,
             "rating": 65.745
         },
         "completions": {
@@ -409637,7 +409713,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9bca518922ac4ff0fc6b94c5f57b7608cfd12ebc_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2195,
+            "rank": 2196,
             "rating": 69.5
         },
         "steamId": "76561199335540703",
@@ -409703,7 +409779,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/3afdafa02459e096700bc095f5085f187348cf3c_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2196,
+            "rank": 2197,
             "rating": 69.5
         },
         "completions": {
@@ -409756,7 +409832,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8c5906791b61b4b30907af9531e7e06ab5d35e74_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2247,
+            "rank": 2248,
             "rating": 65.695
         },
         "completions": {
@@ -409849,7 +409925,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/61e2b28a7aec241e3ef2d386d29fff81852bfeb8_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2243,
+            "rank": 2244,
             "rating": 66.05
         },
         "completions": {
@@ -409935,7 +410011,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/71902bfec68f3ffdea7824b46c1f1f2dc66a6636_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2189,
+            "rank": 2190,
             "rating": 70
         },
         "steamId": "76561198067400763",
@@ -410032,7 +410108,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6b8896ad9f39952085c4ec91ddf49339d1098206_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2426,
+            "rank": 2427,
             "rating": 54.179
         },
         "completions": {
@@ -410236,7 +410312,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/3c4b0933a32d45ce9f18aa6ee97dbce185c881ec_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2230,
+            "rank": 2231,
             "rating": 67.1
         },
         "completions": {
@@ -410364,7 +410440,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/33b34eb05a8293d368f7aeb4b5e82b0d9ce4ef05_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2248,
+            "rank": 2249,
             "rating": 65.695
         },
         "completions": {
@@ -410417,7 +410493,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/68ff7205ada5c481001e8e3af74bccb8b4cc9667_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2209,
+            "rank": 2210,
             "rating": 68.5
         },
         "completions": {
@@ -410474,7 +410550,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/d0db8fe32f4a695e7bed0bdeb6f8e93cb2917024_full.jpg",
         "points": 70,
         "skill": {
-            "rank": 2365,
+            "rank": 2366,
             "rating": 58.9035
         },
         "steamId": "76561198083431259",
@@ -410575,7 +410651,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/e349e9c99532d1a9c875b54568dbb87b36b0c617_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2282,
+            "rank": 2283,
             "rating": 63.5
         },
         "steamId": "76561199194742778",
@@ -410636,11 +410712,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f9df6d8909efe4538ff41de8e9ab7a4a89566801_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2290,
+            "rank": 2291,
             "rating": 63.05
         },
         "completions": {
-            "rank": 1264,
+            "rank": 1265,
             "count": 4
         },
         "steamId": "76561198448426581",
@@ -411258,11 +411334,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a1c967b3cea5604b867377e78839e5f4fbc49a2c_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2380,
+            "rank": 2381,
             "rating": 57.6705
         },
         "completions": {
-            "rank": 1267,
+            "rank": 1268,
             "count": 4
         },
         "steamId": "76561198132297250",
@@ -411320,7 +411396,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f28eb370d9aafa79e1cdb9f5a2efc3e326fc7b2f_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2342,
+            "rank": 2343,
             "rating": 59.4755
         },
         "completions": {
@@ -411441,7 +411517,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a15b10ef814be3f0d562676a7fb7a1bc9a671731_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2291,
+            "rank": 2292,
             "rating": 63
         },
         "steamId": "76561199054777369",
@@ -411481,7 +411557,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2a7dada7525c43bd44b41e12148a6f5c207ea99d_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2292,
+            "rank": 2293,
             "rating": 63
         },
         "completions": {
@@ -411613,7 +411689,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ab9f4ba10a0ceaa1a140238e81f7dfb7ce3f54ff_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2273,
+            "rank": 2274,
             "rating": 64
         },
         "completions": {
@@ -411644,7 +411720,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/f2711443bc04292d47b34090456d53a7aefc5a06_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2318,
+            "rank": 2319,
             "rating": 61.1
         },
         "steamId": "76561198433220278",
@@ -411713,7 +411789,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/cde80f50ba4fa74abbd3f7b2b44354ef8e3b1685_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2363,
+            "rank": 2364,
             "rating": 58.9755
         },
         "completions": {
@@ -411808,7 +411884,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/7bab6c41858f3294b1169f9bf11c86b2acc7d03e_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2323,
+            "rank": 2324,
             "rating": 60.6
         },
         "completions": {
@@ -411884,7 +411960,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/0bc1dedfb7ee5fb91fe596f53cd917321da7c89f_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2403,
+            "rank": 2404,
             "rating": 55.451
         },
         "completions": {
@@ -411947,11 +412023,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9862b83028e97650ffe07389f0d309fa71dde4d1_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2322,
+            "rank": 2323,
             "rating": 60.695
         },
         "completions": {
-            "rank": 1289,
+            "rank": 1290,
             "count": 4
         },
         "steamId": "76561198190219382",
@@ -412040,7 +412116,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/00e80fa94605512c8dbf65ebd936a2cee566cf87_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2274,
+            "rank": 2275,
             "rating": 64
         },
         "steamId": "76561199132252980",
@@ -412060,7 +412136,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/03a81f36c778605dc102ef9744947d7a140ae48c_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2293,
+            "rank": 2294,
             "rating": 63
         },
         "completions": {
@@ -412130,7 +412206,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8fbde44f05307f59027dbdc90dc0e626c3707f1a_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2386,
+            "rank": 2387,
             "rating": 57.1705
         },
         "completions": {
@@ -412190,7 +412266,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/36547be15d47f279c065f37b065e789dcf3adf26_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2302,
+            "rank": 2303,
             "rating": 62.55
         },
         "completions": {
@@ -412270,7 +412346,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2c3a45a966230056e1cc1310631967d0fcff9ec3_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2480,
+            "rank": 2481,
             "rating": 51.8559
         },
         "completions": {
@@ -412347,7 +412423,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/cbf2518ede0aed15dd4cdd4b4d711856dd4f27b9_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2275,
+            "rank": 2276,
             "rating": 64
         },
         "completions": {
@@ -412403,7 +412479,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/0e0dd8da4bcbf9074ffe4155e0c9108d36951703_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2276,
+            "rank": 2277,
             "rating": 64
         },
         "steamId": "76561198287962762",
@@ -412491,7 +412567,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/dd896c06dffa9879d7e6ee1e00eedd8b762eb850_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2387,
+            "rank": 2388,
             "rating": 57.1705
         },
         "completions": {
@@ -412565,7 +412641,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/25603d21e29356af1e56b0022bc1b639e0b868c1_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2405,
+            "rank": 2406,
             "rating": 55.123
         },
         "completions": {
@@ -412643,7 +412719,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fb46e2943746e9bb3bfdb30476f2aa0aca608673_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2277,
+            "rank": 2278,
             "rating": 64
         },
         "completions": {
@@ -412688,7 +412764,7 @@ var userData =
         "avatar": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/af/af0f6facf044eb342f28d132cb7f3dbd539fd42e_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2381,
+            "rank": 2382,
             "rating": 57.6705
         },
         "completions": {
@@ -412752,7 +412828,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8c3a6c0aaccda3b9ba2ce59b51aa4bc2ec341a27_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2309,
+            "rank": 2310,
             "rating": 62.1
         },
         "completions": {
@@ -412804,7 +412880,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/1901888c7569ea51d5ad5500bfbde37667f2a150_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2310,
+            "rank": 2311,
             "rating": 62.05
         },
         "completions": {
@@ -412898,7 +412974,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/3cada11d1d330ae03be3c42cb36e56db34a54893_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2294,
+            "rank": 2295,
             "rating": 63
         },
         "completions": {
@@ -412952,11 +413028,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/96e9a0895fae5b368c9d5fc66e9c2570bc79c9b5_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2370,
+            "rank": 2371,
             "rating": 58.39
         },
         "completions": {
-            "rank": 1317,
+            "rank": 1318,
             "count": 4
         },
         "steamId": "76561198453155259",
@@ -413136,7 +413212,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/7cc0760544c64c3d685d09cd783cd5ab97c446bf_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2267,
+            "rank": 2268,
             "rating": 64.5
         },
         "completions": {
@@ -413204,7 +413280,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/02824a7f6e98b080c3dafb134741aa49609895c0_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2257,
+            "rank": 2258,
             "rating": 65
         },
         "completions": {
@@ -413242,7 +413318,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/c8e888454e6702176ec9bcb8cb902c7787b10af6_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2319,
+            "rank": 2320,
             "rating": 61.1
         },
         "completions": {
@@ -413351,7 +413427,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a41301d4b9e1d39dda8f88f1c057b74f846482c7_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2312,
+            "rank": 2313,
             "rating": 62
         },
         "completions": {
@@ -413398,7 +413474,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a3b503e9bc1aab1b87e5c6560b6240c235b9cc67_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2278,
+            "rank": 2279,
             "rating": 64
         },
         "completions": {
@@ -413442,7 +413518,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/7eb7dcda17339a9eb2266d5dc74048c1dc9a7dd3_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2385,
+            "rank": 2386,
             "rating": 57.428
         },
         "completions": {
@@ -413586,7 +413662,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/5514d9f12cab25be570bf0466a573b2631157003_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2327,
+            "rank": 2328,
             "rating": 60.245
         },
         "completions": {
@@ -413707,7 +413783,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/7a59175e34ea3dfd65e91c221d1649f9315e554f_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2258,
+            "rank": 2259,
             "rating": 65
         },
         "completions": {
@@ -413832,7 +413908,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/955996749ec7ea005149bd472c0713a913905698_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2259,
+            "rank": 2260,
             "rating": 65
         },
         "steamId": "76561198389123475",
@@ -413875,7 +413951,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ec06eaa934195a4c5c92ebb51b1524189175cc8e_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2279,
+            "rank": 2280,
             "rating": 64
         },
         "completions": {
@@ -413920,7 +413996,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6bd4dad16d92d6b5993a33f496123e391fa81668_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2295,
+            "rank": 2296,
             "rating": 63
         },
         "completions": {
@@ -414016,7 +414092,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/3d8fd9512e742136fac06e2b337a2da3eda8f610_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2328,
+            "rank": 2329,
             "rating": 60.15
         },
         "completions": {
@@ -414118,11 +414194,11 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/0a613c51b49d142d20d19427b350da590431553d_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2379,
+            "rank": 2380,
             "rating": 57.94
         },
         "completions": {
-            "rank": 1347,
+            "rank": 1348,
             "count": 4
         },
         "steamId": "76561198027861108",
@@ -414188,7 +414264,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8e397d3ac07d1b35435b3a0f69474ec98f4a857e_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2304,
+            "rank": 2305,
             "rating": 62.5
         },
         "completions": {
@@ -414240,7 +414316,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/dac6e31446b706a84a2948dba03d3e3097e80d51_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2260,
+            "rank": 2261,
             "rating": 65
         },
         "completions": {
@@ -414282,7 +414358,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2a75e97e8b27576fcdb2d227cf591a94126a9c77_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2261,
+            "rank": 2262,
             "rating": 65
         },
         "steamId": "76561199516696061",
@@ -414303,7 +414379,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f69f2d825b34cec4794a5c6986e5e8b160969124_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2344,
+            "rank": 2345,
             "rating": 59.2
         },
         "completions": {
@@ -414402,7 +414478,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ac52758d60831cfa84988ef460542ed476308dde_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2280,
+            "rank": 2281,
             "rating": 64
         },
         "completions": {
@@ -414476,7 +414552,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b7435b5d2c620e8896c6c6bd90a5167648725cfb_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2272,
+            "rank": 2273,
             "rating": 64.05
         },
         "completions": {
@@ -414524,7 +414600,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f72937610e450383e2d91336715bee6bb4a75f0f_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2457,
+            "rank": 2458,
             "rating": 53.2802
         },
         "completions": {
@@ -414684,7 +414760,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9d041cbb6866489cb38f3d1eac234434f47c5d54_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2296,
+            "rank": 2297,
             "rating": 63
         },
         "completions": {
@@ -414768,7 +414844,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/1ca7c4ede45f112dadafb072f89c157f8df06388_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2262,
+            "rank": 2263,
             "rating": 65
         },
         "steamId": "76561199209693228",
@@ -414800,7 +414876,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a8072e87d9f4bd1bb42a3070840f5ecc4bdd2279_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2317,
+            "rank": 2318,
             "rating": 61.195
         },
         "completions": {
@@ -414909,7 +414985,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/af1cf9cf15be50bc6eda5a5c35bb1698bbf77ecd_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2268,
+            "rank": 2269,
             "rating": 64.5
         },
         "completions": {
@@ -414975,7 +415051,7 @@ var userData =
         "avatar": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/b3/b3d27a9d729775035e29281ccb2b925947e868fb_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2324,
+            "rank": 2325,
             "rating": 60.6
         },
         "completions": {
@@ -415042,7 +415118,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f9d430f39543a3685d37d0779b1cf73b7369de7d_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2263,
+            "rank": 2264,
             "rating": 65
         },
         "steamId": "76561199013178140",
@@ -415077,7 +415153,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/38b2ec487fe56ec8dd53c8a1517f7ee5653b5ab1_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2283,
+            "rank": 2284,
             "rating": 63.5
         },
         "completions": {
@@ -415292,11 +415368,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/62828d717554447bc4791c7a3929c6b6f859854e_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2311,
+            "rank": 2312,
             "rating": 62.05
         },
         "completions": {
-            "rank": 1409,
+            "rank": 1410,
             "count": 4
         },
         "steamId": "76561199236927612",
@@ -415338,11 +415414,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/946afef5b84ae579799004ff0f5fe6b74441b57d_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2305,
+            "rank": 2306,
             "rating": 62.5
         },
         "completions": {
-            "rank": 1416,
+            "rank": 1417,
             "count": 4
         },
         "steamId": "76561197998945909",
@@ -415459,7 +415535,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2264,
+            "rank": 2265,
             "rating": 65
         },
         "steamId": "76561198360727762",
@@ -415499,7 +415575,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/982cfe23577593c38de0321d815419534de7316c_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2297,
+            "rank": 2298,
             "rating": 63
         },
         "completions": {
@@ -415597,7 +415673,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/eaeb3327903935a7bd0376a325306568a6dc36cf_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2321,
+            "rank": 2322,
             "rating": 60.745
         },
         "completions": {
@@ -415725,7 +415801,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a92e5a089717c22d218134f699c95b3cc4252869_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2303,
+            "rank": 2304,
             "rating": 62.55
         },
         "completions": {
@@ -415808,7 +415884,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/571b3a246fd7984ad4d793ce3bf95aa163f3f06d_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2458,
+            "rank": 2459,
             "rating": 53.2802
         },
         "completions": {
@@ -415928,7 +416004,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/25220452914e7454f71c0feac9af99d962ec99fc_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2298,
+            "rank": 2299,
             "rating": 63
         },
         "steamId": "76561199229923209",
@@ -415966,7 +416042,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a7c33af50c8ffefde08af82d430294819a535b12_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2366,
+            "rank": 2367,
             "rating": 58.5255
         },
         "completions": {
@@ -416271,7 +416347,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8442685651231b08503c282a75c5f324df2ae085_full.jpg",
         "points": 65,
         "skill": {
-            "rank": 2343,
+            "rank": 2344,
             "rating": 59.295
         },
         "steamId": "76561198298625730",
@@ -416311,7 +416387,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fa9549c4de3411c08aa12356f4e2b974cab04b54_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2345,
+            "rank": 2346,
             "rating": 59
         },
         "completions": {
@@ -416384,7 +416460,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/0e42399d0885ce906e8f4a1225dc0ed48b2082c3_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2398,
+            "rank": 2399,
             "rating": 55.745
         },
         "completions": {
@@ -416762,7 +416838,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/7ad2ecf5177c518d9596f0f299b83818efb3866d_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2346,
+            "rank": 2347,
             "rating": 59
         },
         "completions": {
@@ -416833,7 +416909,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/992e874bf355d3f6fdce65228923c88b4f14b6d3_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2347,
+            "rank": 2348,
             "rating": 59
         },
         "completions": {
@@ -416899,7 +416975,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/14fa45d90d1774068441651602af9b2de61890b4_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2494,
+            "rank": 2495,
             "rating": 50.451
         },
         "completions": {
@@ -416949,7 +417025,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/cecf2606e99d7b7ad9add9e24da422ac707dc9ae_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2367,
+            "rank": 2368,
             "rating": 58.5
         },
         "completions": {
@@ -417035,7 +417111,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8bafb0ec6a7cf18eeb4c63eff664e6954f021311_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2495,
+            "rank": 2496,
             "rating": 50.451
         },
         "steamId": "76561198279400534",
@@ -417120,7 +417196,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fba096a3554350f75410018bf09774f10acaf204_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2330,
+            "rank": 2331,
             "rating": 60
         },
         "steamId": "76561198895690844",
@@ -417142,7 +417218,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/7b6fabb38646493088dc8e93b703000b1ce203e4_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2401,
+            "rank": 2402,
             "rating": 55.695
         },
         "completions": {
@@ -417641,7 +417717,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/165fa5c759b7e7972ad0631c6b90f2111d6c59c0_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2339,
+            "rank": 2340,
             "rating": 59.5
         },
         "completions": {
@@ -417712,7 +417788,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/56e677ddf55d763cc39525b5403b17a7675410a5_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2447,
+            "rank": 2448,
             "rating": 53.89
         },
         "completions": {
@@ -417801,7 +417877,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/11995928914977529462b4f71e90a87f14c646b6_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2348,
+            "rank": 2349,
             "rating": 59
         },
         "steamId": "76561198092504238",
@@ -417881,7 +417957,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8f6916be3dcc60a0c3e9391276bce389a138b83a_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2349,
+            "rank": 2350,
             "rating": 59
         },
         "completions": {
@@ -417936,7 +418012,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/d5a2fd073e3f24bc9f840742b17612811e90aedc_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2371,
+            "rank": 2372,
             "rating": 58.05
         },
         "completions": {
@@ -417995,7 +418071,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/82d60bdbf7e16576605b34c4ea30f5912f12cdc4_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2368,
+            "rank": 2369,
             "rating": 58.5
         },
         "completions": {
@@ -418161,7 +418237,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/e9c87b5fa48d87c16fdef6d10662cb5527874499_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2331,
+            "rank": 2332,
             "rating": 60
         },
         "completions": {
@@ -418196,11 +418272,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/1178246c8d54099691bb815ea9daca9bd000d665_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2392,
+            "rank": 2393,
             "rating": 56.6
         },
         "completions": {
-            "rank": 1288,
+            "rank": 1289,
             "count": 4
         },
         "steamId": "76561198116226444",
@@ -418390,7 +418466,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ca7c7a00baa938e738de1538b9ca72ca571f8c44_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2350,
+            "rank": 2351,
             "rating": 59
         },
         "completions": {
@@ -418445,7 +418521,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/cec009893f34b1dc9956e92acc416cfd9bb62d08_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2376,
+            "rank": 2377,
             "rating": 58
         },
         "completions": {
@@ -418495,7 +418571,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/543bb32f9249e6738288c0d3ac6987ee25983c41_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2382,
+            "rank": 2383,
             "rating": 57.55
         },
         "completions": {
@@ -418702,7 +418778,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f511d9eefa94f4762db3a73689323c2401b2ee50_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2351,
+            "rank": 2352,
             "rating": 59
         },
         "completions": {
@@ -418747,7 +418823,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/731fe1471855e5eef1853d260270a024d5f91c36_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2383,
+            "rank": 2384,
             "rating": 57.55
         },
         "completions": {
@@ -418818,7 +418894,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ef9ba4b37f168ee8821e2f755a6e2ad1618bd419_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2399,
+            "rank": 2400,
             "rating": 55.745
         },
         "completions": {
@@ -418949,7 +419025,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/14fa45d90d1774068441651602af9b2de61890b4_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2400,
+            "rank": 2401,
             "rating": 55.745
         },
         "completions": {
@@ -419087,7 +419163,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f19bf8ea60b1033070e518c08c5d8c39ee4a1f20_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2388,
+            "rank": 2389,
             "rating": 57.1
         },
         "completions": {
@@ -419136,7 +419212,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/d1e76507e58a135f1eab83bf76cef9fd38534006_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2389,
+            "rank": 2390,
             "rating": 57.1
         },
         "completions": {
@@ -419181,7 +419257,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/97e463a36f2693f6158631fb69c4074694019c20_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2372,
+            "rank": 2373,
             "rating": 58.05
         },
         "completions": {
@@ -419260,7 +419336,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/1c3dcb2a4a0b1022fa18be83884d334986d3936c_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2448,
+            "rank": 2449,
             "rating": 53.89
         },
         "completions": {
@@ -419325,7 +419401,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/25ad7e8393bce99bf0824b81c44fa6e29238a6ce_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2332,
+            "rank": 2333,
             "rating": 60
         },
         "steamId": "76561199079362199",
@@ -419375,7 +419451,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f307f41a3d9522034c456b1cb16dbdcddcedcd40_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2496,
+            "rank": 2497,
             "rating": 50.123
         },
         "completions": {
@@ -419530,7 +419606,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b23d56198ef23e49161b7623f002bdd3ba9192a0_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2340,
+            "rank": 2341,
             "rating": 59.5
         },
         "completions": {
@@ -419612,7 +419688,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2373,
+            "rank": 2374,
             "rating": 58.05
         },
         "completions": {
@@ -419724,7 +419800,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/0e96fd1da4c91017a7c1de980d6361b139e6831d_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2352,
+            "rank": 2353,
             "rating": 59
         },
         "steamId": "76561198847642567",
@@ -419770,7 +419846,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/617c5122201c3ca2eab0122816298f2015c3bf77_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2466,
+            "rank": 2467,
             "rating": 52.94
         },
         "completions": {
@@ -419827,7 +419903,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/e0588e00b6098be15ee87be7290905fe2bfe9e40_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2467,
+            "rank": 2468,
             "rating": 52.94
         },
         "completions": {
@@ -419922,7 +419998,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/3850dec6eb54e26ccebb38269c478cc55007eea6_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2384,
+            "rank": 2385,
             "rating": 57.5
         },
         "completions": {
@@ -420014,7 +420090,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/d7ebe36db9062e7b2ece35a71c25d66086394224_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2341,
+            "rank": 2342,
             "rating": 59.5
         },
         "steamId": "76561198165415896",
@@ -420055,7 +420131,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/775200ae66c543ade378f22e4053801e25c933d4_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2493,
+            "rank": 2494,
             "rating": 50.528
         },
         "completions": {
@@ -420177,7 +420253,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/a41301d4b9e1d39dda8f88f1c057b74f846482c7_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2333,
+            "rank": 2334,
             "rating": 60
         },
         "steamId": "76561198403485633",
@@ -420209,7 +420285,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/8995c59e83497c030e9a58fd04b891811c229df1_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2334,
+            "rank": 2335,
             "rating": 60
         },
         "completions": {
@@ -420262,7 +420338,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a9c28b4e8c27f376c4b30d1f451cbfacc25d0c39_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2539,
+            "rank": 2540,
             "rating": 48.9035
         },
         "steamId": "76561198182042561",
@@ -420351,7 +420427,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/67274d2588bf1f713e1f464eaae3102742ee0fc8_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2335,
+            "rank": 2336,
             "rating": 60
         },
         "steamId": "76561198204823204",
@@ -420396,7 +420472,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/1040fab271046cfb44f6b34d2c892c5395ace12f_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2402,
+            "rank": 2403,
             "rating": 55.6
         },
         "completions": {
@@ -420423,7 +420499,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6ad695ce492e2d58b5fc1e172621e237ba0245c8_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2450,
+            "rank": 2451,
             "rating": 53.5255
         },
         "completions": {
@@ -420514,7 +420590,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6ebb57664077a0067fb649f809322c81aa3b27e4_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2353,
+            "rank": 2354,
             "rating": 59
         },
         "steamId": "76561198397650965",
@@ -420554,11 +420630,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6c1f23f1084c2cf0f5ffdc2667d69aad08c0d3a3_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2374,
+            "rank": 2375,
             "rating": 58.05
         },
         "completions": {
-            "rank": 1353,
+            "rank": 1354,
             "count": 4
         },
         "steamId": "76561198056416733",
@@ -420846,7 +420922,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/569d2818db97cb258b0ccc4eaf6579f29684d936_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2354,
+            "rank": 2355,
             "rating": 59
         },
         "completions": {
@@ -420891,7 +420967,7 @@ var userData =
         "avatar": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/94/948b14c687efb466f64d381a72dbaa1532038f72_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2390,
+            "rank": 2391,
             "rating": 57.05
         },
         "completions": {
@@ -421079,7 +421155,7 @@ var userData =
         "avatar": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/37/37ec5733a80cbcf70649fa9f9efede9ef08c0c40_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2377,
+            "rank": 2378,
             "rating": 58
         },
         "completions": {
@@ -421115,7 +421191,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/34c2ada5a23f9ba48f7636190ee4885ac2ab86bf_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2468,
+            "rank": 2469,
             "rating": 52.6705
         },
         "steamId": "76561198138566016",
@@ -421174,7 +421250,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/7fb97ce78aba950dc960d0ec82d6888d28a54f67_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2336,
+            "rank": 2337,
             "rating": 60
         },
         "steamId": "76561199002298334",
@@ -421197,7 +421273,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/4379c1c02ccc055fc6fa25cc7a8ec71065f04542_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2355,
+            "rank": 2356,
             "rating": 59
         },
         "completions": {
@@ -421276,7 +421352,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/7acb3d87ac41f8f7cec320e884d483dcba5ca2f7_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2404,
+            "rank": 2405,
             "rating": 55.15
         },
         "completions": {
@@ -421396,7 +421472,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2f33f04ba32a8c990345d58fb220ae5648614ea3_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2337,
+            "rank": 2338,
             "rating": 60
         },
         "steamId": "76561198316532076",
@@ -421457,7 +421533,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a41301d4b9e1d39dda8f88f1c057b74f846482c7_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2356,
+            "rank": 2357,
             "rating": 59
         },
         "steamId": "76561198431974829",
@@ -421546,7 +421622,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/be9af57ce0ceb8da33027377bc2af1cc746bbd39_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2369,
+            "rank": 2370,
             "rating": 58.5
         },
         "completions": {
@@ -421681,7 +421757,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8d0c25588f4500ce6b58b96df9ece6ca101b6e8a_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2375,
+            "rank": 2376,
             "rating": 58.05
         },
         "steamId": "76561198093175179",
@@ -421749,7 +421825,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/235e6e10cd66af9a6c42020f8053cf3a32508522_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2357,
+            "rank": 2358,
             "rating": 59
         },
         "steamId": "76561199010697448",
@@ -421801,7 +421877,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8f6916be3dcc60a0c3e9391276bce389a138b83a_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2469,
+            "rank": 2470,
             "rating": 52.6705
         },
         "completions": {
@@ -421869,7 +421945,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ee107ddb802849f72fa5dae7652859a5bf860740_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2378,
+            "rank": 2379,
             "rating": 58
         },
         "completions": {
@@ -421919,7 +421995,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/60e0459c7249c6a520e34693bdc26b481a72f16f_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2358,
+            "rank": 2359,
             "rating": 59
         },
         "steamId": "76561199065935993",
@@ -421964,7 +422040,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/0b25d0c7ae09b25b5b8181b3759231284797f3df_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2540,
+            "rank": 2541,
             "rating": 48.9035
         },
         "steamId": "76561198237611882",
@@ -422023,7 +422099,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b568381359c1da92ea24e67776165293c07264a5_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2491,
+            "rank": 2492,
             "rating": 50.951
         },
         "completions": {
@@ -422146,7 +422222,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/711e07c5895f35cb3523620b2a240534ef5354d3_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2359,
+            "rank": 2360,
             "rating": 59
         },
         "completions": {
@@ -422201,7 +422277,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/53590b020d23119fd7c0cdec7c47a167c831e7d9_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2395,
+            "rank": 2396,
             "rating": 56.1
         },
         "steamId": "76561198104533345",
@@ -422262,7 +422338,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/552d9af21dc5316251770caf710d4e97af926785_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2497,
+            "rank": 2498,
             "rating": 50.123
         },
         "steamId": "76561198091527417",
@@ -422371,7 +422447,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/476a52fb27f24b1276bd47b0303c019d01e41bba_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2360,
+            "rank": 2361,
             "rating": 59
         },
         "completions": {
@@ -422432,7 +422508,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/1191c81a57194f64acfcda94f0fd0cb94e92eff7_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2396,
+            "rank": 2397,
             "rating": 56.1
         },
         "completions": {
@@ -422467,7 +422543,7 @@ var userData =
         "avatar": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/d8/d84cd9e5de0481446462f63bfda9a04ff3637fc6_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2338,
+            "rank": 2339,
             "rating": 60
         },
         "steamId": "76561198829983708",
@@ -422489,7 +422565,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2361,
+            "rank": 2362,
             "rating": 59
         },
         "completions": {
@@ -422560,7 +422636,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/0e96fd1da4c91017a7c1de980d6361b139e6831d_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2393,
+            "rank": 2394,
             "rating": 56.6
         },
         "completions": {
@@ -422659,7 +422735,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/86befcb299a1538480ea6c29a15928629e5a3509_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2391,
+            "rank": 2392,
             "rating": 56.695
         },
         "completions": {
@@ -422753,7 +422829,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/072444529ed33d3a4c51e4d7cd64730e71fbc40d_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2397,
+            "rank": 2398,
             "rating": 56.1
         },
         "completions": {
@@ -422786,7 +422862,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/248e4855530dc281963f2e8694478c8962236fe6_full.jpg",
         "points": 60,
         "skill": {
-            "rank": 2362,
+            "rank": 2363,
             "rating": 59
         },
         "completions": {
@@ -422844,7 +422920,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/509f56c5fac5c19cba34aab859515f139822db67_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2541,
+            "rank": 2542,
             "rating": 48.89
         },
         "completions": {
@@ -422923,7 +422999,7 @@ var userData =
         "avatar": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/61/61519150fb8932a7ca9ff0dc92e164d5c1a7385d_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2406,
+            "rank": 2407,
             "rating": 55
         },
         "steamId": "76561198186569165",
@@ -422950,7 +423026,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fb369a3ee2de59c61d5cf2be5a78ec2e1d04892b_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2470,
+            "rank": 2471,
             "rating": 52.55
         },
         "completions": {
@@ -423026,7 +423102,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6889e542266ff1eca9c32d7f405a723a0e19f756_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2407,
+            "rank": 2408,
             "rating": 55
         },
         "steamId": "76561199779599970",
@@ -423048,7 +423124,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f0fc7a0c950d44a3f7167f38c46acf040a431294_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2408,
+            "rank": 2409,
             "rating": 55
         },
         "completions": {
@@ -423081,11 +423157,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/74c5f6d5443db23189de4892f2b23a6b642e2f72_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2481,
+            "rank": 2482,
             "rating": 51.695
         },
         "completions": {
-            "rank": 1268,
+            "rank": 1269,
             "count": 4
         },
         "steamId": "76561198049127589",
@@ -423131,7 +423207,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6b91ff19204fa6a9dc978737f6503edbb0ebcd5b_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2409,
+            "rank": 2410,
             "rating": 55
         },
         "steamId": "76561199002308731",
@@ -423152,7 +423228,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b7a275003dc32ddc13a04b4acca749e0072db512_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2422,
+            "rank": 2423,
             "rating": 54.5
         },
         "steamId": "76561198943420539",
@@ -423196,7 +423272,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/786ea60c0f5bf068bdfaf698c190bbe36d36378c_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2492,
+            "rank": 2493,
             "rating": 50.745
         },
         "completions": {
@@ -423247,7 +423323,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/1325d45d132020563833563aeb66681669536b98_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2423,
+            "rank": 2424,
             "rating": 54.5
         },
         "steamId": "76561199467230780",
@@ -423306,7 +423382,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f2ca4ec6116c0db95916e37b30d914daded988f2_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2427,
+            "rank": 2428,
             "rating": 54
         },
         "completions": {
@@ -423368,7 +423444,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/810f453e90184754108562a84959a91e493f2c81_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2473,
+            "rank": 2474,
             "rating": 52.1
         },
         "completions": {
@@ -423417,7 +423493,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/69623dcc5c26f88e6c8ae89f28772d39256ecf1f_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2410,
+            "rank": 2411,
             "rating": 55
         },
         "steamId": "76561198381868051",
@@ -423439,7 +423515,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/37d19a67c99a48486a8f98208f710ca39c11ece3_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2482,
+            "rank": 2483,
             "rating": 51.695
         },
         "completions": {
@@ -423572,7 +423648,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/2590f4b21e88270151da25a3b81eaf9ea5fb7ad6_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2411,
+            "rank": 2412,
             "rating": 55
         },
         "completions": {
@@ -423613,11 +423689,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fdc9e8580c5cc2621ccc67cce2e869fd61ac3ff6_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2471,
+            "rank": 2472,
             "rating": 52.55
         },
         "completions": {
-            "rank": 1299,
+            "rank": 1300,
             "count": 4
         },
         "steamId": "76561198821993883",
@@ -423683,7 +423759,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/66550ea9ca0f920faf9739de730a605dc41ea2f6_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2459,
+            "rank": 2460,
             "rating": 53.05
         },
         "completions": {
@@ -423893,7 +423969,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/7981127b609bd58a8d5d958b08e51ed2840f2461_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2424,
+            "rank": 2425,
             "rating": 54.5
         },
         "completions": {
@@ -423949,7 +424025,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b2353bdf1ccbd90c42885307de4c159352dcfbf0_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2428,
+            "rank": 2429,
             "rating": 54
         },
         "completions": {
@@ -424153,7 +424229,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/13018f5f23a603d65a093e46f11ff128dcd6e060_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2488,
+            "rank": 2489,
             "rating": 51.195
         },
         "completions": {
@@ -424262,11 +424338,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/952021f83db7ae28695871775d8f2a41fea4d625_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2429,
+            "rank": 2430,
             "rating": 54
         },
         "completions": {
-            "rank": 1310,
+            "rank": 1311,
             "count": 4
         },
         "steamId": "76561198000804467",
@@ -424596,7 +424672,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/7414d73700c50f4673aee25b150a71c78397632a_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2474,
+            "rank": 2475,
             "rating": 52.1
         },
         "completions": {
@@ -425086,7 +425162,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8bf49c7341dcb983306f29bbbfb74ffd5a883e5a_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2451,
+            "rank": 2452,
             "rating": 53.5
         },
         "completions": {
@@ -425188,7 +425264,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/94d8176b4ad1dcc626a01bfee718081913f4f237_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2425,
+            "rank": 2426,
             "rating": 54.5
         },
         "completions": {
@@ -425294,7 +425370,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/bed51ebf27f320d85de8abb343a62c198964a2d9_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2430,
+            "rank": 2431,
             "rating": 54
         },
         "completions": {
@@ -425331,7 +425407,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/4d4cf1a92b20669ad1dc97dfdbdf698036f9a9ed_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2449,
+            "rank": 2450,
             "rating": 53.55
         },
         "completions": {
@@ -425448,7 +425524,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a41e8337dd632808dbaf1634295d6e4884cdf315_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2478,
+            "rank": 2479,
             "rating": 52.05
         },
         "completions": {
@@ -425534,7 +425610,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f253db62dfd27022174aedc769903153042b4be5_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2460,
+            "rank": 2461,
             "rating": 53.05
         },
         "completions": {
@@ -425649,7 +425725,7 @@ var userData =
         "avatar": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/af/af61a8c3366b0bb80d49d78defdf48fceceeeef4_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2431,
+            "rank": 2432,
             "rating": 54
         },
         "steamId": "76561198801056139",
@@ -425683,7 +425759,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/d6da1e7a4f8899b9f6c4d20e8574d1a794bfa209_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2472,
+            "rank": 2473,
             "rating": 52.195
         },
         "completions": {
@@ -425741,7 +425817,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/88b23d5eb449ffd89ac0a7feb0ba61b0c7ef9cad_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2520,
+            "rank": 2521,
             "rating": 49.39
         },
         "completions": {
@@ -425825,7 +425901,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2dea7bbbbdb7910058fce8528adbe33f0b5a780f_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2489,
+            "rank": 2490,
             "rating": 51.195
         },
         "completions": {
@@ -425932,7 +426008,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b86ad5901bf7f222ca800709439ffc0614d75d9c_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2483,
+            "rank": 2484,
             "rating": 51.695
         },
         "completions": {
@@ -426037,7 +426113,7 @@ var userData =
         "avatar": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/17/17058bae0a9fe3e1194197430baf073aa3992564_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2452,
+            "rank": 2453,
             "rating": 53.5
         },
         "completions": {
@@ -426238,11 +426314,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/d411175b9cf382e79466ad8fd6aaeaffdace7e4d_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2432,
+            "rank": 2433,
             "rating": 54
         },
         "completions": {
-            "rank": 1332,
+            "rank": 1333,
             "count": 4
         },
         "steamId": "76561198305951552",
@@ -426278,7 +426354,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/33fdc6e86962003655c83535903a2c7da7a1808f_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2490,
+            "rank": 2491,
             "rating": 51.1
         },
         "completions": {
@@ -426374,7 +426450,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/949531633437090f3edce61da9265086cf34cafb_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2486,
+            "rank": 2487,
             "rating": 51.6
         },
         "completions": {
@@ -426472,7 +426548,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a85e18984a8b4959e171ff211a2579e7c5d01cb8_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2433,
+            "rank": 2434,
             "rating": 54
         },
         "completions": {
@@ -426535,7 +426611,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/be7e0bff16a81317108f12fad603501457aa925e_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2475,
+            "rank": 2476,
             "rating": 52.1
         },
         "completions": {
@@ -426634,7 +426710,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/74267cd6208e8f28534259b1fe51339abb863f7b_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2412,
+            "rank": 2413,
             "rating": 55
         },
         "steamId": "76561199055615012",
@@ -426663,7 +426739,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/d068a1cb44047d513b187b1a47a7e42914434673_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2413,
+            "rank": 2414,
             "rating": 55
         },
         "steamId": "76561198078225114",
@@ -426698,7 +426774,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/1d4c233aba40bb0947960f320f42394672043c0d_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2484,
+            "rank": 2485,
             "rating": 51.695
         },
         "completions": {
@@ -427059,7 +427135,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/bd5c9e10edcdd5b0d0e6295461b5d2342002af7e_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2434,
+            "rank": 2435,
             "rating": 54
         },
         "completions": {
@@ -427096,7 +427172,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/561ed4ddac37e7fbd905b426603caa6c3dfff96c_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2414,
+            "rank": 2415,
             "rating": 55
         },
         "completions": {
@@ -427146,7 +427222,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/25ce0a8b9d3e71307d3a06dbb9f1d741dad71dc3_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2461,
+            "rank": 2462,
             "rating": 53.05
         },
         "completions": {
@@ -427228,7 +427304,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/4e8dc79c8b03a36aaa7c8804f0c99384c503d06a_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2476,
+            "rank": 2477,
             "rating": 52.1
         },
         "completions": {
@@ -427397,7 +427473,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/71901004b276026f74ee7f559e048f8793c9c655_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2435,
+            "rank": 2436,
             "rating": 54
         },
         "completions": {
@@ -427441,7 +427517,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/38aa12e12ec8398d8010d97a885f96c47b3da30d_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2436,
+            "rank": 2437,
             "rating": 54
         },
         "completions": {
@@ -427470,7 +427546,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9ebb093eadca34146a602007c46abc19bbe999a4_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2485,
+            "rank": 2486,
             "rating": 51.695
         },
         "completions": {
@@ -427553,7 +427629,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/9b8adb62e7a67de6fabd454ec1c496bc0b295481_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2477,
+            "rank": 2478,
             "rating": 52.1
         },
         "completions": {
@@ -427627,7 +427703,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/799b481363291ebb20c0bdb40a069d9d1cdfb150_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2437,
+            "rank": 2438,
             "rating": 54
         },
         "steamId": "76561199228009974",
@@ -427653,7 +427729,7 @@ var userData =
         "avatar": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/6b/6b37c6a4e27d4a97517345a08b863c825054dd0c_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2415,
+            "rank": 2416,
             "rating": 55
         },
         "steamId": "76561198046345352",
@@ -427694,7 +427770,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8b2661f07738cbfd8f89396cbb4219eff57305ae_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2462,
+            "rank": 2463,
             "rating": 53.05
         },
         "completions": {
@@ -427762,7 +427838,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/0265d65b93fe2cc77acf2bc808d4087ac598b2ad_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2438,
+            "rank": 2439,
             "rating": 54
         },
         "steamId": "76561198188235203",
@@ -427800,7 +427876,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/61efc09a91d06f8ea302db84feb5fcacb8cf3925_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2416,
+            "rank": 2417,
             "rating": 55
         },
         "steamId": "76561198814164791",
@@ -427893,7 +427969,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/8368135fbced8ebda7e941556c022d0640296ad6_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2439,
+            "rank": 2440,
             "rating": 54
         },
         "steamId": "76561199021952528",
@@ -427940,7 +428016,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2e8da0ed5bc972dc7c8989fa0e72a6662b8cc2a8_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2521,
+            "rank": 2522,
             "rating": 49.39
         },
         "steamId": "76561198127219145",
@@ -427999,7 +428075,7 @@ var userData =
         "avatar": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/71/7187f459cf974b34daae5fc3b1bcb12162436c48_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2522,
+            "rank": 2523,
             "rating": 49.0255
         },
         "completions": {
@@ -428065,11 +428141,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/5353227372762ca7364ade03c252aa14c65bcc48_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2463,
+            "rank": 2464,
             "rating": 53.05
         },
         "completions": {
-            "rank": 1394,
+            "rank": 1395,
             "count": 4
         },
         "steamId": "76561198308474062",
@@ -428140,7 +428216,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/0fa3a6bc6291b4c92b19ce73dd825bedfb5aaea4_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2417,
+            "rank": 2418,
             "rating": 55
         },
         "completions": {
@@ -428381,7 +428457,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ff2b8bdb5e0d166c7c7955ac9987ee9329dcdea1_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2464,
+            "rank": 2465,
             "rating": 53.05
         },
         "completions": {
@@ -428504,7 +428580,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/87db28bb7391347f943a2c5e5b43c77d4d50946f_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2487,
+            "rank": 2488,
             "rating": 51.55
         },
         "completions": {
@@ -428684,7 +428760,7 @@ var userData =
         "avatar": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/avatars/91/91198036e2bc1b1911374f8eb2f7b95f79de045b_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2453,
+            "rank": 2454,
             "rating": 53.5
         },
         "steamId": "76561198281619597",
@@ -428720,7 +428796,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/ea7e1e88cc68a5e63fbd6bf54167a5a96fc76c2e_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2418,
+            "rank": 2419,
             "rating": 55
         },
         "steamId": "76561198089658916",
@@ -428752,7 +428828,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/104384eabc4db4309bbe39f8f2de1b497c11642f_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2419,
+            "rank": 2420,
             "rating": 55
         },
         "steamId": "76561198125749842",
@@ -428790,7 +428866,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f4831bdad7e570d351db073732535f67c9d7faba_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2465,
+            "rank": 2466,
             "rating": 53
         },
         "completions": {
@@ -428820,7 +428896,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2522f701beed2c4bb8db377464774592016d1bdc_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2440,
+            "rank": 2441,
             "rating": 54
         },
         "completions": {
@@ -428883,7 +428959,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/04f323c548415adb5f2756b3f2d30573c7f5afab_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2523,
+            "rank": 2524,
             "rating": 49.0255
         },
         "completions": {
@@ -428982,11 +429058,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/1d404d63f822fe590abf98faeb40e8eb9a499412_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2441,
+            "rank": 2442,
             "rating": 54
         },
         "completions": {
-            "rank": 1248,
+            "rank": 1249,
             "count": 5
         },
         "steamId": "76561198010656430",
@@ -429547,7 +429623,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/4d511a74e8a6bae3cae8c92a692965c8471ee81f_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2442,
+            "rank": 2443,
             "rating": 54
         },
         "steamId": "76561198402677743",
@@ -429588,7 +429664,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/042b62715cb2bbe7b1b84c1e6024bf23782ea8cb_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2443,
+            "rank": 2444,
             "rating": 54
         },
         "steamId": "76561199585026373",
@@ -429618,7 +429694,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fd027892fede7737ef76019d9eee6bcf740f4da9_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2420,
+            "rank": 2421,
             "rating": 55
         },
         "completions": {
@@ -429658,7 +429734,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/98f05c724ebef708571f72a53b5c9c75357b0cd0_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2454,
+            "rank": 2455,
             "rating": 53.5
         },
         "completions": {
@@ -429710,7 +429786,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f6a1b1321c7cc2c8f4ca6d8b24a53f33bcc00c3c_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2444,
+            "rank": 2445,
             "rating": 54
         },
         "steamId": "76561199881433273",
@@ -429757,7 +429833,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ccd744edbb55a43da7f2d094a9c41949205ab8e9_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2445,
+            "rank": 2446,
             "rating": 54
         },
         "completions": {
@@ -429862,7 +429938,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/be5d5d7bda768f6b5cbf76d0897557670080ed8c_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2479,
+            "rank": 2480,
             "rating": 52.05
         },
         "steamId": "76561198062197497",
@@ -429918,7 +429994,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b82fce27a5997df81aa15ada0c3fe6879631dc93_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2455,
+            "rank": 2456,
             "rating": 53.5
         },
         "completions": {
@@ -429966,7 +430042,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/02824a7f6e98b080c3dafb134741aa49609895c0_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2446,
+            "rank": 2447,
             "rating": 54
         },
         "steamId": "76561198832514302",
@@ -430010,7 +430086,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/4bc326301e93612f31568f4ab353025e35c8b877_full.jpg",
         "points": 55,
         "skill": {
-            "rank": 2456,
+            "rank": 2457,
             "rating": 53.5
         },
         "completions": {
@@ -430182,7 +430258,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/19c6fa0ba96030c8cc25130dca324362ee965212_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2524,
+            "rank": 2525,
             "rating": 49
         },
         "completions": {
@@ -430657,7 +430733,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/598d7eed8af71066f8ec5fdfe7add386e28afd8c_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2517,
+            "rank": 2518,
             "rating": 49.5
         },
         "completions": {
@@ -430762,7 +430838,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/1454c7d29372359bf8b4b3f42b4158b837f41c9c_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2498,
+            "rank": 2499,
             "rating": 50
         },
         "steamId": "76561198071601427",
@@ -430881,7 +430957,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/3cd6d707d2a03554af3d99e66e84fc0ce77a0749_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2518,
+            "rank": 2519,
             "rating": 49.5
         },
         "steamId": "76561198101729085",
@@ -430951,7 +431027,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/93109356cb6fdc991a5dbd93e422c31e82590b6a_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2525,
+            "rank": 2526,
             "rating": 49
         },
         "completions": {
@@ -431044,7 +431120,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/5626b1116cb326459a54f96c982a921f3ce1ec49_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2499,
+            "rank": 2500,
             "rating": 50
         },
         "steamId": "76561199189720459",
@@ -431334,11 +431410,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/eed4d6c887e7f4d89690ed9de3022ab53da3eff4_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2526,
+            "rank": 2527,
             "rating": 49
         },
         "completions": {
-            "rank": 1278,
+            "rank": 1279,
             "count": 4
         },
         "steamId": "76561197976857049",
@@ -431376,7 +431452,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/48469e107ecbddb96eb8e9539ec3c5546d492141_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2500,
+            "rank": 2501,
             "rating": 50
         },
         "steamId": "76561198176144643",
@@ -431407,7 +431483,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/c293c28982636383df5d1a086ad95c20011158ac_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2527,
+            "rank": 2528,
             "rating": 49
         },
         "completions": {
@@ -431556,7 +431632,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/b6cbd509c48aad6d48d664c38029099eac536270_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2501,
+            "rank": 2502,
             "rating": 50
         },
         "completions": {
@@ -431761,7 +431837,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/b2732234f3fbed341c241f58e1848418941f7d92_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2502,
+            "rank": 2503,
             "rating": 50
         },
         "steamId": "76561198021779361",
@@ -431895,7 +431971,7 @@ var userData =
             "rating": 48.05
         },
         "completions": {
-            "rank": 1296,
+            "rank": 1297,
             "count": 4
         },
         "steamId": "76561199196525250",
@@ -432202,7 +432278,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/56c0230a1b64fc4066eb4d73a49cd1d34ee6ce93_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2543,
+            "rank": 2544,
             "rating": 48.5
         },
         "completions": {
@@ -432254,7 +432330,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/79d3fe5839617eb83a9661071ed021dd56ac8a5b_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2503,
+            "rank": 2504,
             "rating": 50
         },
         "steamId": "76561198999039688",
@@ -432291,7 +432367,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/919155b2ebe09b9a431625b82def7dbac3118733_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2528,
+            "rank": 2529,
             "rating": 49
         },
         "steamId": "76561198031864968",
@@ -432452,7 +432528,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/0741fba23b92e6a99d4ea32b3a1cfd174d0f8294_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2529,
+            "rank": 2530,
             "rating": 49
         },
         "completions": {
@@ -432701,7 +432777,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/cbfcff0fee7ee6801b4407377a432c1b0aa12be2_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2504,
+            "rank": 2505,
             "rating": 50
         },
         "completions": {
@@ -432734,7 +432810,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6e69cffd2231cdc040057ee36c49b3d6c842232a_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2530,
+            "rank": 2531,
             "rating": 49
         },
         "completions": {
@@ -432778,7 +432854,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2505,
+            "rank": 2506,
             "rating": 50
         },
         "steamId": "76561198770717996",
@@ -432852,7 +432928,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/c474038b631901710090f76c7f8f16785007d438_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2506,
+            "rank": 2507,
             "rating": 50
         },
         "steamId": "76561199030136994",
@@ -433475,11 +433551,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/cdb5e51b5c6f5e4b54b47e8726134024cec4ca8b_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2531,
+            "rank": 2532,
             "rating": 49
         },
         "completions": {
-            "rank": 1320,
+            "rank": 1321,
             "count": 4
         },
         "steamId": "76561198059675999",
@@ -433756,7 +433832,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/fef49e7fa7e1997310d705b2a6158ff8dc1cdfeb_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2507,
+            "rank": 2508,
             "rating": 50
         },
         "completions": {
@@ -433928,7 +434004,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a87fe483ca6a71c1c2fb33e9b3ca8d5414351c98_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2508,
+            "rank": 2509,
             "rating": 50
         },
         "steamId": "76561199140653214",
@@ -433960,50 +434036,12 @@ var userData =
             "f8532223-4bd9-4da4-965b-d48aef58df94"
         ]
     },
-    "75c895db-9aa4-43cc-9676-4a9278218a5f": {
-        "name": "chocolatJP",
-        "avatar": "https://avatars.steamstatic.com/7fa03c799a140cfd3f7c50eef31f064c5ed9a9b3_full.jpg",
-        "points": 50,
-        "skill": {
-            "rank": 2544,
-            "rating": 48.5
-        },
-        "steamId": "76561198833500699",
-        "retroId": "N/A",
-        "gamesPoints": {
-            "aa2711fd-7d14-45b1-9db9-838c5d855272": {
-                "points": 25
-            },
-            "ac228995-b1eb-4a4f-bec5-d58cd2ee776f": {
-                "points": 10
-            },
-            "0e001f7d-8448-4ca3-9442-c2e3423894cb": {
-                "points": 10
-            },
-            "4217e27f-a6c9-4389-b219-8711a25b0886": {
-                "points": 5
-            }
-        },
-        "gamesNoPoints": [
-            "00e18e29-db63-44a2-964a-2d51771a5ae3",
-            "dfab379a-eae1-4735-a281-e82485801baf",
-            "970ecb86-18be-45c2-85be-15bdc7cfc358",
-            "3b3472f0-374a-495e-a175-ebee3de910a7",
-            "3aa4a76f-2c49-436a-89df-20151640da8a",
-            "35d705c9-5dc5-4857-a35e-998da34bd760",
-            "2282102c-cca7-46bd-b3b3-07c850bda822",
-            "0a7ffb40-c98b-4478-a42e-2fce0cd90d95",
-            "06af14b9-161b-4d47-bf84-f028fe2a39ca",
-            "01206a9d-7c9d-4b43-ab2d-ccf1822b7b17",
-            "f7b44384-96d2-43d0-b0d2-83169b621c73"
-        ]
-    },
     "7930d7c1-bb25-46a9-8360-2c9e95613124": {
         "name": "Negev Army Sheen",
         "avatar": "https://avatars.steamstatic.com/a832f6b9b2ba8cf714ff38fd1ded92d6d04fb4ec_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2519,
+            "rank": 2520,
             "rating": 49.5
         },
         "steamId": "76561199020593614",
@@ -434615,7 +434653,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/752eb38c3b0bc6f74708ec2c3d44d00bda41edde_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2532,
+            "rank": 2533,
             "rating": 49
         },
         "completions": {
@@ -434776,11 +434814,11 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/a9e5656a3a26560f58de62990c4e131459924325_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2533,
+            "rank": 2534,
             "rating": 49
         },
         "completions": {
-            "rank": 1371,
+            "rank": 1372,
             "count": 4
         },
         "steamId": "76561198019373005",
@@ -435338,7 +435376,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/0963b70737ccf3c29143d7b3238fda06fc7df4fe_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2534,
+            "rank": 2535,
             "rating": 49
         },
         "completions": {
@@ -435433,7 +435471,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f1f77f746c6276c10daec4296baa2dbdcba6f840_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2509,
+            "rank": 2510,
             "rating": 50
         },
         "completions": {
@@ -435974,7 +436012,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2541e17e6a17f3b7912b882aded326a84d2c1969_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2535,
+            "rank": 2536,
             "rating": 49
         },
         "completions": {
@@ -436349,7 +436387,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/c89b6a45e0a3ef639c47945fbf14cd5d50d70bb9_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2510,
+            "rank": 2511,
             "rating": 50
         },
         "steamId": "76561199119296595",
@@ -436370,7 +436408,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/e758415389bdfec2451ee77846d3726b33e2b009_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2511,
+            "rank": 2512,
             "rating": 50
         },
         "steamId": "76561198103428452",
@@ -436645,7 +436683,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/34bd3bf3d761c04f23138971c3ab1e45ea4769bf_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2536,
+            "rank": 2537,
             "rating": 49
         },
         "completions": {
@@ -436728,7 +436766,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6e6cfb5e39b850b1a25a7c69c25097ef2b316752_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2512,
+            "rank": 2513,
             "rating": 50
         },
         "completions": {
@@ -436848,7 +436886,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/5994a38293cc3a72a198bc506184e434cf8e4a80_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2513,
+            "rank": 2514,
             "rating": 50
         },
         "completions": {
@@ -437164,7 +437202,7 @@ var userData =
         "avatar": "https://avatars.akamai.steamstatic.com/c2e70e082b3a3ce9f3508763fdf11cd151362de3_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2514,
+            "rank": 2515,
             "rating": 50
         },
         "steamId": "76561198058396345",
@@ -437240,7 +437278,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/6c89ca2af8d09423a5af17fd3a4662cb79f4ecc9_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2542,
+            "rank": 2543,
             "rating": 48.55
         },
         "completions": {
@@ -437441,7 +437479,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/f66a1c97c9b5a51a4a6c1c64ddb738946fe40990_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2537,
+            "rank": 2538,
             "rating": 49
         },
         "steamId": "76561198043322264",
@@ -437570,7 +437608,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/ffdb27c2e7bb3e90a010de2bba4978e2620cae4b_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2515,
+            "rank": 2516,
             "rating": 50
         },
         "completions": {
@@ -437625,7 +437663,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/2a23ad2e43ccced8ba068ea46c9fd4c14cc4a056_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2538,
+            "rank": 2539,
             "rating": 49
         },
         "steamId": "76561199045251653",
@@ -437710,7 +437748,7 @@ var userData =
         "avatar": "https://avatars.steamstatic.com/0f2b5e5250e31c4802b03b6df401b289a8447726_full.jpg",
         "points": 50,
         "skill": {
-            "rank": 2516,
+            "rank": 2517,
             "rating": 50
         },
         "steamId": "76561199242743971",
@@ -439163,7 +439201,7 @@ var userData =
             "rating": 42.55
         },
         "completions": {
-            "rank": 1287,
+            "rank": 1288,
             "count": 4
         },
         "steamId": "76561198111243168",
@@ -442574,7 +442612,7 @@ var userData =
             "rating": 41.695
         },
         "completions": {
-            "rank": 1369,
+            "rank": 1370,
             "count": 4
         },
         "steamId": "76561198042140050",
@@ -442718,7 +442756,7 @@ var userData =
             "rating": 43.55
         },
         "completions": {
-            "rank": 1376,
+            "rank": 1377,
             "count": 4
         },
         "steamId": "76561197991019822",
@@ -444551,7 +444589,7 @@ var userData =
             "rating": 44
         },
         "completions": {
-            "rank": 1408,
+            "rank": 1409,
             "count": 4
         },
         "steamId": "76561197993843660",
@@ -447737,7 +447775,7 @@ var userData =
             "rating": 38.05
         },
         "completions": {
-            "rank": 1273,
+            "rank": 1274,
             "count": 4
         },
         "steamId": "76561198352895809",
@@ -454663,7 +454701,7 @@ var userData =
             "rating": 30.4755
         },
         "completions": {
-            "rank": 1285,
+            "rank": 1286,
             "count": 4
         },
         "steamId": "76561199133902533",
@@ -469421,7 +469459,7 @@ var userData =
             "rating": 24.5
         },
         "completions": {
-            "rank": 1304,
+            "rank": 1305,
             "count": 4
         },
         "steamId": "76561198135248754",
@@ -473442,7 +473480,7 @@ var userData =
             "rating": 25
         },
         "completions": {
-            "rank": 1382,
+            "rank": 1383,
             "count": 4
         },
         "steamId": "76561197995228810",
@@ -522153,11 +522191,11 @@ var userData =
 }
 var userDate =
 {
-    "day": 1,
+    "day": 2,
     "month": 12,
     "year": 2026,
-    "hour": 10,
-    "minute": 3,
-    "second": 27,
-    "searchTime": 703.5937068462372
+    "hour": 9,
+    "minute": 38,
+    "second": 44,
+    "searchTime": 693.6114513874054
 }
