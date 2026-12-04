@@ -2,87 +2,91 @@ var gameOfDay =
 {
     "game": {
         "gameType": 0,
-        "platformId": 1988540,
-        "CEId": "92b8ec28-1282-4113-9fb7-1e078996fa00",
-        "name": "The Zachtronics Solitaire Collection",
-        "header": "https://cdn.akamai.steamstatic.com/steam/apps/1988540/header.jpg?t=1663901533",
+        "platformId": 2192170,
+        "CEId": "9bdad456-70d1-42b6-b4d6-f317c7fd39b7",
+        "name": "Whackerball",
+        "header": "https://cdn.akamai.steamstatic.com/steam/apps/2192170/header.jpg?t=1675440868",
         "genre": [
-            "Strategy"
+            "Arcade"
         ],
         "tier": 1,
-        "points": 10,
+        "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 2072,
-        "createdAt": "2022-12-03T23:55:40.000Z",
+        "medianPlaytime": 403,
+        "createdAt": "2023-12-04T02:03:09.000Z",
         "updatedAt": "2026-11-25T04:24:04.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 33,
-        "playersStarted": 5,
-        "playersTotal": 90,
+        "playersCompleted": 7,
+        "playersStarted": 0,
+        "playersTotal": 27,
         "priceData": {
             "USD": {
-                "initial": 999,
-                "final": 999,
+                "initial": 399,
+                "final": 399,
                 "discountPercent": 0
             },
             "EUR": {
-                "initial": 715,
-                "final": 715,
+                "initial": 399,
+                "final": 399,
                 "discountPercent": 0
             },
             "GBP": {
-                "initial": 675,
-                "final": 675,
+                "initial": 339,
+                "final": 339,
                 "discountPercent": 0
             },
             "JPY": {
-                "initial": 100000,
-                "final": 100000,
+                "initial": 47000,
+                "final": 47000,
                 "discountPercent": 0
             },
             "AUD": {
-                "initial": 1350,
-                "final": 1350,
+                "initial": 595,
+                "final": 595,
                 "discountPercent": 0
             },
             "CAD": {
-                "initial": 1125,
-                "final": 1125,
+                "initial": 499,
+                "final": 499,
                 "discountPercent": 0
             }
         },
         "milestones": {
-            "primary": 2,
-            "primaryText": "Fortune Teller [5\u2605]\nWin 10 games of Fortune's Foundation.\n\nHardly Working [5\u2605]\nWin 10 games of all other solitaire variants.",
+            "primary": 1,
+            "primaryText": "Breakout Hell [5\u2605]\nComplete all challenging achievements. / Beat the game with the \"Fragile\" trait selected.",
             "secondary": 0,
             "secondaryText": "",
-            "community": 3,
-            "communityText": "Working Hard\nWin each solitaire variant in order and in a row without failing, restarting, or quitting at any point.\n\nFortune's Favored\nWin a game of Fortune's Foundation as The Fool or The World without ever covering the stack and without any undoes all in the same run.\n\nSolitairy Refinement\nWin a game of each solitaire variant under specific constraints.",
-            "achievements": 24
+            "community": 0,
+            "communityText": "",
+            "achievements": 22
         },
         "CETags": {
             "genre": [
-                "Puzzle"
+                "Twin Stick",
+                "Rogue-like",
+                "Score Attack"
             ],
-            "info": [
-                "Overwhelmingly Positive",
-                "Has Community Objectives"
-            ]
+            "info": []
         },
         "gameTags": [
-            "Solitaire",
-            "Casual",
-            "Card Game",
-            "Singleplayer",
-            "Choices Matter",
+            "Action",
+            "Action Roguelike",
+            "Roguelike",
+            "Arcade",
+            "Cute",
             "2D",
-            "Indie",
-            "Top-Down"
+            "Casual",
+            "Pixel Graphics",
+            "Minimalist",
+            "Fantasy",
+            "Retro",
+            "Perma Death",
+            "Physics",
+            "Singleplayer"
         ],
         "languages": {
             "english": "I"
-        },
-        "information": "Required objectives for the \"Solitairy Refinement\" CO:\n\n\u2022 **Sawayama Solitaire**: Win without using the free cell.\n\u2022 **Sigmar's Garden**: Win a game where all metals from lead to gold were alchemized in a row, uninterrupted.\n\u2022 **Proletariat's Patience**: Win a game without using the free cell.\n\u2022 **Cribbage Solitaire**: Win a game with a score of 83 or higher (screenshot is sufficient).\n\u2022 **Cluj Solitaire**: Win a game without cheating (denoted by icon at bottom right).\n\u2022 **Kabufuda Solitaire**: Win a game on Expert difficulty.\n\u2022 **Shenzhen Solitaire**: Win a game without using any free cell more than once.\n\u2022 **Fortune's Foundation**: Win a game without covering the stack and without undoing a move.\n\u2022 **Fortune's Foundation**: Win a game with the final tarot card being either The Fool or The World and without undoing a move."
+        }
     }
 }
-var gameOfDayDate = '2026-12-03'
+var gameOfDayDate = '2026-12-04'
