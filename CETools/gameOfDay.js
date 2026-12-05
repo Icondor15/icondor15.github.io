@@ -2,91 +2,97 @@ var gameOfDay =
 {
     "game": {
         "gameType": 0,
-        "platformId": 2192170,
-        "CEId": "9bdad456-70d1-42b6-b4d6-f317c7fd39b7",
-        "name": "Whackerball",
-        "header": "https://cdn.akamai.steamstatic.com/steam/apps/2192170/header.jpg?t=1675440868",
+        "platformId": 249050,
+        "CEId": "fc7fbe60-d534-41c6-a566-76eadc6767e1",
+        "name": "Dungeon of the ENDLESS\u2122",
+        "header": "https://cdn.akamai.steamstatic.com/steam/apps/249050/header.jpg?t=1689949161",
         "genre": [
-            "Arcade"
+            "Strategy"
         ],
-        "tier": 1,
-        "points": 5,
+        "tier": 2,
+        "points": 20,
         "secondaryPoints": 0,
-        "medianPlaytime": 403,
-        "createdAt": "2023-12-04T02:03:09.000Z",
+        "medianPlaytime": 0,
+        "createdAt": "2023-12-05T06:36:15.000Z",
         "updatedAt": "2026-11-25T04:24:04.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 7,
-        "playersStarted": 0,
-        "playersTotal": 27,
+        "playersCompleted": 1,
+        "playersStarted": 10,
+        "playersTotal": 758,
         "priceData": {
             "USD": {
-                "initial": 399,
-                "final": 399,
-                "discountPercent": 0
+                "initial": 1199,
+                "final": 299,
+                "discountPercent": 75
             },
             "EUR": {
-                "initial": 399,
-                "final": 399,
-                "discountPercent": 0
+                "initial": 1139,
+                "final": 284,
+                "discountPercent": 75
             },
             "GBP": {
-                "initial": 339,
-                "final": 339,
-                "discountPercent": 0
+                "initial": 959,
+                "final": 239,
+                "discountPercent": 75
             },
             "JPY": {
-                "initial": 47000,
-                "final": 47000,
-                "discountPercent": 0
+                "initial": 140000,
+                "final": 35000,
+                "discountPercent": 75
             },
             "AUD": {
-                "initial": 595,
-                "final": 595,
-                "discountPercent": 0
+                "initial": 1770,
+                "final": 442,
+                "discountPercent": 75
             },
             "CAD": {
-                "initial": 499,
-                "final": 499,
-                "discountPercent": 0
+                "initial": 1559,
+                "final": 389,
+                "discountPercent": 75
             }
         },
         "milestones": {
-            "primary": 1,
-            "primaryText": "Breakout Hell [5\u2605]\nComplete all challenging achievements. / Beat the game with the \"Fragile\" trait selected.",
+            "primary": 3,
+            "primaryText": "Cleaning Out the Fridge [10\u2605]\nBeat the game on Easy difficulty with the Refreezerator and Sanitary Pods.\n\nEndlessly Easy [5\u2605]\nBeat the game on Easy difficulty.\n\nNow THIS is Podraiding! [5\u2605]\nBeat the game with the Refreezerator and Sanitary Pods.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
             "communityText": "",
-            "achievements": 22
+            "achievements": 33
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
-                "Rogue-like",
-                "Score Attack"
+                "Rogue-like"
             ],
             "info": []
         },
         "gameTags": [
-            "Action",
-            "Action Roguelike",
             "Roguelike",
-            "Arcade",
-            "Cute",
-            "2D",
-            "Casual",
+            "Strategy",
+            "Tower Defense",
             "Pixel Graphics",
-            "Minimalist",
-            "Fantasy",
-            "Retro",
+            "Indie",
+            "RPG",
+            "Dungeon Crawler",
+            "Sci-fi",
+            "Adventure",
             "Perma Death",
-            "Physics",
-            "Singleplayer"
+            "Procedural Generation",
+            "Co-op",
+            "Difficult",
+            "Resource Management",
+            "Survival",
+            "Roguelite",
+            "Replay Value",
+            "Great Soundtrack",
+            "Singleplayer",
+            "2D"
         ],
         "languages": {
-            "english": "I"
+            "english": "IS",
+            "french": "IS",
+            "german": "IS"
         }
     }
 }
-var gameOfDayDate = '2026-12-04'
+var gameOfDayDate = '2026-12-05'
