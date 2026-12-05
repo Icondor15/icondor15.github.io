@@ -3,7 +3,7 @@ var masoData =
     "384700": {
         "description": "\u272a really fishing for mans",
         "tier": "4",
-        "owners": 61,
+        "owners": 62,
         "completions": 12,
         "playtime": 41.97222222222223,
         "newestCompletion": "2024-08-01T12:23:24.000Z"
@@ -27,10 +27,10 @@ var masoData =
     "994190": {
         "description": "It\"s not perfect, but it\"s free",
         "tier": "1",
-        "owners": 86,
-        "completions": 41,
-        "playtime": 3.0756097560975615,
-        "newestCompletion": "2025-12-28T03:10:06.000Z"
+        "owners": 87,
+        "completions": 42,
+        "playtime": 3.1198412698412703,
+        "newestCompletion": "2026-04-21T19:13:56.000Z"
     },
     "770850": {
         "description": "One day Splinter returns to find Pong crawling in a strange ooze, and it mutated into this game",
@@ -131,9 +131,9 @@ var masoData =
     "809020": {
         "description": "Shmup meets Undertale",
         "tier": "1",
-        "owners": 57,
-        "completions": 30,
-        "playtime": 16.307777777777776,
+        "owners": 58,
+        "completions": 31,
+        "playtime": 16.13064516129032,
         "newestCompletion": "2026-10-08T07:43:31.000Z"
     },
     "286100": {
@@ -151,7 +151,7 @@ var masoData =
     "835430": {
         "description": "\u2733 Was it worth using a guide?",
         "tier": "2",
-        "owners": 33,
+        "owners": 34,
         "completions": 4,
         "playtime": 185.84583333333333,
         "newestCompletion": "2024-08-20T20:35:28.000Z"
@@ -185,7 +185,7 @@ var masoData =
         "tier": "1",
         "owners": 211,
         "completions": 104,
-        "playtime": 44.90673076923079,
+        "playtime": 44.916185897435916,
         "newestCompletion": "2026-11-08T04:08:20.000Z",
         "badges": {
             "count": 1,
@@ -220,9 +220,9 @@ var masoData =
         "description": "\ud83c\udf1f Flying pizzas and a goat anus",
         "tier": "5",
         "owners": 144,
-        "completions": 35,
-        "playtime": 61.86380952380953,
-        "newestCompletion": "2026-02-25T15:40:34.000Z"
+        "completions": 36,
+        "playtime": 61.24351851851853,
+        "newestCompletion": "2026-11-15T03:56:07.000Z"
     },
     "703720": {
         "description": "\u2733 Because there are never enough speedrunning platformers",
@@ -237,7 +237,7 @@ var masoData =
         "tier": "2",
         "owners": 178,
         "completions": 67,
-        "playtime": 38.576865671641784,
+        "playtime": 38.58283582089551,
         "newestCompletion": "2026-04-27T18:00:31.000Z",
         "badges": {
             "count": 1,
@@ -255,9 +255,9 @@ var masoData =
     "588650": {
         "description": "\u272a I hope you like content updates",
         "tier": "4",
-        "owners": 176,
+        "owners": 178,
         "completions": 22,
-        "playtime": 191.99545454545452,
+        "playtime": 192.92878787878783,
         "newestCompletion": "2026-10-24T12:10:33.000Z"
     },
     "795570": {
@@ -295,7 +295,7 @@ var masoData =
     "387290": {
         "description": "\u2606 The Definitely Edition",
         "tier": "3",
-        "owners": 205,
+        "owners": 206,
         "completions": 55,
         "playtime": 35.39787878787878,
         "newestCompletion": "2026-10-04T05:55:22.000Z"
@@ -328,9 +328,9 @@ var masoData =
         "description": "\u00bf\u00bf\u00bfNo entiendo que pasa con mi corazon???",
         "tier": "1",
         "owners": 77,
-        "completions": 22,
-        "playtime": 24.49924242424242,
-        "newestCompletion": "2026-02-11T22:56:26.000Z"
+        "completions": 23,
+        "playtime": 24.78188405797101,
+        "newestCompletion": "2026-02-16T23:04:05.000Z"
     },
     "400630": {
         "description": "\u2733 Has a sweet boss rush according to rumors",
@@ -395,7 +395,7 @@ var masoData =
     "439490": {
         "description": "\ud83c\udf1f Reach the Summit",
         "tier": "5",
-        "owners": 87,
+        "owners": 88,
         "completions": 5,
         "playtime": 82.32000000000001,
         "newestCompletion": "2026-11-28T02:43:06.000Z"
@@ -403,7 +403,7 @@ var masoData =
     "437570": {
         "description": "Don\"t lose your head",
         "tier": "1",
-        "owners": 102,
+        "owners": 103,
         "completions": 36,
         "playtime": 7.78796296296296,
         "newestCompletion": "2025-12-03T19:38:51.000Z"
@@ -411,7 +411,7 @@ var masoData =
     "242820": {
         "description": "\u2733 420",
         "tier": "2",
-        "owners": 134,
+        "owners": 135,
         "completions": 71,
         "playtime": 8.354694835680753,
         "newestCompletion": "2026-11-13T22:28:05.000Z"
@@ -427,9 +427,9 @@ var masoData =
     "367520": {
         "description": "\u2733 No longer casual \u02c3\u0323\u0323\u0325\u2313\u02c2\u0323\u0323\u0325",
         "tier": "2",
-        "owners": 273,
+        "owners": 274,
         "completions": 150,
-        "playtime": 202.48033333333336,
+        "playtime": 202.73088888888893,
         "newestCompletion": "2026-11-03T22:38:01.000Z",
         "badges": {
             "count": 2,
@@ -481,7 +481,7 @@ var masoData =
         "tier": "3",
         "owners": 184,
         "completions": 58,
-        "playtime": 98.62097701149426,
+        "playtime": 98.66465517241382,
         "newestCompletion": "2026-08-05T14:27:12.000Z"
     },
     "532170": {
@@ -527,7 +527,7 @@ var masoData =
     "527150": {
         "description": "\ud83c\udf1f Rekt",
         "tier": "5",
-        "owners": 121,
+        "owners": 122,
         "completions": 23,
         "playtime": 35.46159420289855,
         "newestCompletion": "2026-11-18T17:05:49.000Z"
@@ -563,10 +563,10 @@ var masoData =
     "516130": {
         "description": "\u2733 Sign our petition for easier difficulty modes",
         "tier": "2",
-        "owners": 57,
-        "completions": 24,
-        "playtime": 20.873611111111114,
-        "newestCompletion": "2026-01-04T06:33:39.000Z"
+        "owners": 58,
+        "completions": 25,
+        "playtime": 20.53,
+        "newestCompletion": "2026-10-29T19:23:04.000Z"
     },
     "613190": {
         "description": "Worth",
@@ -615,7 +615,7 @@ var masoData =
     "852390": {
         "description": "\u2733 Title says it all",
         "tier": "2",
-        "owners": 45,
+        "owners": 46,
         "completions": 29,
         "playtime": 11.40057471264368,
         "newestCompletion": "2025-11-06T03:32:28.000Z"
@@ -623,9 +623,9 @@ var masoData =
     "817510": {
         "description": "New and original",
         "tier": "1",
-        "owners": 55,
+        "owners": 56,
         "completions": 29,
-        "playtime": 5.699425287356321,
+        "playtime": 5.748850574712643,
         "newestCompletion": "2026-05-23T23:09:57.000Z"
     },
     "759640": {
@@ -656,9 +656,9 @@ var masoData =
         "description": "\u2733 Who needs a story anyway?",
         "tier": "2",
         "owners": 143,
-        "completions": 31,
-        "playtime": 43.7983870967742,
-        "newestCompletion": "2025-08-06T04:36:39.000Z"
+        "completions": 32,
+        "playtime": 43.41458333333334,
+        "newestCompletion": "2026-10-07T20:53:24.000Z"
     },
     "356400": {
         "description": "\u2733 Feel the rhythm, time the rhythm",
@@ -693,7 +693,7 @@ var masoData =
         "tier": "2",
         "owners": 213,
         "completions": 103,
-        "playtime": 12.74174757281554,
+        "playtime": 12.860841423948223,
         "newestCompletion": "2026-08-02T23:52:40.000Z"
     },
     "247240": {
@@ -715,7 +715,7 @@ var masoData =
     "377860": {
         "description": "\u272a Peer pressure",
         "tier": "4",
-        "owners": 62,
+        "owners": 63,
         "completions": 17,
         "playtime": 47.04607843137254,
         "newestCompletion": "2026-11-04T20:20:55.000Z"
@@ -735,10 +735,10 @@ var masoData =
     "590590": {
         "description": "\u2733 Prepare to get hooked",
         "tier": "2",
-        "owners": 95,
-        "completions": 20,
-        "playtime": 115.10833333333335,
-        "newestCompletion": "2026-02-11T21:46:07.000Z"
+        "owners": 96,
+        "completions": 21,
+        "playtime": 110.87301587301587,
+        "newestCompletion": "2026-10-01T11:53:33.000Z"
     },
     "655380": {
         "description": "\u2733 One more f#@%ing try, this is it I swear\u2122",
@@ -761,7 +761,7 @@ var masoData =
         "tier": "2",
         "owners": 285,
         "completions": 211,
-        "playtime": 253.89020537124807,
+        "playtime": 254.11674565560827,
         "newestCompletion": "2026-09-22T19:58:16.000Z",
         "badges": {
             "count": 2,
@@ -779,7 +779,7 @@ var masoData =
     "658150": {
         "description": "\u272a Wield the stakerang and feel the rising blood pressure as you go on a never-ending vampire hunt",
         "tier": "4",
-        "owners": 25,
+        "owners": 26,
         "completions": 2,
         "playtime": 61.016666666666666,
         "newestCompletion": "2026-01-25T00:11:34.000Z"
@@ -871,7 +871,7 @@ var masoData =
     "230700": {
         "description": "\u2733 Guides: The game",
         "tier": "2",
-        "owners": 96,
+        "owners": 98,
         "completions": 13,
         "playtime": 130.60000000000002,
         "newestCompletion": "2023-08-27T14:34:55.000Z"
@@ -879,7 +879,7 @@ var masoData =
     "637880": {
         "description": "\u272a I hope you got some fangames experience",
         "tier": "4",
-        "owners": 62,
+        "owners": 63,
         "completions": 18,
         "playtime": 31.563888888888886,
         "newestCompletion": "2026-05-01T06:19:32.000Z"
@@ -888,9 +888,9 @@ var masoData =
         "description": "\u2733 Just killing red dudes",
         "tier": "2",
         "owners": 163,
-        "completions": 73,
-        "playtime": 19.043378995433788,
-        "newestCompletion": "2026-06-04T10:10:02.000Z"
+        "completions": 74,
+        "playtime": 19.01689189189189,
+        "newestCompletion": "2026-06-14T01:32:46.000Z"
     },
     "413580": {
         "description": "\u2606 2 waifus, 1 mechanic, 0 chill.",
@@ -912,8 +912,8 @@ var masoData =
         "description": "\u272a WILL YOU F&amp;%*ING DARE YOU PU$#Y?!",
         "tier": "4",
         "owners": 102,
-        "completions": 26,
-        "playtime": 30.473717948717955,
+        "completions": 27,
+        "playtime": 30.53086419753087,
         "newestCompletion": "2026-10-29T07:06:40.000Z"
     },
     "656970": {
@@ -951,7 +951,7 @@ var masoData =
     "510620": {
         "description": "\u2606 Jukenation",
         "tier": "3",
-        "owners": 100,
+        "owners": 101,
         "completions": 33,
         "playtime": 17.52020202020202,
         "newestCompletion": "2026-09-25T14:08:49.000Z"
@@ -961,7 +961,7 @@ var masoData =
         "tier": "3",
         "owners": 82,
         "completions": 18,
-        "playtime": 14.113888888888889,
+        "playtime": 16.153703703703705,
         "newestCompletion": "2026-10-22T02:37:06.000Z"
     },
     "292500": {
@@ -975,9 +975,9 @@ var masoData =
     "207350": {
         "description": "\u272a They told me RPG\"s are for casuls",
         "tier": "4",
-        "owners": 55,
+        "owners": 58,
         "completions": 10,
-        "playtime": 180.36333333333332,
+        "playtime": 180.37,
         "newestCompletion": "2025-12-17T14:24:06.000Z"
     },
     "390610": {
@@ -993,7 +993,7 @@ var masoData =
         "tier": "5",
         "owners": 231,
         "completions": 24,
-        "playtime": 236.41458333333335,
+        "playtime": 236.70972222222224,
         "newestCompletion": "2026-10-28T22:42:09.000Z",
         "badges": {
             "count": 1,
@@ -1003,7 +1003,7 @@ var masoData =
     "298600": {
         "description": "Misleading",
         "tier": "1",
-        "owners": 128,
+        "owners": 129,
         "completions": 89,
         "playtime": 10.9187265917603,
         "newestCompletion": "2026-11-28T19:27:27.000Z"
@@ -1019,7 +1019,7 @@ var masoData =
     "603960": {
         "description": "\u2606 Eternal Nightmare",
         "tier": "3",
-        "owners": 94,
+        "owners": 95,
         "completions": 7,
         "playtime": 395.7357142857142,
         "newestCompletion": "2026-11-23T08:05:39.000Z"
@@ -1027,7 +1027,7 @@ var masoData =
     "446840": {
         "description": "\ud83c\udf1f You get 4 colours - Blue for Splashing, Red for Sticking, Yellow for Bouncing, and Black for your future.",
         "tier": "5",
-        "owners": 153,
+        "owners": 154,
         "completions": 24,
         "playtime": 73.01319444444444,
         "newestCompletion": "2026-11-15T18:36:56.000Z"
@@ -1051,10 +1051,10 @@ var masoData =
     "207320": {
         "description": "\u272a I don\"t remember JRPGs being this tough...",
         "tier": "4",
-        "owners": 43,
-        "completions": 10,
-        "playtime": 91.88333333333334,
-        "newestCompletion": "2025-04-13T16:36:36.000Z"
+        "owners": 44,
+        "completions": 11,
+        "playtime": 88.81212121212121,
+        "newestCompletion": "2026-11-26T05:29:42.000Z"
     },
     "278100": {
         "description": "\u272a RIVE means split or tear apart violently, that includes your monitor.",
@@ -1067,7 +1067,7 @@ var masoData =
     "211360": {
         "description": "\u2733 Pretends to be a puzzle game",
         "tier": "2",
-        "owners": 55,
+        "owners": 56,
         "completions": 23,
         "playtime": 15.420289855072465,
         "newestCompletion": "2025-07-14T01:16:20.000Z"
@@ -1147,7 +1147,7 @@ var masoData =
     "400910": {
         "description": "\u272a I wanna be the waifu",
         "tier": "4",
-        "owners": 109,
+        "owners": 110,
         "completions": 13,
         "playtime": 294.8141025641026,
         "newestCompletion": "2024-01-01T22:31:43.000Z"
@@ -1189,7 +1189,7 @@ var masoData =
         "tier": "5",
         "owners": 198,
         "completions": 20,
-        "playtime": 1371.4933333333336,
+        "playtime": 1387.9016666666669,
         "newestCompletion": "2025-10-08T03:03:52.000Z",
         "badges": {
             "count": 3,
@@ -1209,7 +1209,7 @@ var masoData =
         "tier": "5",
         "owners": 212,
         "completions": 74,
-        "playtime": 203.25405405405405,
+        "playtime": 203.46373873873873,
         "newestCompletion": "2026-10-27T18:37:41.000Z",
         "badges": {
             "count": 1,
@@ -1247,7 +1247,7 @@ var masoData =
     "247080": {
         "description": "\ud83c\udf1f You better make this game your second life and consume your soul; otherwise forget completing it.",
         "tier": "5",
-        "owners": 238,
+        "owners": 240,
         "completions": 11,
         "playtime": 634.2015151515152,
         "newestCompletion": "2026-05-28T13:04:36.000Z",
@@ -1309,7 +1309,7 @@ var masoData =
         "tier": "2",
         "owners": 177,
         "completions": 73,
-        "playtime": 239.7933789954338,
+        "playtime": 242.15365296803654,
         "newestCompletion": "2026-11-18T20:22:52.000Z",
         "badges": {
             "count": 2,
@@ -1337,7 +1337,7 @@ var masoData =
         "tier": "4",
         "owners": 143,
         "completions": 23,
-        "playtime": 68.06521739130437,
+        "playtime": 68.22101449275365,
         "newestCompletion": "2025-04-28T15:10:06.000Z"
     },
     "318530": {
@@ -1365,7 +1365,7 @@ var masoData =
         "tier": "2",
         "owners": 225,
         "completions": 158,
-        "playtime": 20.88786919831222,
+        "playtime": 20.891983122362852,
         "newestCompletion": "2026-07-13T00:08:54.000Z"
     },
     "211260": {
@@ -1389,7 +1389,7 @@ var masoData =
         "tier": "5",
         "owners": 285,
         "completions": 90,
-        "playtime": 129.1309259259259,
+        "playtime": 129.13444444444443,
         "newestCompletion": "2026-09-16T20:30:06.000Z"
     },
     "557340": {
@@ -1407,7 +1407,7 @@ var masoData =
     "264200": {
         "description": "\u272a How fast is your hand-eye coordination?Test your resolve with this progressively faster and harder game.",
         "tier": "4",
-        "owners": 125,
+        "owners": 126,
         "completions": 19,
         "playtime": 68.9938596491228,
         "newestCompletion": "2024-05-19T23:51:51.000Z"
@@ -1477,7 +1477,7 @@ var masoData =
         "tier": "5",
         "owners": 165,
         "completions": 42,
-        "playtime": 275.60873015873017,
+        "playtime": 275.6305555555556,
         "newestCompletion": "2026-08-12T04:19:17.000Z",
         "badges": {
             "count": 1,
@@ -1527,7 +1527,7 @@ var masoData =
     "814380": {
         "description": "\u2733 It\"s all in the fundamentals",
         "tier": "2",
-        "owners": 120,
+        "owners": 122,
         "completions": 69,
         "playtime": 86.62608695652175,
         "newestCompletion": "2026-11-10T11:58:06.000Z"
@@ -1537,7 +1537,7 @@ var masoData =
         "tier": "4",
         "owners": 108,
         "completions": 25,
-        "playtime": 64.95133333333334,
+        "playtime": 64.962,
         "newestCompletion": "2026-04-15T22:39:05.000Z",
         "badges": {
             "count": 1,
@@ -1659,7 +1659,7 @@ var masoData =
     "764790": {
         "description": "Sequel of The Skype",
         "tier": "1",
-        "owners": 137,
+        "owners": 138,
         "completions": 60,
         "playtime": 21.067777777777774,
         "newestCompletion": "2026-07-08T11:32:54.000Z"
@@ -1679,7 +1679,7 @@ var masoData =
     "390730": {
         "description": "\u2733 Easy Mode will still wreck you",
         "tier": "2",
-        "owners": 31,
+        "owners": 32,
         "completions": 4,
         "playtime": 16.929166666666667,
         "newestCompletion": "2023-07-17T08:07:39.000Z"
@@ -1735,7 +1735,7 @@ var masoData =
     "774361": {
         "description": "God will punish you if you don\"t play it",
         "tier": "1",
-        "owners": 180,
+        "owners": 181,
         "completions": 58,
         "playtime": 40.01954022988507,
         "newestCompletion": "2026-07-31T05:21:33.000Z"
@@ -1771,10 +1771,10 @@ var masoData =
     "460810": {
         "description": "\u2733 PlatinumGames",
         "tier": "2",
-        "owners": 45,
-        "completions": 12,
-        "playtime": 23.270833333333332,
-        "newestCompletion": "2026-11-15T14:19:29.000Z"
+        "owners": 46,
+        "completions": 13,
+        "playtime": 23.00769230769231,
+        "newestCompletion": "2026-12-04T04:29:03.000Z"
     },
     "1056180": {
         "description": "\u2733 The biggest 8-bit adventure",
@@ -1859,7 +1859,7 @@ var masoData =
     "337650": {
         "description": "\u2733 Hard where it counts",
         "tier": "2",
-        "owners": 30,
+        "owners": 31,
         "completions": 14,
         "playtime": 9.464285714285714,
         "newestCompletion": "2026-01-05T02:12:15.000Z"
@@ -1949,7 +1949,7 @@ var masoData =
         "tier": "2",
         "owners": 89,
         "completions": 9,
-        "playtime": 65.56851851851852,
+        "playtime": 72.9,
         "newestCompletion": "2024-08-06T23:04:30.000Z"
     },
     "1082000": {
@@ -1965,7 +1965,7 @@ var masoData =
         "tier": "1",
         "owners": 19,
         "completions": 14,
-        "playtime": 3.408333333333334,
+        "playtime": 3.4095238095238103,
         "newestCompletion": "2026-01-07T14:10:07.000Z"
     },
     "915850": {
@@ -1989,7 +1989,7 @@ var masoData =
         "tier": "3",
         "owners": 123,
         "completions": 40,
-        "playtime": 92.0025,
+        "playtime": 92.01208333333332,
         "newestCompletion": "2026-08-31T13:48:54.000Z",
         "badges": {
             "count": 2,
@@ -2007,7 +2007,7 @@ var masoData =
     "1031480": {
         "description": "\ud83c\udf1f So good that it hurts",
         "tier": "5",
-        "owners": 51,
+        "owners": 52,
         "completions": 10,
         "playtime": 37.891666666666666,
         "newestCompletion": "2025-11-30T14:50:10.000Z"
@@ -2015,7 +2015,7 @@ var masoData =
     "1004770": {
         "description": "\u2606 I never knew I wanted a PVP SHMUP so badly until Maiden &amp; Spell released. Single-player offers plenty of content with unique bosses and a cute story. Online is practically lag-free. Highly addictive",
         "tier": "3",
-        "owners": 65,
+        "owners": 66,
         "completions": 21,
         "playtime": 28.573809523809523,
         "newestCompletion": "2025-10-23T09:54:16.000Z"
@@ -2031,7 +2031,7 @@ var masoData =
     "320140": {
         "description": "\u2733 SKRRT SKRRT",
         "tier": "2",
-        "owners": 62,
+        "owners": 63,
         "completions": 19,
         "playtime": 12.079824561403509,
         "newestCompletion": "2026-10-25T17:28:41.000Z"
@@ -2047,7 +2047,7 @@ var masoData =
     "283680": {
         "description": "\u2733 The sword that pierced the heavens",
         "tier": "2",
-        "owners": 43,
+        "owners": 44,
         "completions": 4,
         "playtime": 18.0625,
         "newestCompletion": "2022-07-09T04:16:53.000Z"
@@ -2063,7 +2063,7 @@ var masoData =
     "464060": {
         "description": "\u2733 All About the Speedruin",
         "tier": "2",
-        "owners": 68,
+        "owners": 69,
         "completions": 11,
         "playtime": 30.58333333333333,
         "newestCompletion": "2025-04-21T12:43:14.000Z"
@@ -2081,7 +2081,7 @@ var masoData =
         "tier": "1",
         "owners": 194,
         "completions": 94,
-        "playtime": 98.97446808510638,
+        "playtime": 99.00478723404257,
         "newestCompletion": "2026-10-31T08:01:10.000Z",
         "badges": {
             "count": 1,
@@ -2163,7 +2163,7 @@ var masoData =
     "508790": {
         "description": "\u2733 Flat is Justice",
         "tier": "2",
-        "owners": 43,
+        "owners": 44,
         "completions": 12,
         "playtime": 15.395833333333334,
         "newestCompletion": "2026-03-03T04:52:03.000Z"
@@ -2203,7 +2203,7 @@ var masoData =
     "382560": {
         "description": "The floor is actually lava",
         "tier": "1",
-        "owners": 58,
+        "owners": 59,
         "completions": 30,
         "playtime": 12.626666666666667,
         "newestCompletion": "2025-07-01T20:08:32.000Z"
@@ -2237,7 +2237,7 @@ var masoData =
         "tier": "4",
         "owners": 128,
         "completions": 52,
-        "playtime": 244.24967948717952,
+        "playtime": 247.82019230769237,
         "newestCompletion": "2026-11-15T01:05:20.000Z",
         "badges": {
             "count": 1,
@@ -2255,7 +2255,7 @@ var masoData =
     "1378330": {
         "description": "\u2733 Has grappling, jet plane speed running, and f***ing golfing",
         "tier": "2",
-        "owners": 12,
+        "owners": 13,
         "completions": 4,
         "playtime": 14.537500000000001,
         "newestCompletion": "2023-04-23T21:49:01.000Z"
@@ -2265,7 +2265,7 @@ var masoData =
         "tier": "2",
         "owners": 141,
         "completions": 95,
-        "playtime": 19.67245614035088,
+        "playtime": 19.689122807017547,
         "newestCompletion": "2026-08-07T15:06:50.000Z",
         "badges": {
             "count": 1,
@@ -2315,7 +2315,7 @@ var masoData =
     "1285670": {
         "description": "PTSV",
         "tier": "1",
-        "owners": 111,
+        "owners": 112,
         "completions": 73,
         "playtime": 2.115525114155251,
         "newestCompletion": "2026-10-05T00:37:39.000Z"
@@ -2339,7 +2339,7 @@ var masoData =
     "1067720": {
         "description": "\u272a Keep your dignity",
         "tier": "4",
-        "owners": 32,
+        "owners": 34,
         "completions": 6,
         "playtime": 63.930555555555564,
         "newestCompletion": "2022-05-18T21:20:03.000Z"
@@ -2435,7 +2435,7 @@ var masoData =
     "667760": {
         "description": "\u2733 Blazin\" Blue Blob",
         "tier": "2",
-        "owners": 30,
+        "owners": 31,
         "completions": 5,
         "playtime": 44.723333333333336,
         "newestCompletion": "2026-10-13T18:19:32.000Z",
@@ -2447,7 +2447,7 @@ var masoData =
     "820540": {
         "description": "Red is your new favorite color",
         "tier": "1",
-        "owners": 21,
+        "owners": 22,
         "completions": 6,
         "playtime": 17.59166666666667,
         "newestCompletion": "2026-08-07T03:02:16.000Z",
@@ -2475,7 +2475,7 @@ var masoData =
     "1229380": {
         "description": "\u2606 No you\"re not tripping",
         "tier": "3",
-        "owners": 149,
+        "owners": 150,
         "completions": 14,
         "playtime": 56.185714285714276,
         "newestCompletion": "2026-02-17T21:12:33.000Z"
@@ -2483,7 +2483,7 @@ var masoData =
     "1181000": {
         "description": "Start with the first game, or don\"t--I\"m not your mother",
         "tier": "1",
-        "owners": 114,
+        "owners": 115,
         "completions": 62,
         "playtime": 1.6126344086021498,
         "newestCompletion": "2026-07-08T18:48:49.000Z",
@@ -2511,7 +2511,7 @@ var masoData =
     "1273540": {
         "description": "I dig it.",
         "tier": "1",
-        "owners": 24,
+        "owners": 25,
         "completions": 10,
         "playtime": 7.154999999999999,
         "newestCompletion": "2026-02-09T12:15:17.000Z"
@@ -2559,7 +2559,7 @@ var masoData =
     "1525660": {
         "description": "\ud83c\udf1f just like the simulations",
         "tier": "5",
-        "owners": 131,
+        "owners": 132,
         "completions": 31,
         "playtime": 45.02204301075268,
         "newestCompletion": "2026-09-24T00:21:59.000Z"
@@ -2600,8 +2600,8 @@ var masoData =
         "description": "Developer intended platforming\u2122",
         "tier": "1",
         "owners": 59,
-        "completions": 33,
-        "playtime": 23.598989898989892,
+        "completions": 34,
+        "playtime": 23.407843137254897,
         "newestCompletion": "2026-09-27T00:04:41.000Z"
     },
     "1133590": {
@@ -2615,7 +2615,7 @@ var masoData =
     "579180": {
         "description": "They really need to stop letting this guy get on boats...",
         "tier": "1",
-        "owners": 19,
+        "owners": 21,
         "completions": 9,
         "playtime": 89.23148148148147,
         "newestCompletion": "2025-05-15T17:31:14.000Z"
@@ -2631,7 +2631,7 @@ var masoData =
     "688130": {
         "description": "\ud83c\udf1f\u30dd\u30b4\u306e\u6642\u9593\u3060",
         "tier": "5",
-        "owners": 120,
+        "owners": 122,
         "completions": 23,
         "playtime": 584.6014492753623,
         "newestCompletion": "2024-06-17T15:47:58.000Z",
@@ -2643,9 +2643,9 @@ var masoData =
     "894020": {
         "description": "death in all caps",
         "tier": "1",
-        "owners": 110,
-        "completions": 56,
-        "playtime": 16.27232142857143,
+        "owners": 111,
+        "completions": 58,
+        "playtime": 16.343678160919545,
         "newestCompletion": "2026-11-18T17:43:04.000Z"
     },
     "1170060": {
@@ -2681,7 +2681,7 @@ var masoData =
         "tier": "1",
         "owners": 98,
         "completions": 26,
-        "playtime": 19.45769230769231,
+        "playtime": 19.771794871794874,
         "newestCompletion": "2026-02-03T13:43:21.000Z"
     },
     "1523670": {
@@ -2728,9 +2728,9 @@ var masoData =
         "description": "\u2606 Berserker Souls",
         "tier": "3",
         "owners": 62,
-        "completions": 13,
-        "playtime": 19.633333333333333,
-        "newestCompletion": "2025-04-09T16:43:08.000Z"
+        "completions": 14,
+        "playtime": 20.223809523809525,
+        "newestCompletion": "2026-05-02T16:56:17.000Z"
     },
     "1585830": {
         "description": "\ud83c\udf96\ufe0f Fast as duck",
@@ -2755,7 +2755,7 @@ var masoData =
     "1003590": {
         "description": "\u2606 aaaaaaaaaa i'm trippin balls",
         "tier": "3",
-        "owners": 74,
+        "owners": 75,
         "completions": 21,
         "playtime": 203.5944444444444,
         "newestCompletion": "2025-07-09T03:28:07.000Z",
@@ -2775,7 +2775,7 @@ var masoData =
     "1062110": {
         "description": "\u2733 Intro to Sequence Breaking",
         "tier": "2",
-        "owners": 35,
+        "owners": 36,
         "completions": 7,
         "playtime": 47.85238095238095,
         "newestCompletion": "2024-10-05T03:21:11.000Z"
@@ -2819,7 +2819,7 @@ var masoData =
     "1689190": {
         "description": "\u2606 Now this is podRAYZEing",
         "tier": "3",
-        "owners": 64,
+        "owners": 65,
         "completions": 23,
         "playtime": 26.236956521739124,
         "newestCompletion": "2026-07-16T14:03:26.000Z"
@@ -2827,7 +2827,7 @@ var masoData =
     "1663410": {
         "description": "\u2733 It's not Getting Over It with Bennett Foddy, but as far as Getting Over It with Bennett Foddy-likes go, your lance will go a \ud835\ude2d\ud835\ude30\ud835\ude2f\ud835\ude28 way in completing it.",
         "tier": "2",
-        "owners": 8,
+        "owners": 9,
         "completions": 4,
         "playtime": 8.145833333333332,
         "newestCompletion": "2022-11-25T02:51:33.000Z"
@@ -2835,7 +2835,7 @@ var masoData =
     "1268960": {
         "description": "\u2733 Play these mini-games to earn FREE in-game currency*",
         "tier": "2",
-        "owners": 67,
+        "owners": 68,
         "completions": 34,
         "playtime": 11.067156862745101,
         "newestCompletion": "2026-03-29T05:18:31.000Z"
@@ -2851,7 +2851,7 @@ var masoData =
     "253750": {
         "description": "\ud83c\udf1f it's a great game, yea. a classic, if you will",
         "tier": "5",
-        "owners": 60,
+        "owners": 61,
         "completions": 3,
         "playtime": 50.27777777777778,
         "newestCompletion": "2025-11-28T15:30:45.000Z",
@@ -2955,7 +2955,7 @@ var masoData =
     "1358090": {
         "description": "\ud83c\udf1f You'll need some new eyes after this game",
         "tier": "5",
-        "owners": 94,
+        "owners": 95,
         "completions": 23,
         "playtime": 168.26666666666668,
         "newestCompletion": "2026-12-03T20:30:25.000Z",
@@ -3007,7 +3007,7 @@ var masoData =
     "581660": {
         "description": "\ud83c\udf1f Super Seed Boy",
         "tier": "5",
-        "owners": 150,
+        "owners": 151,
         "completions": 18,
         "playtime": 81.4962962962963,
         "newestCompletion": "2026-11-23T09:08:48.000Z"
@@ -3039,7 +3039,7 @@ var masoData =
     "1057090": {
         "description": "\u2733 now with actual combat",
         "tier": "2",
-        "owners": 155,
+        "owners": 157,
         "completions": 40,
         "playtime": 37.41375,
         "newestCompletion": "2025-09-15T20:27:37.000Z"
@@ -3065,7 +3065,7 @@ var masoData =
         "tier": "2",
         "owners": 128,
         "completions": 74,
-        "playtime": 195.10698198198196,
+        "playtime": 195.2655405405405,
         "newestCompletion": "2026-11-16T14:15:03.000Z"
     },
     "1190170": {
@@ -3079,7 +3079,7 @@ var masoData =
     "1115050": {
         "description": "\u2606 make sure to turn off the voice volume",
         "tier": "3",
-        "owners": 53,
+        "owners": 54,
         "completions": 18,
         "playtime": 22.53611111111111,
         "newestCompletion": "2026-10-10T21:01:19.000Z"
@@ -3103,7 +3103,7 @@ var masoData =
     "1372210": {
         "description": "Pikmin for people with depression",
         "tier": "1",
-        "owners": 15,
+        "owners": 16,
         "completions": 3,
         "playtime": 11.627777777777778,
         "newestCompletion": "2024-03-28T03:41:40.000Z"
@@ -3147,7 +3147,7 @@ var masoData =
     "342610": {
         "description": "\u272a Exponentially increasing opportunities to get dunked on",
         "tier": "4",
-        "owners": 90,
+        "owners": 91,
         "completions": 7,
         "playtime": 241.54999999999998,
         "newestCompletion": "2024-12-06T21:13:47.000Z",
@@ -3195,7 +3195,7 @@ var masoData =
     "396350": {
         "description": "\u2733 Through your fingers again",
         "tier": "2",
-        "owners": 59,
+        "owners": 60,
         "completions": 4,
         "playtime": 41.62916666666667,
         "newestCompletion": "2026-08-05T21:11:49.000Z",
@@ -3223,7 +3223,7 @@ var masoData =
     "1938850": {
         "description": "\u2606 temp tagline, idk im not creative",
         "tier": "3",
-        "owners": 25,
+        "owners": 26,
         "completions": 2,
         "playtime": 10.608333333333334,
         "newestCompletion": "2025-02-09T08:05:01.000Z"
@@ -3231,7 +3231,7 @@ var masoData =
     "1533420": {
         "description": "\u2606 I just keep getting better and better",
         "tier": "3",
-        "owners": 152,
+        "owners": 154,
         "completions": 73,
         "playtime": 79.26324200913243,
         "newestCompletion": "2026-11-25T03:50:22.000Z",
@@ -3259,7 +3259,7 @@ var masoData =
     "1301230": {
         "description": "\ud83c\udf96\ufe0f Do a barrel roll!",
         "tier": "0",
-        "owners": 13,
+        "owners": 14,
         "completions": 0,
         "playtime": 0,
         "newestCompletion": null,
@@ -3271,9 +3271,9 @@ var masoData =
     "553420": {
         "description": "\u280f\u2807\u2801\u283d TUNIC \u280b\u2815\u2817\u2801\u281b\u2815\u2815\u2819\u281e\u280a\u280d\u2811",
         "tier": "1",
-        "owners": 97,
-        "completions": 45,
-        "playtime": 24.26888888888889,
+        "owners": 98,
+        "completions": 46,
+        "playtime": 24.35326086956522,
         "newestCompletion": "2026-09-24T23:27:08.000Z"
     },
     "1598210": {
@@ -3303,10 +3303,10 @@ var masoData =
     "641080": {
         "description": "\ud83c\udf96\ufe0f \ud83c\udf1f \ud83d\udc80 Diamond is unbreakable \ud83d\udc80",
         "tier": "0",
-        "owners": 77,
-        "completions": 10,
-        "playtime": 1020.1533333333333,
-        "newestCompletion": "2026-03-24T07:11:03.000Z",
+        "owners": 78,
+        "completions": 11,
+        "playtime": 935.5045454545453,
+        "newestCompletion": "2026-04-21T16:33:28.000Z",
         "badges": {
             "count": 6,
             "points": 50
@@ -3335,7 +3335,7 @@ var masoData =
     "243160": {
         "description": "\u2733 Destroy Build Destroy",
         "tier": "2",
-        "owners": 27,
+        "owners": 28,
         "completions": 5,
         "playtime": 22.446666666666665,
         "newestCompletion": "2025-10-08T14:18:03.000Z"
@@ -3345,7 +3345,7 @@ var masoData =
         "tier": "2",
         "owners": 129,
         "completions": 43,
-        "playtime": 85.52519379844962,
+        "playtime": 88.69806201550388,
         "newestCompletion": "2026-11-04T01:01:11.000Z",
         "badges": {
             "count": 3,
@@ -3391,7 +3391,7 @@ var masoData =
     "1487270": {
         "description": "\u2733 What your antivirus does behind the lines",
         "tier": "2",
-        "owners": 34,
+        "owners": 35,
         "completions": 5,
         "playtime": 26.913333333333334,
         "newestCompletion": "2026-06-14T00:06:29.000Z"
@@ -3423,7 +3423,7 @@ var masoData =
     "1378990": {
         "description": "\u2606 It's about time we curated this",
         "tier": "3",
-        "owners": 54,
+        "owners": 56,
         "completions": 13,
         "playtime": 82.38974358974359,
         "newestCompletion": "2026-07-29T16:14:40.000Z",
@@ -3499,7 +3499,7 @@ var masoData =
     "1414020": {
         "description": "\u2733 Just get lucky",
         "tier": "2",
-        "owners": 30,
+        "owners": 31,
         "completions": 7,
         "playtime": 30.49761904761905,
         "newestCompletion": "2025-07-04T17:08:30.000Z"
@@ -3544,14 +3544,14 @@ var masoData =
         "description": "\u2733 Pizza, Pasta, Put it in a box",
         "tier": "2",
         "owners": 117,
-        "completions": 41,
-        "playtime": 61.53861788617886,
+        "completions": 42,
+        "playtime": 61.28492063492064,
         "newestCompletion": "2026-11-19T22:36:50.000Z"
     },
     "1442170": {
         "description": "\u2733 360 no scope, but fast",
         "tier": "2",
-        "owners": 40,
+        "owners": 41,
         "completions": 16,
         "playtime": 27.45625,
         "newestCompletion": "2026-02-03T11:43:16.000Z",
@@ -3575,7 +3575,7 @@ var masoData =
     "1817230": {
         "description": "\u2733 Guitar hero meets Devil May Cry",
         "tier": "2",
-        "owners": 69,
+        "owners": 70,
         "completions": 7,
         "playtime": 77.98571428571428,
         "newestCompletion": "2025-08-02T14:15:16.000Z"
@@ -3583,7 +3583,7 @@ var masoData =
     "274190": {
         "description": "\ud83c\udf1f Press F to pay respect",
         "tier": "5",
-        "owners": 99,
+        "owners": 100,
         "completions": 16,
         "playtime": 51.41041666666667,
         "newestCompletion": "2026-05-18T05:36:58.000Z",
@@ -3627,10 +3627,10 @@ var masoData =
     "2330500": {
         "description": "\u272a Concrete challenge",
         "tier": "4",
-        "owners": 55,
-        "completions": 12,
-        "playtime": 47.088888888888896,
-        "newestCompletion": "2026-08-27T01:20:00.000Z"
+        "owners": 57,
+        "completions": 13,
+        "playtime": 46.95256410256411,
+        "newestCompletion": "2026-10-14T06:09:47.000Z"
     },
     "1621320": {
         "description": "\u272a It's omelette sea-sun",
@@ -3643,10 +3643,10 @@ var masoData =
     "1529160": {
         "description": "\u2013 GENERAL FORMAT \u2013",
         "tier": "1",
-        "owners": 22,
-        "completions": 9,
-        "playtime": 4.142592592592592,
-        "newestCompletion": "2024-10-25T03:17:11.000Z"
+        "owners": 23,
+        "completions": 10,
+        "playtime": 4.031666666666666,
+        "newestCompletion": "2026-08-14T05:39:41.000Z"
     },
     "2015460": {
         "description": "The Ol' SWWWitcheroo",
@@ -3692,9 +3692,9 @@ var masoData =
         "description": "\u2606 Don't let yoursef get rusty",
         "tier": "3",
         "owners": 32,
-        "completions": 7,
-        "playtime": 36.357142857142854,
-        "newestCompletion": "2025-01-18T14:42:57.000Z"
+        "completions": 8,
+        "playtime": 35.979166666666664,
+        "newestCompletion": "2026-11-13T17:07:51.000Z"
     },
     "956140": {
         "description": "Fly high, fly free, crash into a tree...",
@@ -3707,7 +3707,7 @@ var masoData =
     "2181000": {
         "description": "\u2733 An incorrect summary of Hyper Demon",
         "tier": "2",
-        "owners": 15,
+        "owners": 17,
         "completions": 3,
         "playtime": 16.755555555555556,
         "newestCompletion": "2025-07-17T16:48:11.000Z"
@@ -3732,8 +3732,8 @@ var masoData =
         "description": "\u2606 Wolf in sheep's clothing",
         "tier": "3",
         "owners": 56,
-        "completions": 12,
-        "playtime": 18.297222222222228,
+        "completions": 13,
+        "playtime": 17.01666666666667,
         "newestCompletion": "2026-05-09T22:06:55.000Z"
     },
     "2138710": {
@@ -3771,10 +3771,10 @@ var masoData =
     "2211730": {
         "description": "Australia",
         "tier": "1",
-        "owners": 42,
-        "completions": 23,
-        "playtime": 3.3297101449275366,
-        "newestCompletion": "2026-11-02T19:35:39.000Z"
+        "owners": 43,
+        "completions": 24,
+        "playtime": 3.2902777777777783,
+        "newestCompletion": "2026-11-30T19:05:20.000Z"
     },
     "1123050": {
         "description": "Destroy... Absorb... Grow...",
@@ -3807,7 +3807,7 @@ var masoData =
     "2127230": {
         "description": "Pongadelic",
         "tier": "1",
-        "owners": 13,
+        "owners": 14,
         "completions": 5,
         "playtime": 5.863333333333333,
         "newestCompletion": "2026-08-29T02:24:38.000Z"
@@ -3891,7 +3891,7 @@ var masoData =
     "774181": {
         "description": "Heartbeat... Heartbeat... Heartbeat... Heart.",
         "tier": "1",
-        "owners": 65,
+        "owners": 66,
         "completions": 10,
         "playtime": 25.85833333333333,
         "newestCompletion": "2026-04-26T02:00:16.000Z",
@@ -3915,7 +3915,7 @@ var masoData =
     "871720": {
         "description": "\ud83c\udf96\ufe0f \ud83c\udf1f Your average night shift",
         "tier": "0",
-        "owners": 75,
+        "owners": 76,
         "completions": 0,
         "playtime": 0,
         "newestCompletion": null,
@@ -3959,9 +3959,9 @@ var masoData =
     "2121980": {
         "description": "\ud83c\udf96\ufe0f \u2606 Don't ask me how I know...",
         "tier": "0",
-        "owners": 47,
-        "completions": 29,
-        "playtime": 21.564942528735635,
+        "owners": 48,
+        "completions": 30,
+        "playtime": 23.287222222222226,
         "newestCompletion": "2026-09-21T06:07:24.000Z",
         "badges": {
             "count": 1,
@@ -3971,7 +3971,7 @@ var masoData =
     "2222540": {
         "description": "Run Fast, Dodge Faster",
         "tier": "1",
-        "owners": 29,
+        "owners": 30,
         "completions": 10,
         "playtime": 25.339999999999996,
         "newestCompletion": "2025-08-19T10:30:25.000Z"
@@ -3987,9 +3987,9 @@ var masoData =
     "1114940": {
         "description": "\u2606 Difficulty rating: somewhere between t2 and t6",
         "tier": "3",
-        "owners": 129,
+        "owners": 130,
         "completions": 12,
-        "playtime": 454.9777777777779,
+        "playtime": 457.4805555555556,
         "newestCompletion": "2026-11-11T14:36:14.000Z"
     },
     "718010": {
@@ -4039,7 +4039,7 @@ var masoData =
     "2236070": {
         "description": "\ud83c\udf1f \u2665\u2665\u2665\u2665\u2665\u2665\u2665 seagulls",
         "tier": "5",
-        "owners": 62,
+        "owners": 63,
         "completions": 3,
         "playtime": 277.95,
         "newestCompletion": "2024-11-27T22:16:19.000Z"
@@ -4075,7 +4075,7 @@ var masoData =
     "1909770": {
         "description": "\u2606 PAIN CLIMB",
         "tier": "3",
-        "owners": 28,
+        "owners": 30,
         "completions": 4,
         "playtime": 62.8,
         "newestCompletion": "2026-09-06T14:55:53.000Z"
@@ -4119,7 +4119,7 @@ var masoData =
     "1860350": {
         "description": "\u272a Dreaming day and night",
         "tier": "4",
-        "owners": 48,
+        "owners": 49,
         "completions": 6,
         "playtime": 29.28888888888889,
         "newestCompletion": "2024-09-21T21:09:26.000Z"
@@ -4147,7 +4147,7 @@ var masoData =
     "1887840": {
         "description": "American Assist Mode",
         "tier": "1",
-        "owners": 59,
+        "owners": 60,
         "completions": 15,
         "playtime": 17.721111111111107,
         "newestCompletion": "2026-07-05T03:38:12.000Z"
@@ -4157,13 +4157,13 @@ var masoData =
         "tier": "1",
         "owners": 58,
         "completions": 9,
-        "playtime": 16.235185185185188,
+        "playtime": 17.10185185185185,
         "newestCompletion": "2025-08-28T23:28:39.000Z"
     },
     "2204170": {
         "description": "\u2733 Gonna blow your mind away",
         "tier": "2",
-        "owners": 44,
+        "owners": 46,
         "completions": 15,
         "playtime": 52.83222222222223,
         "newestCompletion": "2026-08-29T05:03:11.000Z"
@@ -4191,7 +4191,7 @@ var masoData =
     "1814170": {
         "description": "\u2733 Your brain will turn into mush afterword",
         "tier": "2",
-        "owners": 49,
+        "owners": 50,
         "completions": 15,
         "playtime": 62.879999999999995,
         "newestCompletion": "2026-08-21T01:10:29.000Z"
@@ -4207,7 +4207,7 @@ var masoData =
     "2836010": {
         "description": "\u272a 2 buttons, 2 yolos",
         "tier": "4",
-        "owners": 27,
+        "owners": 28,
         "completions": 2,
         "playtime": 16.45,
         "newestCompletion": "2025-07-30T17:14:43.000Z"
@@ -4215,7 +4215,7 @@ var masoData =
     "1147860": {
         "description": "\u272a The n++ of race games",
         "tier": "4",
-        "owners": 65,
+        "owners": 66,
         "completions": 9,
         "playtime": 310.2351851851852,
         "newestCompletion": "2026-03-02T21:42:12.000Z",
@@ -4255,7 +4255,7 @@ var masoData =
     "2076580": {
         "description": "Anything but a grind",
         "tier": "1",
-        "owners": 29,
+        "owners": 30,
         "completions": 12,
         "playtime": 7.647222222222222,
         "newestCompletion": "2026-10-15T20:48:50.000Z"
@@ -4311,7 +4311,7 @@ var masoData =
     "1548940": {
         "description": "\ud83c\udf1f DASH: The gap in between these f***ing spikes",
         "tier": "5",
-        "owners": 62,
+        "owners": 63,
         "completions": 3,
         "playtime": 107.83333333333333,
         "newestCompletion": "2025-04-15T21:46:21.000Z",
@@ -4323,10 +4323,10 @@ var masoData =
     "2694420": {
         "description": "\u2606 Hellishly Wicked",
         "tier": "3",
-        "owners": 27,
-        "completions": 7,
-        "playtime": 41.18095238095238,
-        "newestCompletion": "2026-01-23T14:23:24.000Z"
+        "owners": 28,
+        "completions": 8,
+        "playtime": 38.856249999999996,
+        "newestCompletion": "2026-04-15T20:25:12.000Z"
     },
     "1388230": {
         "description": "\u2606 Not quite a Bad Apple",
@@ -4340,8 +4340,8 @@ var masoData =
         "description": "Tier 1 Shocker",
         "tier": "1",
         "owners": 77,
-        "completions": 50,
-        "playtime": 3.3916666666666657,
+        "completions": 51,
+        "playtime": 3.3754901960784305,
         "newestCompletion": "2026-11-09T14:14:07.000Z"
     },
     "412670": {
@@ -4355,7 +4355,7 @@ var masoData =
     "3044100": {
         "description": "\u272a Tier 4",
         "tier": "4",
-        "owners": 21,
+        "owners": 22,
         "completions": 2,
         "playtime": 76.15,
         "newestCompletion": "2026-01-01T05:17:47.000Z"
@@ -4363,7 +4363,7 @@ var masoData =
     "2702490": {
         "description": "\u2733 An old classic in a fresh light",
         "tier": "2",
-        "owners": 26,
+        "owners": 27,
         "completions": 10,
         "playtime": 78.11666666666666,
         "newestCompletion": "2026-04-08T17:19:22.000Z"
@@ -4371,7 +4371,7 @@ var masoData =
     "1345860": {
         "description": "Grapple Doggo",
         "tier": "1",
-        "owners": 58,
+        "owners": 59,
         "completions": 21,
         "playtime": 17.876984126984127,
         "newestCompletion": "2026-08-11T18:41:53.000Z"
@@ -4379,9 +4379,9 @@ var masoData =
     "2073250": {
         "description": "\ud83c\udf1f You better make this game your second Crypt and rift apart your soul; otherwise forget completing it.",
         "tier": "5",
-        "owners": 71,
+        "owners": 72,
         "completions": 3,
-        "playtime": 383.87222222222226,
+        "playtime": 384.28333333333336,
         "newestCompletion": "2026-10-18T18:41:21.000Z",
         "badges": {
             "count": 3,
@@ -4391,7 +4391,7 @@ var masoData =
     "464450": {
         "description": "\ud83c\udf1f \ud83d\udc80 NOT THE BEES \ud83d\udc80",
         "tier": "5",
-        "owners": 48,
+        "owners": 50,
         "completions": 2,
         "playtime": 391.95833333333337,
         "newestCompletion": "2025-09-27T16:07:06.000Z",
@@ -4431,10 +4431,10 @@ var masoData =
     "1809540": {
         "description": "Steel your reflexes and parry skills - you'll need it",
         "tier": "1",
-        "owners": 99,
-        "completions": 29,
-        "playtime": 49.061494252873565,
-        "newestCompletion": "2026-09-15T01:59:59.000Z"
+        "owners": 101,
+        "completions": 30,
+        "playtime": 48.48833333333333,
+        "newestCompletion": "2026-10-22T16:37:01.000Z"
     },
     "3445580": {
         "description": "\u2606 Where are the waifus????",
@@ -4447,7 +4447,7 @@ var masoData =
     "1388770": {
         "description": "Finland Pain Simulator",
         "tier": "1",
-        "owners": 73,
+        "owners": 78,
         "completions": 14,
         "playtime": 23.717857142857145,
         "newestCompletion": "2026-06-27T09:06:29.000Z",
@@ -4459,7 +4459,7 @@ var masoData =
     "1164940": {
         "description": "\u2733 You killed Kenny! You Bastards!",
         "tier": "2",
-        "owners": 50,
+        "owners": 51,
         "completions": 8,
         "playtime": 54.36458333333333,
         "newestCompletion": "2026-09-11T14:08:27.000Z",
@@ -4481,7 +4481,7 @@ var masoData =
         "tier": "1",
         "owners": 5,
         "completions": 4,
-        "playtime": 7.958333333333334,
+        "playtime": 8.287500000000001,
         "newestCompletion": "2026-10-31T12:04:46.000Z"
     },
     "2099440": {
@@ -4503,9 +4503,9 @@ var masoData =
     "1030300": {
         "description": "\u2733 Silksong",
         "tier": "2",
-        "owners": 179,
+        "owners": 180,
         "completions": 46,
-        "playtime": 112.55471014492753,
+        "playtime": 112.5855072463768,
         "newestCompletion": "2026-11-25T09:00:17.000Z"
     },
     "322170": {
@@ -4523,9 +4523,9 @@ var masoData =
     "312520": {
         "description": "\u2606 you're in for a whole new world of rain",
         "tier": "3",
-        "owners": 153,
+        "owners": 159,
         "completions": 3,
-        "playtime": 218.23333333333332,
+        "playtime": 226.39999999999998,
         "newestCompletion": "2026-08-05T23:09:22.000Z"
     },
     "1924180": {
@@ -4539,7 +4539,7 @@ var masoData =
     "576500": {
         "description": "Tricky Towers",
         "tier": "1",
-        "owners": 52,
+        "owners": 54,
         "completions": 11,
         "playtime": 11.787878787878787,
         "newestCompletion": "2026-08-16T03:08:55.000Z"
@@ -4563,15 +4563,15 @@ var masoData =
     "2011780": {
         "description": "Definitely a real one",
         "tier": "1",
-        "owners": 42,
-        "completions": 18,
-        "playtime": 11.17685185185185,
+        "owners": 43,
+        "completions": 19,
+        "playtime": 11.200877192982455,
         "newestCompletion": "2026-04-18T16:38:47.000Z"
     },
     "434660": {
         "description": "\u2733 Real Neon Genesis",
         "tier": "2",
-        "owners": 43,
+        "owners": 45,
         "completions": 3,
         "playtime": 30.572222222222223,
         "newestCompletion": "2026-03-26T10:42:27.000Z"
@@ -4579,7 +4579,7 @@ var masoData =
     "2400640": {
         "description": "\u2733 2 points for Destruction",
         "tier": "2",
-        "owners": 6,
+        "owners": 7,
         "completions": 2,
         "playtime": 24.575,
         "newestCompletion": "2026-08-05T02:29:15.000Z"
@@ -4587,7 +4587,7 @@ var masoData =
     "1365750": {
         "description": "\ud83c\udf1f  It's Touhou",
         "tier": "5",
-        "owners": 12,
+        "owners": 13,
         "completions": 1,
         "playtime": 38.35,
         "newestCompletion": "2026-02-06T23:59:59.000Z"
@@ -4603,17 +4603,17 @@ var masoData =
     "493520": {
         "description": "\ud83c\udf1f Work together or get \u2665\u2665\u2665\u2665\u2665\u2665 together (Co-op)",
         "tier": "5",
-        "owners": 42,
-        "completions": 7,
-        "playtime": 687.4404761904763,
+        "owners": 44,
+        "completions": 8,
+        "playtime": 902.5520833333333,
         "newestCompletion": "2026-08-24T20:12:31.000Z"
     },
     "238460": {
         "description": "\ud83c\udf96\ufe0f \u2733 society if cats ruled the world (Co-op)",
         "tier": "0",
-        "owners": 124,
-        "completions": 33,
-        "playtime": 80.93939393939392,
+        "owners": 131,
+        "completions": 34,
+        "playtime": 80.21372549019607,
         "newestCompletion": "2026-11-02T19:48:15.000Z",
         "badges": {
             "count": 1,
@@ -4623,7 +4623,7 @@ var masoData =
     "3191540": {
         "description": "There is a Smoking Hot Ape at the Top!",
         "tier": "1",
-        "owners": 7,
+        "owners": 8,
         "completions": 5,
         "playtime": 9.556666666666667,
         "newestCompletion": "2026-07-19T21:50:43.000Z"
@@ -4631,7 +4631,7 @@ var masoData =
     "692890": {
         "description": "\u2733 Aimbotting",
         "tier": "2",
-        "owners": 42,
+        "owners": 45,
         "completions": 12,
         "playtime": 43.550000000000004,
         "newestCompletion": "2026-10-09T06:33:42.000Z"
@@ -4639,7 +4639,7 @@ var masoData =
     "1354260": {
         "description": "\u2733 The only good argument that AI &gt; humans. (Co-op)",
         "tier": "2",
-        "owners": 9,
+        "owners": 10,
         "completions": 1,
         "playtime": 31.816666666666666,
         "newestCompletion": "2026-01-22T22:17:23.000Z"
@@ -4647,7 +4647,7 @@ var masoData =
     "1761390": {
         "description": "\ud83c\udf96\ufe0f \ud83c\udf1f The Disappearance of your free time",
         "tier": "0",
-        "owners": 25,
+        "owners": 26,
         "completions": 4,
         "playtime": 264.80833333333334,
         "newestCompletion": "2026-03-16T17:15:06.000Z",
@@ -4659,7 +4659,7 @@ var masoData =
     "3288210": {
         "description": "\u272a Maso 101... now in 3D!",
         "tier": "4",
-        "owners": 29,
+        "owners": 32,
         "completions": 10,
         "playtime": 33.86,
         "newestCompletion": "2026-11-21T16:34:18.000Z"
@@ -4667,7 +4667,7 @@ var masoData =
     "2178380": {
         "description": "\ud83c\udf96\ufe0f \u272a Don't blink",
         "tier": "0",
-        "owners": 8,
+        "owners": 9,
         "completions": 0,
         "playtime": 0,
         "newestCompletion": null,
@@ -4679,10 +4679,10 @@ var masoData =
     "1887400": {
         "description": "\u2606 It's happy hour!",
         "tier": "3",
-        "owners": 27,
-        "completions": 7,
-        "playtime": 69.2547619047619,
-        "newestCompletion": "2026-08-29T23:22:05.000Z"
+        "owners": 30,
+        "completions": 8,
+        "playtime": 72.37916666666666,
+        "newestCompletion": "2026-09-14T05:11:53.000Z"
     },
     "1711520": {
         "description": "\u272a TIME TRAVEL \ud83d\udde3\ufe0f\ud83d\udde3\ufe0f\ud83d\udde3\ufe0f",
@@ -4699,23 +4699,23 @@ var masoData =
     "2944340": {
         "description": "Tastes like berries",
         "tier": "1",
-        "owners": 14,
-        "completions": 9,
-        "playtime": 9.077777777777778,
+        "owners": 16,
+        "completions": 10,
+        "playtime": 9.073333333333334,
         "newestCompletion": "2026-09-15T16:44:13.000Z"
     },
     "4450800": {
         "description": "You'll fall for it hook, line and sinker!",
         "tier": "1",
-        "owners": 17,
-        "completions": 6,
-        "playtime": 9.988888888888889,
+        "owners": 20,
+        "completions": 7,
+        "playtime": 9.142857142857142,
         "newestCompletion": "2026-07-18T23:16:03.000Z"
     },
     "2105620": {
         "description": "\ud83c\udf1f Rektori",
         "tier": "5",
-        "owners": 14,
+        "owners": 17,
         "completions": 3,
         "playtime": 312.1611111111111,
         "newestCompletion": "2026-10-22T00:59:03.000Z"
@@ -4723,15 +4723,15 @@ var masoData =
     "1144200": {
         "description": "\u2606 I AM THE LAW",
         "tier": "3",
-        "owners": 14,
-        "completions": 1,
-        "playtime": 73.1,
-        "newestCompletion": "2026-04-01T23:31:51.000Z"
+        "owners": 16,
+        "completions": 0,
+        "playtime": 0,
+        "newestCompletion": null
     },
     "3534850": {
         "description": "It's lonely at the top.",
         "tier": "1",
-        "owners": 5,
+        "owners": 6,
         "completions": 3,
         "playtime": 3.0277777777777772,
         "newestCompletion": "2026-07-14T15:46:11.000Z"
@@ -4739,7 +4739,7 @@ var masoData =
     "2230650": {
         "description": "\u2733 Infernal Bunny BBQ",
         "tier": "2",
-        "owners": 20,
+        "owners": 22,
         "completions": 4,
         "playtime": 186.79583333333335,
         "newestCompletion": "2026-08-02T12:21:24.000Z"
@@ -4747,7 +4747,7 @@ var masoData =
     "1288930": {
         "description": "\u2733 Workin' the hargraveyard shift",
         "tier": "2",
-        "owners": 4,
+        "owners": 5,
         "completions": 3,
         "playtime": 12.572222222222223,
         "newestCompletion": "2026-04-27T02:10:37.000Z"
@@ -4755,7 +4755,7 @@ var masoData =
     "3912370": {
         "description": "I miss my wife",
         "tier": "1",
-        "owners": 7,
+        "owners": 8,
         "completions": 3,
         "playtime": 9.366666666666667,
         "newestCompletion": "2026-10-21T10:35:23.000Z"
@@ -4763,15 +4763,15 @@ var masoData =
     "1242980": {
         "description": "Incoming Transmission... &quot;We need a tagline&quot; (Co-op)",
         "tier": "1",
-        "owners": 20,
-        "completions": 7,
-        "playtime": 16.21666666666667,
+        "owners": 23,
+        "completions": 8,
+        "playtime": 16.014583333333334,
         "newestCompletion": "2025-12-15T23:11:55.000Z"
     },
     "612880": {
         "description": "\u272a schei\u00dfe auf mein chungus leben",
         "tier": "4",
-        "owners": 50,
+        "owners": 55,
         "completions": 7,
         "playtime": 68.81428571428572,
         "newestCompletion": "2025-10-31T20:53:52.000Z"
@@ -4779,9 +4779,9 @@ var masoData =
     "782330": {
         "description": "\ud83c\udf96\ufe0f \ud83c\udf1f The only thing they fear is you.",
         "tier": "0",
-        "owners": 90,
-        "completions": 16,
-        "playtime": 105.98020833333334,
+        "owners": 103,
+        "completions": 19,
+        "playtime": 113.04912280701755,
         "newestCompletion": "2026-11-26T02:20:57.000Z",
         "badges": {
             "count": 4,
@@ -4799,7 +4799,7 @@ var masoData =
     "2533600": {
         "description": "\ud83c\udf96\ufe0f to kill a god you must first become one",
         "tier": "0",
-        "owners": 12,
+        "owners": 13,
         "completions": 3,
         "playtime": 40.09444444444444,
         "newestCompletion": "2026-08-19T02:48:36.000Z",
