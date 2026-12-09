@@ -1892,9 +1892,9 @@ var masoData =
         "description": "Epillipsis",
         "tier": "1",
         "owners": 60,
-        "completions": 44,
-        "playtime": 4.77310606060606,
-        "newestCompletion": "2026-10-26T19:00:21.000Z"
+        "completions": 45,
+        "playtime": 4.957777777777777,
+        "newestCompletion": "2026-12-08T21:35:03.000Z"
     },
     "610410": {
         "description": "\u2606 Rock, Paper, Lasers",
@@ -4807,5 +4807,37 @@ var masoData =
             "count": 1,
             "points": 1
         }
+    },
+    "1608470": {
+        "description": "rip my space bar",
+        "tier": "1",
+        "owners": 1,
+        "completions": 1,
+        "playtime": 44.71666666666667,
+        "newestCompletion": "2026-01-28T06:44:04.000Z"
+    },
+    "5271880": {
+        "description": "The Rain is Nigh",
+        "tier": "1",
+        "owners": 1,
+        "completions": 1,
+        "playtime": 7.483333333333333,
+        "newestCompletion": "2026-11-11T03:14:31.000Z"
+    },
+    "2524850": {
+        "description": "Realistic Train Simulator",
+        "tier": "1",
+        "owners": 0,
+        "completions": 0,
+        "playtime": 0,
+        "newestCompletion": null
+    },
+    "1845250": {
+        "description": "Little Red Riding Tarnished",
+        "tier": "1",
+        "owners": 0,
+        "completions": 0,
+        "playtime": 0,
+        "newestCompletion": null
     }
 }
