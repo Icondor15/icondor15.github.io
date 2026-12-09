@@ -2,98 +2,109 @@ var gameOfDay =
 {
     "game": {
         "gameType": 0,
-        "platformId": 1165470,
-        "CEId": "a7bffd37-301b-446f-ba40-c45805277cb2",
-        "name": "TombStar",
-        "header": "https://cdn.akamai.steamstatic.com/steam/apps/1165470/header.jpg?t=1662081328",
+        "platformId": 2897610,
+        "CEId": "4b8efe4e-5b3e-4602-9c1a-dd68e4d62610",
+        "name": "Egging On",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2897610/header.jpg?t=1763980483",
         "genre": [
-            "Action"
+            "Platformer"
         ],
-        "tier": 1,
-        "points": 5,
+        "tier": 4,
+        "points": 90,
         "secondaryPoints": 0,
-        "medianPlaytime": 531,
-        "createdAt": "2023-12-08T00:23:24.000Z",
+        "medianPlaytime": 2253,
+        "createdAt": "2025-12-09T21:37:14.000Z",
         "updatedAt": "2026-12-07T17:01:00.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 1,
-        "playersStarted": 0,
-        "playersTotal": 22,
+        "playersCompleted": 6,
+        "playersStarted": 8,
+        "playersTotal": 47,
         "priceData": {
             "USD": {
                 "initial": 1499,
-                "final": 1499,
-                "discountPercent": 0
+                "final": 494,
+                "discountPercent": 67
             },
             "EUR": {
-                "initial": 1249,
-                "final": 1249,
-                "discountPercent": 0
+                "initial": 1479,
+                "final": 488,
+                "discountPercent": 67
             },
             "GBP": {
-                "initial": 1139,
-                "final": 1139,
-                "discountPercent": 0
+                "initial": 1279,
+                "final": 422,
+                "discountPercent": 67
             },
             "JPY": {
-                "initial": 152000,
-                "final": 152000,
-                "discountPercent": 0
+                "initial": 170000,
+                "final": 56100,
+                "discountPercent": 67
             },
             "AUD": {
-                "initial": 2150,
-                "final": 2150,
-                "discountPercent": 0
+                "initial": 2195,
+                "final": 724,
+                "discountPercent": 67
             },
             "CAD": {
-                "initial": 1749,
-                "final": 1749,
-                "discountPercent": 0
+                "initial": 1949,
+                "final": 643,
+                "discountPercent": 67
             }
         },
         "milestones": {
-            "primary": 1,
-            "primaryText": "Octace?! [5\u2605]\nWin with the \"Only Need One\" and \"High Octane\" badges equipped.",
+            "primary": 5,
+            "primaryText": "Laid to Nest [30\u2605]\nBring the nest stamp to the final nest.\n\nEggcellent Delivery [15\u2605]\nDeliver all stamps except the nest stamp.\n\nSoft-boiled [15\u2605]\nGet to the very top within an hour on Egging On difficulty.\n\nDuck Hunt [10\u2605]\nQuack all the rubber ducks. / Quack the rubber ugly ducking.\n\nEgg Climber [20\u2605]\nGet to the very top on Egging On difficulty.",
             "secondary": 0,
             "secondaryText": "",
-            "community": 0,
-            "communityText": "",
-            "achievements": 33
+            "community": 1,
+            "communityText": "Scrambled Eggs\nUnlock all shells.",
+            "achievements": 36
         },
         "CETags": {
             "genre": [
-                "Twin Stick"
+                "Awkward Movement",
+                "3D Platformer",
+                "Foddian"
             ],
-            "info": []
+            "info": [
+                "Has Community Objectives"
+            ]
         },
         "gameTags": [
-            "Perma Death",
-            "Action Roguelike",
-            "Twin Stick Shooter",
-            "Bullet Hell",
-            "Dungeon Crawler",
-            "Roguelite",
-            "Procedural Generation",
-            "Roguelike",
+            "Philosophical",
+            "Physics",
+            "Difficult",
+            "Psychological Horror",
             "Action",
-            "Arcade",
-            "3D",
+            "Adventure",
+            "Singleplayer",
+            "Dark Humor",
+            "Simulation",
+            "Horror",
+            "Replay Value",
+            "Precision Platformer",
+            "Third Person",
+            "Platformer",
             "Funny",
-            "Cartoony",
-            "Colorful",
-            "Fantasy",
-            "Space",
-            "Sci-fi",
-            "Class-Based",
-            "Loot",
-            "Western"
+            "Casual",
+            "Controller",
+            "Atmospheric",
+            "3D Platformer",
+            "3D"
         ],
         "languages": {
             "english": "IAS",
             "french": "IS",
             "german": "IS",
-            "schinese": "IS"
+            "japanese": "IS",
+            "spanish": "IS",
+            "brazilian": "IS",
+            "koreana": "IS",
+            "polish": "IS",
+            "russian": "IS",
+            "schinese": "IS",
+            "ukrainian": "IS"
         }
     }
 }
-var gameOfDayDate = '2026-12-08'
+var gameOfDayDate = '2026-12-09'
