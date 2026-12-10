@@ -4424,9 +4424,9 @@ var masoData =
         "description": "Wreckfast",
         "tier": "1",
         "owners": 45,
-        "completions": 11,
-        "playtime": 4.095454545454545,
-        "newestCompletion": "2026-10-10T16:27:56.000Z"
+        "completions": 12,
+        "playtime": 4.241666666666666,
+        "newestCompletion": "2026-12-09T23:18:36.000Z"
     },
     "1809540": {
         "description": "Steel your reflexes and parry skills - you'll need it",
@@ -4649,7 +4649,7 @@ var masoData =
         "tier": "0",
         "owners": 31,
         "completions": 5,
-        "playtime": 224.36333333333332,
+        "playtime": 224.43333333333334,
         "newestCompletion": "2026-06-28T18:35:17.000Z",
         "badges": {
             "count": 3,
@@ -4819,7 +4819,7 @@ var masoData =
     "5271880": {
         "description": "The Rain is Nigh",
         "tier": "1",
-        "owners": 1,
+        "owners": 2,
         "completions": 1,
         "playtime": 7.483333333333333,
         "newestCompletion": "2026-11-11T03:14:31.000Z"
