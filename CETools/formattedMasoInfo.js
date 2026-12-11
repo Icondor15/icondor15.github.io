@@ -480,9 +480,9 @@ var masoData =
         "description": "\u2606  Dawn of the Tumblr noses",
         "tier": "3",
         "owners": 184,
-        "completions": 58,
-        "playtime": 98.67068965517244,
-        "newestCompletion": "2026-08-05T14:27:12.000Z"
+        "completions": 59,
+        "playtime": 97.67514124293788,
+        "newestCompletion": "2026-12-07T00:52:02.000Z"
     },
     "532170": {
         "description": "\u2733 Top 10 unique movements betrayals",
@@ -1964,9 +1964,9 @@ var masoData =
         "description": "This is not soundodger",
         "tier": "1",
         "owners": 19,
-        "completions": 15,
-        "playtime": 3.6722222222222225,
-        "newestCompletion": "2026-04-30T20:22:55.000Z"
+        "completions": 16,
+        "playtime": 3.7833333333333337,
+        "newestCompletion": "2026-12-10T23:05:55.000Z"
     },
     "915850": {
         "description": "\u2606 Pretend you\"re a ball, because you\"re about to get rolled",
@@ -4217,7 +4217,7 @@ var masoData =
         "tier": "4",
         "owners": 67,
         "completions": 9,
-        "playtime": 310.2351851851852,
+        "playtime": 310.6370370370371,
         "newestCompletion": "2026-03-02T21:42:12.000Z",
         "badges": {
             "count": 1,
