@@ -1,66 +1,69 @@
 var gameOfDay =
 {
     "game": {
-        "gameType": 1,
-        "platformId": 1993830,
-        "CEId": "91796946-6a46-41e5-930c-f607897e126d",
-        "name": "ROTA",
-        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1993830/header.jpg?t=1712599127",
+        "gameType": 2,
+        "platformId": 1604600,
+        "CEId": "aa9a3ad8-a339-4072-b804-da39cacb3e63",
+        "name": "DROPSHIP",
+        "header": "https://cdn.akamai.steamstatic.com/steam/apps/1604600/header.jpg?t=1669822218",
         "genre": [
-            "Platformer"
+            "Arcade"
         ],
-        "tier": 1,
-        "points": 10,
+        "tier": 2,
+        "points": 20,
         "secondaryPoints": 0,
-        "medianPlaytime": 819,
-        "createdAt": "2024-09-09T18:48:49.000Z",
-        "updatedAt": "2026-12-07T17:01:00.000Z",
+        "medianPlaytime": 612,
+        "createdAt": "2022-12-11T01:08:48.000Z",
+        "updatedAt": "2026-12-11T07:30:39.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 115,
+        "playersTotal": 30,
         "milestones": {
-            "primary": 1,
-            "primaryText": "Directionally Challenged [10\u2605]\nSeparately, complete all time trials and beat the game in under 1 hour.",
+            "primary": 2,
+            "primaryText": "Droppapalooza [10\u2605]\nFinish the game in Hardcore Mode.\n\nDrop to the Top [10\u2605]\nEarn the star for beating the developer time on every level.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
             "communityText": "",
-            "achievements": 14
+            "achievements": 18
         },
         "CETags": {
             "genre": [
-                "Puzzle Platformer"
+                "Awkward Movement"
             ],
             "info": [
+                "Delisted",
+                "Curated",
                 "Free"
             ]
         },
         "gameTags": [
-            "Puzzle",
-            "Puzzle Platformer",
-            "Logic",
-            "Cute",
-            "Precision Platformer",
-            "Atmospheric",
-            "Relaxing",
-            "Female Protagonist",
-            "Open World",
+            "Flight",
+            "Action",
+            "Difficult",
+            "Arcade",
+            "2.5D",
+            "Procedural Generation",
+            "Stylized",
             "Colorful",
-            "Soundtrack",
-            "2D Platformer",
-            "Platformer",
-            "2D",
-            "Controller",
-            "Casual",
+            "Minimalist",
+            "Sci-fi",
+            "Space",
+            "Physics",
+            "1980s",
+            "Futuristic",
+            "Old School",
+            "Retro",
             "Singleplayer",
-            "Family Friendly",
-            "Nature",
-            "Indie"
+            "Fast-Paced",
+            "Spaceships",
+            "Time Attack"
         ],
         "languages": {
             "english": "I"
-        }
+        },
+        "information": "The game is no longer available on Steam, but can be downloaded for free from itch.io: https://minigoliath.itch.io/dropship"
     }
 }
-var gameOfDayDate = '2026-12-10'
+var gameOfDayDate = '2026-12-11'
