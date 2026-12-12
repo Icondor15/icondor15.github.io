@@ -2236,9 +2236,9 @@ var masoData =
         "description": "\u272a 2 Stands for twice the \u2665\u2665\u2665\u2665\u2665\u2665\u2665\u2665",
         "tier": "4",
         "owners": 128,
-        "completions": 52,
-        "playtime": 250.42403846153854,
-        "newestCompletion": "2026-11-15T01:05:20.000Z",
+        "completions": 53,
+        "playtime": 247.45880503144662,
+        "newestCompletion": "2026-12-12T02:32:46.000Z",
         "badges": {
             "count": 1,
             "points": 10
@@ -4217,7 +4217,7 @@ var masoData =
         "tier": "4",
         "owners": 67,
         "completions": 9,
-        "playtime": 310.6370370370371,
+        "playtime": 310.69259259259263,
         "newestCompletion": "2026-03-02T21:42:12.000Z",
         "badges": {
             "count": 1,
@@ -4504,9 +4504,9 @@ var masoData =
         "description": "\u2733 Silksong",
         "tier": "2",
         "owners": 181,
-        "completions": 49,
-        "playtime": 110.09251700680272,
-        "newestCompletion": "2026-11-25T09:00:17.000Z"
+        "completions": 0,
+        "playtime": 0,
+        "newestCompletion": null
     },
     "322170": {
         "description": "\ud83c\udf96\ufe0f \ud83c\udf1f The impossibler game",
