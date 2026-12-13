@@ -14,7 +14,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 223,
         "createdAt": "2022-10-11T23:48:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -62,8 +62,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Horizontal Shoot'em'Up",
-                "Awkward Movement"
+                "Awkward Movement",
+                "Horizontal Shoot'em'Up"
             ],
             "info": []
         },
@@ -105,7 +105,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 616,
         "createdAt": "2022-03-27T02:35:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -203,7 +203,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 222,
         "createdAt": "2020-12-28T16:02:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 76,
         "playersStarted": 0,
@@ -302,7 +302,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 662,
         "createdAt": "2020-01-28T09:08:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 96,
         "playersStarted": 0,
@@ -395,7 +395,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1340,
         "createdAt": "2020-01-28T09:12:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 50,
         "playersStarted": 0,
@@ -485,7 +485,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 308,
         "createdAt": "2026-05-11T11:42:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -568,7 +568,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 234,
         "createdAt": "2024-05-07T02:19:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -663,7 +663,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 463,
         "createdAt": "2020-01-28T09:06:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 134,
         "playersStarted": 0,
@@ -711,8 +711,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rhythm",
-                "2D Platformer"
+                "2D Platformer",
+                "Rhythm"
             ],
             "info": []
         },
@@ -780,7 +780,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4087,
         "createdAt": "2024-06-09T23:35:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 1,
@@ -828,8 +828,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "Rogue-like"
+                "Rogue-like",
+                "Action-Platformer"
             ],
             "info": []
         },
@@ -882,7 +882,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5630,
         "createdAt": "2025-07-05T05:22:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -988,7 +988,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 676,
         "createdAt": "2022-12-04T04:50:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 3,
@@ -1092,7 +1092,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 452,
         "createdAt": "2024-11-25T19:10:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -1175,7 +1175,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 481,
         "createdAt": "2020-01-28T09:56:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 51,
         "playersStarted": 0,
@@ -1281,7 +1281,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 649,
         "createdAt": "2023-05-18T22:08:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 0,
@@ -1380,7 +1380,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 577,
         "createdAt": "2022-11-20T15:35:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -1465,7 +1465,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-03-12T18:00:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -1541,11 +1541,11 @@ var data =
         "secondaryPoints": 40,
         "medianPlaytime": 6588,
         "createdAt": "2020-01-28T09:40:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 28,
-        "playersStarted": 455,
-        "playersTotal": 1418,
+        "playersStarted": 456,
+        "playersTotal": 1420,
         "priceData": {
             "USD": {
                 "initial": 599,
@@ -1652,7 +1652,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1430,
         "createdAt": "2024-03-08T15:10:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 58,
@@ -1749,7 +1749,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 576,
         "createdAt": "2025-07-05T04:08:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -1832,7 +1832,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 13694,
         "createdAt": "2020-01-28T09:12:58.000Z",
-        "updatedAt": "2026-12-11T10:11:44.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 39,
@@ -1942,7 +1942,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 356,
         "createdAt": "2022-11-16T02:22:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 0,
@@ -2040,7 +2040,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1390,
         "createdAt": "2020-06-09T18:32:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -2132,7 +2132,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 438,
         "createdAt": "2022-12-17T13:23:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -2224,7 +2224,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 335,
         "createdAt": "2026-09-14T18:01:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -2330,7 +2330,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 941,
         "createdAt": "2020-01-28T09:20:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -2423,7 +2423,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1277,
         "createdAt": "2022-04-22T02:25:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -2501,7 +2501,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2666,
         "createdAt": "2023-01-04T08:59:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 2,
@@ -2596,7 +2596,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-23T22:30:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -2700,11 +2700,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 858,
         "createdAt": "2020-01-28T08:07:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 93,
         "playersStarted": 0,
-        "playersTotal": 904,
+        "playersTotal": 905,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -2797,7 +2797,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 323,
         "createdAt": "2024-08-11T18:08:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -2880,7 +2880,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 276,
         "createdAt": "2024-04-03T05:58:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -2973,7 +2973,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 533,
         "createdAt": "2022-12-17T13:23:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 1,
@@ -3065,7 +3065,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 513,
         "createdAt": "2021-05-18T16:22:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 0,
@@ -3153,7 +3153,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 662,
         "createdAt": "2020-01-28T09:46:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 53,
         "playersStarted": 0,
@@ -3246,7 +3246,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 435,
         "createdAt": "2026-01-19T10:11:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -3339,7 +3339,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-12-06T20:17:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -3440,7 +3440,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2059,
         "createdAt": "2024-05-04T16:31:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -3539,7 +3539,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1670,
         "createdAt": "2020-01-28T09:30:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 33,
         "playersStarted": 0,
@@ -3631,7 +3631,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 317,
         "createdAt": "2026-10-14T21:39:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -3724,7 +3724,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 191,
         "createdAt": "2024-07-21T04:06:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -3823,7 +3823,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 9309,
         "createdAt": "2022-10-24T11:18:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 13,
@@ -3923,7 +3923,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-03-11T14:34:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -4003,7 +4003,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3550,
         "createdAt": "2023-07-26T23:57:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 1,
@@ -4108,7 +4108,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 983,
         "createdAt": "2026-10-11T21:07:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -4202,7 +4202,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 864,
         "createdAt": "2022-06-09T11:19:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -4295,10 +4295,10 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1658,
         "createdAt": "2022-11-10T03:27:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
-        "playersStarted": 24,
+        "playersStarted": 25,
         "playersTotal": 226,
         "priceData": {
             "USD": {
@@ -4390,7 +4390,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-09-15T09:24:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 11,
@@ -4485,7 +4485,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 598,
         "createdAt": "2021-12-30T19:53:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 21,
@@ -4581,7 +4581,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 468,
         "createdAt": "2023-01-04T09:28:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -4675,7 +4675,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 404,
         "createdAt": "2020-01-28T09:52:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 68,
         "playersStarted": 0,
@@ -4772,7 +4772,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 908,
         "createdAt": "2025-01-02T07:10:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -4869,7 +4869,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 186,
         "createdAt": "2026-05-15T21:25:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -4954,7 +4954,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 374,
         "createdAt": "2023-01-13T06:21:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 0,
@@ -5050,7 +5050,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 397,
         "createdAt": "2026-09-27T17:10:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -5151,7 +5151,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 581,
         "createdAt": "2025-01-09T03:51:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -5235,7 +5235,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2689,
         "createdAt": "2022-05-05T04:29:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 69,
@@ -5335,7 +5335,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 322,
         "createdAt": "2020-06-09T18:38:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 0,
@@ -5384,9 +5384,9 @@ var data =
         "CETags": {
             "genre": [
                 "Arcade Puzzler",
+                "Sports",
                 "Avoidance",
-                "Miscellaneous",
-                "Sports"
+                "Miscellaneous"
             ],
             "info": []
         },
@@ -5430,7 +5430,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1698,
         "createdAt": "2024-08-11T16:07:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -5523,7 +5523,7 @@ var data =
         "secondaryPoints": 40,
         "medianPlaytime": 2696,
         "createdAt": "2024-03-20T15:56:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -5574,8 +5574,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -5618,7 +5618,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 796,
         "createdAt": "2022-07-26T15:59:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 5,
@@ -5699,7 +5699,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 373,
         "createdAt": "2020-04-14T18:41:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 63,
         "playersStarted": 0,
@@ -5707,33 +5707,33 @@ var data =
         "priceData": {
             "USD": {
                 "initial": 999,
-                "final": 199,
-                "discountPercent": 80
+                "final": 999,
+                "discountPercent": 0
             },
             "EUR": {
                 "initial": 819,
-                "final": 163,
-                "discountPercent": 80
+                "final": 819,
+                "discountPercent": 0
             },
             "GBP": {
                 "initial": 719,
-                "final": 143,
-                "discountPercent": 80
+                "final": 719,
+                "discountPercent": 0
             },
             "JPY": {
                 "initial": 101000,
-                "final": 20200,
-                "discountPercent": 80
+                "final": 101000,
+                "discountPercent": 0
             },
             "AUD": {
                 "initial": 1450,
-                "final": 290,
-                "discountPercent": 80
+                "final": 1450,
+                "discountPercent": 0
             },
             "CAD": {
                 "initial": 1149,
-                "final": 229,
-                "discountPercent": 80
+                "final": 1149,
+                "discountPercent": 0
             }
         },
         "milestones": {
@@ -5813,7 +5813,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 730,
         "createdAt": "2021-05-15T17:58:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 43,
         "playersStarted": 0,
@@ -5916,7 +5916,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 659,
         "createdAt": "2020-06-09T18:54:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -6011,7 +6011,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2997,
         "createdAt": "2024-10-16T01:27:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -6059,8 +6059,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Marble"
+                "Marble",
+                "2D Platformer"
             ],
             "info": [
                 "Has Community Objectives"
@@ -6107,7 +6107,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 602,
         "createdAt": "2025-07-05T04:09:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 0,
@@ -6208,7 +6208,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1010,
         "createdAt": "2024-02-29T21:34:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 0,
@@ -6309,7 +6309,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1156,
         "createdAt": "2025-08-01T06:08:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
@@ -6408,7 +6408,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2427,
         "createdAt": "2026-10-28T21:06:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 4,
@@ -6459,8 +6459,8 @@ var data =
                 "Multitasking"
             ],
             "info": [
-                "Female Protagonist",
-                "Mouse Focused"
+                "Mouse Focused",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -6516,7 +6516,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 407,
         "createdAt": "2023-02-03T04:21:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -6601,7 +6601,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 584,
         "createdAt": "2021-08-08T19:30:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
@@ -6692,7 +6692,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1819,
         "createdAt": "2023-08-19T16:48:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -6790,7 +6790,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 225,
         "createdAt": "2023-09-22T00:45:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 6,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -6878,7 +6878,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1857,
         "createdAt": "2024-08-26T01:54:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 5,
@@ -6976,7 +6976,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1026,
         "createdAt": "2024-10-05T20:27:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -7079,7 +7079,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3746,
         "createdAt": "2020-01-28T09:35:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 3,
@@ -7173,7 +7173,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 9648,
         "createdAt": "2022-09-02T05:36:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
@@ -7275,7 +7275,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 677,
         "createdAt": "2020-06-09T18:52:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -7363,7 +7363,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-07-25T19:21:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -7414,8 +7414,8 @@ var data =
                 "Hack & Slash"
             ],
             "info": [
-                "Female Protagonist",
-                "Uncleared"
+                "Uncleared",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -7463,7 +7463,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1004,
         "createdAt": "2026-06-17T18:22:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -7551,7 +7551,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 254,
         "createdAt": "2022-01-10T21:02:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -7632,7 +7632,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-05-15T17:18:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -7735,7 +7735,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5259,
         "createdAt": "2026-05-08T03:43:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 9,
@@ -7844,7 +7844,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4815,
         "createdAt": "2020-01-28T10:03:40.000Z",
-        "updatedAt": "2026-12-12T06:48:14.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 22,
@@ -7895,9 +7895,9 @@ var data =
                 "Twin Stick"
             ],
             "info": [
+                "Has Community Objectives",
                 "Loop Featured",
-                "Animal Protagonist",
-                "Has Community Objectives"
+                "Animal Protagonist"
             ]
         },
         "gameTags": [
@@ -7948,7 +7948,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 661,
         "createdAt": "2020-01-28T09:49:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -8046,7 +8046,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 286,
         "createdAt": "2020-01-28T09:43:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 40,
         "playersStarted": 0,
@@ -8139,7 +8139,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1026,
         "createdAt": "2024-06-07T20:02:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -8234,7 +8234,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1034,
         "createdAt": "2024-06-10T09:16:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -8333,7 +8333,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 589,
         "createdAt": "2022-03-30T18:42:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 5,
@@ -8420,7 +8420,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1859,
         "createdAt": "2024-09-02T23:03:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 4,
@@ -8523,7 +8523,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-05-10T17:04:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -8618,7 +8618,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3465,
         "createdAt": "2023-09-17T06:06:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 75,
         "playersStarted": 0,
@@ -8722,7 +8722,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 497,
         "createdAt": "2022-07-15T22:52:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T18:25:48.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -8813,7 +8813,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2171,
         "createdAt": "2022-04-17T00:51:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -8918,7 +8918,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2021-01-21T21:04:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 17,
@@ -9017,7 +9017,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 418,
         "createdAt": "2023-01-23T17:17:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
@@ -9105,7 +9105,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1392,
         "createdAt": "2021-08-11T01:07:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -9207,7 +9207,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1130,
         "createdAt": "2021-05-18T14:48:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -9302,7 +9302,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2109,
         "createdAt": "2026-09-25T22:39:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -9397,7 +9397,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 780,
         "createdAt": "2024-07-18T02:52:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
@@ -9489,7 +9489,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1272,
         "createdAt": "2022-08-14T02:49:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -9586,7 +9586,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1947,
         "createdAt": "2022-07-09T17:07:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 7,
@@ -9673,7 +9673,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 805,
         "createdAt": "2024-08-11T16:26:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -9767,7 +9767,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-11-10T05:17:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -9880,7 +9880,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 9249,
         "createdAt": "2021-05-14T06:58:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 22,
@@ -9991,7 +9991,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 596,
         "createdAt": "2020-01-28T09:54:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 39,
         "playersStarted": 0,
@@ -10089,7 +10089,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 986,
         "createdAt": "2022-08-02T05:16:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -10186,7 +10186,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 504,
         "createdAt": "2024-08-31T06:47:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -10280,7 +10280,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2736,
         "createdAt": "2022-03-30T20:15:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -10371,7 +10371,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 6719,
         "createdAt": "2026-05-06T16:34:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -10475,7 +10475,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2321,
         "createdAt": "2024-08-03T22:14:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 7,
@@ -10483,33 +10483,33 @@ var data =
         "priceData": {
             "USD": {
                 "initial": 999,
-                "final": 699,
-                "discountPercent": 30
+                "final": 999,
+                "discountPercent": 0
             },
             "EUR": {
                 "initial": 975,
-                "final": 682,
-                "discountPercent": 30
+                "final": 975,
+                "discountPercent": 0
             },
             "GBP": {
                 "initial": 850,
-                "final": 595,
-                "discountPercent": 30
+                "final": 850,
+                "discountPercent": 0
             },
             "JPY": {
                 "initial": 120000,
-                "final": 84000,
-                "discountPercent": 30
+                "final": 120000,
+                "discountPercent": 0
             },
             "AUD": {
                 "initial": 1450,
-                "final": 1015,
-                "discountPercent": 30
+                "final": 1450,
+                "discountPercent": 0
             },
             "CAD": {
                 "initial": 1299,
-                "final": 909,
-                "discountPercent": 30
+                "final": 1299,
+                "discountPercent": 0
             }
         },
         "milestones": {
@@ -10570,7 +10570,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2529,
         "createdAt": "2020-01-28T10:01:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 2,
@@ -10659,7 +10659,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2020,
         "createdAt": "2024-12-21T08:39:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -10746,7 +10746,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1485,
         "createdAt": "2020-06-09T19:12:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 38,
         "playersStarted": 0,
@@ -10845,7 +10845,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 258,
         "createdAt": "2022-05-10T15:57:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 0,
@@ -10939,7 +10939,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 878,
         "createdAt": "2020-06-25T18:47:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -11023,7 +11023,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1679,
         "createdAt": "2020-06-23T12:06:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -11117,7 +11117,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 346,
         "createdAt": "2024-10-04T08:00:51.000Z",
-        "updatedAt": "2026-12-11T12:59:30.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -11211,7 +11211,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 437,
         "createdAt": "2024-02-07T14:18:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -11312,7 +11312,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1770,
         "createdAt": "2025-08-19T05:55:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -11400,7 +11400,7 @@ var data =
         "secondaryPoints": 80,
         "medianPlaytime": 2397,
         "createdAt": "2026-01-17T00:50:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -11505,7 +11505,7 @@ var data =
         "secondaryPoints": 15,
         "medianPlaytime": 1018,
         "createdAt": "2023-05-18T02:32:44.000Z",
-        "updatedAt": "2026-12-12T06:48:15.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 10,
         "playersStarted": 16,
@@ -11612,7 +11612,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 10427,
         "createdAt": "2022-06-12T10:24:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -11716,7 +11716,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 906,
         "createdAt": "2020-01-28T09:57:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
@@ -11805,7 +11805,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 10108,
         "createdAt": "2024-05-16T22:40:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 29,
         "playersCompleted": 91,
         "playersStarted": 102,
@@ -11913,7 +11913,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 13383,
         "createdAt": "2026-07-21T22:03:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 1,
@@ -12007,7 +12007,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 518,
         "createdAt": "2023-09-07T08:46:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 5,
@@ -12096,7 +12096,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 725,
         "createdAt": "2022-11-14T02:57:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 12,
@@ -12180,7 +12180,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 279,
         "createdAt": "2020-01-28T09:41:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 54,
         "playersStarted": 0,
@@ -12272,7 +12272,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1330,
         "createdAt": "2026-04-10T15:46:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
@@ -12374,7 +12374,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1302,
         "createdAt": "2022-04-01T18:07:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 124,
         "playersStarted": 0,
@@ -12474,7 +12474,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4145,
         "createdAt": "2025-01-18T15:09:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 19,
@@ -12570,13 +12570,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 1665,
+        "medianPlaytime": 1671,
         "createdAt": "2025-07-05T04:48:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T19:08:51.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 130,
+        "playersCompleted": 131,
         "playersStarted": 0,
-        "playersTotal": 624,
+        "playersTotal": 625,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -12672,11 +12672,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5456,
         "createdAt": "2025-08-27T21:37:04.000Z",
-        "updatedAt": "2026-12-11T12:50:54.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
-        "playersTotal": 590,
+        "playersTotal": 591,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -12772,11 +12772,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 6892,
         "createdAt": "2024-12-21T04:52:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
-        "playersTotal": 601,
+        "playersTotal": 602,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -12875,11 +12875,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-10-29T07:32:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
-        "playersTotal": 354,
+        "playersTotal": 355,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -12979,7 +12979,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-09-07T22:24:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -13077,7 +13077,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1784,
         "createdAt": "2025-06-21T09:15:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -13151,8 +13151,8 @@ var data =
             "Local Multiplayer",
             "Singleplayer",
             "Cute",
-            "Side Scroller",
             "Beat 'em up",
+            "Side Scroller",
             "Wholesome"
         ],
         "languages": {
@@ -13180,7 +13180,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 399,
         "createdAt": "2020-06-09T18:48:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -13283,11 +13283,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3407,
         "createdAt": "2021-10-24T16:00:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 13,
-        "playersTotal": 1257,
+        "playersTotal": 1258,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -13388,7 +13388,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5099,
         "createdAt": "2023-11-26T21:21:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -13487,7 +13487,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1109,
         "createdAt": "2021-11-30T20:24:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -13583,7 +13583,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 115,
         "createdAt": "2024-02-17T15:21:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -13676,7 +13676,7 @@ var data =
         "secondaryPoints": 15,
         "medianPlaytime": 69838,
         "createdAt": "2024-11-25T18:28:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 69,
@@ -13780,7 +13780,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 542,
         "createdAt": "2026-04-13T02:43:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 1,
@@ -13873,7 +13873,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1727,
         "createdAt": "2020-08-25T17:35:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 82,
         "playersStarted": 0,
@@ -13968,7 +13968,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 264,
         "createdAt": "2023-03-06T04:53:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -14062,11 +14062,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3209,
         "createdAt": "2023-04-11T14:42:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 45,
+        "playersCompleted": 46,
         "playersStarted": 65,
-        "playersTotal": 238,
+        "playersTotal": 239,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -14158,7 +14158,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1738,
         "createdAt": "2023-02-14T22:57:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -14252,7 +14252,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2412,
         "createdAt": "2023-11-27T05:15:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -14352,7 +14352,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4287,
         "createdAt": "2022-09-19T08:44:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 3,
@@ -14444,7 +14444,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 320,
         "createdAt": "2023-05-20T00:18:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -14536,7 +14536,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2075,
         "createdAt": "2024-09-09T15:25:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -14633,11 +14633,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3197,
         "createdAt": "2023-01-29T19:16:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
-        "playersTotal": 1027,
+        "playersTotal": 1029,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -14736,7 +14736,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 790,
         "createdAt": "2024-01-19T01:23:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 43,
@@ -14842,7 +14842,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1705,
         "createdAt": "2020-01-28T10:04:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 8,
@@ -14935,7 +14935,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1474,
         "createdAt": "2021-08-20T21:51:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -15012,7 +15012,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 771,
         "createdAt": "2021-08-20T21:52:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -15090,7 +15090,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 536,
         "createdAt": "2023-10-10T23:37:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 0,
@@ -15189,7 +15189,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1500,
         "createdAt": "2020-01-28T09:29:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 53,
         "playersStarted": 0,
@@ -15284,7 +15284,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1125,
         "createdAt": "2025-12-16T06:48:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 22,
@@ -15388,7 +15388,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1801,
         "createdAt": "2026-08-24T08:24:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -15482,7 +15482,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 829,
         "createdAt": "2022-01-25T02:14:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -15581,7 +15581,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 382,
         "createdAt": "2025-06-16T18:04:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -15656,7 +15656,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1972,
         "createdAt": "2020-01-28T09:24:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -15751,7 +15751,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2842,
         "createdAt": "2023-10-09T00:41:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -15850,7 +15850,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 765,
         "createdAt": "2020-01-28T08:31:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 0,
@@ -15945,7 +15945,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2190,
         "createdAt": "2020-01-28T08:25:02.000Z",
-        "updatedAt": "2026-12-11T10:52:31.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 158,
         "playersStarted": 0,
@@ -16047,7 +16047,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 108,
         "createdAt": "2021-11-29T06:52:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -16142,10 +16142,10 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-04-09T00:01:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
-        "playersStarted": 25,
+        "playersStarted": 26,
         "playersTotal": 242,
         "priceData": {
             "USD": {
@@ -16241,7 +16241,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-01-19T08:39:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 7,
@@ -16339,7 +16339,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-17T20:31:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -16435,7 +16435,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 462,
         "createdAt": "2022-07-09T11:13:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -16520,7 +16520,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2392,
         "createdAt": "2020-04-16T22:44:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 25,
@@ -16623,7 +16623,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 631,
         "createdAt": "2020-01-28T08:19:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -16725,7 +16725,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 872,
         "createdAt": "2020-01-28T08:31:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 35,
         "playersStarted": 0,
@@ -16822,7 +16822,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2426,
         "createdAt": "2020-06-23T11:03:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 11,
@@ -16917,7 +16917,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 508,
         "createdAt": "2025-08-19T20:29:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 3,
@@ -17016,7 +17016,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 383,
         "createdAt": "2021-12-14T00:31:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -17114,7 +17114,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 752,
         "createdAt": "2020-01-28T09:49:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -17195,7 +17195,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1275,
         "createdAt": "2024-01-26T11:24:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 1,
@@ -17279,7 +17279,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 772,
         "createdAt": "2026-01-08T13:48:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -17378,7 +17378,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1043,
         "createdAt": "2021-05-18T15:54:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 5,
@@ -17480,7 +17480,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 635,
         "createdAt": "2023-11-18T19:39:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 42,
         "playersStarted": 0,
@@ -17573,7 +17573,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2130,
         "createdAt": "2025-09-29T20:57:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 2,
@@ -17678,7 +17678,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1037,
         "createdAt": "2022-04-02T19:13:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 35,
         "playersStarted": 0,
@@ -17771,7 +17771,7 @@ var data =
         "secondaryPoints": 30,
         "medianPlaytime": 3580,
         "createdAt": "2020-01-28T09:01:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 5,
         "playersCompleted": 9,
         "playersStarted": 47,
@@ -17867,7 +17867,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 696,
         "createdAt": "2026-03-12T11:01:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 5,
@@ -17972,7 +17972,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 10023,
         "createdAt": "2021-01-18T19:00:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 64,
@@ -18053,7 +18053,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 558,
         "createdAt": "2022-02-27T22:53:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -18145,7 +18145,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 934,
         "createdAt": "2021-07-26T20:19:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 41,
         "playersStarted": 5,
@@ -18250,7 +18250,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 237,
         "createdAt": "2024-07-13T06:37:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 4,
@@ -18332,7 +18332,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 289,
         "createdAt": "2020-01-28T09:42:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T21:14:17.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 157,
         "playersStarted": 0,
@@ -18428,7 +18428,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-07-31T15:32:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -18527,7 +18527,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 426,
         "createdAt": "2020-01-28T09:44:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 59,
         "playersStarted": 0,
@@ -18630,7 +18630,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 532,
         "createdAt": "2022-04-21T01:40:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 8,
@@ -18721,7 +18721,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1277,
         "createdAt": "2021-08-10T17:32:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 0,
@@ -18809,7 +18809,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2521,
         "createdAt": "2020-11-21T15:13:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 36,
@@ -18912,7 +18912,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 752,
         "createdAt": "2022-01-10T20:54:55.000Z",
-        "updatedAt": "2026-12-12T06:48:13.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 96,
         "playersStarted": 0,
@@ -19012,7 +19012,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 523,
         "createdAt": "2024-07-26T18:59:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -19121,7 +19121,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1909,
         "createdAt": "2025-11-25T04:19:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -19228,7 +19228,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 93,
         "createdAt": "2026-06-28T13:17:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -19334,7 +19334,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-07-04T13:14:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 6,
@@ -19440,7 +19440,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 870,
         "createdAt": "2023-09-02T06:56:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
@@ -19530,7 +19530,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 404,
         "createdAt": "2026-04-14T15:11:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -19622,7 +19622,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7794,
         "createdAt": "2025-01-09T15:16:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 8,
@@ -19727,11 +19727,11 @@ var data =
         "secondaryPoints": 75,
         "medianPlaytime": 5469,
         "createdAt": "2025-07-05T05:05:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T02:06:26.000Z",
         "playersOvercompleted": 7,
         "playersCompleted": 38,
         "playersStarted": 0,
-        "playersTotal": 487,
+        "playersTotal": 488,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -19837,7 +19837,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5703,
         "createdAt": "2023-04-08T12:49:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 6,
@@ -19941,7 +19941,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 214,
         "createdAt": "2026-08-19T14:23:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -20041,7 +20041,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1744,
         "createdAt": "2022-01-24T09:45:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -20134,7 +20134,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 1114,
         "createdAt": "2020-06-23T11:37:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 33,
@@ -20228,7 +20228,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3545,
         "createdAt": "2022-09-27T16:59:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
@@ -20317,7 +20317,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-03-08T04:07:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
@@ -20407,7 +20407,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 809,
         "createdAt": "2022-09-01T16:41:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -20490,7 +20490,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 367,
         "createdAt": "2026-07-29T16:09:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -20586,7 +20586,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1846,
         "createdAt": "2022-03-22T15:13:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 19,
@@ -20664,10 +20664,10 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3662,
         "createdAt": "2025-08-18T23:27:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
-        "playersStarted": 5,
+        "playersStarted": 6,
         "playersTotal": 32,
         "priceData": {
             "USD": {
@@ -20758,7 +20758,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 357,
         "createdAt": "2020-04-14T19:06:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -20840,7 +20840,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 902,
         "createdAt": "2020-01-28T08:33:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -20937,7 +20937,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 206,
         "createdAt": "2025-12-24T19:22:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -21049,7 +21049,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 346,
         "createdAt": "2024-04-23T18:30:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 33,
         "playersStarted": 0,
@@ -21155,11 +21155,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2941,
         "createdAt": "2026-02-09T11:22:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 25,
-        "playersTotal": 75,
+        "playersTotal": 76,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -21257,11 +21257,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1571,
         "createdAt": "2024-08-03T18:55:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
-        "playersTotal": 197,
+        "playersTotal": 198,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -21348,7 +21348,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 11702,
         "createdAt": "2025-08-19T23:48:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -21450,7 +21450,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2105,
         "createdAt": "2025-01-03T17:49:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 3,
@@ -21553,7 +21553,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1619,
         "createdAt": "2024-08-14T22:07:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 81,
         "playersStarted": 18,
@@ -21647,7 +21647,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2040,
         "createdAt": "2024-09-08T20:29:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 33,
         "playersStarted": 14,
@@ -21738,7 +21738,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2129,
         "createdAt": "2023-05-19T00:36:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 54,
@@ -21841,11 +21841,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 922,
         "createdAt": "2022-04-01T19:02:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 109,
         "playersStarted": 0,
-        "playersTotal": 924,
+        "playersTotal": 928,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -21941,7 +21941,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1843,
         "createdAt": "2021-09-24T06:17:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -22030,7 +22030,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-30T02:57:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 1,
@@ -22117,7 +22117,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1072,
         "createdAt": "2025-02-15T21:53:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -22207,7 +22207,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 652,
         "createdAt": "2024-04-02T15:14:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -22304,7 +22304,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2460,
         "createdAt": "2024-03-02T21:35:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -22388,11 +22388,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2639,
         "createdAt": "2022-04-22T19:30:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 36,
         "playersStarted": 214,
-        "playersTotal": 1597,
+        "playersTotal": 1598,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -22492,7 +22492,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 875,
         "createdAt": "2021-02-28T18:03:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 3,
@@ -22570,7 +22570,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1580,
         "createdAt": "2022-04-05T13:12:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -22659,7 +22659,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3006,
         "createdAt": "2022-05-02T20:03:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 0,
@@ -22752,7 +22752,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2231,
         "createdAt": "2025-12-31T04:38:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
@@ -22845,7 +22845,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 860,
         "createdAt": "2026-07-07T23:07:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -22935,7 +22935,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2065,
         "createdAt": "2020-01-28T08:31:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -23018,7 +23018,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3910,
         "createdAt": "2021-06-06T01:10:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -23110,7 +23110,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3391,
         "createdAt": "2026-09-21T15:42:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 2,
@@ -23204,7 +23204,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3137,
         "createdAt": "2020-01-28T09:31:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 44,
         "playersStarted": 0,
@@ -23299,7 +23299,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 11585,
         "createdAt": "2021-10-08T23:48:58.000Z",
-        "updatedAt": "2026-12-11T10:11:45.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 24,
@@ -23402,7 +23402,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-03-18T11:20:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -23496,7 +23496,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 22018,
         "createdAt": "2020-01-28T06:52:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 104,
         "playersStarted": 300,
@@ -23603,7 +23603,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 390,
         "createdAt": "2020-01-28T09:02:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 58,
         "playersStarted": 0,
@@ -23705,7 +23705,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 769,
         "createdAt": "2026-09-01T06:29:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -23786,7 +23786,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 339,
         "createdAt": "2022-04-06T16:37:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -23875,7 +23875,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2770,
         "createdAt": "2022-07-22T10:21:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T00:41:55.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 17,
@@ -23980,7 +23980,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1197,
         "createdAt": "2026-05-28T02:54:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -24076,7 +24076,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5397,
         "createdAt": "2020-01-28T08:58:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 29,
@@ -24172,7 +24172,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 465,
         "createdAt": "2024-02-11T07:18:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 0,
@@ -24287,7 +24287,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1792,
         "createdAt": "2022-08-01T17:42:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -24383,7 +24383,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5134,
         "createdAt": "2024-05-26T04:49:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 11,
@@ -24470,6 +24470,96 @@ var data =
     },
     {
         "gameType": 0,
+        "platformId": 4157840,
+        "CEId": "f95a80d5-443a-4804-af50-d33d716a632d",
+        "name": "Chuzzle 2",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4157840/d0586aec91caedb64ae8eab97a4c82d2e734fbcb/header.jpg?t=1795629343",
+        "genre": [
+            "Strategy"
+        ],
+        "tier": 1,
+        "points": 10,
+        "secondaryPoints": 0,
+        "medianPlaytime": 40,
+        "createdAt": "2026-12-04T08:43:15.000Z",
+        "updatedAt": "2026-12-12T18:23:04.000Z",
+        "playersOvercompleted": 0,
+        "playersCompleted": 2,
+        "playersStarted": 0,
+        "playersTotal": 3,
+        "priceData": {
+            "USD": {
+                "initial": 1499,
+                "final": 974,
+                "discountPercent": 35
+            },
+            "EUR": {
+                "initial": 1449,
+                "final": 941,
+                "discountPercent": 35
+            },
+            "GBP": {
+                "initial": 1239,
+                "final": 805,
+                "discountPercent": 35
+            },
+            "JPY": {
+                "initial": 210000,
+                "final": 136500,
+                "discountPercent": 35
+            },
+            "AUD": {
+                "initial": 2125,
+                "final": 1381,
+                "discountPercent": 35
+            },
+            "CAD": {
+                "initial": 1899,
+                "final": 1234,
+                "discountPercent": 35
+            }
+        },
+        "milestones": {
+            "primary": 1,
+            "primaryText": "Funko Pop [10\u2605]\nObtain the \"Maximum Funk III\", \"Iron Chuzzle\" and \"Dreamy Dozen\" trophies.",
+            "secondary": 0,
+            "secondaryText": "",
+            "community": 0,
+            "communityText": "",
+            "achievements": 52
+        },
+        "CETags": {
+            "genre": [
+                "Puzzle"
+            ],
+            "info": []
+        },
+        "gameTags": [
+            "Match 3",
+            "Casual",
+            "Roguelite",
+            "Puzzle",
+            "Strategy",
+            "Perma Death",
+            "2D",
+            "Cute",
+            "Funny",
+            "Surreal",
+            "Family Friendly",
+            "Colorful",
+            "Psychedelic",
+            "Cartoon",
+            "Singleplayer",
+            "1980s",
+            "Multiplayer"
+        ],
+        "languages": {
+            "english": "I"
+        },
+        "information": "There may be changes to the objective(s) when the Steam version is released.\n\nAvailable on:\n\u2022 Apple App Store: https://apps.apple.com/us/app/chuzzle-2/id1367469846\n\u2022 Google Play Store: https://play.google.com/store/apps/details?id=com.raptisoft.Chuzzle2"
+    },
+    {
+        "gameType": 0,
         "platformId": 3817250,
         "CEId": "14639c39-4d54-4537-b9df-b3f9e7f83442",
         "name": "CICADAMATA\"",
@@ -24482,7 +24572,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1450,
         "createdAt": "2026-10-30T17:06:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -24577,7 +24667,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1452,
         "createdAt": "2020-01-28T09:57:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -24668,7 +24758,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 546,
         "createdAt": "2024-05-20T03:07:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -24759,7 +24849,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1777,
         "createdAt": "2024-04-16T13:49:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -24857,7 +24947,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1338,
         "createdAt": "2022-04-22T20:06:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 6,
@@ -24945,7 +25035,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2116,
         "createdAt": "2023-02-17T17:05:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 6,
@@ -25051,7 +25141,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 457,
         "createdAt": "2022-07-29T19:06:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 2,
@@ -25150,7 +25240,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 9285,
         "createdAt": "2020-01-28T09:35:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 8,
@@ -25253,7 +25343,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 991,
         "createdAt": "2024-03-08T04:07:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -25333,7 +25423,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 364,
         "createdAt": "2020-01-28T08:06:31.000Z",
-        "updatedAt": "2026-12-12T06:48:14.000Z",
+        "updatedAt": "2026-12-13T03:42:27.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 398,
         "playersStarted": 0,
@@ -25425,7 +25515,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1079,
         "createdAt": "2026-10-05T17:54:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -25531,7 +25621,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 765,
         "createdAt": "2024-06-30T19:04:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -25626,7 +25716,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2968,
         "createdAt": "2023-01-09T05:58:04.000Z",
-        "updatedAt": "2026-12-11T10:52:31.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 107,
         "playersStarted": 0,
@@ -25728,7 +25818,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1125,
         "createdAt": "2023-12-22T21:05:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -25776,8 +25866,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Puzzle Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Puzzle Platformer"
             ],
             "info": []
         },
@@ -25817,11 +25907,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 268,
         "createdAt": "2025-09-29T07:16:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
-        "playersTotal": 28,
+        "playersTotal": 29,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -25913,7 +26003,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2199,
         "createdAt": "2020-06-25T19:03:58.000Z",
-        "updatedAt": "2026-12-11T10:11:45.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -25961,8 +26051,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
-                "Rogue-like"
+                "Rogue-like",
+                "Twin Stick"
             ],
             "info": [
                 "Has Community Objectives"
@@ -26017,7 +26107,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-07-31T00:46:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 5,
@@ -26116,7 +26206,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 906,
         "createdAt": "2022-04-24T20:02:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 4,
@@ -26193,7 +26283,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 579,
         "createdAt": "2024-11-25T09:17:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -26269,7 +26359,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7211,
         "createdAt": "2020-01-28T09:58:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 14,
@@ -26363,7 +26453,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4144,
         "createdAt": "2022-12-19T20:00:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -26455,7 +26545,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3235,
         "createdAt": "2024-09-02T19:05:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 16,
@@ -26564,7 +26654,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 235,
         "createdAt": "2026-08-26T22:47:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -26661,7 +26751,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-01-06T17:54:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -26762,7 +26852,7 @@ var data =
         "secondaryPoints": 15,
         "medianPlaytime": 900,
         "createdAt": "2022-08-08T22:40:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 3,
         "playersCompleted": 6,
         "playersStarted": 49,
@@ -26813,8 +26903,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Has Community Objectives",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -26858,7 +26948,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 244,
         "createdAt": "2022-04-04T13:19:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 0,
@@ -26947,7 +27037,7 @@ var data =
         "secondaryPoints": 20,
         "medianPlaytime": 5710,
         "createdAt": "2024-11-03T19:10:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -27045,7 +27135,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 781,
         "createdAt": "2022-09-27T02:41:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
@@ -27139,7 +27229,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 707,
         "createdAt": "2021-08-10T17:12:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 0,
@@ -27228,7 +27318,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4491,
         "createdAt": "2022-11-10T22:07:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 32,
@@ -27327,7 +27417,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3212,
         "createdAt": "2020-01-28T07:16:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 45,
         "playersStarted": 112,
@@ -27378,9 +27468,9 @@ var data =
                 "3D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
                 "Animal Protagonist",
-                "Curated"
+                "Curated",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -27428,7 +27518,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3920,
         "createdAt": "2021-01-17T18:56:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -27521,7 +27611,7 @@ var data =
         "secondaryPoints": 25,
         "medianPlaytime": 2782,
         "createdAt": "2023-03-25T21:16:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 8,
         "playersStarted": 12,
@@ -27572,9 +27662,9 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
+                "Has Secondary Objectives",
                 "Has Community Objectives",
-                "Curated",
-                "Has Secondary Objectives"
+                "Curated"
             ]
         },
         "gameTags": [
@@ -27627,7 +27717,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 363,
         "createdAt": "2023-10-18T19:51:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -27721,7 +27811,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 10476,
         "createdAt": "2024-04-23T14:33:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 1,
@@ -27822,7 +27912,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 355,
         "createdAt": "2022-03-13T01:15:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -27912,7 +28002,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1034,
         "createdAt": "2026-04-24T11:45:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -28007,7 +28097,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1419,
         "createdAt": "2023-02-17T17:16:34.000Z",
-        "updatedAt": "2026-12-11T17:27:11.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 38,
@@ -28058,8 +28148,8 @@ var data =
                 "First Person Shooter"
             ],
             "info": [
-                "Curated",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Curated"
             ]
         },
         "gameTags": [
@@ -28102,7 +28192,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 588,
         "createdAt": "2021-05-18T14:27:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -28150,8 +28240,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Grappler",
-                "3D Platformer"
+                "3D Platformer",
+                "Grappler"
             ],
             "info": []
         },
@@ -28207,7 +28297,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4269,
         "createdAt": "2023-05-12T09:47:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -28308,7 +28398,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 839,
         "createdAt": "2024-09-08T18:16:45.000Z",
-        "updatedAt": "2026-12-11T10:52:31.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -28413,7 +28503,7 @@ var data =
         "secondaryPoints": 230,
         "medianPlaytime": 34243,
         "createdAt": "2020-01-28T10:05:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 323,
@@ -28461,15 +28551,15 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Rhythm"
+                "Rhythm",
+                "Rogue-like"
             ],
             "info": [
-                "Overwhelmingly Positive",
-                "Curated",
-                "Loop Featured",
                 "Has Secondary Objectives",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Overwhelmingly Positive",
+                "Loop Featured",
+                "Curated"
             ]
         },
         "gameTags": [
@@ -28522,7 +28612,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 649,
         "createdAt": "2026-04-28T04:13:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -28615,7 +28705,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-11-09T06:42:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -28706,11 +28796,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2491,
         "createdAt": "2020-01-28T06:23:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 132,
         "playersStarted": 366,
-        "playersTotal": 1656,
+        "playersTotal": 1657,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -28754,15 +28844,15 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Boss Rush",
                 "Run & Gun",
-                "Horizontal Shoot'em'Up",
-                "Boss Rush"
+                "Horizontal Shoot'em'Up"
             ],
             "info": [
+                "Overwhelmingly Positive",
                 "Loop Featured",
                 "Has Community Objectives",
-                "Curated",
-                "Overwhelmingly Positive"
+                "Curated"
             ]
         },
         "gameTags": [
@@ -28817,7 +28907,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 581,
         "createdAt": "2026-04-22T22:29:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -28905,7 +28995,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4678,
         "createdAt": "2021-12-14T00:29:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 17,
@@ -29010,7 +29100,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1095,
         "createdAt": "2020-01-28T09:29:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -29114,7 +29204,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1686,
         "createdAt": "2026-01-17T02:11:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -29206,11 +29296,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 376,
         "createdAt": "2020-01-28T06:14:05.000Z",
-        "updatedAt": "2026-12-11T10:11:45.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
-        "playersTotal": 401,
+        "playersTotal": 402,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -29298,7 +29388,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 545,
         "createdAt": "2020-09-29T09:21:53.000Z",
-        "updatedAt": "2026-12-12T01:14:23.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 178,
         "playersStarted": 0,
@@ -29400,7 +29490,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1195,
         "createdAt": "2021-05-18T14:36:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -29502,7 +29592,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 472,
         "createdAt": "2022-06-16T23:42:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 1,
@@ -29597,7 +29687,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1132,
         "createdAt": "2020-01-28T09:16:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -29645,8 +29735,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Metroidvania",
-                "2D Platformer"
+                "2D Platformer",
+                "Metroidvania"
             ],
             "info": [
                 "Female Protagonist"
@@ -29699,7 +29789,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 916,
         "createdAt": "2021-05-17T18:28:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -29797,7 +29887,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-04-13T18:05:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -29896,7 +29986,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1130,
         "createdAt": "2022-03-28T07:38:58.000Z",
-        "updatedAt": "2026-12-11T14:11:59.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
@@ -29992,7 +30082,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1111,
         "createdAt": "2023-04-09T01:55:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 16,
@@ -30078,7 +30168,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 992,
         "createdAt": "2020-01-28T08:53:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 16,
@@ -30161,7 +30251,7 @@ var data =
         "secondaryPoints": 70,
         "medianPlaytime": 910,
         "createdAt": "2020-04-14T12:46:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 15,
         "playersStarted": 6,
@@ -30242,7 +30332,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 674,
         "createdAt": "2022-10-12T00:17:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -30335,7 +30425,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 8622,
         "createdAt": "2023-10-29T17:56:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -30434,7 +30524,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1204,
         "createdAt": "2020-01-28T08:27:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -30536,7 +30626,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 8062,
         "createdAt": "2023-01-05T08:39:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 360,
@@ -30640,11 +30730,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5615,
         "createdAt": "2020-01-28T06:29:26.000Z",
-        "updatedAt": "2026-12-11T17:20:36.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 86,
-        "playersStarted": 562,
-        "playersTotal": 1362,
+        "playersStarted": 563,
+        "playersTotal": 1363,
         "priceData": {
             "USD": {
                 "initial": 5999,
@@ -30748,11 +30838,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4367,
         "createdAt": "2023-01-05T08:24:09.000Z",
-        "updatedAt": "2026-12-11T17:23:57.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 86,
         "playersStarted": 307,
-        "playersTotal": 882,
+        "playersTotal": 883,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -30854,7 +30944,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 34369,
         "createdAt": "2025-09-09T07:48:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -30902,8 +30992,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Turn-Based"
+                "Turn-Based",
+                "Rogue-like"
             ],
             "info": [
                 "Has Community Objectives"
@@ -30963,7 +31053,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 281,
         "createdAt": "2022-11-29T17:48:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -31040,11 +31130,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1392,
         "createdAt": "2025-02-26T08:39:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 238,
+        "playersTotal": 239,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -31143,7 +31233,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1270,
         "createdAt": "2023-09-22T08:52:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 21,
@@ -31245,7 +31335,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 243,
         "createdAt": "2026-09-06T22:00:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -31327,7 +31417,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 744,
         "createdAt": "2023-11-27T03:10:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -31335,33 +31425,33 @@ var data =
         "priceData": {
             "USD": {
                 "initial": 699,
-                "final": 83,
-                "discountPercent": 88
+                "final": 699,
+                "discountPercent": 0
             },
             "EUR": {
                 "initial": 689,
-                "final": 82,
-                "discountPercent": 88
+                "final": 689,
+                "discountPercent": 0
             },
             "GBP": {
                 "initial": 589,
-                "final": 70,
-                "discountPercent": 88
+                "final": 589,
+                "discountPercent": 0
             },
             "JPY": {
                 "initial": 80000,
-                "final": 9600,
-                "discountPercent": 88
+                "final": 80000,
+                "discountPercent": 0
             },
             "AUD": {
                 "initial": 1025,
-                "final": 123,
-                "discountPercent": 88
+                "final": 1025,
+                "discountPercent": 0
             },
             "CAD": {
                 "initial": 899,
-                "final": 107,
-                "discountPercent": 88
+                "final": 899,
+                "discountPercent": 0
             }
         },
         "milestones": {
@@ -31427,7 +31517,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 206,
         "createdAt": "2025-01-19T04:48:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 33,
         "playersStarted": 0,
@@ -31519,7 +31609,7 @@ var data =
         "secondaryPoints": 105,
         "medianPlaytime": 2507,
         "createdAt": "2020-01-28T08:46:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T18:25:48.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 50,
@@ -31567,12 +31657,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
-                "Boss Rush"
+                "Boss Rush",
+                "Twin Stick"
             ],
             "info": [
-                "Has Community Objectives",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -31616,7 +31706,7 @@ var data =
         "secondaryPoints": 30,
         "medianPlaytime": 10598,
         "createdAt": "2020-01-28T08:42:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 13,
         "playersCompleted": 14,
         "playersStarted": 25,
@@ -31668,10 +31758,10 @@ var data =
                 "Boss Rush"
             ],
             "info": [
+                "Has Secondary Objectives",
                 "Loop Featured",
                 "Has Community Objectives",
-                "Overwhelmingly Positive",
-                "Has Secondary Objectives"
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -31729,7 +31819,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3919,
         "createdAt": "2022-04-28T21:57:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T20:53:41.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -31777,8 +31867,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
-                "Rogue-like"
+                "Rogue-like",
+                "Twin Stick"
             ],
             "info": []
         },
@@ -31822,7 +31912,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2421,
         "createdAt": "2026-07-16T20:19:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -31917,7 +32007,7 @@ var data =
         "secondaryPoints": 100,
         "medianPlaytime": 2299,
         "createdAt": "2020-01-28T10:03:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 22,
         "playersStarted": 21,
@@ -31968,10 +32058,10 @@ var data =
                 "Stealth"
             ],
             "info": [
+                "Has Community Objectives",
                 "Curated",
                 "Has Secondary Objectives",
-                "Overwhelmingly Positive",
-                "Has Community Objectives"
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -32015,7 +32105,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 710,
         "createdAt": "2020-01-28T08:08:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T03:42:26.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 31,
         "playersStarted": 0,
@@ -32108,7 +32198,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 877,
         "createdAt": "2023-11-10T06:37:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -32189,7 +32279,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3315,
         "createdAt": "2023-08-07T16:32:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 5,
@@ -32237,8 +32327,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Shooter",
-                "Rogue-like"
+                "Rogue-like",
+                "First Person Shooter"
             ],
             "info": []
         },
@@ -32292,7 +32382,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 951,
         "createdAt": "2024-09-07T20:23:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -32397,7 +32487,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-01-17T01:48:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
@@ -32491,7 +32581,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1794,
         "createdAt": "2024-09-08T18:44:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -32586,7 +32676,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 518,
         "createdAt": "2023-10-20T21:21:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -32680,7 +32770,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1076,
         "createdAt": "2021-08-10T17:51:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 150,
         "playersStarted": 0,
@@ -32783,7 +32873,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2334,
         "createdAt": "2020-01-28T08:36:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -32886,7 +32976,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 8297,
         "createdAt": "2023-04-08T12:28:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 9,
@@ -32973,7 +33063,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 192,
         "createdAt": "2022-11-08T22:05:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -33070,7 +33160,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4354,
         "createdAt": "2020-06-21T08:52:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 20,
@@ -33121,9 +33211,9 @@ var data =
                 "Horizontal Shoot'em'Up"
             ],
             "info": [
-                "Overwhelmingly Positive",
                 "Has Community Objectives",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -33164,7 +33254,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1096,
         "createdAt": "2023-09-01T03:32:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
@@ -33261,7 +33351,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1894,
         "createdAt": "2020-10-18T21:39:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -33346,7 +33436,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1117,
         "createdAt": "2020-12-14T19:50:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 33,
@@ -33447,11 +33537,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 23960,
         "createdAt": "2022-02-08T16:32:20.000Z",
-        "updatedAt": "2026-12-11T23:38:34.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 164,
         "playersStarted": 0,
-        "playersTotal": 1408,
+        "playersTotal": 1409,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -33498,9 +33588,9 @@ var data =
                 "First Person Shooter"
             ],
             "info": [
-                "Has Community Objectives",
                 "Overwhelmingly Positive",
-                "Requires Co-op"
+                "Requires Co-op",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -33560,11 +33650,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-10-24T19:06:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 14,
-        "playersTotal": 159,
+        "playersTotal": 160,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -33612,8 +33702,8 @@ var data =
                 "Rogue-like"
             ],
             "info": [
-                "Uncleared",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Uncleared"
             ]
         },
         "gameTags": [
@@ -33673,7 +33763,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 368,
         "createdAt": "2024-05-10T19:47:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -33785,7 +33875,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 2668,
         "createdAt": "2025-06-30T07:45:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 10,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -33883,7 +33973,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 280,
         "createdAt": "2026-05-27T09:04:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -33980,7 +34070,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 160,
         "createdAt": "2023-05-02T13:41:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -34082,7 +34172,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 947,
         "createdAt": "2026-10-23T13:35:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -34153,7 +34243,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 920,
         "createdAt": "2026-07-11T22:36:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -34253,7 +34343,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 351,
         "createdAt": "2022-09-20T04:20:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -34348,7 +34438,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 864,
         "createdAt": "2020-04-08T21:43:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -34449,7 +34539,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 375,
         "createdAt": "2022-11-18T14:00:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -34543,7 +34633,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1802,
         "createdAt": "2026-07-27T16:18:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 9,
@@ -34648,7 +34738,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1941,
         "createdAt": "2026-04-23T10:49:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -34696,9 +34786,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "2D Platformer",
                 "Metroidvania",
-                "Puzzle Platformer",
-                "2D Platformer"
+                "Puzzle Platformer"
             ],
             "info": []
         },
@@ -34737,7 +34827,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2867,
         "createdAt": "2020-07-02T23:15:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 9,
@@ -34785,9 +34875,11 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Rogue-like",
                 "Sports"
             ],
             "info": [
+                "Overwhelmingly Positive",
                 "Has Community Objectives"
             ]
         },
@@ -34847,11 +34939,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 37836,
         "createdAt": "2022-09-26T08:04:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 13,
-        "playersTotal": 724,
+        "playersTotal": 725,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -34944,7 +35036,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1276,
         "createdAt": "2022-09-20T04:06:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -35045,7 +35137,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 604,
         "createdAt": "2022-12-17T15:25:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -35138,7 +35230,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 379,
         "createdAt": "2026-10-26T21:22:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -35234,7 +35326,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2020-04-14T19:45:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 10,
@@ -35324,7 +35416,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3028,
         "createdAt": "2022-09-18T22:32:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 45,
         "playersStarted": 0,
@@ -35421,7 +35513,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4532,
         "createdAt": "2022-09-19T14:16:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 2,
@@ -35521,7 +35613,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 305,
         "createdAt": "2023-05-31T21:23:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -35618,7 +35710,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 974,
         "createdAt": "2024-12-21T07:29:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 6,
@@ -35721,7 +35813,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 20551,
         "createdAt": "2020-01-28T00:45:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 131,
@@ -35769,8 +35861,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Shooter",
-                "Arena Shooter"
+                "Arena Shooter",
+                "First Person Shooter"
             ],
             "info": [
                 "Has Community Objectives",
@@ -35819,7 +35911,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-12-29T18:14:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
@@ -35906,11 +35998,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4275,
         "createdAt": "2025-11-14T19:36:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 15,
-        "playersTotal": 290,
+        "playersTotal": 291,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -36006,11 +36098,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5921,
         "createdAt": "2020-06-25T19:35:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 15,
-        "playersTotal": 753,
+        "playersTotal": 754,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -36111,11 +36203,11 @@ var data =
         "secondaryPoints": 15,
         "medianPlaytime": 8519,
         "createdAt": "2022-09-27T06:48:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 1,
         "playersStarted": 44,
-        "playersTotal": 494,
+        "playersTotal": 495,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -36162,8 +36254,8 @@ var data =
                 "Hack & Slash"
             ],
             "info": [
-                "Has Community Objectives",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -36213,7 +36305,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1760,
         "createdAt": "2023-05-24T15:08:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -36307,7 +36399,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 6348,
         "createdAt": "2024-04-02T23:51:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -36421,11 +36513,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2999,
         "createdAt": "2023-01-31T03:54:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 75,
         "playersStarted": 0,
-        "playersTotal": 573,
+        "playersTotal": 574,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -36469,9 +36561,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
                 "Turn-Based",
-                "Deck-Builder"
+                "Deck-Builder",
+                "Rogue-like"
             ],
             "info": []
         },
@@ -36533,7 +36625,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 679,
         "createdAt": "2023-10-28T03:12:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -36622,7 +36714,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 761,
         "createdAt": "2020-01-28T09:53:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 0,
@@ -36724,7 +36816,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 629,
         "createdAt": "2026-09-28T17:09:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -36819,7 +36911,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-03-02T21:17:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
@@ -36918,7 +37010,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-07-24T22:55:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 3,
@@ -37018,7 +37110,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 425,
         "createdAt": "2022-11-17T22:48:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -37113,7 +37205,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 662,
         "createdAt": "2021-10-25T00:06:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 0,
@@ -37207,7 +37299,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7139,
         "createdAt": "2025-03-16T08:52:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -37306,7 +37398,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1954,
         "createdAt": "2020-10-26T19:34:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 164,
@@ -37357,8 +37449,8 @@ var data =
                 "Avoid'em'Up"
             ],
             "info": [
-                "Loop Featured",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Loop Featured"
             ]
         },
         "gameTags": [
@@ -37411,11 +37503,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3667,
         "createdAt": "2020-01-28T08:11:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 80,
         "playersStarted": 0,
-        "playersTotal": 885,
+        "playersTotal": 886,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -37511,7 +37603,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 369366,
         "createdAt": "2020-01-28T09:51:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 16,
@@ -37605,7 +37697,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 375,
         "createdAt": "2023-06-13T21:36:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -37656,8 +37748,8 @@ var data =
                 "Rogue-like"
             ],
             "info": [
-                "Has Community Objectives",
-                "Animal Protagonist"
+                "Animal Protagonist",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -37702,11 +37794,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3555,
         "createdAt": "2025-10-16T20:05:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 287,
+        "playersTotal": 288,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -37803,7 +37895,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 13309,
         "createdAt": "2020-03-14T12:55:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 26,
@@ -37854,8 +37946,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Overwhelmingly Positive",
                 "Curated",
+                "Overwhelmingly Positive",
                 "Loop Featured"
             ]
         },
@@ -37901,7 +37993,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 178,
         "createdAt": "2023-05-02T16:36:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 0,
@@ -37990,7 +38082,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5650,
         "createdAt": "2024-07-15T18:38:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 1,
@@ -38093,7 +38185,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 851,
         "createdAt": "2025-06-30T02:21:42.000Z",
-        "updatedAt": "2026-12-12T01:14:23.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 60,
         "playersStarted": 0,
@@ -38199,7 +38291,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 10192,
         "createdAt": "2021-09-24T05:16:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 6,
@@ -38307,7 +38399,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 11646,
         "createdAt": "2025-07-19T02:49:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -38413,7 +38505,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1963,
         "createdAt": "2023-04-12T14:36:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -38528,7 +38620,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 392,
         "createdAt": "2024-01-18T20:41:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 11,
@@ -38605,7 +38697,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 382,
         "createdAt": "2022-11-10T22:07:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -38706,7 +38798,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-06-15T00:47:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -38798,7 +38890,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 581,
         "createdAt": "2024-07-21T05:09:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -38898,7 +38990,7 @@ var data =
         "secondaryPoints": 15,
         "medianPlaytime": 639,
         "createdAt": "2020-01-28T09:48:13.000Z",
-        "updatedAt": "2026-12-12T06:48:14.000Z",
+        "updatedAt": "2026-12-13T03:42:27.000Z",
         "playersOvercompleted": 6,
         "playersCompleted": 215,
         "playersStarted": 0,
@@ -38946,15 +39038,15 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
                 "Vertical Shoot'em'Up",
-                "Rogue-like"
+                "Rogue-like",
+                "Action-Platformer"
             ],
             "info": [
-                "Overwhelmingly Positive",
                 "Has Community Objectives",
                 "Curated",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -39006,7 +39098,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 628,
         "createdAt": "2023-06-30T02:17:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -39102,7 +39194,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-09-01T15:41:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
@@ -39200,7 +39292,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 166,
         "createdAt": "2022-05-23T04:36:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -39291,7 +39383,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-09-08T17:25:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -39374,7 +39466,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 251,
         "createdAt": "2025-08-01T02:41:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -39475,7 +39567,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1042,
         "createdAt": "2025-06-17T19:48:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -39523,8 +39615,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Shooter",
-                "Boomer Shooter"
+                "Boomer Shooter",
+                "First Person Shooter"
             ],
             "info": []
         },
@@ -39576,7 +39668,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4966,
         "createdAt": "2024-01-13T20:56:43.000Z",
-        "updatedAt": "2026-12-12T06:48:15.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 16,
@@ -39671,11 +39763,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 250,
         "createdAt": "2025-04-08T11:18:52.000Z",
-        "updatedAt": "2026-12-11T12:21:02.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
-        "playersTotal": 494,
+        "playersTotal": 495,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -39765,7 +39857,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1142,
         "createdAt": "2020-01-28T09:00:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -39813,8 +39905,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Horizontal Shoot'em'Up",
-                "Action-Adventure"
+                "Action-Adventure",
+                "Horizontal Shoot'em'Up"
             ],
             "info": []
         },
@@ -39848,7 +39940,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1272,
         "createdAt": "2021-05-15T17:51:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 35,
         "playersStarted": 0,
@@ -39952,7 +40044,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 326,
         "createdAt": "2022-04-22T20:28:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -40034,7 +40126,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 475,
         "createdAt": "2020-01-28T08:17:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
@@ -40124,7 +40216,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1189,
         "createdAt": "2025-02-09T16:27:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -40224,7 +40316,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 315,
         "createdAt": "2025-07-05T07:09:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -40323,7 +40415,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 12613,
         "createdAt": "2022-04-13T18:46:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 37,
         "playersStarted": 69,
@@ -40418,7 +40510,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1067,
         "createdAt": "2024-11-05T00:24:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -40505,7 +40597,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1097,
         "createdAt": "2025-01-19T16:04:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -40598,7 +40690,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 703,
         "createdAt": "2023-08-19T17:03:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 49,
         "playersStarted": 0,
@@ -40692,7 +40784,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1395,
         "createdAt": "2021-06-06T02:53:29.000Z",
-        "updatedAt": "2026-12-12T06:48:14.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 18,
@@ -40786,7 +40878,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 286,
         "createdAt": "2020-01-28T09:43:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 33,
         "playersStarted": 0,
@@ -40881,7 +40973,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1789,
         "createdAt": "2024-01-23T16:52:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -40969,7 +41061,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2850,
         "createdAt": "2026-09-16T10:51:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -41075,7 +41167,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2407,
         "createdAt": "2023-05-01T06:24:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 1,
@@ -41168,11 +41260,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-12-05T06:36:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 10,
-        "playersTotal": 768,
+        "playersTotal": 769,
         "priceData": {
             "USD": {
                 "initial": 1199,
@@ -41262,7 +41354,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4575,
         "createdAt": "2024-01-16T07:47:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 5,
@@ -41363,7 +41455,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 415,
         "createdAt": "2020-01-28T09:51:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 3,
@@ -41440,11 +41532,11 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 10347,
         "createdAt": "2020-01-28T09:25:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 10,
         "playersCompleted": 22,
         "playersStarted": 29,
-        "playersTotal": 720,
+        "playersTotal": 721,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -41491,10 +41583,10 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Curated",
                 "Has Community Objectives",
-                "Loop Featured"
+                "Loop Featured",
+                "Has Secondary Objectives",
+                "Curated"
             ]
         },
         "gameTags": [
@@ -41538,7 +41630,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1462,
         "createdAt": "2020-01-28T09:21:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T00:41:55.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 31,
         "playersStarted": 0,
@@ -41624,7 +41716,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 427,
         "createdAt": "2020-04-18T18:02:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
@@ -41715,7 +41807,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3946,
         "createdAt": "2020-01-28T08:40:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 6,
@@ -41763,8 +41855,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Action-Platformer"
+                "Action-Platformer",
+                "Rogue-like"
             ],
             "info": [
                 "Has Community Objectives"
@@ -41816,7 +41908,7 @@ var data =
         "secondaryPoints": 20,
         "medianPlaytime": 0,
         "createdAt": "2025-12-15T20:52:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -41867,9 +41959,9 @@ var data =
                 "Horizontal Shoot'em'Up"
             ],
             "info": [
-                "Overwhelmingly Positive",
                 "Has Secondary Objectives",
-                "Uncleared"
+                "Uncleared",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -41922,7 +42014,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-04-18T02:05:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -42008,7 +42100,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-03-16T07:53:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -42098,7 +42190,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1067,
         "createdAt": "2025-08-01T03:53:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -42200,7 +42292,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1407,
         "createdAt": "2022-05-03T22:32:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 22,
@@ -42297,7 +42389,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1406,
         "createdAt": "2021-08-08T16:52:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 4,
@@ -42348,8 +42440,8 @@ var data =
                 "Racing"
             ],
             "info": [
-                "Has Community Objectives",
-                "Curated"
+                "Curated",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -42386,7 +42478,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 980,
         "createdAt": "2023-01-06T12:15:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 1,
@@ -42475,7 +42567,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2206,
         "createdAt": "2023-04-12T22:45:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -42567,7 +42659,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2253,
         "createdAt": "2025-12-09T21:37:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 9,
@@ -42615,9 +42707,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Awkward Movement",
                 "3D Platformer",
-                "Foddian",
-                "Awkward Movement"
+                "Foddian"
             ],
             "info": [
                 "Has Community Objectives"
@@ -42673,7 +42765,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 540,
         "createdAt": "2021-08-08T17:46:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
@@ -42779,7 +42871,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 348,
         "createdAt": "2024-10-04T06:12:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -42879,7 +42971,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2319,
         "createdAt": "2020-09-04T15:14:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 9,
@@ -42927,9 +43019,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Sports",
                 "Awkward Movement",
-                "2D Platformer",
-                "Sports"
+                "2D Platformer"
             ],
             "info": [
                 "Has Community Objectives"
@@ -42968,7 +43060,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 35238,
         "createdAt": "2020-05-27T15:30:09.000Z",
-        "updatedAt": "2026-12-12T06:48:15.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 32,
@@ -43016,9 +43108,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "2D Platformer",
                 "Awkward Movement",
-                "Sports",
-                "2D Platformer"
+                "Sports"
             ],
             "info": [
                 "Has Community Objectives",
@@ -43051,11 +43143,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 14825,
         "createdAt": "2022-03-05T05:42:40.000Z",
-        "updatedAt": "2026-12-11T17:20:48.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 80,
-        "playersStarted": 534,
-        "playersTotal": 1403,
+        "playersStarted": 535,
+        "playersTotal": 1404,
         "priceData": {
             "USD": {
                 "initial": 5999,
@@ -43160,7 +43252,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 32853,
         "createdAt": "2025-07-05T04:26:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 161,
@@ -43270,7 +43362,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 500,
         "createdAt": "2024-08-17T21:22:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -43376,11 +43468,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1299,
         "createdAt": "2021-08-08T17:15:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 25,
+        "playersCompleted": 26,
         "playersStarted": 2,
-        "playersTotal": 368,
+        "playersTotal": 369,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -43424,8 +43516,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Adventure",
-                "Souls-like"
+                "Souls-like",
+                "Action-Adventure"
             ],
             "info": []
         },
@@ -43479,7 +43571,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1253,
         "createdAt": "2024-01-18T07:33:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -43583,7 +43675,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1491,
         "createdAt": "2020-01-28T09:21:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 51,
         "playersStarted": 0,
@@ -43674,7 +43766,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 747,
         "createdAt": "2022-07-11T14:33:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 6,
@@ -43763,7 +43855,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 245,
         "createdAt": "2020-01-28T08:47:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 70,
         "playersStarted": 0,
@@ -43872,7 +43964,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1722,
         "createdAt": "2023-07-25T22:21:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -43976,7 +44068,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 747,
         "createdAt": "2024-02-08T07:37:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -44075,11 +44167,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1830,
         "createdAt": "2021-08-10T16:22:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
-        "playersStarted": 205,
-        "playersTotal": 528,
+        "playersStarted": 206,
+        "playersTotal": 529,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -44127,8 +44219,8 @@ var data =
                 "Metroidvania"
             ],
             "info": [
-                "Has Community Objectives",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -44181,7 +44273,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2571,
         "createdAt": "2025-04-14T03:21:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 66,
@@ -44287,7 +44379,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 7155,
         "createdAt": "2020-04-14T18:46:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 15,
         "playersCompleted": 300,
         "playersStarted": 0,
@@ -44335,12 +44427,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Twin Stick"
+                "Twin Stick",
+                "Rogue-like"
             ],
             "info": [
-                "Overwhelmingly Positive",
                 "Female Protagonist",
+                "Overwhelmingly Positive",
                 "Curated",
                 "Has Secondary Objectives"
             ]
@@ -44396,7 +44488,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2101,
         "createdAt": "2024-12-25T03:08:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 8,
@@ -44486,7 +44578,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2114,
         "createdAt": "2022-09-06T17:37:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 64,
         "playersStarted": 0,
@@ -44571,7 +44663,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1060,
         "createdAt": "2020-01-28T09:18:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -44664,7 +44756,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 713,
         "createdAt": "2020-01-28T09:27:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 32,
         "playersStarted": 0,
@@ -44757,7 +44849,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 138,
         "createdAt": "2022-07-05T11:51:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -44849,7 +44941,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 533,
         "createdAt": "2023-11-18T18:46:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -44897,8 +44989,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Puzzle Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Puzzle Platformer"
             ],
             "info": []
         },
@@ -44933,7 +45025,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-12-18T00:02:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 6,
@@ -44984,8 +45076,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Uncleared",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Uncleared"
             ]
         },
         "gameTags": [
@@ -45029,7 +45121,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3238,
         "createdAt": "2026-02-24T22:28:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -45126,7 +45218,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 577,
         "createdAt": "2022-11-13T21:34:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 3,
         "playersCompleted": 43,
         "playersStarted": 0,
@@ -45177,8 +45269,8 @@ var data =
                 "Puzzle"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Curated"
+                "Curated",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -45232,7 +45324,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 924,
         "createdAt": "2021-08-10T18:30:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -45333,7 +45425,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3585,
         "createdAt": "2021-05-24T14:43:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 33,
         "playersStarted": 24,
@@ -45381,12 +45473,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rhythm",
-                "Reflex/Reaction"
+                "Reflex/Reaction",
+                "Rhythm"
             ],
             "info": [
-                "Overwhelmingly Positive",
-                "Loop Featured"
+                "Loop Featured",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -45444,7 +45536,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1211,
         "createdAt": "2025-03-16T09:05:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -45544,7 +45636,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7047,
         "createdAt": "2022-04-23T19:38:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -45647,7 +45739,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1988,
         "createdAt": "2024-10-18T05:26:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -45751,7 +45843,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 509,
         "createdAt": "2023-03-27T06:01:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -45843,7 +45935,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1928,
         "createdAt": "2022-04-11T00:17:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 22,
@@ -45891,8 +45983,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Twin Stick"
+                "Twin Stick",
+                "Rogue-like"
             ],
             "info": [
                 "Has Community Objectives"
@@ -45948,7 +46040,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 322,
         "createdAt": "2024-03-17T03:35:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -45996,9 +46088,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Marble",
                 "3D Platformer",
-                "Miscellaneous",
-                "Marble"
+                "Miscellaneous"
             ],
             "info": []
         },
@@ -46050,7 +46142,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 366,
         "createdAt": "2026-08-23T22:36:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -46145,7 +46237,7 @@ var data =
         "secondaryPoints": 300,
         "medianPlaytime": 2426,
         "createdAt": "2025-04-21T06:22:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -46248,7 +46340,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2048,
         "createdAt": "2020-01-28T08:12:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 50,
         "playersStarted": 16,
@@ -46299,8 +46391,8 @@ var data =
                 "First Person Movement"
             ],
             "info": [
-                "Has Community Objectives",
-                "Loop Featured"
+                "Loop Featured",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -46331,9 +46423,9 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 301,
         "createdAt": "2026-04-01T03:43:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 5,
+        "playersCompleted": 6,
         "playersStarted": 0,
         "playersTotal": 37,
         "priceData": {
@@ -46443,7 +46535,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-03-01T16:44:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -46491,8 +46583,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Metroidvania",
-                "Hack & Slash"
+                "Hack & Slash",
+                "Metroidvania"
             ],
             "info": [
                 "Uncleared"
@@ -46546,7 +46638,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 496,
         "createdAt": "2024-06-21T21:13:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -46594,8 +46686,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Shooter",
-                "Boomer Shooter"
+                "Boomer Shooter",
+                "First Person Shooter"
             ],
             "info": []
         },
@@ -46644,7 +46736,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1179,
         "createdAt": "2023-04-23T03:47:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -46724,7 +46816,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2383,
         "createdAt": "2025-07-28T22:54:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -46816,7 +46908,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1185,
         "createdAt": "2023-01-20T22:00:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -46916,7 +47008,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-06-21T08:10:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -47013,7 +47105,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3057,
         "createdAt": "2022-10-08T03:23:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 8,
@@ -47061,9 +47153,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Rogue-like",
                 "Deck-Builder",
-                "Turn-Based",
-                "Rogue-like"
+                "Turn-Based"
             ],
             "info": [
                 "Has Community Objectives"
@@ -47115,7 +47207,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4969,
         "createdAt": "2023-08-08T04:25:13.000Z",
-        "updatedAt": "2026-12-11T23:15:22.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 0,
@@ -47217,7 +47309,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 589,
         "createdAt": "2023-06-29T12:18:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 37,
         "playersStarted": 0,
@@ -47298,7 +47390,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-09-07T18:44:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -47395,7 +47487,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 279,
         "createdAt": "2024-09-08T18:32:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -47483,7 +47575,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-10-12T18:29:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -47531,8 +47623,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Avoid'em'Up"
+                "Avoid'em'Up",
+                "Rogue-like"
             ],
             "info": []
         },
@@ -47573,7 +47665,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 752,
         "createdAt": "2020-01-28T09:16:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -47647,11 +47739,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 960,
         "createdAt": "2025-09-08T23:40:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 0,
-        "playersTotal": 279,
+        "playersTotal": 281,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -47695,8 +47787,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Horror",
-                "Multitasking"
+                "Multitasking",
+                "Horror"
             ],
             "info": [
                 "Has Community Objectives"
@@ -47740,13 +47832,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 412,
+        "medianPlaytime": 333,
         "createdAt": "2022-08-01T21:15:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 15,
+        "playersCompleted": 16,
         "playersStarted": 0,
-        "playersTotal": 303,
+        "playersTotal": 305,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -47835,11 +47927,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 997,
         "createdAt": "2024-09-07T17:00:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 0,
-        "playersTotal": 302,
+        "playersTotal": 303,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -47930,7 +48022,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2801,
         "createdAt": "2026-05-24T06:06:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -48013,7 +48105,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 927,
         "createdAt": "2020-06-09T19:54:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
@@ -48061,8 +48153,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Score Attack",
                 "Action-Platformer",
+                "Score Attack",
                 "2D Platformer"
             ],
             "info": []
@@ -48132,7 +48224,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 539,
         "createdAt": "2023-04-10T05:39:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T18:25:48.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -48223,7 +48315,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 296,
         "createdAt": "2020-12-28T16:03:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 57,
         "playersStarted": 0,
@@ -48275,8 +48367,8 @@ var data =
                 "Score Attack"
             ],
             "info": [
-                "Female Protagonist",
-                "Curated"
+                "Curated",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -48327,7 +48419,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 673,
         "createdAt": "2026-10-12T07:28:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 3,
@@ -48420,7 +48512,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 214,
         "createdAt": "2025-08-19T17:49:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -48606,7 +48698,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1832,
         "createdAt": "2025-06-28T07:21:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 6,
@@ -48694,7 +48786,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-12-29T18:57:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -48779,7 +48871,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 461,
         "createdAt": "2020-04-14T12:18:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T18:25:47.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 56,
         "playersStarted": 0,
@@ -48865,7 +48957,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1096,
         "createdAt": "2025-01-18T15:06:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -48966,7 +49058,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 762,
         "createdAt": "2025-12-07T08:59:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -49061,7 +49153,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 600,
         "createdAt": "2022-07-29T19:21:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -49141,7 +49233,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 687,
         "createdAt": "2020-04-14T20:21:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 0,
@@ -49245,7 +49337,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 283,
         "createdAt": "2026-11-02T16:57:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 1,
@@ -49341,7 +49433,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 711,
         "createdAt": "2022-02-22T19:16:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 19,
@@ -49435,7 +49527,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2233,
         "createdAt": "2020-04-14T19:28:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 0,
@@ -49486,8 +49578,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -49535,7 +49627,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 442,
         "createdAt": "2024-03-29T05:07:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -49583,8 +49675,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Grappler",
-                "2D Platformer"
+                "2D Platformer",
+                "Grappler"
             ],
             "info": [
                 "Animal Protagonist"
@@ -49628,9 +49720,9 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 276,
         "createdAt": "2024-03-15T21:51:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T03:42:27.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 33,
+        "playersCompleted": 34,
         "playersStarted": 0,
         "playersTotal": 90,
         "priceData": {
@@ -49722,7 +49814,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3158,
         "createdAt": "2026-04-23T21:51:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -49770,10 +49862,10 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Boss Rush",
                 "Souls-like",
                 "Metroidvania",
-                "First Person Shooter"
+                "First Person Shooter",
+                "Boss Rush"
             ],
             "info": [
                 "Overwhelmingly Positive"
@@ -49819,7 +49911,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 802,
         "createdAt": "2022-08-03T18:11:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -49912,11 +50004,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4940,
         "createdAt": "2023-10-18T20:22:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 17,
-        "playersTotal": 530,
+        "playersTotal": 531,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -49960,8 +50052,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Resource Management",
-                "Real-Time Strategy"
+                "Real-Time Strategy",
+                "Resource Management"
             ],
             "info": [
                 "Has Community Objectives"
@@ -50019,7 +50111,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 530,
         "createdAt": "2025-07-14T04:57:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
@@ -50124,7 +50216,7 @@ var data =
         "secondaryPoints": 15,
         "medianPlaytime": 17743,
         "createdAt": "2022-08-09T21:59:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 8,
         "playersCompleted": 15,
         "playersStarted": 62,
@@ -50176,11 +50268,11 @@ var data =
                 "Real-Time Strategy"
             ],
             "info": [
+                "Loop Featured",
+                "Overwhelmingly Positive",
                 "Has Community Objectives",
                 "Has Secondary Objectives",
-                "Curated",
-                "Loop Featured",
-                "Overwhelmingly Positive"
+                "Curated"
             ]
         },
         "gameTags": [
@@ -50233,7 +50325,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1622,
         "createdAt": "2025-01-01T22:50:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -50325,7 +50417,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2160,
         "createdAt": "2020-01-28T08:35:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 95,
@@ -50373,13 +50465,13 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Hack & Slash",
                 "Boss Rush",
-                "Twin Stick",
-                "Hack & Slash"
+                "Twin Stick"
             ],
             "info": [
-                "Loop Featured",
-                "Curated"
+                "Curated",
+                "Loop Featured"
             ]
         },
         "gameTags": [
@@ -50432,7 +50524,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 75,
         "createdAt": "2023-12-14T01:59:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -50525,7 +50617,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1495,
         "createdAt": "2022-01-01T20:04:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -50628,7 +50720,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 396,
         "createdAt": "2020-01-28T09:40:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -50722,7 +50814,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 0,
         "createdAt": "2026-10-01T16:36:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -50773,9 +50865,9 @@ var data =
                 "Horizontal Shoot'em'Up"
             ],
             "info": [
-                "Has Community Objectives",
                 "Has Secondary Objectives",
-                "Uncleared"
+                "Uncleared",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -50820,7 +50912,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 106,
         "createdAt": "2024-12-08T09:18:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -50912,7 +51004,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 724,
         "createdAt": "2026-11-17T17:45:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T07:12:54.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -50962,7 +51054,9 @@ var data =
             "genre": [
                 "Vertical Shoot'em'Up"
             ],
-            "info": []
+            "info": [
+                "Has Community Objectives"
+            ]
         },
         "gameTags": [
             "Action",
@@ -51005,7 +51099,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 275,
         "createdAt": "2020-01-28T09:38:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 65,
         "playersStarted": 0,
@@ -51093,7 +51187,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-06-11T05:18:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -51187,7 +51281,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 576,
         "createdAt": "2023-08-07T01:26:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -51285,7 +51379,7 @@ var data =
         "secondaryPoints": 245,
         "medianPlaytime": 737,
         "createdAt": "2024-11-10T18:57:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 19,
         "playersStarted": 0,
@@ -51336,10 +51430,10 @@ var data =
                 "Action-Platformer"
             ],
             "info": [
+                "Has Secondary Objectives",
                 "Curated",
                 "Has Community Objectives",
-                "Overwhelmingly Positive",
-                "Has Secondary Objectives"
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -51383,7 +51477,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-31T01:51:43.000Z",
-        "updatedAt": "2026-12-12T05:59:28.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -51486,7 +51580,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1401,
         "createdAt": "2023-05-13T18:45:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 70,
@@ -51586,7 +51680,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 508,
         "createdAt": "2021-08-10T15:04:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
@@ -51678,7 +51772,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 593,
         "createdAt": "2022-04-28T21:50:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -51721,8 +51815,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Miscellaneous",
-                "Score Attack"
+                "Score Attack",
+                "Miscellaneous"
             ],
             "info": []
         },
@@ -51750,7 +51844,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 489,
         "createdAt": "2022-10-03T10:39:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -51841,7 +51935,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 371,
         "createdAt": "2026-04-14T00:56:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 1,
@@ -51937,11 +52031,11 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 98220,
         "createdAt": "2020-04-09T12:05:39.000Z",
-        "updatedAt": "2026-12-11T10:11:44.000Z",
+        "updatedAt": "2026-12-12T18:25:47.000Z",
         "playersOvercompleted": 45,
         "playersCompleted": 71,
-        "playersStarted": 523,
-        "playersTotal": 2285,
+        "playersStarted": 524,
+        "playersTotal": 2286,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -52035,10 +52129,10 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3284,
         "createdAt": "2020-01-28T05:00:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
-        "playersStarted": 11,
+        "playersStarted": 12,
         "playersTotal": 171,
         "priceData": {
             "USD": {
@@ -52083,12 +52177,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
-                "Score Attack"
+                "Score Attack",
+                "Twin Stick"
             ],
             "info": [
-                "Loop Featured",
-                "Curated"
+                "Curated",
+                "Loop Featured"
             ]
         },
         "gameTags": [
@@ -52129,7 +52223,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1554,
         "createdAt": "2023-08-02T17:56:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 5,
@@ -52180,8 +52274,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
-                "Curated"
+                "Curated",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -52220,7 +52314,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1080,
         "createdAt": "2025-02-26T08:33:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 1,
@@ -52341,11 +52435,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2637,
         "createdAt": "2024-12-21T08:34:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 14,
-        "playersTotal": 112,
+        "playersTotal": 113,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -52441,7 +52535,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 287,
         "createdAt": "2022-08-05T23:24:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -52536,7 +52630,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1031,
         "createdAt": "2025-06-21T08:17:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -52638,11 +52732,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1248,
         "createdAt": "2020-01-28T09:50:39.000Z",
-        "updatedAt": "2026-12-12T06:48:14.000Z",
+        "updatedAt": "2026-12-12T20:53:40.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 811,
         "playersStarted": 0,
-        "playersTotal": 1780,
+        "playersTotal": 1781,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -52686,14 +52780,14 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Foddian",
-                "Awkward Movement"
+                "Awkward Movement",
+                "Foddian"
             ],
             "info": [
+                "Curated",
                 "Loop Featured",
                 "Has Community Objectives",
-                "Mouse Focused",
-                "Curated"
+                "Mouse Focused"
             ]
         },
         "gameTags": [
@@ -52741,7 +52835,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1005,
         "createdAt": "2023-03-09T18:58:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -52841,7 +52935,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1354,
         "createdAt": "2023-09-12T01:11:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -52955,7 +53049,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1472,
         "createdAt": "2021-08-10T17:42:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 69,
@@ -53063,7 +53157,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1349,
         "createdAt": "2024-03-26T02:25:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 21,
@@ -53167,7 +53261,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 900,
         "createdAt": "2021-08-10T23:46:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -53266,7 +53360,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 476,
         "createdAt": "2024-10-15T16:43:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -53358,7 +53452,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2563,
         "createdAt": "2020-01-28T09:33:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -53457,7 +53551,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 616,
         "createdAt": "2022-11-17T22:48:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -53550,7 +53644,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 500,
         "createdAt": "2025-12-16T05:05:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -53650,7 +53744,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 241,
         "createdAt": "2024-09-08T21:00:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -53739,7 +53833,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 885,
         "createdAt": "2025-02-10T01:30:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -53826,7 +53920,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 560,
         "createdAt": "2024-08-11T15:34:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -53874,8 +53968,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Grappler"
+                "Grappler",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -53925,7 +54019,7 @@ var data =
         "secondaryPoints": 20,
         "medianPlaytime": 2137,
         "createdAt": "2023-08-07T16:34:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 14,
         "playersCompleted": 75,
         "playersStarted": 47,
@@ -54003,7 +54097,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 721,
         "createdAt": "2023-06-07T19:18:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -54098,7 +54192,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 337,
         "createdAt": "2022-07-05T02:34:28.000Z",
-        "updatedAt": "2026-12-11T10:11:46.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -54192,7 +54286,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4393,
         "createdAt": "2022-06-12T10:24:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 2,
@@ -54303,7 +54397,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4967,
         "createdAt": "2025-11-20T08:06:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -54416,7 +54510,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1005,
         "createdAt": "2023-08-11T12:22:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -54513,7 +54607,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 429,
         "createdAt": "2022-05-22T22:32:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -54561,9 +54655,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
                 "Rogue-like",
-                "Boss Rush"
+                "Boss Rush",
+                "Twin Stick"
             ],
             "info": []
         },
@@ -54616,7 +54710,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1615,
         "createdAt": "2021-05-15T17:16:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -54719,7 +54813,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1063,
         "createdAt": "2024-08-26T23:57:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -54822,7 +54916,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-06-11T10:03:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
@@ -54929,7 +55023,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 331,
         "createdAt": "2020-01-28T09:40:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 45,
@@ -55034,7 +55128,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 401,
         "createdAt": "2020-01-28T08:18:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 51,
         "playersStarted": 0,
@@ -55137,7 +55231,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 801,
         "createdAt": "2022-04-25T20:13:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 3,
@@ -55229,7 +55323,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 422,
         "createdAt": "2021-10-14T23:18:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -55321,7 +55415,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2021-11-23T14:55:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 5,
@@ -55419,7 +55513,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 6990,
         "createdAt": "2023-05-29T20:57:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 63,
         "playersStarted": 7,
@@ -55515,7 +55609,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 754,
         "createdAt": "2024-11-25T18:42:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -55610,7 +55704,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 103,
         "createdAt": "2024-11-25T18:44:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -55702,7 +55796,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4,
         "createdAt": "2024-11-25T18:43:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -55794,7 +55888,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 865,
         "createdAt": "2020-01-28T09:17:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 0,
@@ -55871,7 +55965,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 877,
         "createdAt": "2022-08-31T10:01:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 42,
         "playersStarted": 0,
@@ -55975,7 +56069,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 708,
         "createdAt": "2026-06-13T00:02:03.000Z",
-        "updatedAt": "2026-12-12T05:05:29.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -56079,7 +56173,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2093,
         "createdAt": "2023-05-02T14:15:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -56127,8 +56221,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Grappler",
-                "2D Platformer"
+                "2D Platformer",
+                "Grappler"
             ],
             "info": []
         },
@@ -56158,7 +56252,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 479,
         "createdAt": "2022-10-11T20:36:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -56274,7 +56368,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2190,
         "createdAt": "2025-07-24T23:00:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -56369,11 +56463,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2051,
         "createdAt": "2026-01-17T01:36:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 624,
+        "playersTotal": 626,
         "priceData": {
             "USD": {
                 "initial": 1699,
@@ -56471,7 +56565,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 481,
         "createdAt": "2022-04-08T20:02:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -56519,8 +56613,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Awkward Movement"
+                "Awkward Movement",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -56549,7 +56643,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7115,
         "createdAt": "2023-12-18T16:31:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 5,
@@ -56597,8 +56691,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Marble",
-                "3D Platformer"
+                "3D Platformer",
+                "Marble"
             ],
             "info": []
         },
@@ -56639,7 +56733,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 652,
         "createdAt": "2025-05-15T18:18:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 1,
@@ -56739,7 +56833,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 33178,
         "createdAt": "2024-09-08T20:55:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -56843,7 +56937,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1277,
         "createdAt": "2024-07-17T07:34:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 1,
@@ -56935,7 +57029,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 455,
         "createdAt": "2025-05-15T18:05:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -57029,7 +57123,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 227,
         "createdAt": "2022-11-27T22:15:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -57077,8 +57171,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
-                "Arena Shooter"
+                "Arena Shooter",
+                "Twin Stick"
             ],
             "info": []
         },
@@ -57120,7 +57214,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1828,
         "createdAt": "2024-02-16T19:09:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -57222,7 +57316,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 6425,
         "createdAt": "2024-03-11T15:50:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 3,
@@ -57329,7 +57423,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1614,
         "createdAt": "2025-08-31T05:51:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 2,
@@ -57431,7 +57525,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 14692,
         "createdAt": "2020-03-20T20:43:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 10,
@@ -57516,11 +57610,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 21536,
         "createdAt": "2023-01-16T08:05:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 27,
-        "playersTotal": 385,
+        "playersTotal": 386,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -57564,9 +57658,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Stealth",
                 "Horror",
-                "First Person Shooter"
+                "First Person Shooter",
+                "Stealth"
             ],
             "info": [
                 "Has Community Objectives",
@@ -57625,7 +57719,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1263,
         "createdAt": "2020-01-28T08:20:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 51,
         "playersStarted": 8,
@@ -57673,8 +57767,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "Metroidvania"
+                "Metroidvania",
+                "Action-Platformer"
             ],
             "info": []
         },
@@ -57726,7 +57820,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1091,
         "createdAt": "2022-09-28T21:59:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 93,
         "playersStarted": 0,
@@ -57774,8 +57868,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "Metroidvania"
+                "Metroidvania",
+                "Action-Platformer"
             ],
             "info": []
         },
@@ -57824,7 +57918,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 314,
         "createdAt": "2025-02-09T16:58:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -57872,8 +57966,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Foddian"
+                "Foddian",
+                "2D Platformer"
             ],
             "info": [
                 "Animal Protagonist"
@@ -57927,7 +58021,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-04-28T19:52:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
@@ -57978,8 +58072,8 @@ var data =
                 "Traditional Fighter"
             ],
             "info": [
-                "Overwhelmingly Positive",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -58025,7 +58119,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 379,
         "createdAt": "2024-11-25T04:55:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -58149,7 +58243,7 @@ var data =
         "secondaryPoints": 60,
         "medianPlaytime": 1054,
         "createdAt": "2026-05-27T07:36:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -58251,7 +58345,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 72,
         "createdAt": "2022-09-09T19:55:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 8,
@@ -58350,7 +58444,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-09-01T17:18:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -58449,7 +58543,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 254,
         "createdAt": "2022-09-29T05:14:01.000Z",
-        "updatedAt": "2026-12-12T06:48:15.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -58497,8 +58591,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
-                "Action-Platformer"
+                "Action-Platformer",
+                "Twin Stick"
             ],
             "info": [
                 "Female Protagonist"
@@ -58549,11 +58643,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7422,
         "createdAt": "2024-10-15T13:15:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 13,
-        "playersTotal": 426,
+        "playersTotal": 427,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -58662,7 +58756,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1021,
         "createdAt": "2022-12-24T14:54:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -58710,8 +58804,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Vertical Shoot'em'Up"
+                "Vertical Shoot'em'Up",
+                "Rogue-like"
             ],
             "info": []
         },
@@ -58755,7 +58849,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 888,
         "createdAt": "2025-06-17T07:06:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 4,
@@ -58848,7 +58942,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 648,
         "createdAt": "2023-03-01T07:33:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 12,
@@ -58933,7 +59027,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4193,
         "createdAt": "2021-05-17T18:27:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 5,
@@ -59025,7 +59119,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 728,
         "createdAt": "2022-04-11T00:45:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -59118,7 +59212,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 571,
         "createdAt": "2020-01-28T09:04:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 9,
@@ -59166,8 +59260,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Juggler",
-                "2D Platformer"
+                "2D Platformer",
+                "Juggler"
             ],
             "info": []
         },
@@ -59196,12 +59290,12 @@ var data =
         "tier": 2,
         "points": 35,
         "secondaryPoints": 20,
-        "medianPlaytime": 6158,
+        "medianPlaytime": 6093,
         "createdAt": "2020-06-09T19:39:47.000Z",
-        "updatedAt": "2026-12-11T17:41:54.000Z",
+        "updatedAt": "2026-12-13T00:41:55.000Z",
         "playersOvercompleted": 2,
-        "playersCompleted": 115,
-        "playersStarted": 277,
+        "playersCompleted": 116,
+        "playersStarted": 276,
         "playersTotal": 1613,
         "priceData": {
             "USD": {
@@ -59307,7 +59401,7 @@ var data =
         "secondaryPoints": 15,
         "medianPlaytime": 6380,
         "createdAt": "2025-10-30T07:49:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 10,
         "playersCompleted": 25,
         "playersStarted": 47,
@@ -59419,7 +59513,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 1416,
         "createdAt": "2023-01-04T09:59:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 4,
         "playersCompleted": 4,
         "playersStarted": 8,
@@ -59518,7 +59612,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 24835,
         "createdAt": "2022-05-03T02:51:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 37,
@@ -59623,7 +59717,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4290,
         "createdAt": "2023-04-09T20:26:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 1,
@@ -59671,9 +59765,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
                 "Turn-Based",
-                "Deck-Builder"
+                "Deck-Builder",
+                "Rogue-like"
             ],
             "info": []
         },
@@ -59728,11 +59822,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4250,
         "createdAt": "2024-01-26T15:04:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 9,
-        "playersTotal": 135,
+        "playersTotal": 136,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -59837,7 +59931,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 616,
         "createdAt": "2021-11-01T19:19:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -59885,8 +59979,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Awkward Movement"
+                "Awkward Movement",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -59938,7 +60032,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 207,
         "createdAt": "2022-04-12T23:18:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 3,
@@ -60018,7 +60112,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2598,
         "createdAt": "2026-11-13T16:53:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -60114,7 +60208,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2279,
         "createdAt": "2022-05-02T19:32:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -60207,7 +60301,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 700,
         "createdAt": "2024-09-07T21:45:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -60293,7 +60387,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4059,
         "createdAt": "2020-06-09T19:05:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -60348,8 +60442,8 @@ var data =
             "Villain Protagonist",
             "Shooter",
             "Indie",
-            "Isometric",
             "Singleplayer",
+            "Isometric",
             "Twin Stick Shooter",
             "Psychological Horror",
             "Open World",
@@ -60388,7 +60482,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 40293,
         "createdAt": "2022-08-20T17:53:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 17,
@@ -60489,7 +60583,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4290,
         "createdAt": "2023-05-18T03:29:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -60591,7 +60685,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 195,
         "createdAt": "2024-06-30T16:14:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 0,
@@ -60643,9 +60737,9 @@ var data =
                 "Horizontal Shoot'em'Up"
             ],
             "info": [
-                "Overwhelmingly Positive",
                 "Female Protagonist",
-                "Curated"
+                "Curated",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -60690,7 +60784,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 168,
         "createdAt": "2021-12-14T00:30:01.000Z",
-        "updatedAt": "2026-12-11T10:11:45.000Z",
+        "updatedAt": "2026-12-12T18:25:48.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 100,
         "playersStarted": 0,
@@ -60780,7 +60874,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 669,
         "createdAt": "2023-08-11T12:44:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -60886,7 +60980,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 606,
         "createdAt": "2021-01-17T02:42:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 32,
         "playersStarted": 0,
@@ -60934,8 +61028,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "First Person Shooter"
+                "First Person Shooter",
+                "Rogue-like"
             ],
             "info": []
         },
@@ -60980,7 +61074,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-06-29T01:36:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 5,
@@ -61085,7 +61179,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 544,
         "createdAt": "2020-01-28T09:46:01.000Z",
-        "updatedAt": "2026-12-11T10:11:45.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 18,
@@ -61187,7 +61281,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 637,
         "createdAt": "2024-10-14T13:33:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 10,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -61294,7 +61388,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 336,
         "createdAt": "2026-09-20T15:54:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -61387,7 +61481,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1986,
         "createdAt": "2023-01-09T06:18:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 2,
@@ -61489,7 +61583,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2299,
         "createdAt": "2021-02-19T03:44:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -61586,7 +61680,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1161,
         "createdAt": "2026-03-05T20:33:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 8,
@@ -61671,7 +61765,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 510,
         "createdAt": "2025-07-05T07:48:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 1,
@@ -61764,7 +61858,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 288,
         "createdAt": "2022-03-23T20:57:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 59,
         "playersStarted": 0,
@@ -61849,9 +61943,9 @@ var data =
         "tier": 0,
         "points": 0,
         "secondaryPoints": 5,
-        "medianPlaytime": 180,
+        "medianPlaytime": 319,
         "createdAt": "2024-04-29T04:55:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T18:25:48.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -61946,7 +62040,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2404,
         "createdAt": "2022-02-27T23:01:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -62047,7 +62141,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4226,
         "createdAt": "2023-02-26T17:07:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 19,
@@ -62156,7 +62250,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 655,
         "createdAt": "2023-04-27T01:27:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 0,
@@ -62243,7 +62337,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 192,
         "createdAt": "2020-01-28T08:02:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 106,
         "playersStarted": 0,
@@ -62340,7 +62434,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 463,
         "createdAt": "2025-09-30T05:06:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -62440,7 +62534,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 15521,
         "createdAt": "2026-09-30T23:20:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -62543,7 +62637,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2115,
         "createdAt": "2026-05-27T07:22:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
@@ -62645,7 +62739,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1074,
         "createdAt": "2022-04-11T00:32:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
@@ -62756,7 +62850,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 443,
         "createdAt": "2024-01-18T07:42:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -62859,7 +62953,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 294,
         "createdAt": "2024-10-01T01:36:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 2,
@@ -62951,11 +63045,11 @@ var data =
         "secondaryPoints": 150,
         "medianPlaytime": 13673,
         "createdAt": "2020-01-28T08:26:42.000Z",
-        "updatedAt": "2026-12-11T12:16:01.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 27,
         "playersCompleted": 52,
-        "playersStarted": 1057,
-        "playersTotal": 2591,
+        "playersStarted": 1058,
+        "playersTotal": 2594,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -62999,19 +63093,19 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Metroidvania",
                 "Boss Rush",
                 "Action-Adventure",
                 "Souls-like",
-                "Action-Platformer",
-                "Metroidvania"
+                "Action-Platformer"
             ],
             "info": [
+                "Curated",
                 "Loop Featured",
                 "Animal Protagonist",
                 "Has Community Objectives",
                 "Overwhelmingly Positive",
-                "Has Secondary Objectives",
-                "Curated"
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -63063,13 +63157,13 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 4963,
+        "medianPlaytime": 4960,
         "createdAt": "2025-09-20T10:01:16.000Z",
-        "updatedAt": "2026-12-12T05:10:34.000Z",
+        "updatedAt": "2026-12-13T06:56:03.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 352,
+        "playersCompleted": 354,
         "playersStarted": 0,
-        "playersTotal": 965,
+        "playersTotal": 967,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -63171,7 +63265,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1383,
         "createdAt": "2020-01-28T06:42:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -63249,7 +63343,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1027,
         "createdAt": "2022-04-23T20:55:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 1,
@@ -63351,7 +63445,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1046,
         "createdAt": "2020-12-02T08:14:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 5,
@@ -63433,7 +63527,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1757,
         "createdAt": "2023-06-29T16:17:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -63540,11 +63634,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 833,
         "createdAt": "2020-06-09T17:51:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 387,
         "playersStarted": 0,
-        "playersTotal": 1475,
+        "playersTotal": 1477,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -63642,11 +63736,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3269,
         "createdAt": "2020-01-28T09:49:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 158,
-        "playersTotal": 1166,
+        "playersTotal": 1168,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -63736,7 +63830,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1026,
         "createdAt": "2024-06-19T23:11:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -63837,7 +63931,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1349,
         "createdAt": "2026-03-30T08:33:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -63932,7 +64026,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-02-12T19:25:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -64032,7 +64126,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5409,
         "createdAt": "2022-08-10T12:59:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 10,
@@ -64080,8 +64174,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Sports",
-                "Awkward Movement"
+                "Awkward Movement",
+                "Sports"
             ],
             "info": [
                 "Curated",
@@ -64141,7 +64235,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1670,
         "createdAt": "2021-08-10T22:20:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -64239,7 +64333,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-04-28T08:09:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -64319,7 +64413,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 14768,
         "createdAt": "2022-09-28T19:44:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 79,
@@ -64367,8 +64461,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Arena Shooter",
-                "First Person Shooter"
+                "First Person Shooter",
+                "Arena Shooter"
             ],
             "info": [
                 "Has Community Objectives",
@@ -64416,7 +64510,7 @@ var data =
         "secondaryPoints": 20,
         "medianPlaytime": 2048,
         "createdAt": "2020-01-28T08:36:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 3,
         "playersCompleted": 51,
         "playersStarted": 19,
@@ -64517,7 +64611,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3011,
         "createdAt": "2026-05-27T17:50:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -64609,7 +64703,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 516,
         "createdAt": "2020-06-09T19:41:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 15,
@@ -64703,7 +64797,7 @@ var data =
         "secondaryPoints": 70,
         "medianPlaytime": 14153,
         "createdAt": "2022-04-05T13:54:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 46,
@@ -64754,10 +64848,10 @@ var data =
                 "Traditional Rogue-like"
             ],
             "info": [
-                "Has Community Objectives",
-                "Overwhelmingly Positive",
                 "Has Secondary Objectives",
-                "Curated"
+                "Curated",
+                "Has Community Objectives",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -64807,10 +64901,10 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1366,
         "createdAt": "2020-01-28T10:00:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
-        "playersStarted": 7,
+        "playersStarted": 8,
         "playersTotal": 93,
         "priceData": {
             "USD": {
@@ -64909,7 +65003,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1056,
         "createdAt": "2020-01-28T10:00:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T18:25:48.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
@@ -64988,7 +65082,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 338,
         "createdAt": "2020-01-28T09:03:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T18:25:48.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
@@ -65070,7 +65164,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1003,
         "createdAt": "2020-01-28T09:58:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 0,
@@ -65118,8 +65212,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "3D Platformer"
+                "3D Platformer",
+                "Awkward Movement"
             ],
             "info": []
         },
@@ -65171,7 +65265,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2353,
         "createdAt": "2022-04-06T20:52:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 13,
@@ -65219,8 +65313,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "3D Platformer"
+                "3D Platformer",
+                "Awkward Movement"
             ],
             "info": [
                 "Animal Protagonist"
@@ -65276,7 +65370,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1580,
         "createdAt": "2024-10-05T20:18:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 18,
@@ -65370,7 +65464,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1398,
         "createdAt": "2025-03-10T08:10:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -65465,7 +65559,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-10-16T01:15:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -65565,7 +65659,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1613,
         "createdAt": "2020-01-28T09:32:27.000Z",
-        "updatedAt": "2026-12-12T02:18:54.000Z",
+        "updatedAt": "2026-12-12T20:53:41.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 37,
         "playersStarted": 6,
@@ -65613,12 +65707,13 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Rogue-like",
                 "2D Platformer",
                 "Avoidance"
             ],
             "info": [
-                "Has Community Objectives",
-                "Animal Protagonist"
+                "Animal Protagonist",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -65651,7 +65746,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 785,
         "createdAt": "2021-10-24T15:54:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T03:42:26.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 44,
         "playersStarted": 0,
@@ -65760,7 +65855,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 890,
         "createdAt": "2023-01-24T22:03:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -65852,7 +65947,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 2505,
         "createdAt": "2020-01-28T04:46:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 3,
         "playersCompleted": 6,
         "playersStarted": 41,
@@ -65900,8 +65995,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Boss Rush",
-                "Metroidvania"
+                "Metroidvania",
+                "Boss Rush"
             ],
             "info": [
                 "Female Protagonist",
@@ -65955,7 +66050,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-08-16T17:03:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -66050,7 +66145,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-07-10T04:47:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -66146,7 +66241,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 399,
         "createdAt": "2026-04-24T11:57:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 22,
         "playersStarted": 0,
@@ -66194,8 +66289,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Horror",
-                "Grappler"
+                "Grappler",
+                "Horror"
             ],
             "info": [
                 "Overwhelmingly Positive",
@@ -66240,11 +66335,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2950,
         "createdAt": "2020-06-21T09:13:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 11,
-        "playersTotal": 407,
+        "playersTotal": 408,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -66335,7 +66430,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 393,
         "createdAt": "2025-09-03T14:06:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 2,
@@ -66438,7 +66533,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 451,
         "createdAt": "2026-09-01T05:47:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -66524,7 +66619,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3029,
         "createdAt": "2020-04-14T20:01:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
@@ -66628,7 +66723,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 409,
         "createdAt": "2024-10-05T20:23:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -66742,7 +66837,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 741,
         "createdAt": "2024-07-18T04:48:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -66817,7 +66912,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 787,
         "createdAt": "2023-04-09T05:54:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -66910,7 +67005,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 504,
         "createdAt": "2023-04-11T14:36:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -67013,7 +67108,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1043,
         "createdAt": "2021-09-24T06:24:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -67115,7 +67210,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 931,
         "createdAt": "2020-01-28T09:28:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 33,
         "playersStarted": 0,
@@ -67198,7 +67293,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1539,
         "createdAt": "2025-02-19T18:06:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -67303,7 +67398,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2209,
         "createdAt": "2021-05-15T00:12:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
@@ -67382,7 +67477,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 943,
         "createdAt": "2022-06-21T01:16:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -67470,7 +67565,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 855,
         "createdAt": "2021-01-17T18:57:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T00:41:55.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -67562,7 +67657,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2944,
         "createdAt": "2025-08-23T21:11:34.000Z",
-        "updatedAt": "2026-12-11T13:46:56.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 100,
         "playersStarted": 0,
@@ -67669,7 +67764,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 365,
         "createdAt": "2021-05-15T18:06:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 0,
@@ -67757,7 +67852,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2108,
         "createdAt": "2024-10-18T01:01:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -67859,11 +67954,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 961,
         "createdAt": "2021-09-09T00:44:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 31,
         "playersStarted": 0,
-        "playersTotal": 717,
+        "playersTotal": 718,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -67959,7 +68054,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 631,
         "createdAt": "2024-09-08T17:37:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -68060,7 +68155,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 6429,
         "createdAt": "2022-08-02T05:02:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -68108,13 +68203,13 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Rogue-like",
                 "Stealth",
-                "Turn-Based",
-                "Rogue-like"
+                "Turn-Based"
             ],
             "info": [
-                "Has Community Objectives",
-                "Curated"
+                "Curated",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -68158,7 +68253,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 825,
         "createdAt": "2021-10-19T02:14:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 9,
@@ -68206,8 +68301,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Miscellaneous"
+                "Miscellaneous",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -68245,7 +68340,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-10-15T04:13:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -68328,11 +68423,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 957,
         "createdAt": "2026-11-09T18:26:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 8,
+        "playersTotal": 9,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -68418,11 +68513,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-12T19:06:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
-        "playersTotal": 3,
+        "playersTotal": 4,
         "priceData": {
             "USD": {
                 "initial": 1399,
@@ -68495,7 +68590,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1221,
         "createdAt": "2024-04-13T17:11:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
@@ -68598,7 +68693,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 282,
         "createdAt": "2023-12-01T12:43:41.000Z",
-        "updatedAt": "2026-12-11T12:43:40.000Z",
+        "updatedAt": "2026-12-12T18:25:48.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 0,
@@ -68649,8 +68744,8 @@ var data =
                 "Horror"
             ],
             "info": [
-                "Curated",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Curated"
             ]
         },
         "gameTags": [
@@ -68692,7 +68787,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 291,
         "createdAt": "2020-06-09T19:43:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 0,
@@ -68793,7 +68888,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 698,
         "createdAt": "2024-01-23T14:18:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 0,
@@ -68894,7 +68989,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 171,
         "createdAt": "2021-10-24T17:14:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -68987,7 +69082,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 8913,
         "createdAt": "2020-01-28T09:01:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 10,
@@ -69083,7 +69178,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 9466,
         "createdAt": "2022-11-23T00:50:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 1,
@@ -69172,11 +69267,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 217,
         "createdAt": "2026-08-11T16:18:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 5,
+        "playersTotal": 6,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -69267,7 +69362,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-05-30T00:52:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 7,
@@ -69376,7 +69471,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 273,
         "createdAt": "2022-11-15T16:56:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 4,
@@ -69457,7 +69552,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1483,
         "createdAt": "2020-06-09T19:31:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -69554,7 +69649,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 15134,
         "createdAt": "2025-10-03T20:04:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 5,
@@ -69660,7 +69755,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-09-24T05:33:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -69742,7 +69837,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-08-18T21:49:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -69854,7 +69949,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1389,
         "createdAt": "2020-01-28T08:39:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 33,
         "playersStarted": 0,
@@ -69961,7 +70056,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1091,
         "createdAt": "2024-02-23T14:17:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -70039,7 +70134,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1359,
         "createdAt": "2025-02-26T08:41:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -70135,7 +70230,7 @@ var data =
         "secondaryPoints": 100,
         "medianPlaytime": 9943,
         "createdAt": "2020-01-28T09:35:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 4,
         "playersCompleted": 72,
         "playersStarted": 437,
@@ -70187,9 +70282,9 @@ var data =
                 "Foddian"
             ],
             "info": [
+                "Has Secondary Objectives",
                 "Has Community Objectives",
-                "Loop Featured",
-                "Has Secondary Objectives"
+                "Loop Featured"
             ]
         },
         "gameTags": [
@@ -70242,7 +70337,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 424,
         "createdAt": "2020-01-28T09:52:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
@@ -70290,8 +70385,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Miscellaneous",
-                "Avoid'em'Up"
+                "Avoid'em'Up",
+                "Miscellaneous"
             ],
             "info": []
         },
@@ -70345,7 +70440,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2167,
         "createdAt": "2023-01-29T20:22:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -70432,7 +70527,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 853,
         "createdAt": "2022-04-23T19:07:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 0,
@@ -70531,7 +70626,7 @@ var data =
         "secondaryPoints": 15,
         "medianPlaytime": 12514,
         "createdAt": "2026-04-25T07:46:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 5,
@@ -70630,7 +70725,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1379,
         "createdAt": "2020-04-14T11:46:02.000Z",
-        "updatedAt": "2026-12-12T06:48:14.000Z",
+        "updatedAt": "2026-12-13T03:42:26.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -70721,7 +70816,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2342,
         "createdAt": "2022-01-03T21:24:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 40,
         "playersStarted": 197,
@@ -70829,7 +70924,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 659,
         "createdAt": "2022-09-24T06:12:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -70931,7 +71026,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1128,
         "createdAt": "2023-12-22T20:37:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -71015,7 +71110,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 862,
         "createdAt": "2024-11-25T19:31:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 10,
@@ -71109,7 +71204,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 642,
         "createdAt": "2020-08-01T23:05:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 13,
@@ -71192,7 +71287,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1152,
         "createdAt": "2023-06-10T19:38:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -71287,7 +71382,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-11T11:10:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
@@ -71376,7 +71471,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1444,
         "createdAt": "2022-11-03T20:40:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -71477,7 +71572,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4439,
         "createdAt": "2020-01-28T08:33:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 150,
@@ -71528,10 +71623,10 @@ var data =
                 "Action-Platformer"
             ],
             "info": [
-                "Overwhelmingly Positive",
-                "Has Community Objectives",
                 "Loop Featured",
-                "Curated"
+                "Curated",
+                "Overwhelmingly Positive",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -71583,11 +71678,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 805,
         "createdAt": "2023-05-15T03:57:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 143,
         "playersStarted": 0,
-        "playersTotal": 823,
+        "playersTotal": 824,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -71703,7 +71798,7 @@ var data =
         "secondaryPoints": 20,
         "medianPlaytime": 1217,
         "createdAt": "2023-11-27T03:58:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 26,
         "playersStarted": 0,
@@ -71809,7 +71904,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1185,
         "createdAt": "2020-01-28T09:19:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 38,
         "playersStarted": 0,
@@ -71910,7 +72005,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1039,
         "createdAt": "2022-09-27T06:24:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -72015,7 +72110,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 805,
         "createdAt": "2024-01-18T07:30:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -72107,7 +72202,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1483,
         "createdAt": "2024-11-25T09:22:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -72210,7 +72305,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 303,
         "createdAt": "2024-07-18T03:40:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -72317,7 +72412,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 348,
         "createdAt": "2022-09-16T22:32:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -72394,7 +72489,7 @@ var data =
         "secondaryPoints": 30,
         "medianPlaytime": 193,
         "createdAt": "2023-06-26T16:02:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 42,
         "playersStarted": 0,
@@ -72487,7 +72582,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 738,
         "createdAt": "2020-01-28T09:05:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -72570,7 +72665,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1941,
         "createdAt": "2022-10-02T10:22:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 9,
@@ -72664,7 +72759,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2892,
         "createdAt": "2026-05-23T18:12:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -72760,7 +72855,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 334,
         "createdAt": "2025-07-25T23:35:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 0,
@@ -72808,8 +72903,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Puzzle",
-                "Turn-Based"
+                "Turn-Based",
+                "Puzzle"
             ],
             "info": [
                 "Overwhelmingly Positive"
@@ -72855,7 +72950,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 9151,
         "createdAt": "2024-07-12T05:16:21.000Z",
-        "updatedAt": "2026-12-11T17:47:42.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -72927,9 +73022,9 @@ var data =
             "Hack and Slash",
             "Anime",
             "Atmospheric",
-            "Cute",
             "Classic",
-            "Character Action Game"
+            "Character Action Game",
+            "Cute"
         ],
         "languages": {
             "english": "IAS",
@@ -72955,7 +73050,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-09-02T07:40:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -73056,7 +73151,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 368,
         "createdAt": "2025-07-05T04:01:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -73107,8 +73202,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Animal Protagonist",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Animal Protagonist"
             ]
         },
         "gameTags": [
@@ -73148,7 +73243,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-06-10T00:08:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -73243,7 +73338,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1583,
         "createdAt": "2024-05-19T17:19:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -73347,7 +73442,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 592,
         "createdAt": "2022-07-15T23:02:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -73439,7 +73534,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2241,
         "createdAt": "2024-09-05T22:57:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -73531,7 +73626,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2821,
         "createdAt": "2024-09-06T04:19:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -73630,7 +73725,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 353,
         "createdAt": "2021-12-27T00:11:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -73707,11 +73802,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 10033,
         "createdAt": "2023-09-22T04:30:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 38,
-        "playersTotal": 414,
+        "playersTotal": 415,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -73810,7 +73905,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 661,
         "createdAt": "2025-05-16T05:30:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -73902,7 +73997,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 877,
         "createdAt": "2023-05-09T10:05:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 2,
@@ -73993,7 +74088,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 6357,
         "createdAt": "2020-01-28T09:26:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -74041,10 +74136,10 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "Metroidvania",
                 "2D Platformer",
-                "Trapformer"
+                "Trapformer",
+                "Action-Platformer",
+                "Metroidvania"
             ],
             "info": []
         },
@@ -74091,7 +74186,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 9120,
         "createdAt": "2020-01-28T09:26:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 0,
@@ -74188,7 +74283,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 521,
         "createdAt": "2025-11-10T19:23:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -74283,7 +74378,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 208,
         "createdAt": "2022-03-26T21:21:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 88,
         "playersStarted": 0,
@@ -74378,7 +74473,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2633,
         "createdAt": "2022-11-20T04:20:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 53,
@@ -74479,7 +74574,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7437,
         "createdAt": "2023-08-11T00:12:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -74581,11 +74676,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4821,
         "createdAt": "2025-08-17T20:24:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
-        "playersTotal": 819,
+        "playersTotal": 820,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -74629,9 +74724,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Arena Shooter",
                 "First Person Shooter",
-                "Horror",
-                "Arena Shooter"
+                "Horror"
             ],
             "info": [
                 "Overwhelmingly Positive",
@@ -74706,11 +74801,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 45787,
         "createdAt": "2025-08-17T19:56:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 18,
-        "playersTotal": 1551,
+        "playersTotal": 1553,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -74754,9 +74849,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Horror",
                 "Arena Shooter",
-                "First Person Shooter"
+                "First Person Shooter",
+                "Horror"
             ],
             "info": [
                 "Overwhelmingly Positive",
@@ -74831,7 +74926,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 551,
         "createdAt": "2026-09-20T15:49:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 3,
@@ -74924,7 +75019,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 299,
         "createdAt": "2023-09-16T21:22:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 2,
@@ -75010,7 +75105,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2790,
         "createdAt": "2022-07-10T15:56:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 4,
@@ -75058,8 +75153,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Action-Adventure"
+                "Action-Adventure",
+                "Rogue-like"
             ],
             "info": [
                 "Female Protagonist"
@@ -75105,7 +75200,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 778,
         "createdAt": "2022-02-17T04:42:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -75208,7 +75303,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 978,
         "createdAt": "2022-03-30T22:07:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 54,
         "playersStarted": 0,
@@ -75301,7 +75396,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 709,
         "createdAt": "2022-03-30T22:16:28.000Z",
-        "updatedAt": "2026-12-12T06:48:13.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 111,
         "playersStarted": 0,
@@ -75405,7 +75500,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 821,
         "createdAt": "2026-04-14T01:29:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -75507,7 +75602,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4711,
         "createdAt": "2023-10-26T19:07:09.000Z",
-        "updatedAt": "2026-12-12T06:48:13.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -75610,7 +75705,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 664,
         "createdAt": "2023-10-03T23:02:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -75658,8 +75753,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "Hack & Slash"
+                "Hack & Slash",
+                "Action-Platformer"
             ],
             "info": []
         },
@@ -75704,7 +75799,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1315,
         "createdAt": "2021-05-14T06:57:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -75803,11 +75898,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4675,
         "createdAt": "2023-10-03T23:01:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
-        "playersStarted": 126,
-        "playersTotal": 267,
+        "playersStarted": 127,
+        "playersTotal": 268,
         "priceData": {
             "USD": {
                 "initial": 5999,
@@ -75851,8 +75946,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Souls-like",
-                "Action-Adventure"
+                "Action-Adventure",
+                "Souls-like"
             ],
             "info": []
         },
@@ -75907,7 +76002,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1205,
         "createdAt": "2022-04-17T01:43:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -76013,7 +76108,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 458,
         "createdAt": "2024-08-09T00:57:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -76116,7 +76211,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 822,
         "createdAt": "2024-10-18T02:30:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -76213,7 +76308,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 718,
         "createdAt": "2023-05-20T00:06:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -76322,7 +76417,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 494,
         "createdAt": "2020-06-09T18:58:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -76406,7 +76501,7 @@ var data =
         "secondaryPoints": 30,
         "medianPlaytime": 1993,
         "createdAt": "2023-01-09T03:22:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 4,
         "playersCompleted": 8,
         "playersStarted": 15,
@@ -76507,7 +76602,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 589,
         "createdAt": "2020-04-14T12:54:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 238,
         "playersStarted": 0,
@@ -76614,7 +76709,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 244,
         "createdAt": "2022-04-15T09:04:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 0,
@@ -76701,7 +76796,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3164,
         "createdAt": "2023-10-06T13:36:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 50,
         "playersStarted": 0,
@@ -76791,11 +76886,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 880,
         "createdAt": "2022-04-01T19:48:44.000Z",
-        "updatedAt": "2026-12-11T13:46:56.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 111,
         "playersStarted": 0,
-        "playersTotal": 1776,
+        "playersTotal": 1778,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -76898,7 +76993,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1419,
         "createdAt": "2023-01-25T15:30:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 2,
@@ -76999,7 +77094,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1628,
         "createdAt": "2023-09-17T05:51:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 16,
@@ -77106,7 +77201,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-05-18T22:33:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 30,
@@ -77203,7 +77298,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3064,
         "createdAt": "2022-03-12T02:03:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 7,
@@ -77306,11 +77401,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7051,
         "createdAt": "2023-11-10T06:33:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 3,
-        "playersTotal": 122,
+        "playersTotal": 123,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -77354,8 +77449,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Souls-like",
-                "Action-Adventure"
+                "Action-Adventure",
+                "Souls-like"
             ],
             "info": [
                 "Uncleared"
@@ -77413,7 +77508,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1411,
         "createdAt": "2024-06-06T17:23:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 0,
@@ -77511,7 +77606,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1361,
         "createdAt": "2022-10-22T13:42:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 5,
@@ -77604,7 +77699,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 243,
         "createdAt": "2024-01-08T13:13:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 55,
         "playersStarted": 0,
@@ -77652,8 +77747,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "3D Platformer"
+                "3D Platformer",
+                "Awkward Movement"
             ],
             "info": []
         },
@@ -77698,7 +77793,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 966,
         "createdAt": "2022-03-23T02:07:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 47,
         "playersStarted": 42,
@@ -77792,7 +77887,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1181,
         "createdAt": "2024-04-14T00:15:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 11,
@@ -77840,8 +77935,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "3D Platformer"
+                "3D Platformer",
+                "Awkward Movement"
             ],
             "info": [
                 "Has Community Objectives"
@@ -77886,7 +77981,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 551,
         "createdAt": "2025-10-30T07:09:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -77980,7 +78075,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 533,
         "createdAt": "2024-06-10T03:58:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 3,
@@ -78028,8 +78123,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "3D Platformer",
-                "Awkward Movement"
+                "Awkward Movement",
+                "3D Platformer"
             ],
             "info": [
                 "Has Community Objectives"
@@ -78074,7 +78169,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 348,
         "createdAt": "2021-08-08T18:26:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 8,
         "playersCompleted": 34,
         "playersStarted": 0,
@@ -78125,8 +78220,8 @@ var data =
                 "Twin Stick"
             ],
             "info": [
-                "Has Community Objectives",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -78186,7 +78281,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1540,
         "createdAt": "2025-04-06T01:07:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -78289,7 +78384,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-03-09T00:07:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
@@ -78389,7 +78484,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 303,
         "createdAt": "2020-01-28T09:14:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T03:42:26.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 171,
         "playersStarted": 0,
@@ -78482,7 +78577,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 635,
         "createdAt": "2020-01-28T09:07:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 54,
         "playersStarted": 31,
@@ -78564,7 +78659,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3043,
         "createdAt": "2021-12-08T00:05:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 36,
@@ -78676,7 +78771,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 507,
         "createdAt": "2020-01-28T08:08:05.000Z",
-        "updatedAt": "2026-12-12T01:14:23.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 179,
         "playersStarted": 0,
@@ -78767,7 +78862,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1201,
         "createdAt": "2020-06-09T19:52:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 20,
@@ -78867,7 +78962,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 363,
         "createdAt": "2020-01-28T08:07:04.000Z",
-        "updatedAt": "2026-12-11T10:11:45.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 92,
         "playersStarted": 0,
@@ -78961,7 +79056,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2509,
         "createdAt": "2021-11-15T20:39:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 26,
@@ -79012,8 +79107,8 @@ var data =
                 "First Person Shooter"
             ],
             "info": [
-                "Has Community Objectives",
-                "Curated"
+                "Curated",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -79063,7 +79158,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1486,
         "createdAt": "2022-07-01T20:52:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T20:53:40.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 0,
@@ -79155,7 +79250,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2355,
         "createdAt": "2026-02-01T09:54:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 1,
@@ -79256,7 +79351,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2270,
         "createdAt": "2020-12-28T16:03:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 38,
         "playersStarted": 7,
@@ -79353,7 +79448,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 975,
         "createdAt": "2024-04-29T17:52:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -79454,7 +79549,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-09-04T19:27:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -79540,7 +79635,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1277,
         "createdAt": "2023-02-22T08:27:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 12,
@@ -79645,7 +79740,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 779,
         "createdAt": "2026-09-17T18:09:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -79724,7 +79819,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 401,
         "createdAt": "2024-07-05T00:22:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -79829,7 +79924,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 341,
         "createdAt": "2024-04-13T21:44:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -79926,7 +80021,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1571,
         "createdAt": "2020-01-28T09:11:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 37,
         "playersStarted": 37,
@@ -80025,7 +80120,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1567,
         "createdAt": "2023-11-10T05:13:34.000Z",
-        "updatedAt": "2026-12-12T06:48:13.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -80119,7 +80214,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1325,
         "createdAt": "2023-05-13T20:40:14.000Z",
-        "updatedAt": "2026-12-11T14:53:26.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -80221,7 +80316,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1558,
         "createdAt": "2020-06-09T19:27:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 29,
@@ -80320,11 +80415,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1242,
         "createdAt": "2021-05-15T18:01:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 12,
-        "playersTotal": 70,
+        "playersTotal": 71,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -80419,7 +80514,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 831,
         "createdAt": "2026-11-07T07:08:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -80522,7 +80617,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 926,
         "createdAt": "2025-10-08T13:32:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -80615,7 +80710,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4055,
         "createdAt": "2023-08-30T20:40:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 3,
@@ -80723,7 +80818,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 388,
         "createdAt": "2026-10-12T16:58:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -80840,7 +80935,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1592,
         "createdAt": "2025-06-18T11:28:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -80914,7 +81009,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 208,
         "createdAt": "2022-07-26T15:59:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -81005,7 +81100,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 644,
         "createdAt": "2022-11-24T00:25:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -81108,7 +81203,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 968,
         "createdAt": "2026-07-24T17:49:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -81156,9 +81251,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Action-Adventure",
                 "Metroidvania",
-                "Boss Rush",
-                "Action-Adventure"
+                "Boss Rush"
             ],
             "info": []
         },
@@ -81205,7 +81300,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-07-04T00:36:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
@@ -81296,7 +81391,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4820,
         "createdAt": "2021-06-03T14:14:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 42,
         "playersStarted": 0,
@@ -81397,7 +81492,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1180,
         "createdAt": "2021-12-28T03:10:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 0,
@@ -81445,8 +81540,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "Run & Gun"
+                "Run & Gun",
+                "Action-Platformer"
             ],
             "info": []
         },
@@ -81499,7 +81594,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2997,
         "createdAt": "2020-04-14T18:28:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 43,
         "playersStarted": 0,
@@ -81601,7 +81696,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5114,
         "createdAt": "2023-10-19T06:22:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 3,
@@ -81700,7 +81795,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-10-25T18:47:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -81797,7 +81892,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-10-19T05:50:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 13,
@@ -81849,8 +81944,8 @@ var data =
                 "Run & Gun"
             ],
             "info": [
-                "Has Community Objectives",
-                "Uncleared"
+                "Uncleared",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -81900,7 +81995,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 447,
         "createdAt": "2023-07-03T20:57:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 47,
         "playersStarted": 0,
@@ -82002,7 +82097,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 945,
         "createdAt": "2024-01-03T17:49:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -82093,7 +82188,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4748,
         "createdAt": "2020-01-28T08:41:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 49,
@@ -82189,7 +82284,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1732,
         "createdAt": "2025-06-13T04:22:13.000Z",
-        "updatedAt": "2026-12-11T17:50:56.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -82287,7 +82382,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2413,
         "createdAt": "2024-11-18T03:41:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -82385,7 +82480,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1643,
         "createdAt": "2025-09-03T13:58:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -82483,7 +82578,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 601,
         "createdAt": "2023-10-19T22:54:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 54,
         "playersStarted": 0,
@@ -82577,7 +82672,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 844,
         "createdAt": "2023-04-12T21:54:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -82675,7 +82770,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 911,
         "createdAt": "2024-05-04T20:39:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -82781,7 +82876,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2254,
         "createdAt": "2022-10-14T20:09:10.000Z",
-        "updatedAt": "2026-12-11T17:41:18.000Z",
+        "updatedAt": "2026-12-13T00:41:55.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 5,
@@ -82884,7 +82979,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 703,
         "createdAt": "2022-09-26T07:57:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T03:42:27.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -83002,7 +83097,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2402,
         "createdAt": "2025-01-20T08:38:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -83079,7 +83174,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1765,
         "createdAt": "2022-09-19T14:05:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 1,
@@ -83175,7 +83270,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4330,
         "createdAt": "2024-09-10T18:47:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
@@ -83275,7 +83370,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 355,
         "createdAt": "2020-01-28T05:24:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 41,
         "playersStarted": 0,
@@ -83365,7 +83460,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 187,
         "createdAt": "2022-04-22T19:55:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 56,
         "playersStarted": 0,
@@ -83460,7 +83555,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1915,
         "createdAt": "2025-11-20T08:25:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 2,
@@ -83557,7 +83652,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1551,
         "createdAt": "2024-04-28T22:30:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -83643,7 +83738,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2951,
         "createdAt": "2026-06-12T09:04:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -83749,7 +83844,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1167,
         "createdAt": "2021-04-29T10:54:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -83842,7 +83937,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 9848,
         "createdAt": "2022-02-28T01:41:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 6,
@@ -83894,8 +83989,8 @@ var data =
                 "Awkward Movement"
             ],
             "info": [
-                "Mouse Focused",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Mouse Focused"
             ]
         },
         "gameTags": [
@@ -83943,7 +84038,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 837,
         "createdAt": "2023-10-06T12:17:00.000Z",
-        "updatedAt": "2026-12-12T02:18:54.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 4,
@@ -84027,7 +84122,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 297,
         "createdAt": "2021-01-17T18:57:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -84117,7 +84212,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2009,
         "createdAt": "2022-07-26T06:08:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
@@ -84237,7 +84332,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2180,
         "createdAt": "2022-07-26T06:14:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -84345,7 +84440,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 236,
         "createdAt": "2022-04-24T20:26:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -84433,7 +84528,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1687,
         "createdAt": "2026-09-27T16:37:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T07:12:25.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -84483,7 +84578,9 @@ var data =
             "genre": [
                 "Metroidvania"
             ],
-            "info": []
+            "info": [
+                "Has Secondary Objectives"
+            ]
         },
         "gameTags": [
             "Metroidvania",
@@ -84539,7 +84636,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 413,
         "createdAt": "2024-07-22T17:27:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 12,
@@ -84619,7 +84716,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 338,
         "createdAt": "2023-01-23T17:20:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 3,
@@ -84706,7 +84803,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1125,
         "createdAt": "2022-04-15T00:33:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -84798,7 +84895,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 690,
         "createdAt": "2020-01-28T09:09:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 65,
         "playersStarted": 0,
@@ -84894,7 +84991,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 302,
         "createdAt": "2025-04-23T15:47:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -84973,7 +85070,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1057,
         "createdAt": "2024-01-16T23:37:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -85076,11 +85173,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 817,
         "createdAt": "2020-04-14T12:01:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 96,
+        "playersCompleted": 97,
         "playersStarted": 0,
-        "playersTotal": 630,
+        "playersTotal": 631,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -85181,7 +85278,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 26052,
         "createdAt": "2026-04-06T17:35:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 141,
@@ -85229,8 +85326,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Boss Rush",
-                "Action-Adventure"
+                "Action-Adventure",
+                "Boss Rush"
             ],
             "info": []
         },
@@ -85288,11 +85385,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-10-30T17:50:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
-        "playersStarted": 312,
-        "playersTotal": 676,
+        "playersStarted": 313,
+        "playersTotal": 677,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -85339,8 +85436,8 @@ var data =
                 "Action-Adventure"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Uncleared"
+                "Uncleared",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -85397,7 +85494,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 6910,
         "createdAt": "2022-08-03T22:01:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 5,
@@ -85497,11 +85594,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 8741,
         "createdAt": "2026-07-31T16:41:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 6,
-        "playersStarted": 6,
-        "playersTotal": 20,
+        "playersStarted": 7,
+        "playersTotal": 21,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -85549,9 +85646,9 @@ var data =
                 "Deck-Builder"
             ],
             "info": [
+                "Overwhelmingly Positive",
                 "Has Community Objectives",
-                "Has Secondary Objectives",
-                "Overwhelmingly Positive"
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -85603,7 +85700,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 638,
         "createdAt": "2025-07-05T07:47:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 0,
@@ -85667,8 +85764,8 @@ var data =
             "Atmospheric",
             "Procedural Generation",
             "Roguelite",
-            "Difficult",
             "Perma Death",
+            "Difficult",
             "Stealth",
             "VR",
             "Action",
@@ -85695,7 +85792,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 314,
         "createdAt": "2022-11-18T14:12:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -85787,7 +85884,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 401,
         "createdAt": "2025-12-16T05:59:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 2,
@@ -85874,7 +85971,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2984,
         "createdAt": "2021-08-26T17:12:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 2,
@@ -85981,7 +86078,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2271,
         "createdAt": "2025-09-29T06:25:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -86085,7 +86182,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-02-29T18:30:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
@@ -86174,7 +86271,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1419,
         "createdAt": "2022-09-27T06:24:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -86278,7 +86375,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 766,
         "createdAt": "2022-11-16T04:53:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -86358,7 +86455,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1239,
         "createdAt": "2023-10-24T23:11:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 2,
@@ -86454,7 +86551,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 772,
         "createdAt": "2020-01-28T09:53:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -86552,7 +86649,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2777,
         "createdAt": "2021-12-27T00:08:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -86642,7 +86739,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 770,
         "createdAt": "2020-02-16T20:58:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 5,
@@ -86690,8 +86787,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Arcade Puzzler",
-                "Vertical Shoot'em'Up"
+                "Vertical Shoot'em'Up",
+                "Arcade Puzzler"
             ],
             "info": [
                 "Curated"
@@ -86739,7 +86836,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 592,
         "createdAt": "2020-03-16T02:24:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 3,
@@ -86825,11 +86922,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7938,
         "createdAt": "2021-10-25T15:11:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 45,
-        "playersTotal": 1685,
+        "playersTotal": 1687,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -86924,7 +87021,7 @@ var data =
         "secondaryPoints": 300,
         "medianPlaytime": 9435,
         "createdAt": "2020-01-28T08:58:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 9,
         "playersStarted": 45,
@@ -87019,7 +87116,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1561,
         "createdAt": "2022-04-11T17:09:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -87067,9 +87164,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
+                "Awkward Movement",
                 "Puzzle Platformer",
-                "Awkward Movement"
+                "2D Platformer"
             ],
             "info": [
                 "Curated",
@@ -87109,7 +87206,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-23T18:55:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 7,
@@ -87192,11 +87289,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 764,
         "createdAt": "2022-09-26T19:55:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 8,
         "playersCompleted": 21,
         "playersStarted": 60,
-        "playersTotal": 436,
+        "playersTotal": 437,
         "priceData": {
             "USD": {
                 "initial": 399,
@@ -87240,8 +87337,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "VSRG",
-                "Rhythm"
+                "Rhythm",
+                "VSRG"
             ],
             "info": [
                 "Has Secondary Objectives"
@@ -87289,7 +87386,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 489,
         "createdAt": "2024-02-24T15:31:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 31,
         "playersStarted": 0,
@@ -87381,7 +87478,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 766,
         "createdAt": "2024-02-24T15:32:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -87459,7 +87556,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1084,
         "createdAt": "2020-01-28T09:28:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -87552,7 +87649,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1362,
         "createdAt": "2020-01-28T08:19:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 27,
@@ -87655,7 +87752,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1156,
         "createdAt": "2026-10-03T11:42:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -87703,8 +87800,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Twin Stick"
+                "Twin Stick",
+                "Rogue-like"
             ],
             "info": [
                 "Female Protagonist"
@@ -87760,7 +87857,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1997,
         "createdAt": "2025-12-14T06:46:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -87838,7 +87935,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 75068,
         "createdAt": "2020-01-28T09:37:10.000Z",
-        "updatedAt": "2026-12-11T12:25:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 58,
@@ -87947,7 +88044,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 860,
         "createdAt": "2022-10-28T22:16:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -88054,7 +88151,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 738,
         "createdAt": "2025-01-02T07:15:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -88102,13 +88199,13 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Hack & Slash",
-                "Boss Rush"
+                "Boss Rush",
+                "Hack & Slash"
             ],
             "info": [
-                "Has Community Objectives",
+                "Overwhelmingly Positive",
                 "Female Protagonist",
-                "Overwhelmingly Positive"
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -88160,7 +88257,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1470,
         "createdAt": "2020-01-28T09:20:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 6,
@@ -88208,8 +88305,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "2D Platformer"
+                "2D Platformer",
+                "Awkward Movement"
             ],
             "info": []
         },
@@ -88250,7 +88347,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1166,
         "createdAt": "2023-04-27T23:35:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -88298,8 +88395,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "2D Platformer"
+                "2D Platformer",
+                "Awkward Movement"
             ],
             "info": []
         },
@@ -88328,7 +88425,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 400,
         "createdAt": "2020-01-28T09:47:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
@@ -88376,8 +88473,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
-                "Score Attack"
+                "Score Attack",
+                "Twin Stick"
             ],
             "info": []
         },
@@ -88413,7 +88510,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-03-24T01:44:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -88512,7 +88609,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2235,
         "createdAt": "2021-09-01T21:56:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -88612,7 +88709,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-06-19T19:03:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -88660,9 +88757,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Rogue-like",
                 "Deck-Builder",
-                "Puzzle",
-                "Rogue-like"
+                "Puzzle"
             ],
             "info": [
                 "Uncleared"
@@ -88715,10 +88812,10 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3191,
         "createdAt": "2022-06-24T23:32:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 120,
-        "playersStarted": 147,
+        "playersStarted": 148,
         "playersTotal": 749,
         "priceData": {
             "USD": {
@@ -88763,14 +88860,14 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Movement",
-                "First Person Shooter"
+                "First Person Shooter",
+                "First Person Movement"
             ],
             "info": [
+                "Overwhelmingly Positive",
                 "Has Community Objectives",
                 "Loop Featured",
-                "Curated",
-                "Overwhelmingly Positive"
+                "Curated"
             ]
         },
         "gameTags": [
@@ -88828,7 +88925,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 391,
         "createdAt": "2022-02-04T20:29:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -88921,7 +89018,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 340,
         "createdAt": "2022-03-26T19:04:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -88969,8 +89066,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Autorunner",
-                "Reflex/Reaction"
+                "Reflex/Reaction",
+                "Autorunner"
             ],
             "info": []
         },
@@ -89014,7 +89111,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5544,
         "createdAt": "2020-01-28T09:36:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 34,
@@ -89119,7 +89216,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2232,
         "createdAt": "2020-06-25T18:54:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 12,
@@ -89223,7 +89320,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 569,
         "createdAt": "2020-06-09T18:57:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T02:06:26.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 44,
         "playersStarted": 0,
@@ -89322,7 +89419,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 619,
         "createdAt": "2026-07-06T10:05:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -89422,7 +89519,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 698,
         "createdAt": "2024-11-18T03:04:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -89502,11 +89599,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1985,
         "createdAt": "2024-12-17T05:00:16.000Z",
-        "updatedAt": "2026-12-11T13:03:51.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 90,
         "playersStarted": 0,
-        "playersTotal": 604,
+        "playersTotal": 605,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -89550,9 +89647,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Souls-like",
                 "Action-Platformer",
-                "Metroidvania"
+                "Metroidvania",
+                "Souls-like"
             ],
             "info": [
                 "Has Community Objectives"
@@ -89612,7 +89709,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-30T01:14:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -89704,7 +89801,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4153,
         "createdAt": "2026-01-20T23:35:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 7,
@@ -89810,7 +89907,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 691,
         "createdAt": "2020-01-28T09:14:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -89894,7 +89991,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 812,
         "createdAt": "2022-03-26T21:59:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -89997,11 +90094,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7691,
         "createdAt": "2021-02-14T11:04:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 33,
         "playersStarted": 0,
-        "playersTotal": 345,
+        "playersTotal": 346,
         "priceData": {
             "USD": {
                 "initial": 4999,
@@ -90102,7 +90199,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 16317,
         "createdAt": "2020-01-28T08:37:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 37,
@@ -90206,7 +90303,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3249,
         "createdAt": "2025-05-26T00:20:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -90254,8 +90351,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Turn-Based"
+                "Turn-Based",
+                "Rogue-like"
             ],
             "info": []
         },
@@ -90308,7 +90405,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 145,
         "createdAt": "2021-05-18T15:32:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 66,
         "playersStarted": 0,
@@ -90398,7 +90495,7 @@ var data =
         "secondaryPoints": 30,
         "medianPlaytime": 13648,
         "createdAt": "2021-10-10T16:32:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 4,
         "playersStarted": 32,
@@ -90446,14 +90543,14 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rhythm",
-                "Vertical Shoot'em'Up"
+                "Vertical Shoot'em'Up",
+                "Rhythm"
             ],
             "info": [
+                "Has Secondary Objectives",
                 "Loop Featured",
                 "Has Community Objectives",
-                "Curated",
-                "Has Secondary Objectives"
+                "Curated"
             ]
         },
         "gameTags": [
@@ -90498,11 +90595,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 20054,
         "createdAt": "2021-01-17T02:29:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 37,
         "playersStarted": 306,
-        "playersTotal": 1283,
+        "playersTotal": 1284,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -90549,9 +90646,9 @@ var data =
                 "Rogue-like"
             ],
             "info": [
+                "Has Community Objectives",
                 "Curated",
-                "Overwhelmingly Positive",
-                "Has Community Objectives"
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -90604,7 +90701,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 512,
         "createdAt": "2026-09-28T04:12:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -90695,7 +90792,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 727,
         "createdAt": "2026-10-14T21:24:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 1,
@@ -90743,9 +90840,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Sports",
                 "Awkward Movement",
-                "Multitasking",
-                "Sports"
+                "Multitasking"
             ],
             "info": [
                 "Overwhelmingly Positive",
@@ -90785,7 +90882,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1053,
         "createdAt": "2025-05-15T18:21:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -90885,7 +90982,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1674,
         "createdAt": "2023-11-19T14:30:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -90977,7 +91074,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1140,
         "createdAt": "2021-05-14T14:39:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -91079,7 +91176,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1135,
         "createdAt": "2025-06-21T08:29:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -91174,7 +91271,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 569,
         "createdAt": "2020-01-28T08:30:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
@@ -91259,7 +91356,7 @@ var data =
         "secondaryPoints": 40,
         "medianPlaytime": 17854,
         "createdAt": "2020-04-13T19:34:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 3,
         "playersCompleted": 28,
         "playersStarted": 141,
@@ -91307,8 +91404,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
-                "Rogue-like"
+                "Rogue-like",
+                "Twin Stick"
             ],
             "info": [
                 "Overwhelmingly Positive",
@@ -91371,7 +91468,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 525,
         "createdAt": "2026-03-17T20:15:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -91463,7 +91560,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 6246,
         "createdAt": "2023-09-26T04:07:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 2,
@@ -91511,8 +91608,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Metroidvania",
-                "Boss Rush"
+                "Boss Rush",
+                "Metroidvania"
             ],
             "info": [
                 "Female Protagonist"
@@ -91560,7 +91657,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 203,
         "createdAt": "2024-10-12T23:07:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -91744,7 +91841,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 17972,
         "createdAt": "2023-11-18T19:06:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
@@ -91795,8 +91892,8 @@ var data =
                 "Autorunner"
             ],
             "info": [
-                "Has Community Objectives",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -91848,7 +91945,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 6113,
         "createdAt": "2022-06-19T07:16:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 4,
@@ -91945,7 +92042,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1227,
         "createdAt": "2020-01-28T08:22:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -92037,7 +92134,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1676,
         "createdAt": "2022-04-01T19:55:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -92138,7 +92235,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1902,
         "createdAt": "2020-01-28T10:02:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -92239,7 +92336,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 3164,
         "createdAt": "2026-03-24T01:44:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 1,
         "playersStarted": 8,
@@ -92287,8 +92384,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "3D Platformer",
-                "Awkward Movement"
+                "Awkward Movement",
+                "3D Platformer"
             ],
             "info": [
                 "Has Secondary Objectives"
@@ -92355,7 +92452,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1020,
         "createdAt": "2020-01-28T09:18:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 0,
@@ -92437,7 +92534,7 @@ var data =
         "secondaryPoints": 60,
         "medianPlaytime": 1763,
         "createdAt": "2026-08-23T22:12:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -92537,7 +92634,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-09-07T18:17:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -92636,7 +92733,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 164,
         "createdAt": "2024-07-18T03:31:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -92725,7 +92822,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 111,
         "createdAt": "2024-07-20T22:19:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -92817,7 +92914,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2172,
         "createdAt": "2020-01-28T09:46:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 5,
         "playersStarted": 45,
@@ -92912,7 +93009,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1099,
         "createdAt": "2020-06-06T11:33:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
@@ -93001,7 +93098,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2843,
         "createdAt": "2022-02-28T23:50:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -93107,7 +93204,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1055,
         "createdAt": "2020-01-28T09:55:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 0,
@@ -93198,7 +93295,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4307,
         "createdAt": "2026-03-13T11:34:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -93298,7 +93395,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1359,
         "createdAt": "2020-01-28T09:57:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 33,
         "playersStarted": 0,
@@ -93346,8 +93443,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "Autorunner"
+                "Autorunner",
+                "Awkward Movement"
             ],
             "info": []
         },
@@ -93390,7 +93487,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 188,
         "createdAt": "2026-04-27T17:17:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -93586,7 +93683,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1186,
         "createdAt": "2026-10-12T06:34:54.000Z",
-        "updatedAt": "2026-12-11T17:39:26.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -93687,7 +93784,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 949,
         "createdAt": "2025-04-18T02:37:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -93783,7 +93880,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3009,
         "createdAt": "2020-01-28T10:04:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 37,
         "playersStarted": 0,
@@ -93834,8 +93931,8 @@ var data =
                 "Reflex/Reaction"
             ],
             "info": [
-                "Overwhelmingly Positive",
-                "Loop Featured"
+                "Loop Featured",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -93878,7 +93975,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 217,
         "createdAt": "2022-09-28T19:34:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
@@ -93970,7 +94067,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 336,
         "createdAt": "2023-12-29T18:07:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -94065,7 +94162,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 302,
         "createdAt": "2024-10-14T23:47:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -94158,7 +94255,7 @@ var data =
         "secondaryPoints": 35,
         "medianPlaytime": 2355,
         "createdAt": "2020-06-09T18:03:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 41,
         "playersStarted": 0,
@@ -94270,7 +94367,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1016,
         "createdAt": "2022-12-27T19:07:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -94366,7 +94463,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 723,
         "createdAt": "2020-01-28T09:09:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 0,
@@ -94459,7 +94556,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 202,
         "createdAt": "2020-01-28T09:39:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 126,
         "playersStarted": 0,
@@ -94550,7 +94647,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-06-10T09:10:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -94659,7 +94756,7 @@ var data =
         "secondaryPoints": 420,
         "medianPlaytime": 5546,
         "createdAt": "2021-06-28T08:58:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 46,
         "playersStarted": 22,
@@ -94756,7 +94853,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1005,
         "createdAt": "2022-10-28T22:17:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -94850,7 +94947,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 221,
         "createdAt": "2023-09-02T00:44:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -94941,11 +95038,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1921,
         "createdAt": "2020-01-28T06:49:32.000Z",
-        "updatedAt": "2026-12-12T05:30:30.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 130,
+        "playersCompleted": 131,
         "playersStarted": 0,
-        "playersTotal": 1350,
+        "playersTotal": 1351,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -95044,11 +95141,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2002,
         "createdAt": "2022-06-07T02:48:54.000Z",
-        "updatedAt": "2026-12-11T13:46:56.000Z",
+        "updatedAt": "2026-12-13T00:41:55.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
-        "playersStarted": 159,
-        "playersTotal": 990,
+        "playersStarted": 160,
+        "playersTotal": 991,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -95160,7 +95257,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1222,
         "createdAt": "2023-06-10T01:11:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -95259,7 +95356,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5852,
         "createdAt": "2021-10-24T16:29:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -95345,7 +95442,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1021,
         "createdAt": "2022-10-24T01:16:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -95447,11 +95544,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1174,
         "createdAt": "2022-04-10T16:59:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 85,
         "playersStarted": 1,
-        "playersTotal": 1021,
+        "playersTotal": 1023,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -95549,11 +95646,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1863,
         "createdAt": "2022-04-10T17:28:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 0,
-        "playersTotal": 564,
+        "playersTotal": 565,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -95650,7 +95747,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 655,
         "createdAt": "2020-01-28T08:49:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -95722,11 +95819,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 489,
         "createdAt": "2025-07-05T05:37:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
-        "playersStarted": 61,
-        "playersTotal": 314,
+        "playersStarted": 62,
+        "playersTotal": 315,
         "priceData": {
             "USD": {
                 "initial": 1699,
@@ -95823,11 +95920,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4188,
         "createdAt": "2023-05-13T18:41:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 57,
-        "playersTotal": 778,
+        "playersTotal": 779,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -95927,7 +96024,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 402,
         "createdAt": "2024-10-05T02:00:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -96121,7 +96218,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 532,
         "createdAt": "2024-04-21T23:01:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -96215,7 +96312,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2168,
         "createdAt": "2020-01-28T10:01:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -96321,7 +96418,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1680,
         "createdAt": "2020-01-28T08:38:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -96409,7 +96506,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 356,
         "createdAt": "2020-01-28T08:30:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -96506,7 +96603,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 226,
         "createdAt": "2024-10-14T00:52:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -96603,7 +96700,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1080,
         "createdAt": "2022-05-08T14:45:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 17,
@@ -96690,7 +96787,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1310,
         "createdAt": "2022-03-27T02:35:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 14,
@@ -96806,7 +96903,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 519,
         "createdAt": "2022-10-02T10:23:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -96898,7 +96995,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1574,
         "createdAt": "2023-04-10T08:26:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 7,
@@ -97019,7 +97116,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 187,
         "createdAt": "2022-10-11T23:49:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -97095,7 +97192,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 499,
         "createdAt": "2022-10-31T04:44:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -97198,7 +97295,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 3141,
         "createdAt": "2020-04-03T18:24:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 5,
         "playersCompleted": 7,
         "playersStarted": 4,
@@ -97282,7 +97379,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2303,
         "createdAt": "2024-07-12T04:07:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -97373,7 +97470,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 342,
         "createdAt": "2025-10-30T23:54:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -97473,7 +97570,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 336,
         "createdAt": "2025-09-04T23:43:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -97562,7 +97659,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1909,
         "createdAt": "2024-01-18T13:59:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -97665,7 +97762,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 723,
         "createdAt": "2023-02-13T14:29:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -97760,7 +97857,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1210,
         "createdAt": "2020-01-28T09:00:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -97865,7 +97962,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2573,
         "createdAt": "2022-06-14T18:09:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 30,
@@ -97969,7 +98066,7 @@ var data =
         "platformId": 218620,
         "CEId": "557c467d-243c-4179-9fc9-6256f3cc071a",
         "name": "PAYDAY 2",
-        "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/218620/header.jpg?t=1541531162",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/218620/c44949287e8ffa2518f01b5033b8431dd0f984e4/header.jpg?t=1796304878",
         "genre": [
             "First-Person"
         ],
@@ -97978,11 +98075,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 38465,
         "createdAt": "2023-07-11T05:53:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 65,
-        "playersStarted": 35,
-        "playersTotal": 1853,
+        "playersStarted": 37,
+        "playersTotal": 1855,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -98022,7 +98119,7 @@ var data =
             "secondaryText": "",
             "community": 2,
             "communityText": "I NEED A MEDIC BAG!\nComplete all other contracts on the Death Sentence difficulty with the One Down mechanic activated.\n\nPatient Criminal\nProve yourself.",
-            "achievements": 1328
+            "achievements": 1342
         },
         "CETags": {
             "genre": [
@@ -98085,7 +98182,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4031,
         "createdAt": "2022-07-02T20:55:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 73,
         "playersStarted": 8,
@@ -98181,7 +98278,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-06-04T18:12:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -98278,11 +98375,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3386,
         "createdAt": "2025-07-26T08:48:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 58,
-        "playersStarted": 180,
-        "playersTotal": 1137,
+        "playersStarted": 182,
+        "playersTotal": 1139,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -98386,7 +98483,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-11-26T22:22:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 90,
@@ -98438,9 +98535,9 @@ var data =
                 "Sports"
             ],
             "info": [
+                "Overwhelmingly Positive",
                 "Uncleared",
-                "Curated",
-                "Overwhelmingly Positive"
+                "Curated"
             ]
         },
         "gameTags": [
@@ -98484,7 +98581,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 2501,
         "createdAt": "2022-11-12T17:36:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 8,
         "playersCompleted": 33,
         "playersStarted": 15,
@@ -98535,8 +98632,8 @@ var data =
                 "Miscellaneous"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -98584,7 +98681,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2729,
         "createdAt": "2023-01-15T08:15:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 2,
@@ -98668,7 +98765,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 459,
         "createdAt": "2024-05-04T20:14:12.000Z",
-        "updatedAt": "2026-12-11T17:50:56.000Z",
+        "updatedAt": "2026-12-12T20:53:41.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 0,
@@ -98773,7 +98870,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 438,
         "createdAt": "2022-11-10T03:31:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -98858,7 +98955,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-10-12T16:50:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 3,
@@ -98906,8 +99003,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Adventure",
-                "Boss Rush"
+                "Boss Rush",
+                "Action-Adventure"
             ],
             "info": [
                 "Has Community Objectives"
@@ -98966,7 +99063,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-05-15T22:08:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 8,
@@ -99063,7 +99160,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-11-10T05:18:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -99111,8 +99208,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Hack & Slash",
-                "Action-Adventure"
+                "Action-Adventure",
+                "Hack & Slash"
             ],
             "info": []
         },
@@ -99163,7 +99260,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 973,
         "createdAt": "2026-05-31T01:03:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -99211,8 +99308,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Multitasking",
-                "Horror"
+                "Horror",
+                "Multitasking"
             ],
             "info": [
                 "Has Community Objectives",
@@ -99254,7 +99351,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 6470,
         "createdAt": "2021-10-24T16:58:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 13,
@@ -99351,7 +99448,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1619,
         "createdAt": "2021-09-24T06:10:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -99460,7 +99557,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 866,
         "createdAt": "2025-01-25T03:11:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -99561,7 +99658,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-09-16T20:59:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -99612,8 +99709,8 @@ var data =
                 "Rhythm"
             ],
             "info": [
-                "Has Community Objectives",
-                "Uncleared"
+                "Uncleared",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -99651,7 +99748,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1873,
         "createdAt": "2025-03-05T16:45:24.000Z",
-        "updatedAt": "2026-12-12T06:48:13.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 0,
@@ -99699,12 +99796,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
-                "Rogue-like"
+                "Rogue-like",
+                "Twin Stick"
             ],
             "info": [
-                "Overwhelmingly Positive",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -99747,7 +99844,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2031,
         "createdAt": "2022-05-04T03:30:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 139,
         "playersStarted": 0,
@@ -99855,7 +99952,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 0,
         "createdAt": "2026-05-03T18:48:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
@@ -99945,11 +100042,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-23T18:47:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
-        "playersStarted": 3,
-        "playersTotal": 8,
+        "playersStarted": 4,
+        "playersTotal": 9,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -99993,8 +100090,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "Foddian"
+                "Foddian",
+                "Awkward Movement"
             ],
             "info": [
                 "Uncleared"
@@ -100040,7 +100137,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 572,
         "createdAt": "2022-04-23T19:49:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -100135,7 +100232,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 237,
         "createdAt": "2025-06-22T08:54:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -100215,7 +100312,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 603,
         "createdAt": "2020-01-28T09:45:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 0,
@@ -100322,7 +100419,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 741,
         "createdAt": "2022-07-03T20:37:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -100413,7 +100510,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3799,
         "createdAt": "2023-02-19T08:17:11.000Z",
-        "updatedAt": "2026-12-11T17:30:31.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 51,
         "playersStarted": 161,
@@ -100464,10 +100561,10 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Curated",
-                "Has Community Objectives",
                 "Loop Featured",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Curated",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -100522,7 +100619,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2973,
         "createdAt": "2023-07-31T21:52:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 4,
@@ -100570,8 +100667,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Action-Platformer"
             ],
             "info": [
                 "Has Community Objectives"
@@ -100629,7 +100726,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3597,
         "createdAt": "2025-07-22T05:20:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 30,
@@ -100732,7 +100829,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 167,
         "createdAt": "2022-12-07T23:59:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 3,
@@ -100780,8 +100877,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Puzzle Platformer"
+                "Puzzle Platformer",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -100826,7 +100923,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 345,
         "createdAt": "2026-08-31T19:25:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -100877,8 +100974,8 @@ var data =
                 "Horizontal Shoot'em'Up"
             ],
             "info": [
-                "Has Community Objectives",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -100936,7 +101033,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1154,
         "createdAt": "2020-01-28T09:29:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -101031,7 +101128,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 863,
         "createdAt": "2025-07-14T05:04:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -101128,7 +101225,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 264,
         "createdAt": "2025-08-01T03:10:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -101228,7 +101325,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 17183,
         "createdAt": "2023-06-28T03:59:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 30,
@@ -101276,12 +101373,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "3D Platformer",
-                "Awkward Movement"
+                "Awkward Movement",
+                "3D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
-                "Loop Featured"
+                "Loop Featured",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -101325,7 +101422,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1537,
         "createdAt": "2025-05-27T03:27:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 7,
@@ -101416,7 +101513,7 @@ var data =
         "secondaryPoints": 185,
         "medianPlaytime": 37244,
         "createdAt": "2021-06-24T21:07:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 3,
         "playersCompleted": 121,
         "playersStarted": 308,
@@ -101464,16 +101561,16 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "2D Platformer",
                 "Foddian",
-                "Autojumper"
+                "Autojumper",
+                "2D Platformer",
+                "Awkward Movement"
             ],
             "info": [
+                "Has Community Objectives",
                 "Curated",
-                "Has Secondary Objectives",
                 "Loop Featured",
-                "Has Community Objectives"
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -101531,7 +101628,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1367,
         "createdAt": "2020-01-28T09:47:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 11,
@@ -101614,7 +101711,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-10-26T13:59:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -101709,7 +101806,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 930,
         "createdAt": "2026-02-12T18:09:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 15,
@@ -101812,7 +101909,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-09-30T18:53:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -101915,7 +102012,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 540,
         "createdAt": "2026-07-28T17:31:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -101963,8 +102060,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "3D Platformer",
-                "Marble"
+                "Marble",
+                "3D Platformer"
             ],
             "info": []
         },
@@ -102014,7 +102111,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-08-21T00:19:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 6,
@@ -102106,7 +102203,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-07-17T22:32:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
@@ -102192,13 +102289,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 780,
+        "medianPlaytime": 781,
         "createdAt": "2023-01-24T00:09:56.000Z",
-        "updatedAt": "2026-12-12T01:14:23.000Z",
+        "updatedAt": "2026-12-13T02:06:26.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 657,
+        "playersCompleted": 658,
         "playersStarted": 0,
-        "playersTotal": 2654,
+        "playersTotal": 2656,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -102316,11 +102413,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 110,
         "createdAt": "2026-04-09T15:35:13.000Z",
-        "updatedAt": "2026-12-12T01:14:23.000Z",
+        "updatedAt": "2026-12-12T19:08:51.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 109,
+        "playersCompleted": 110,
         "playersStarted": 0,
-        "playersTotal": 215,
+        "playersTotal": 216,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -102364,9 +102461,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Shooter",
                 "Rogue-like",
-                "Boomer Shooter"
+                "Boomer Shooter",
+                "First Person Shooter"
             ],
             "info": [
                 "Overwhelmingly Positive"
@@ -102422,41 +102519,41 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4920,
         "createdAt": "2023-02-14T18:44:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 45,
-        "playersTotal": 871,
+        "playersTotal": 872,
         "priceData": {
             "USD": {
                 "initial": 999,
-                "final": 99,
-                "discountPercent": 90
+                "final": 999,
+                "discountPercent": 0
             },
             "EUR": {
                 "initial": 975,
-                "final": 97,
-                "discountPercent": 90
+                "final": 975,
+                "discountPercent": 0
             },
             "GBP": {
                 "initial": 850,
-                "final": 85,
-                "discountPercent": 90
+                "final": 850,
+                "discountPercent": 0
             },
             "JPY": {
                 "initial": 120000,
-                "final": 12000,
-                "discountPercent": 90
+                "final": 120000,
+                "discountPercent": 0
             },
             "AUD": {
                 "initial": 1450,
-                "final": 145,
-                "discountPercent": 90
+                "final": 1450,
+                "discountPercent": 0
             },
             "CAD": {
                 "initial": 1299,
-                "final": 129,
-                "discountPercent": 90
+                "final": 1299,
+                "discountPercent": 0
             }
         },
         "milestones": {
@@ -102523,7 +102620,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1042,
         "createdAt": "2021-08-10T21:52:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -102531,33 +102628,33 @@ var data =
         "priceData": {
             "USD": {
                 "initial": 899,
-                "final": 107,
-                "discountPercent": 88
+                "final": 899,
+                "discountPercent": 0
             },
             "EUR": {
                 "initial": 879,
-                "final": 105,
-                "discountPercent": 88
+                "final": 879,
+                "discountPercent": 0
             },
             "GBP": {
                 "initial": 749,
-                "final": 89,
-                "discountPercent": 88
+                "final": 749,
+                "discountPercent": 0
             },
             "JPY": {
                 "initial": 100000,
-                "final": 12000,
-                "discountPercent": 88
+                "final": 100000,
+                "discountPercent": 0
             },
             "AUD": {
                 "initial": 1319,
-                "final": 158,
-                "discountPercent": 88
+                "final": 1319,
+                "discountPercent": 0
             },
             "CAD": {
                 "initial": 1179,
-                "final": 141,
-                "discountPercent": 88
+                "final": 1179,
+                "discountPercent": 0
             }
         },
         "milestones": {
@@ -102616,7 +102713,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1094,
         "createdAt": "2025-01-09T03:37:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -102713,7 +102810,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2244,
         "createdAt": "2026-05-03T00:43:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -102821,7 +102918,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 593,
         "createdAt": "2022-06-04T14:32:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -102869,8 +102966,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Action-Platformer"
             ],
             "info": []
         },
@@ -102926,7 +103023,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 937,
         "createdAt": "2023-05-19T00:29:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -103019,7 +103116,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 634,
         "createdAt": "2025-12-13T21:45:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -103105,11 +103202,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 147,
         "createdAt": "2020-01-28T09:37:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T20:53:41.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 255,
+        "playersCompleted": 257,
         "playersStarted": 0,
-        "playersTotal": 424,
+        "playersTotal": 425,
         "priceData": {
             "USD": {
                 "initial": 99,
@@ -103199,7 +103296,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 588,
         "createdAt": "2020-06-25T19:04:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -103294,7 +103391,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 368,
         "createdAt": "2025-06-09T15:56:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 0,
@@ -103342,8 +103439,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Shooter",
-                "Boomer Shooter"
+                "Boomer Shooter",
+                "First Person Shooter"
             ],
             "info": []
         },
@@ -103394,7 +103491,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1602,
         "createdAt": "2025-01-07T22:10:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -103492,7 +103589,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 165,
         "createdAt": "2022-04-06T16:54:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 0,
@@ -103567,7 +103664,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1064,
         "createdAt": "2024-03-29T03:12:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 2,
@@ -103672,7 +103769,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1084,
         "createdAt": "2025-07-26T08:00:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -103720,8 +103817,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Metroidvania",
-                "3D Platformer"
+                "3D Platformer",
+                "Metroidvania"
             ],
             "info": [
                 "Overwhelmingly Positive"
@@ -103768,7 +103865,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2491,
         "createdAt": "2024-11-05T02:12:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 3,
@@ -103860,7 +103957,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 373,
         "createdAt": "2025-09-04T16:45:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -103930,7 +104027,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 389,
         "createdAt": "2023-05-11T04:56:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -103978,8 +104075,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Beat'em'Up",
-                "Traditional Fighter"
+                "Traditional Fighter",
+                "Beat'em'Up"
             ],
             "info": []
         },
@@ -104023,7 +104120,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 439,
         "createdAt": "2020-06-09T19:44:19.000Z",
-        "updatedAt": "2026-12-11T10:11:46.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 11,
@@ -104119,11 +104216,11 @@ var data =
         "tier": 2,
         "points": 25,
         "secondaryPoints": 0,
-        "medianPlaytime": 682,
+        "medianPlaytime": 679,
         "createdAt": "2021-11-01T01:01:33.000Z",
-        "updatedAt": "2026-12-12T06:48:15.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 84,
+        "playersCompleted": 85,
         "playersStarted": 0,
         "playersTotal": 268,
         "priceData": {
@@ -104172,9 +104269,9 @@ var data =
                 "Mini-Games"
             ],
             "info": [
-                "Female Protagonist",
                 "Overwhelmingly Positive",
-                "Curated"
+                "Curated",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -104319,7 +104416,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 580,
         "createdAt": "2022-11-17T22:47:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -104399,7 +104496,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2435,
         "createdAt": "2025-04-18T02:41:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -104500,7 +104597,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 397,
         "createdAt": "2022-11-17T23:27:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T20:53:41.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 71,
         "playersStarted": 0,
@@ -104607,7 +104704,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1613,
         "createdAt": "2023-01-28T01:48:11.000Z",
-        "updatedAt": "2026-12-12T06:48:15.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 48,
         "playersStarted": 0,
@@ -104710,7 +104807,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1280,
         "createdAt": "2023-01-28T01:47:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 38,
         "playersStarted": 0,
@@ -104806,7 +104903,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1233,
         "createdAt": "2026-09-15T02:40:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 1,
@@ -104890,7 +104987,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1705,
         "createdAt": "2022-03-27T20:42:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T18:25:48.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 8,
@@ -104986,7 +105083,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5752,
         "createdAt": "2023-07-24T20:59:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 1,
@@ -105084,7 +105181,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 73741,
         "createdAt": "2020-06-13T14:34:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 19,
@@ -105177,7 +105274,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 390,
         "createdAt": "2026-04-30T00:45:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -105273,7 +105370,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1417,
         "createdAt": "2022-09-26T07:41:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 1,
@@ -105369,7 +105466,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1948,
         "createdAt": "2024-07-21T04:29:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -105467,7 +105564,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 313,
         "createdAt": "2025-09-29T07:32:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T18:25:48.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -105560,7 +105657,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-02-06T00:06:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -105646,7 +105743,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 31608,
         "createdAt": "2024-07-28T23:38:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 165,
@@ -105698,10 +105795,10 @@ var data =
                 "Rogue-like"
             ],
             "info": [
-                "Has Community Objectives",
-                "Female Protagonist",
                 "Overwhelmingly Positive",
-                "Requires Co-op"
+                "Requires Co-op",
+                "Has Community Objectives",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -105750,7 +105847,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 449,
         "createdAt": "2024-07-21T04:18:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -105798,8 +105895,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Reflex/Reaction",
-                "Score Attack"
+                "Score Attack",
+                "Reflex/Reaction"
             ],
             "info": []
         },
@@ -105828,7 +105925,7 @@ var data =
         "secondaryPoints": 425,
         "medianPlaytime": 17012,
         "createdAt": "2020-01-28T08:44:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 56,
         "playersStarted": 73,
@@ -105876,16 +105973,16 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Metroidvania",
                 "Boss Rush",
-                "Avoidance"
+                "Avoidance",
+                "Metroidvania"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Loop Featured",
-                "Female Protagonist",
                 "Has Community Objectives",
-                "Overwhelmingly Positive"
+                "Female Protagonist",
+                "Overwhelmingly Positive",
+                "Has Secondary Objectives",
+                "Loop Featured"
             ]
         },
         "gameTags": [
@@ -105936,7 +106033,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1090,
         "createdAt": "2020-01-28T09:56:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -106028,7 +106125,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3877,
         "createdAt": "2022-11-20T13:04:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 15,
@@ -106117,7 +106214,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 488,
         "createdAt": "2020-12-28T16:02:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 9,
@@ -106226,7 +106323,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 291,
         "createdAt": "2023-08-17T18:02:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -106304,7 +106401,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 455,
         "createdAt": "2021-09-24T06:00:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -106388,7 +106485,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1522,
         "createdAt": "2025-03-14T07:15:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T18:25:48.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 1,
@@ -106473,7 +106570,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1239,
         "createdAt": "2020-01-28T09:32:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -106571,7 +106668,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3440,
         "createdAt": "2023-11-19T17:40:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 1,
@@ -106662,7 +106759,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 208,
         "createdAt": "2023-04-27T17:53:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -106743,11 +106840,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 15361,
         "createdAt": "2022-10-04T23:30:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 177,
-        "playersTotal": 1125,
+        "playersTotal": 1126,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -106791,8 +106888,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Adventure",
-                "Action-Platformer"
+                "Action-Platformer",
+                "Action-Adventure"
             ],
             "info": [
                 "Has Community Objectives",
@@ -106850,7 +106947,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 307,
         "createdAt": "2024-01-08T15:14:33.000Z",
-        "updatedAt": "2026-12-12T06:48:15.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -106934,7 +107031,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 623,
         "createdAt": "2025-01-28T21:51:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -107030,7 +107127,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 136,
         "createdAt": "2022-03-30T20:35:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 0,
@@ -107131,7 +107228,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1045,
         "createdAt": "2023-01-06T18:40:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -107226,7 +107323,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 765,
         "createdAt": "2021-10-26T16:39:03.000Z",
-        "updatedAt": "2026-12-11T13:19:25.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 35,
@@ -107331,7 +107428,7 @@ var data =
         "secondaryPoints": 35,
         "medianPlaytime": 357,
         "createdAt": "2025-02-26T08:49:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -107382,8 +107479,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Uncleared"
+                "Uncleared",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -107424,11 +107521,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-07-19T21:16:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 12,
-        "playersTotal": 193,
+        "playersTotal": 194,
         "priceData": {
             "USD": {
                 "initial": 4999,
@@ -107530,7 +107627,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-07-11T06:06:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -107582,10 +107679,10 @@ var data =
                 "Resource Management"
             ],
             "info": [
-                "Has Community Objectives",
-                "Requires Co-op",
                 "Has Secondary Objectives",
-                "Uncleared"
+                "Uncleared",
+                "Has Community Objectives",
+                "Requires Co-op"
             ]
         },
         "gameTags": [
@@ -107641,7 +107738,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 557,
         "createdAt": "2024-06-30T20:14:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 14,
         "playersStarted": 3,
@@ -107693,9 +107790,9 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
+                "Female Protagonist",
                 "Has Secondary Objectives",
-                "Has Community Objectives",
-                "Female Protagonist"
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -107741,7 +107838,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-03-29T05:09:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
@@ -107848,7 +107945,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 388,
         "createdAt": "2023-10-13T06:46:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -107931,7 +108028,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 498,
         "createdAt": "2022-07-24T15:06:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -108019,7 +108116,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-08-31T07:45:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 7,
@@ -108100,7 +108197,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3889,
         "createdAt": "2022-02-17T18:22:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 49,
         "playersStarted": 0,
@@ -108148,8 +108245,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Souls-like",
-                "Action-Adventure"
+                "Action-Adventure",
+                "Souls-like"
             ],
             "info": []
         },
@@ -108172,8 +108269,8 @@ var data =
             "Violent",
             "Procedural Generation",
             "Atmospheric",
-            "Replay Value",
-            "Horror"
+            "Horror",
+            "Replay Value"
         ],
         "languages": {
             "english": "IAS",
@@ -108202,7 +108299,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1600,
         "createdAt": "2020-01-28T09:22:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 38,
         "playersStarted": 0,
@@ -108308,7 +108405,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2611,
         "createdAt": "2022-07-26T16:46:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 47,
         "playersStarted": 0,
@@ -108356,8 +108453,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Third Person Shooter",
-                "Horror"
+                "Horror",
+                "Third Person Shooter"
             ],
             "info": [
                 "Female Protagonist"
@@ -108410,7 +108507,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2878,
         "createdAt": "2026-10-01T16:12:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -108458,8 +108555,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Third Person Shooter",
-                "Horror"
+                "Horror",
+                "Third Person Shooter"
             ],
             "info": []
         },
@@ -108510,11 +108607,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2983,
         "createdAt": "2023-05-18T03:01:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 116,
-        "playersTotal": 685,
+        "playersTotal": 686,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -108562,8 +108659,8 @@ var data =
                 "Horror"
             ],
             "info": [
-                "Female Protagonist",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -108620,11 +108717,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1311,
         "createdAt": "2022-03-03T10:28:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 123,
         "playersStarted": 0,
-        "playersTotal": 597,
+        "playersTotal": 598,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -108730,7 +108827,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4474,
         "createdAt": "2024-05-11T00:18:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 46,
@@ -108778,8 +108875,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Third Person Shooter",
-                "Horror"
+                "Horror",
+                "Third Person Shooter"
             ],
             "info": [
                 "Overwhelmingly Positive"
@@ -108838,11 +108935,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3011,
         "createdAt": "2022-03-03T10:29:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 129,
-        "playersTotal": 679,
+        "playersTotal": 680,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -108935,7 +109032,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 16065,
         "createdAt": "2025-08-20T01:49:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 4,
@@ -109040,11 +109137,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3128,
         "createdAt": "2022-03-03T10:53:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 74,
-        "playersTotal": 630,
+        "playersTotal": 631,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -109149,7 +109246,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2926,
         "createdAt": "2023-03-08T23:10:29.000Z",
-        "updatedAt": "2026-12-11T17:50:56.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -109266,7 +109363,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1953,
         "createdAt": "2020-01-28T09:22:54.000Z",
-        "updatedAt": "2026-12-12T06:48:14.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 8,
@@ -109314,9 +109411,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Multitasking",
                 "Puzzle Platformer",
-                "2D Platformer",
-                "Multitasking"
+                "2D Platformer"
             ],
             "info": [
                 "Has Secondary Objectives",
@@ -109352,7 +109449,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 6967,
         "createdAt": "2024-09-29T19:12:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 21,
@@ -109453,7 +109550,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 830,
         "createdAt": "2020-01-28T08:49:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -109549,7 +109646,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1074,
         "createdAt": "2024-12-04T15:36:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T03:42:26.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 3,
@@ -109597,9 +109694,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Action-Platformer",
                 "Metroidvania",
-                "2D Platformer",
-                "Action-Platformer"
+                "2D Platformer"
             ],
             "info": [
                 "Has Community Objectives"
@@ -109636,7 +109733,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 267,
         "createdAt": "2022-05-26T23:49:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -109725,7 +109822,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1252,
         "createdAt": "2022-07-02T21:17:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 29,
@@ -109829,7 +109926,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 840,
         "createdAt": "2022-04-23T16:24:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 16,
@@ -109914,7 +110011,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 333,
         "createdAt": "2024-07-24T23:43:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -109989,11 +110086,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 364,
         "createdAt": "2023-02-05T14:23:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 32,
         "playersStarted": 0,
-        "playersTotal": 181,
+        "playersTotal": 182,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -110093,7 +110190,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 995,
         "createdAt": "2022-04-12T23:46:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -110184,7 +110281,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 347,
         "createdAt": "2025-03-16T08:23:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -110276,7 +110373,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-05-21T19:09:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 18,
@@ -110384,7 +110481,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5609,
         "createdAt": "2022-12-12T05:50:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -110476,7 +110573,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2020-01-28T09:10:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 8,
@@ -110569,7 +110666,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4190,
         "createdAt": "2022-10-06T08:56:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 8,
@@ -110674,7 +110771,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1414,
         "createdAt": "2020-01-28T08:44:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T07:15:04.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -110725,7 +110822,9 @@ var data =
                 "Rogue-like",
                 "Action-Platformer"
             ],
-            "info": []
+            "info": [
+                "Has Community Objectives"
+            ]
         },
         "gameTags": [
             "Indie",
@@ -110758,7 +110857,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 402,
         "createdAt": "2020-01-28T08:17:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -110856,7 +110955,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 4764,
         "createdAt": "2022-04-06T21:49:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 55,
         "playersStarted": 26,
@@ -110904,8 +111003,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Third Person Shooter",
-                "Action-Adventure"
+                "Action-Adventure",
+                "Third Person Shooter"
             ],
             "info": [
                 "Female Protagonist",
@@ -110966,7 +111065,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3060,
         "createdAt": "2024-08-21T21:37:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 6,
@@ -111070,7 +111169,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4100,
         "createdAt": "2020-01-28T08:25:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 38,
         "playersStarted": 246,
@@ -111166,11 +111265,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 26177,
         "createdAt": "2020-08-25T13:13:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 372,
-        "playersTotal": 1917,
+        "playersTotal": 1918,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -111217,9 +111316,9 @@ var data =
                 "Rogue-like"
             ],
             "info": [
+                "Overwhelmingly Positive",
                 "Curated",
-                "Has Community Objectives",
-                "Overwhelmingly Positive"
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -111273,7 +111372,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 6199,
         "createdAt": "2023-11-26T22:54:20.000Z",
-        "updatedAt": "2026-12-11T10:11:46.000Z",
+        "updatedAt": "2026-12-13T03:42:27.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 38,
@@ -111377,7 +111476,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 718,
         "createdAt": "2020-01-28T08:55:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -111456,7 +111555,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 486,
         "createdAt": "2020-06-25T19:06:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 167,
         "playersStarted": 0,
@@ -111545,7 +111644,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1630,
         "createdAt": "2020-01-28T08:53:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -111647,7 +111746,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1991,
         "createdAt": "2020-01-28T08:39:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -111695,8 +111794,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "Run & Gun"
+                "Run & Gun",
+                "Action-Platformer"
             ],
             "info": []
         },
@@ -111752,7 +111851,7 @@ var data =
         "secondaryPoints": 30,
         "medianPlaytime": 300,
         "createdAt": "2026-07-28T17:24:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -111838,7 +111937,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 551,
         "createdAt": "2023-02-20T22:15:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -111924,7 +112023,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3547,
         "createdAt": "2020-01-28T08:41:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 1,
@@ -111972,8 +112071,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Adventure",
-                "Action-Platformer"
+                "Action-Platformer",
+                "Action-Adventure"
             ],
             "info": []
         },
@@ -112011,7 +112110,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 1219,
         "createdAt": "2020-10-10T15:37:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 4,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -112059,8 +112158,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Trapformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Trapformer"
             ],
             "info": [
                 "Has Secondary Objectives"
@@ -112110,7 +112209,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1145,
         "createdAt": "2025-05-30T19:54:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -112158,9 +112257,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Rhythm",
                 "Rogue-like",
-                "First Person Shooter",
-                "Rhythm"
+                "First Person Shooter"
             ],
             "info": []
         },
@@ -112219,11 +112318,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2514,
         "createdAt": "2023-11-23T18:17:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 51,
+        "playersCompleted": 52,
         "playersStarted": 0,
-        "playersTotal": 357,
+        "playersTotal": 358,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -112331,7 +112430,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 594,
         "createdAt": "2022-05-01T19:41:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 43,
         "playersStarted": 0,
@@ -112427,7 +112526,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 582,
         "createdAt": "2026-07-04T07:25:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -112524,7 +112623,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 829,
         "createdAt": "2026-07-04T07:30:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -112625,7 +112724,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 939,
         "createdAt": "2025-12-16T05:40:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -112727,7 +112826,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 241,
         "createdAt": "2024-04-10T15:06:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -112822,7 +112921,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 425,
         "createdAt": "2024-11-10T20:02:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -112917,7 +113016,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2047,
         "createdAt": "2025-01-18T15:00:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -113022,7 +113121,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2911,
         "createdAt": "2020-01-28T09:23:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 121,
         "playersStarted": 43,
@@ -113121,7 +113220,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 9835,
         "createdAt": "2022-05-22T19:29:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T00:41:55.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 54,
@@ -113224,7 +113323,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4701,
         "createdAt": "2023-10-06T12:29:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -113272,8 +113371,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Deck-Builder"
+                "Deck-Builder",
+                "Rogue-like"
             ],
             "info": []
         },
@@ -113328,7 +113427,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 810,
         "createdAt": "2022-09-02T01:44:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 17,
@@ -113430,7 +113529,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1200,
         "createdAt": "2020-04-13T19:53:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -113525,7 +113624,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 6038,
         "createdAt": "2024-07-13T01:39:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 5,
@@ -113573,8 +113672,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Boss Rush",
-                "Twin Stick"
+                "Twin Stick",
+                "Boss Rush"
             ],
             "info": [
                 "Has Community Objectives",
@@ -113633,7 +113732,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 413,
         "createdAt": "2025-05-21T22:51:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
@@ -113725,7 +113824,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3478,
         "createdAt": "2023-02-15T02:44:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -113827,7 +113926,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1979,
         "createdAt": "2022-09-11T07:18:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -113875,8 +113974,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Autojumper",
-                "2D Platformer"
+                "2D Platformer",
+                "Autojumper"
             ],
             "info": [
                 "Animal Protagonist"
@@ -113928,7 +114027,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 684,
         "createdAt": "2022-04-29T17:11:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 10,
@@ -114029,7 +114128,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1375,
         "createdAt": "2022-04-22T14:46:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -114080,8 +114179,8 @@ var data =
                 "Miscellaneous"
             ],
             "info": [
-                "Has Community Objectives",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -114120,11 +114219,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 328,
         "createdAt": "2023-09-05T21:38:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 41,
+        "playersTotal": 42,
         "priceData": {
             "USD": {
                 "initial": 199,
@@ -114212,7 +114311,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 159,
         "createdAt": "2025-09-05T09:23:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -114301,7 +114400,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1057,
         "createdAt": "2026-07-31T08:27:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 9,
@@ -114405,7 +114504,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1454,
         "createdAt": "2021-05-18T14:33:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 0,
@@ -114511,7 +114610,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1241,
         "createdAt": "2020-01-28T09:12:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 8,
@@ -114607,7 +114706,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 224,
         "createdAt": "2022-05-03T19:29:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -114693,10 +114792,10 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4715,
         "createdAt": "2022-09-11T06:15:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
-        "playersStarted": 34,
+        "playersStarted": 35,
         "playersTotal": 174,
         "priceData": {
             "USD": {
@@ -114744,9 +114843,9 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Female Protagonist",
                 "Has Community Objectives",
-                "Loop Featured"
+                "Loop Featured",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -114796,7 +114895,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1101,
         "createdAt": "2020-01-28T09:19:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 33,
         "playersStarted": 0,
@@ -114894,7 +114993,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-03-25T14:50:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 4,
@@ -114980,7 +115079,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1102,
         "createdAt": "2021-12-31T18:22:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -115079,7 +115178,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2302,
         "createdAt": "2023-05-02T16:43:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 20,
@@ -115127,8 +115226,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Grappler",
                 "Action-Platformer",
+                "Grappler",
                 "2D Platformer",
                 "Metroidvania"
             ],
@@ -115182,7 +115281,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 457,
         "createdAt": "2022-07-29T19:10:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 0,
@@ -115262,7 +115361,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2241,
         "createdAt": "2022-10-15T03:34:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -115357,7 +115456,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-09-25T20:03:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -115454,7 +115553,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 341,
         "createdAt": "2020-01-28T09:03:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 0,
@@ -115497,8 +115596,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Grappler",
-                "2D Platformer"
+                "2D Platformer",
+                "Grappler"
             ],
             "info": []
         },
@@ -115527,7 +115626,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1818,
         "createdAt": "2023-01-09T06:03:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 73,
         "playersStarted": 0,
@@ -115631,7 +115730,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 232,
         "createdAt": "2022-09-26T14:17:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
@@ -115728,11 +115827,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1381,
         "createdAt": "2023-11-26T21:43:36.000Z",
-        "updatedAt": "2026-12-11T17:50:56.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 43,
-        "playersStarted": 48,
-        "playersTotal": 349,
+        "playersStarted": 49,
+        "playersTotal": 350,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -115833,7 +115932,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2290,
         "createdAt": "2025-07-22T17:59:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
@@ -115925,7 +116024,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1359,
         "createdAt": "2023-04-10T10:21:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -116023,7 +116122,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 295,
         "createdAt": "2023-07-25T04:12:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -116117,7 +116216,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 307,
         "createdAt": "2022-04-09T17:20:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -116203,7 +116302,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 310,
         "createdAt": "2020-01-28T09:41:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 60,
         "playersStarted": 0,
@@ -116300,7 +116399,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3370,
         "createdAt": "2023-07-03T23:33:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -116397,7 +116496,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 297,
         "createdAt": "2022-06-26T10:32:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 9,
@@ -116493,7 +116592,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 871,
         "createdAt": "2020-03-20T09:48:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -116587,7 +116686,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1294,
         "createdAt": "2022-03-14T02:34:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 45,
@@ -116700,11 +116799,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1142,
         "createdAt": "2024-07-22T14:49:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 11,
+        "playersTotal": 12,
         "priceData": {
             "USD": {
                 "initial": 1645,
@@ -116824,7 +116923,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2913,
         "createdAt": "2026-02-16T21:11:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 4,
@@ -116918,7 +117017,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1102,
         "createdAt": "2022-01-05T18:19:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -117014,7 +117113,7 @@ var data =
         "secondaryPoints": 60,
         "medianPlaytime": 2002,
         "createdAt": "2021-05-15T17:14:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 3,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -117123,7 +117222,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 541,
         "createdAt": "2023-07-24T17:09:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -117201,7 +117300,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-04-11T01:11:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -117291,7 +117390,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 467,
         "createdAt": "2022-04-01T18:58:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -117374,7 +117473,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-01-11T09:16:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -117486,11 +117585,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 6045,
         "createdAt": "2020-01-28T08:36:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 36,
         "playersStarted": 324,
-        "playersTotal": 1004,
+        "playersTotal": 1005,
         "priceData": {
             "USD": {
                 "initial": 5999,
@@ -117595,7 +117694,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 8305,
         "createdAt": "2026-07-10T11:16:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 9,
@@ -117700,7 +117799,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2466,
         "createdAt": "2026-08-19T22:00:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -117809,7 +117908,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 263,
         "createdAt": "2024-07-20T17:12:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -117895,7 +117994,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 85,
         "createdAt": "2026-07-04T08:19:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 3,
@@ -117985,7 +118084,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3269,
         "createdAt": "2023-05-19T21:14:45.000Z",
-        "updatedAt": "2026-12-11T23:38:34.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 22,
@@ -118086,7 +118185,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2212,
         "createdAt": "2023-05-24T15:04:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 1,
@@ -118191,7 +118290,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2050,
         "createdAt": "2020-08-28T17:19:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 54,
         "playersStarted": 11,
@@ -118291,7 +118390,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1698,
         "createdAt": "2023-06-06T11:45:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 15,
@@ -118396,7 +118495,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1750,
         "createdAt": "2022-11-30T01:54:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 4,
@@ -118480,7 +118579,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 218,
         "createdAt": "2024-04-11T00:56:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -118583,7 +118682,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4672,
         "createdAt": "2020-01-28T04:25:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 94,
         "playersStarted": 13,
@@ -118634,9 +118733,9 @@ var data =
                 "First Person Movement"
             ],
             "info": [
+                "Has Community Objectives",
                 "Has Secondary Objectives",
-                "Curated",
-                "Has Community Objectives"
+                "Curated"
             ]
         },
         "gameTags": [
@@ -118686,11 +118785,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2641,
         "createdAt": "2023-02-07T22:27:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
-        "playersTotal": 72,
+        "playersTotal": 73,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -118772,7 +118871,7 @@ var data =
         "secondaryPoints": 30,
         "medianPlaytime": 7092,
         "createdAt": "2024-04-23T14:25:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 4,
         "playersCompleted": 13,
         "playersStarted": 5,
@@ -118871,7 +118970,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 555,
         "createdAt": "2025-06-19T02:57:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -118968,7 +119067,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2885,
         "createdAt": "2022-04-02T23:22:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 55,
         "playersStarted": 0,
@@ -119073,7 +119172,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-06-11T04:25:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 32,
@@ -119177,7 +119276,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1199,
         "createdAt": "2026-10-07T17:07:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -119225,9 +119324,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "First Person Movement",
                 "Score Attack",
-                "Hack & Slash",
-                "First Person Movement"
+                "Hack & Slash"
             ],
             "info": []
         },
@@ -119271,7 +119370,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1119,
         "createdAt": "2022-04-28T06:13:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 33,
         "playersStarted": 0,
@@ -119368,7 +119467,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 85,
         "createdAt": "2023-03-08T22:41:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 0,
@@ -119417,8 +119516,8 @@ var data =
         "CETags": {
             "genre": [],
             "info": [
-                "Has Community Objectives",
-                "Mouse Focused"
+                "Mouse Focused",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -119453,7 +119552,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3174,
         "createdAt": "2023-11-10T06:23:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -119565,7 +119664,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 280,
         "createdAt": "2024-08-09T19:43:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -119646,7 +119745,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 389,
         "createdAt": "2024-05-26T01:53:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
@@ -119733,7 +119832,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 847,
         "createdAt": "2025-02-01T04:39:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 3,
@@ -119819,7 +119918,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2290,
         "createdAt": "2025-05-16T00:16:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 1,
@@ -119911,7 +120010,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 480,
         "createdAt": "2020-06-09T17:49:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -120014,7 +120113,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 297,
         "createdAt": "2022-11-30T01:53:48.000Z",
-        "updatedAt": "2026-12-12T00:46:54.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -120115,7 +120214,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 13331,
         "createdAt": "2025-02-04T23:54:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 4,
@@ -120211,7 +120310,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 16410,
         "createdAt": "2023-04-12T14:35:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 6,
@@ -120262,9 +120361,9 @@ var data =
                 "Traditional Rogue-like"
             ],
             "info": [
-                "Has Community Objectives",
                 "Curated",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -120304,7 +120403,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 703,
         "createdAt": "2020-06-09T17:47:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -120352,8 +120451,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Vertical Shoot'em'Up",
-                "Mini-Games"
+                "Mini-Games",
+                "Vertical Shoot'em'Up"
             ],
             "info": []
         },
@@ -120384,7 +120483,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 343,
         "createdAt": "2026-11-12T22:27:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -120482,7 +120581,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1722,
         "createdAt": "2022-04-13T00:01:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 1,
@@ -120574,7 +120673,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 288,
         "createdAt": "2025-05-15T18:16:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -120677,7 +120776,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3735,
         "createdAt": "2022-10-23T21:12:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -120725,8 +120824,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Turn-Based"
+                "Turn-Based",
+                "Rogue-like"
             ],
             "info": []
         },
@@ -120787,7 +120886,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 667,
         "createdAt": "2024-09-07T19:03:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -120835,9 +120934,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Foddian",
                 "2D Platformer",
-                "Awkward Movement",
-                "Foddian"
+                "Awkward Movement"
             ],
             "info": []
         },
@@ -120871,7 +120970,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7021,
         "createdAt": "2020-01-28T09:27:23.000Z",
-        "updatedAt": "2026-12-11T17:50:55.000Z",
+        "updatedAt": "2026-12-12T20:53:40.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 29,
         "playersStarted": 35,
@@ -120919,8 +121018,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Action-Platformer"
+                "Action-Platformer",
+                "2D Platformer"
             ],
             "info": [
                 "Has Community Objectives",
@@ -120977,7 +121076,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 921,
         "createdAt": "2022-07-29T19:17:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -121062,7 +121161,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 10586,
         "createdAt": "2023-04-17T12:15:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 3,
         "playersStarted": 58,
@@ -121171,7 +121270,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 514,
         "createdAt": "2022-11-07T20:55:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -121219,10 +121318,10 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Movement",
                 "First Person Shooter",
                 "Arena Shooter",
-                "Grappler"
+                "Grappler",
+                "First Person Movement"
             ],
             "info": []
         },
@@ -121266,7 +121365,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1743,
         "createdAt": "2022-04-01T06:24:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -121368,7 +121467,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 161,
         "createdAt": "2021-01-26T18:31:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
@@ -121464,7 +121563,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-01-09T05:16:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 9,
@@ -121512,9 +121611,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Hack & Slash",
                 "Souls-like",
-                "Boss Rush"
+                "Boss Rush",
+                "Hack & Slash"
             ],
             "info": [
                 "Uncleared"
@@ -121569,7 +121668,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 318,
         "createdAt": "2023-09-17T15:05:31.000Z",
-        "updatedAt": "2026-12-12T06:48:15.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -121663,7 +121762,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3661,
         "createdAt": "2020-01-28T09:06:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 14,
@@ -121742,7 +121841,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3947,
         "createdAt": "2024-11-29T23:18:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 12,
@@ -121845,7 +121944,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5240,
         "createdAt": "2021-05-14T14:39:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -121947,7 +122046,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 231,
         "createdAt": "2023-10-28T03:18:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -122039,7 +122138,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-02-15T22:10:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -122137,7 +122236,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-02-12T14:25:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -122207,7 +122306,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-08-27T10:56:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -122255,9 +122354,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Grappler",
                 "First Person Movement",
-                "First Person Shooter"
+                "First Person Shooter",
+                "Grappler"
             ],
             "info": []
         },
@@ -122288,7 +122387,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 631,
         "createdAt": "2020-06-09T19:33:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -122388,7 +122487,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2099,
         "createdAt": "2020-01-28T09:59:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 3,
@@ -122436,8 +122535,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "Score Attack"
+                "Score Attack",
+                "Action-Platformer"
             ],
             "info": []
         },
@@ -122487,7 +122586,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1830,
         "createdAt": "2022-10-20T20:00:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -122575,7 +122674,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-11-09T03:33:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 10,
@@ -122626,8 +122725,8 @@ var data =
                 "Racing"
             ],
             "info": [
-                "Uncleared",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Uncleared"
             ]
         },
         "gameTags": [
@@ -122682,7 +122781,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-31T02:33:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -122787,11 +122886,11 @@ var data =
         "secondaryPoints": 50,
         "medianPlaytime": 11004,
         "createdAt": "2022-07-28T00:07:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 22,
         "playersCompleted": 82,
         "playersStarted": 283,
-        "playersTotal": 1696,
+        "playersTotal": 1697,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -122835,14 +122934,14 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Deck-Builder",
-                "Rogue-like"
+                "Rogue-like",
+                "Deck-Builder"
             ],
             "info": [
+                "Curated",
                 "Loop Featured",
                 "Overwhelmingly Positive",
-                "Has Secondary Objectives",
-                "Curated"
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -122902,11 +123001,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 680,
         "createdAt": "2022-04-25T20:07:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 0,
-        "playersTotal": 240,
+        "playersTotal": 241,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -123003,7 +123102,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2464,
         "createdAt": "2020-01-28T09:24:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -123054,8 +123153,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -123098,7 +123197,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-07T01:54:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -123146,9 +123245,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Awkward Movement",
                 "2D Platformer",
-                "Miscellaneous",
-                "Awkward Movement"
+                "Miscellaneous"
             ],
             "info": []
         },
@@ -123192,7 +123291,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 341,
         "createdAt": "2025-05-15T18:04:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -123279,7 +123378,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 826,
         "createdAt": "2020-01-28T09:53:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -123355,7 +123454,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 400,
         "createdAt": "2025-04-14T03:29:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -123447,7 +123546,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 829,
         "createdAt": "2021-05-18T15:43:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 60,
         "playersStarted": 0,
@@ -123546,7 +123645,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1248,
         "createdAt": "2022-07-19T05:54:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
@@ -123629,7 +123728,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 949,
         "createdAt": "2021-06-24T21:07:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -123730,7 +123829,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 418,
         "createdAt": "2020-01-28T09:50:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -123820,7 +123919,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 788,
         "createdAt": "2022-12-31T23:38:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -123924,7 +124023,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 460,
         "createdAt": "2025-02-10T08:31:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -124006,7 +124105,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-03-24T16:47:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -124106,7 +124205,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 715,
         "createdAt": "2025-05-21T23:38:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -124199,7 +124298,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 214,
         "createdAt": "2020-01-28T09:38:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T18:25:48.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 0,
@@ -124247,8 +124346,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Multitasking",
-                "Reflex/Reaction"
+                "Reflex/Reaction",
+                "Multitasking"
             ],
             "info": [
                 "Mouse Focused"
@@ -124297,7 +124396,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2751,
         "createdAt": "2022-04-14T16:40:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 37,
         "playersStarted": 8,
@@ -124388,7 +124487,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3446,
         "createdAt": "2020-01-28T09:25:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 55,
         "playersStarted": 0,
@@ -124485,7 +124584,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2597,
         "createdAt": "2021-05-18T22:46:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 60,
         "playersStarted": 0,
@@ -124581,7 +124680,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1446,
         "createdAt": "2024-05-20T03:44:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -124629,8 +124728,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "3D Platformer"
+                "3D Platformer",
+                "2D Platformer"
             ],
             "info": [
                 "Animal Protagonist"
@@ -124687,7 +124786,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 903,
         "createdAt": "2023-05-18T02:08:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -124735,8 +124834,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "3D Platformer"
+                "3D Platformer",
+                "2D Platformer"
             ],
             "info": [
                 "Animal Protagonist"
@@ -124787,7 +124886,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1088,
         "createdAt": "2023-01-21T15:00:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 66,
         "playersStarted": 0,
@@ -124835,8 +124934,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Score Attack",
-                "Mini-Games"
+                "Mini-Games",
+                "Score Attack"
             ],
             "info": []
         },
@@ -124888,7 +124987,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 634,
         "createdAt": "2023-11-10T06:38:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 35,
         "playersStarted": 0,
@@ -124976,7 +125075,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 1688,
         "createdAt": "2026-10-20T00:24:02.000Z",
-        "updatedAt": "2026-12-11T07:34:25.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 4,
         "playersStarted": 4,
@@ -125028,9 +125127,9 @@ var data =
                 "2D Platformer"
             ],
             "info": [
+                "Animal Protagonist",
                 "Has Secondary Objectives",
-                "Overwhelmingly Positive",
-                "Animal Protagonist"
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -125086,7 +125185,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1157,
         "createdAt": "2020-01-28T08:54:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -125185,7 +125284,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3014,
         "createdAt": "2025-05-15T18:13:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -125280,7 +125379,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 540,
         "createdAt": "2024-09-07T22:20:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -125328,8 +125427,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Puzzle Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Puzzle Platformer"
             ],
             "info": []
         },
@@ -125377,7 +125476,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3765,
         "createdAt": "2023-10-11T10:44:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -125425,8 +125524,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rhythm",
-                "Twin Stick"
+                "Twin Stick",
+                "Rhythm"
             ],
             "info": []
         },
@@ -125480,7 +125579,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 16734,
         "createdAt": "2023-07-31T21:52:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 11,
@@ -125578,11 +125677,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2345,
         "createdAt": "2020-01-28T08:55:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 49,
-        "playersTotal": 490,
+        "playersTotal": 491,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -125677,7 +125776,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-09-27T00:34:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -125725,8 +125824,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Rogue-like"
+                "Rogue-like",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -125770,7 +125869,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3306,
         "createdAt": "2023-05-13T20:53:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -125869,7 +125968,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4724,
         "createdAt": "2022-11-15T20:33:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
@@ -125970,7 +126069,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 543,
         "createdAt": "2024-10-14T14:46:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -126018,8 +126117,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Shooter",
-                "Arena Shooter"
+                "Arena Shooter",
+                "First Person Shooter"
             ],
             "info": []
         },
@@ -126092,7 +126191,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-07-21T04:54:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -126177,7 +126276,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-03-06T16:02:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -126272,7 +126371,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 367,
         "createdAt": "2022-05-04T04:02:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 0,
@@ -126351,7 +126450,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 421,
         "createdAt": "2023-05-09T00:35:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 3,
@@ -126443,7 +126542,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-04-20T15:38:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -126544,7 +126643,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 308,
         "createdAt": "2021-05-18T16:13:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -126592,8 +126691,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Score Attack",
-                "Miscellaneous"
+                "Miscellaneous",
+                "Score Attack"
             ],
             "info": []
         },
@@ -126647,7 +126746,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 816,
         "createdAt": "2021-05-15T17:55:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -126695,8 +126794,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Juggler",
-                "2D Platformer"
+                "2D Platformer",
+                "Juggler"
             ],
             "info": []
         },
@@ -126743,7 +126842,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 517,
         "createdAt": "2023-09-22T01:28:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -126857,13 +126956,13 @@ var data =
         "tier": 1,
         "points": 15,
         "secondaryPoints": 0,
-        "medianPlaytime": 2380,
+        "medianPlaytime": 2381,
         "createdAt": "2022-03-30T01:33:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T19:08:51.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 82,
+        "playersCompleted": 83,
         "playersStarted": 0,
-        "playersTotal": 822,
+        "playersTotal": 823,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -126907,8 +127006,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Action-Platformer"
+                "Action-Platformer",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -126970,7 +127069,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-18T22:47:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -127071,7 +127170,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 243,
         "createdAt": "2022-11-18T14:12:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 0,
@@ -127119,8 +127218,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Movement",
-                "First Person Shooter"
+                "First Person Shooter",
+                "First Person Movement"
             ],
             "info": []
         },
@@ -127164,7 +127263,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4197,
         "createdAt": "2020-01-28T09:27:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 121,
         "playersStarted": 0,
@@ -127262,7 +127361,7 @@ var data =
         "secondaryPoints": 70,
         "medianPlaytime": 14833,
         "createdAt": "2020-12-04T14:05:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 4,
         "playersCompleted": 41,
         "playersStarted": 193,
@@ -127314,10 +127413,10 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Curated",
                 "Has Secondary Objectives",
                 "Has Community Objectives",
-                "Loop Featured"
+                "Loop Featured",
+                "Curated"
             ]
         },
         "gameTags": [
@@ -127372,7 +127471,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-12-04T04:44:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 5,
@@ -127475,7 +127574,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5501,
         "createdAt": "2021-12-27T00:19:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 33,
@@ -127581,7 +127680,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1652,
         "createdAt": "2025-07-30T22:24:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -127688,7 +127787,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 156,
         "createdAt": "2022-05-25T01:02:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 40,
         "playersStarted": 0,
@@ -127781,7 +127880,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 555,
         "createdAt": "2024-10-18T06:35:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -127868,7 +127967,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2733,
         "createdAt": "2021-08-10T23:17:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -127961,7 +128060,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1126,
         "createdAt": "2021-09-29T02:35:49.000Z",
-        "updatedAt": "2026-12-12T06:48:15.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -128049,7 +128148,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4524,
         "createdAt": "2020-01-28T09:34:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 34,
         "playersStarted": 0,
@@ -128143,7 +128242,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 601,
         "createdAt": "2024-06-13T10:42:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -128235,7 +128334,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 249,
         "createdAt": "2021-01-17T21:06:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
@@ -128325,7 +128424,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1209,
         "createdAt": "2024-06-05T16:53:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 6,
@@ -128429,7 +128528,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2604,
         "createdAt": "2025-11-04T18:50:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -128522,7 +128621,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 465,
         "createdAt": "2026-04-17T18:19:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -128609,7 +128708,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 145,
         "createdAt": "2022-05-16T05:54:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -128678,7 +128777,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 831,
         "createdAt": "2025-01-02T09:34:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -128769,7 +128868,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 240,
         "createdAt": "2020-01-28T08:29:17.000Z",
-        "updatedAt": "2026-12-11T10:11:45.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 32,
         "playersStarted": 0,
@@ -128861,7 +128960,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-09-30T16:30:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -128912,8 +129011,8 @@ var data =
                 "Miscellaneous"
             ],
             "info": [
-                "Has Community Objectives",
-                "VR Required"
+                "VR Required",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -128964,7 +129063,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 229,
         "createdAt": "2024-05-27T21:19:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -129060,7 +129159,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 409,
         "createdAt": "2020-01-28T09:04:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 0,
@@ -129159,7 +129258,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-04-02T19:21:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -129252,7 +129351,7 @@ var data =
         "secondaryPoints": 50,
         "medianPlaytime": 10031,
         "createdAt": "2020-01-28T08:57:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 12,
         "playersStarted": 37,
@@ -129300,13 +129399,13 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Twin Stick"
+                "Twin Stick",
+                "Rogue-like"
             ],
             "info": [
+                "Has Secondary Objectives",
                 "Overwhelmingly Positive",
-                "Has Community Objectives",
-                "Has Secondary Objectives"
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -129356,7 +129455,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 553,
         "createdAt": "2024-03-07T01:09:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -129448,11 +129547,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 12969,
         "createdAt": "2023-06-12T20:20:15.000Z",
-        "updatedAt": "2026-12-12T01:01:41.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 193,
         "playersStarted": 0,
-        "playersTotal": 1890,
+        "playersTotal": 1891,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -129499,8 +129598,8 @@ var data =
                 "Action-Adventure"
             ],
             "info": [
-                "Has Community Objectives",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -129554,7 +129653,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1866,
         "createdAt": "2023-07-27T02:02:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -129646,7 +129745,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5508,
         "createdAt": "2022-05-07T21:09:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -129742,7 +129841,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-04-13T11:20:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -129819,7 +129918,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1945,
         "createdAt": "2021-12-28T21:50:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -129867,8 +129966,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Puzzle Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Puzzle Platformer"
             ],
             "info": []
         },
@@ -129906,7 +130005,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1343,
         "createdAt": "2024-09-07T21:57:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -129995,11 +130094,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1158,
         "createdAt": "2020-04-14T17:50:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 51,
         "playersStarted": 0,
-        "playersTotal": 784,
+        "playersTotal": 785,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -130043,9 +130142,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "2D Platformer",
                 "Metroidvania",
-                "Action-Adventure",
-                "2D Platformer"
+                "Action-Adventure"
             ],
             "info": [
                 "Overwhelmingly Positive"
@@ -130096,7 +130195,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2291,
         "createdAt": "2022-12-12T05:49:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -130196,11 +130295,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-02-05T17:48:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 6,
-        "playersTotal": 83,
+        "playersTotal": 84,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -130285,7 +130384,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2191,
         "createdAt": "2023-10-13T02:54:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 9,
@@ -130333,9 +130432,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Autorunner",
                 "Autojumper",
-                "Foddian"
+                "Foddian",
+                "Autorunner"
             ],
             "info": []
         },
@@ -130386,7 +130485,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1294,
         "createdAt": "2023-01-13T06:32:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
@@ -130434,8 +130533,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Horizontal Shoot'em'Up"
+                "Horizontal Shoot'em'Up",
+                "Rogue-like"
             ],
             "info": [
                 "Has Community Objectives"
@@ -130490,7 +130589,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2339,
         "createdAt": "2022-03-04T23:12:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 1,
@@ -130585,7 +130684,7 @@ var data =
         "secondaryPoints": 140,
         "medianPlaytime": 3003,
         "createdAt": "2021-08-08T18:48:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 9,
         "playersCompleted": 39,
         "playersStarted": 123,
@@ -130636,10 +130735,10 @@ var data =
                 "Awkward Movement"
             ],
             "info": [
+                "Curated",
                 "Has Secondary Objectives",
                 "Loop Featured",
-                "Has Community Objectives",
-                "Curated"
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -130690,7 +130789,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 638,
         "createdAt": "2020-01-28T09:08:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -130782,7 +130881,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1819,
         "createdAt": "2020-06-09T18:51:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -130873,7 +130972,7 @@ var data =
         "secondaryPoints": 15,
         "medianPlaytime": 1489,
         "createdAt": "2022-04-09T19:42:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 30,
         "playersStarted": 0,
@@ -130921,17 +131020,17 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Adventure",
-                "Third Person Shooter"
+                "Third Person Shooter",
+                "Action-Adventure"
             ],
             "info": [
-                "Has Community Objectives",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
-            "Action",
             "Adventure",
+            "Action",
             "Co-op",
             "Zombies",
             "Multiplayer",
@@ -130979,7 +131078,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-03-16T07:41:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -131075,7 +131174,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-29T03:22:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -131158,7 +131257,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1010,
         "createdAt": "2024-09-08T20:26:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -131251,7 +131350,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1066,
         "createdAt": "2022-09-03T03:39:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 1,
@@ -131348,7 +131447,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 603,
         "createdAt": "2023-08-18T21:19:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -131452,7 +131551,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-07-30T01:18:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 3,
@@ -131555,7 +131654,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3160,
         "createdAt": "2026-10-12T17:44:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 1,
@@ -131603,9 +131702,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "3D Platformer",
                 "First Person Movement",
-                "Sports"
+                "Sports",
+                "3D Platformer"
             ],
             "info": []
         },
@@ -131658,7 +131757,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 718,
         "createdAt": "2023-09-01T21:28:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -131706,8 +131805,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Shooter",
-                "Boomer Shooter"
+                "Boomer Shooter",
+                "First Person Shooter"
             ],
             "info": []
         },
@@ -131739,7 +131838,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 509,
         "createdAt": "2020-01-28T09:45:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -131813,7 +131912,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 332,
         "createdAt": "2023-11-26T01:18:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -131914,7 +132013,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 259,
         "createdAt": "2025-10-18T06:19:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -132008,7 +132107,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3338,
         "createdAt": "2021-06-26T20:48:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 12,
@@ -132113,7 +132212,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1871,
         "createdAt": "2021-05-18T14:54:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 31,
@@ -132218,7 +132317,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 302,
         "createdAt": "2022-12-27T17:54:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -132310,7 +132409,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 96,
         "createdAt": "2024-01-10T16:36:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -132402,7 +132501,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 832,
         "createdAt": "2024-01-08T13:32:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -132495,7 +132594,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1529,
         "createdAt": "2023-05-13T20:45:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 5,
@@ -132582,7 +132681,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 382,
         "createdAt": "2024-07-21T04:00:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -132680,7 +132779,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-08-10T21:22:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -132772,7 +132871,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 807,
         "createdAt": "2023-06-21T17:25:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -132875,7 +132974,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 829,
         "createdAt": "2022-07-14T11:55:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -132976,7 +133075,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 433,
         "createdAt": "2022-08-28T21:06:10.000Z",
-        "updatedAt": "2026-12-11T22:31:16.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -133068,7 +133167,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 420,
         "createdAt": "2021-11-15T20:34:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 54,
         "playersStarted": 0,
@@ -133165,7 +133264,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1445,
         "createdAt": "2024-08-27T00:02:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 12,
@@ -133272,7 +133371,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 612,
         "createdAt": "2023-06-16T06:34:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 4,
@@ -133376,7 +133475,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-01-03T02:43:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -133470,7 +133569,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-03-29T02:49:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -133564,7 +133663,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 632,
         "createdAt": "2022-11-10T22:07:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -133656,7 +133755,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1432,
         "createdAt": "2022-07-07T11:20:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 8,
@@ -133744,13 +133843,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 126,
+        "medianPlaytime": 127,
         "createdAt": "2022-03-26T01:52:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T19:08:51.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 30,
+        "playersCompleted": 31,
         "playersStarted": 0,
-        "playersTotal": 134,
+        "playersTotal": 135,
         "priceData": {
             "USD": {
                 "initial": 99,
@@ -133836,7 +133935,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1961,
         "createdAt": "2024-04-26T02:36:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -133929,7 +134028,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 370,
         "createdAt": "2022-12-07T22:16:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -134021,11 +134120,11 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 750,
         "createdAt": "2020-01-28T08:23:01.000Z",
-        "updatedAt": "2026-12-12T06:48:14.000Z",
+        "updatedAt": "2026-12-13T00:41:54.000Z",
         "playersOvercompleted": 75,
         "playersCompleted": 584,
         "playersStarted": 0,
-        "playersTotal": 1447,
+        "playersTotal": 1448,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -134072,10 +134171,10 @@ var data =
                 "Reflex/Reaction"
             ],
             "info": [
-                "Overwhelmingly Positive",
-                "Has Community Objectives",
                 "Has Secondary Objectives",
-                "Curated"
+                "Curated",
+                "Overwhelmingly Positive",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -134118,7 +134217,7 @@ var data =
         "secondaryPoints": 30,
         "medianPlaytime": 2578,
         "createdAt": "2021-09-24T06:36:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 4,
         "playersCompleted": 23,
         "playersStarted": 3,
@@ -134213,7 +134312,7 @@ var data =
         "secondaryPoints": 20,
         "medianPlaytime": 1113,
         "createdAt": "2022-07-22T01:18:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -134310,7 +134409,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2863,
         "createdAt": "2020-01-28T09:34:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 37,
         "playersStarted": 4,
@@ -134407,7 +134506,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 284,
         "createdAt": "2025-11-19T17:21:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -134505,7 +134604,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 427,
         "createdAt": "2022-08-09T16:47:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 3,
@@ -134614,7 +134713,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1342,
         "createdAt": "2024-03-24T02:38:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -134722,7 +134821,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 700,
         "createdAt": "2020-01-28T09:07:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -134798,7 +134897,7 @@ var data =
         "secondaryPoints": 20,
         "medianPlaytime": 1804,
         "createdAt": "2021-10-25T00:33:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 12,
         "playersStarted": 1,
@@ -134891,7 +134990,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1299,
         "createdAt": "2021-08-08T17:42:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 31,
         "playersStarted": 18,
@@ -134943,8 +135042,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Curated",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Curated"
             ]
         },
         "gameTags": [
@@ -134997,11 +135096,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5506,
         "createdAt": "2020-01-28T06:33:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 94,
         "playersStarted": 339,
-        "playersTotal": 2029,
+        "playersTotal": 2030,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -135048,8 +135147,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
-                "Loop Featured"
+                "Loop Featured",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -135093,11 +135192,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1517,
         "createdAt": "2026-04-02T04:11:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 10,
-        "playersTotal": 71,
+        "playersTotal": 72,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -135164,7 +135263,8 @@ var data =
             "Gore",
             "Indie",
             "Violent",
-            "Psychological Horror"
+            "Psychological Horror",
+            "Multiplayer"
         ],
         "languages": {
             "english": "IS",
@@ -135203,7 +135303,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4220,
         "createdAt": "2022-01-13T21:35:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 17,
@@ -135307,7 +135407,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 961,
         "createdAt": "2022-07-21T02:08:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 5,
@@ -135403,7 +135503,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2441,
         "createdAt": "2022-02-24T00:24:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 1,
@@ -135502,7 +135602,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 639,
         "createdAt": "2022-07-28T12:26:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 1,
@@ -135597,7 +135697,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 768,
         "createdAt": "2023-09-12T20:20:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -135681,7 +135781,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 313,
         "createdAt": "2023-05-22T04:45:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T18:25:48.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -135758,7 +135858,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 705,
         "createdAt": "2020-01-28T09:17:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 41,
         "playersStarted": 0,
@@ -135842,7 +135942,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-03-02T18:18:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 5,
@@ -135890,8 +135990,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Puzzle Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Puzzle Platformer"
             ],
             "info": []
         },
@@ -135935,7 +136035,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-08-19T16:48:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 6,
@@ -136036,7 +136136,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7849,
         "createdAt": "2026-01-07T01:05:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 3,
@@ -136130,7 +136230,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1825,
         "createdAt": "2022-08-01T16:37:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -136207,7 +136307,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 260,
         "createdAt": "2024-11-25T09:11:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -136255,8 +136355,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "3D Platformer",
-                "Marble"
+                "Marble",
+                "3D Platformer"
             ],
             "info": []
         },
@@ -136299,7 +136399,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 12883,
         "createdAt": "2020-01-28T09:30:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 22,
@@ -136393,7 +136493,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1163,
         "createdAt": "2024-10-14T23:59:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -136444,8 +136544,8 @@ var data =
                 "3D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
-                "Animal Protagonist"
+                "Animal Protagonist",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -136494,7 +136594,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1618,
         "createdAt": "2024-07-21T05:25:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -136542,9 +136642,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Movement",
                 "Puzzle Platformer",
-                "First Person Shooter"
+                "First Person Shooter",
+                "First Person Movement"
             ],
             "info": []
         },
@@ -136587,7 +136687,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 254,
         "createdAt": "2024-07-28T19:39:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -136671,7 +136771,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 492,
         "createdAt": "2026-01-15T09:46:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -136719,8 +136819,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Marble",
-                "2D Platformer"
+                "2D Platformer",
+                "Marble"
             ],
             "info": []
         },
@@ -136757,7 +136857,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1764,
         "createdAt": "2022-07-09T11:13:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -136841,7 +136941,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1119,
         "createdAt": "2020-01-28T08:09:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 218,
         "playersStarted": 40,
@@ -136950,7 +137050,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 708,
         "createdAt": "2021-08-11T19:19:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
@@ -137055,7 +137155,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 988,
         "createdAt": "2024-02-29T21:42:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 114,
@@ -137163,7 +137263,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 645,
         "createdAt": "2022-01-10T20:57:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 147,
         "playersStarted": 0,
@@ -137269,7 +137369,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 654,
         "createdAt": "2024-05-19T20:53:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -137360,7 +137460,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 652,
         "createdAt": "2025-01-19T04:46:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -137403,9 +137503,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Reflex/Reaction",
                 "Sports",
-                "Autorunner"
+                "Autorunner",
+                "Reflex/Reaction"
             ],
             "info": []
         },
@@ -137433,7 +137533,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1766,
         "createdAt": "2022-04-01T19:16:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 38,
         "playersStarted": 0,
@@ -137539,7 +137639,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1280,
         "createdAt": "2026-05-03T15:37:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -137618,7 +137718,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 186,
         "createdAt": "2025-09-03T14:03:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -137726,7 +137826,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 566,
         "createdAt": "2020-01-28T09:15:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 36,
         "playersStarted": 0,
@@ -137774,8 +137874,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Puzzle Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Puzzle Platformer"
             ],
             "info": []
         },
@@ -137817,7 +137917,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1537,
         "createdAt": "2025-12-26T20:12:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 5,
@@ -137865,9 +137965,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Autorunner",
                 "2D Platformer",
-                "Turn-Based"
+                "Turn-Based",
+                "Autorunner"
             ],
             "info": []
         },
@@ -137912,7 +138012,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1695,
         "createdAt": "2025-07-27T05:39:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 39,
         "playersStarted": 0,
@@ -138010,7 +138110,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 518,
         "createdAt": "2024-08-18T20:29:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
@@ -138058,8 +138158,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Avoid'em'Up",
-                "Rogue-like"
+                "Rogue-like",
+                "Avoid'em'Up"
             ],
             "info": [
                 "Has Community Objectives"
@@ -138116,7 +138216,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 30896,
         "createdAt": "2023-11-10T05:17:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -138223,7 +138323,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 415,
         "createdAt": "2022-08-05T11:39:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -138326,11 +138426,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2495,
         "createdAt": "2026-11-20T18:34:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 30,
+        "playersTotal": 31,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -138420,7 +138520,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 605,
         "createdAt": "2021-10-24T23:47:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -138504,7 +138604,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1684,
         "createdAt": "2023-10-30T00:49:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -138599,7 +138699,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5246,
         "createdAt": "2024-11-27T08:18:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 14,
@@ -138690,7 +138790,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1362,
         "createdAt": "2022-03-21T01:35:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 0,
@@ -138792,7 +138892,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 424,
         "createdAt": "2020-06-09T18:29:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -138886,7 +138986,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-07-24T01:15:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 24,
@@ -138937,10 +139037,10 @@ var data =
                 "Traditional Rogue-like"
             ],
             "info": [
+                "Curated",
                 "Has Community Objectives",
                 "Has Secondary Objectives",
-                "Uncleared",
-                "Curated"
+                "Uncleared"
             ]
         },
         "gameTags": [
@@ -138988,7 +139088,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1449,
         "createdAt": "2023-08-11T19:19:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 9,
@@ -139088,7 +139188,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5373,
         "createdAt": "2022-04-22T03:29:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 7,
@@ -139180,7 +139280,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 540,
         "createdAt": "2024-03-24T04:57:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -139272,7 +139372,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 711,
         "createdAt": "2024-01-12T12:39:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 30,
         "playersStarted": 0,
@@ -139364,7 +139464,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1145,
         "createdAt": "2024-01-22T11:02:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -139456,7 +139556,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 917,
         "createdAt": "2024-01-20T15:55:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T21:14:17.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -139550,7 +139650,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 582,
         "createdAt": "2026-04-01T03:49:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -139642,7 +139742,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1804,
         "createdAt": "2023-05-13T18:46:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 15,
@@ -139743,7 +139843,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 651,
         "createdAt": "2021-09-25T21:35:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -139848,7 +139948,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2066,
         "createdAt": "2023-04-09T20:06:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 5,
@@ -139949,7 +140049,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-04-16T22:54:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -140045,7 +140145,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 985,
         "createdAt": "2022-07-24T01:59:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 1,
@@ -140093,8 +140193,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
-                "Rogue-like"
+                "Rogue-like",
+                "Twin Stick"
             ],
             "info": []
         },
@@ -140149,7 +140249,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2020-01-28T08:43:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -140232,7 +140332,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-14T05:51:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -140335,7 +140435,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-01-18T13:49:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -140431,7 +140531,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-07T08:32:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -140479,9 +140579,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Score Attack",
                 "Traditional Rogue-like",
-                "Stealth",
-                "Score Attack"
+                "Stealth"
             ],
             "info": [
                 "Uncleared"
@@ -140542,7 +140642,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4252,
         "createdAt": "2024-11-27T06:46:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 21,
@@ -140633,7 +140733,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 235,
         "createdAt": "2020-01-28T09:44:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T00:41:55.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 0,
@@ -140708,7 +140808,7 @@ var data =
         "secondaryPoints": 60,
         "medianPlaytime": 9718,
         "createdAt": "2021-09-02T00:55:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 134,
@@ -140760,10 +140860,10 @@ var data =
                 "Arcade Puzzler"
             ],
             "info": [
-                "Has Community Objectives",
-                "Loop Featured",
                 "Has Secondary Objectives",
-                "Curated"
+                "Curated",
+                "Has Community Objectives",
+                "Loop Featured"
             ]
         },
         "gameTags": [
@@ -140816,7 +140916,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-05-26T01:58:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 26,
@@ -140920,7 +141020,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 8651,
         "createdAt": "2025-08-19T05:58:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 25,
@@ -141022,7 +141122,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 797,
         "createdAt": "2021-12-27T00:34:41.000Z",
-        "updatedAt": "2026-12-12T06:48:15.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -141070,8 +141170,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "Foddian"
+                "Foddian",
+                "Awkward Movement"
             ],
             "info": []
         },
@@ -141122,7 +141222,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 195,
         "createdAt": "2023-02-11T05:52:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -141203,7 +141303,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2533,
         "createdAt": "2022-08-01T19:59:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -141306,7 +141406,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2260,
         "createdAt": "2021-11-30T20:42:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 87,
@@ -141394,7 +141494,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 313,
         "createdAt": "2023-10-25T00:02:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -141442,8 +141542,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Puzzle Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Puzzle Platformer"
             ],
             "info": []
         },
@@ -141492,11 +141592,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 6426,
         "createdAt": "2023-04-12T21:23:46.000Z",
-        "updatedAt": "2026-12-12T06:48:13.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 187,
         "playersStarted": 51,
-        "playersTotal": 1131,
+        "playersTotal": 1132,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -141589,11 +141689,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 47063,
         "createdAt": "2026-11-08T01:54:21.000Z",
-        "updatedAt": "2026-12-11T17:37:28.000Z",
+        "updatedAt": "2026-12-12T20:53:40.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 36,
-        "playersTotal": 376,
+        "playersTotal": 379,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -141641,8 +141741,8 @@ var data =
                 "Twin Stick"
             ],
             "info": [
-                "Overwhelmingly Positive",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -141686,7 +141786,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 371,
         "createdAt": "2025-07-05T04:12:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -141781,7 +141881,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-10-18T13:03:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -141829,8 +141929,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Horror",
-                "Awkward Movement"
+                "Awkward Movement",
+                "Horror"
             ],
             "info": []
         },
@@ -141879,7 +141979,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3726,
         "createdAt": "2023-12-26T14:43:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 5,
@@ -141983,7 +142083,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 500,
         "createdAt": "2025-07-27T08:19:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -142077,7 +142177,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 756,
         "createdAt": "2026-10-26T14:03:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -142170,7 +142270,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1031,
         "createdAt": "2024-01-03T19:14:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -142266,7 +142366,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1893,
         "createdAt": "2024-06-09T21:48:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -142362,7 +142462,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 497,
         "createdAt": "2026-10-19T21:33:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -142413,8 +142513,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
-                "Animal Protagonist"
+                "Animal Protagonist",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -142485,7 +142585,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7049,
         "createdAt": "2024-09-07T22:11:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -142582,7 +142682,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 11007,
         "createdAt": "2020-01-28T09:36:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 39,
         "playersStarted": 175,
@@ -142633,9 +142733,9 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
                 "Loop Featured",
-                "Curated"
+                "Curated",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -142678,7 +142778,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-06-15T00:19:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -142772,11 +142872,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4716,
         "createdAt": "2023-05-13T21:09:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 34,
         "playersStarted": 3,
-        "playersTotal": 307,
+        "playersTotal": 309,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -142873,11 +142973,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2849,
         "createdAt": "2023-11-10T05:19:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 0,
-        "playersTotal": 222,
+        "playersTotal": 223,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -142977,7 +143077,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 576,
         "createdAt": "2026-03-02T02:20:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -143071,7 +143171,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4136,
         "createdAt": "2025-08-16T17:22:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 18,
@@ -143119,8 +143219,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Souls-like",
-                "Action-Adventure"
+                "Action-Adventure",
+                "Souls-like"
             ],
             "info": []
         },
@@ -143174,7 +143274,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 258,
         "createdAt": "2024-07-27T04:42:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -143267,7 +143367,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-09-20T14:14:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 3,
@@ -143360,7 +143460,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3147,
         "createdAt": "2025-09-28T04:20:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -143468,7 +143568,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-02-12T18:34:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -143560,7 +143660,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 656,
         "createdAt": "2020-01-28T09:05:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 39,
         "playersStarted": 0,
@@ -143659,7 +143759,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 692,
         "createdAt": "2025-08-15T00:33:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -143707,8 +143807,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "3D Platformer",
-                "Puzzle Platformer"
+                "Puzzle Platformer",
+                "3D Platformer"
             ],
             "info": []
         },
@@ -143761,7 +143861,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4363,
         "createdAt": "2024-02-29T22:17:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -143809,8 +143909,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Turn-Based",
-                "Rogue-like"
+                "Rogue-like",
+                "Turn-Based"
             ],
             "info": []
         },
@@ -143863,7 +143963,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 917,
         "createdAt": "2025-06-17T18:41:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -143949,7 +144049,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 880,
         "createdAt": "2023-02-07T22:27:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -144035,7 +144135,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 268,
         "createdAt": "2025-09-29T19:56:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -144083,8 +144183,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Puzzle Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Puzzle Platformer"
             ],
             "info": []
         },
@@ -144124,7 +144224,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1415,
         "createdAt": "2024-07-18T02:37:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -144207,7 +144307,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1179,
         "createdAt": "2020-01-28T09:11:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 148,
         "playersStarted": 0,
@@ -144255,9 +144355,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Metroidvania",
                 "2D Platformer",
-                "Action-Platformer"
+                "Action-Platformer",
+                "Metroidvania"
             ],
             "info": [
                 "Has Community Objectives"
@@ -144313,7 +144413,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1346,
         "createdAt": "2020-02-22T20:15:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -144412,7 +144512,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 350,
         "createdAt": "2021-10-24T23:53:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -144495,7 +144595,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 372,
         "createdAt": "2023-03-30T00:23:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -144591,7 +144691,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 385,
         "createdAt": "2024-03-20T02:18:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -144676,7 +144776,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-08-15T00:47:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 5,
@@ -144777,7 +144877,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 479,
         "createdAt": "2026-12-10T02:57:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -144862,7 +144962,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 252,
         "createdAt": "2026-05-24T20:51:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -144964,7 +145064,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 569,
         "createdAt": "2022-12-24T14:43:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -145039,7 +145139,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-09-03T00:18:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -145144,7 +145244,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1244,
         "createdAt": "2020-01-28T09:22:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 15,
@@ -145226,7 +145326,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2604,
         "createdAt": "2022-04-17T01:51:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
@@ -145328,7 +145428,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1727,
         "createdAt": "2023-01-09T05:37:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 0,
@@ -145398,8 +145498,8 @@ var data =
             "Hack and Slash",
             "Action RPG",
             "Robots",
-            "Female Protagonist",
             "Story Rich",
+            "Female Protagonist",
             "Co-op"
         ],
         "languages": {
@@ -145433,7 +145533,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 953,
         "createdAt": "2020-01-28T08:51:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T20:53:41.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 60,
         "playersStarted": 0,
@@ -145527,7 +145627,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 416,
         "createdAt": "2022-09-04T10:18:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -145619,7 +145719,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1856,
         "createdAt": "2022-04-30T05:58:04.000Z",
-        "updatedAt": "2026-12-12T06:48:14.000Z",
+        "updatedAt": "2026-12-13T03:42:26.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 306,
         "playersStarted": 0,
@@ -145725,7 +145825,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4809,
         "createdAt": "2020-06-09T19:47:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -145822,7 +145922,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2072,
         "createdAt": "2022-12-03T23:55:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 33,
         "playersStarted": 5,
@@ -145873,8 +145973,8 @@ var data =
                 "Puzzle"
             ],
             "info": [
-                "Has Community Objectives",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -145907,7 +146007,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2673,
         "createdAt": "2020-01-28T08:40:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 29,
         "playersStarted": 3,
@@ -146002,7 +146102,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2676,
         "createdAt": "2020-04-14T11:36:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
@@ -146102,11 +146202,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 758,
         "createdAt": "2020-01-28T08:50:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 48,
         "playersStarted": 0,
-        "playersTotal": 343,
+        "playersTotal": 344,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -146208,7 +146308,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 13593,
         "createdAt": "2024-02-07T03:40:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 80,
@@ -146317,7 +146417,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 252,
         "createdAt": "2022-07-09T19:29:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -146404,7 +146504,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4488,
         "createdAt": "2020-01-28T09:54:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 54,
@@ -146515,7 +146615,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 409,
         "createdAt": "2024-10-17T23:13:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -146612,7 +146712,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 321,
         "createdAt": "2020-01-28T09:13:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -146693,7 +146793,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 852,
         "createdAt": "2023-01-05T09:09:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 56,
         "playersStarted": 0,
@@ -146741,8 +146841,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Adventure",
-                "Souls-like"
+                "Souls-like",
+                "Action-Adventure"
             ],
             "info": []
         },
@@ -146795,7 +146895,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-06-19T17:02:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -146843,8 +146943,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "Miscellaneous"
+                "Miscellaneous",
+                "Awkward Movement"
             ],
             "info": []
         },
@@ -146882,7 +146982,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 417,
         "createdAt": "2022-10-11T22:03:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -146974,7 +147074,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-01-19T03:48:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -147088,7 +147188,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 326,
         "createdAt": "2024-04-14T16:35:48.000Z",
-        "updatedAt": "2026-12-12T06:48:14.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -147175,7 +147275,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 856,
         "createdAt": "2022-06-07T03:11:15.000Z",
-        "updatedAt": "2026-12-12T06:48:15.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -147223,8 +147323,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "Foddian"
+                "Foddian",
+                "Awkward Movement"
             ],
             "info": [
                 "Mouse Focused"
@@ -147260,7 +147360,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 631,
         "createdAt": "2020-06-09T19:37:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -147344,7 +147444,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1884,
         "createdAt": "2020-01-28T09:23:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 3,
@@ -147429,7 +147529,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1085,
         "createdAt": "2024-08-25T22:10:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -147528,11 +147628,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1203,
         "createdAt": "2020-01-28T08:38:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 84,
         "playersStarted": 14,
-        "playersTotal": 1301,
+        "playersTotal": 1302,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -147626,7 +147726,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 13203,
         "createdAt": "2021-10-24T18:05:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 8,
@@ -147721,7 +147821,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7125,
         "createdAt": "2021-09-11T08:05:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 1,
@@ -147811,7 +147911,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5467,
         "createdAt": "2020-06-21T07:54:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 1,
@@ -147894,7 +147994,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 233,
         "createdAt": "2021-09-24T06:14:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -147984,7 +148084,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 127,
         "createdAt": "2024-12-13T03:02:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -148075,7 +148175,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 531,
         "createdAt": "2023-12-08T00:23:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -148170,11 +148270,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1394,
         "createdAt": "2023-12-18T15:45:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
-        "playersTotal": 175,
+        "playersTotal": 176,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -148218,8 +148318,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Puzzle Platformer"
+                "Puzzle Platformer",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -148273,7 +148373,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1597,
         "createdAt": "2020-01-28T10:02:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T20:53:41.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 12,
@@ -148381,7 +148481,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 615,
         "createdAt": "2024-04-29T17:50:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -148429,8 +148529,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Twin Stick"
+                "Twin Stick",
+                "Rogue-like"
             ],
             "info": []
         },
@@ -148475,7 +148575,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1168,
         "createdAt": "2022-07-30T00:56:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 0,
@@ -148558,7 +148658,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 762,
         "createdAt": "2022-07-23T05:09:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 31,
         "playersStarted": 0,
@@ -148645,7 +148745,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 684,
         "createdAt": "2022-12-08T01:16:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 14,
@@ -148696,9 +148796,9 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Overwhelmingly Positive",
                 "Has Community Objectives",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -148736,11 +148836,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-10-09T07:37:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 12,
-        "playersTotal": 141,
+        "playersTotal": 142,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -148833,11 +148933,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 731,
         "createdAt": "2022-08-19T01:38:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 24,
+        "playersCompleted": 25,
         "playersStarted": 19,
-        "playersTotal": 178,
+        "playersTotal": 180,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -148923,7 +149023,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1566,
         "createdAt": "2026-11-16T09:14:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -149020,7 +149120,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 145,
         "createdAt": "2026-01-10T06:14:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 6,
@@ -149117,7 +149217,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 159,
         "createdAt": "2024-01-18T05:59:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 4,
@@ -149206,11 +149306,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3903,
         "createdAt": "2023-01-12T07:04:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 21,
-        "playersTotal": 126,
+        "playersTotal": 128,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -149303,7 +149403,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1377,
         "createdAt": "2023-02-14T00:13:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 7,
@@ -149388,11 +149488,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2921,
         "createdAt": "2023-04-14T22:43:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 13,
-        "playersTotal": 89,
+        "playersTotal": 91,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -149439,9 +149539,9 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Female Protagonist",
                 "Overwhelmingly Positive",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -149481,7 +149581,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3864,
         "createdAt": "2025-12-16T17:59:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 12,
@@ -149532,8 +149632,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Has Community Objectives",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -149571,13 +149671,13 @@ var data =
         "tier": 3,
         "points": 40,
         "secondaryPoints": 0,
-        "medianPlaytime": 669,
+        "medianPlaytime": 683,
         "createdAt": "2023-01-08T21:57:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 21,
+        "playersCompleted": 22,
         "playersStarted": 9,
-        "playersTotal": 99,
+        "playersTotal": 100,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -149624,8 +149724,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Female Protagonist",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -149660,11 +149760,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2154,
         "createdAt": "2023-06-27T00:26:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 27,
-        "playersTotal": 141,
+        "playersTotal": 142,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -149751,7 +149851,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 734,
         "createdAt": "2025-09-08T21:54:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -149846,7 +149946,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 316,
         "createdAt": "2025-12-15T23:42:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 7,
@@ -149944,11 +150044,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1482,
         "createdAt": "2023-11-20T03:51:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 12,
-        "playersTotal": 84,
+        "playersTotal": 85,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -150031,11 +150131,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1034,
         "createdAt": "2022-12-17T23:53:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 15,
-        "playersTotal": 94,
+        "playersTotal": 95,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -150082,8 +150182,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Has Community Objectives",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -150119,11 +150219,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 739,
         "createdAt": "2023-04-01T08:05:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 5,
-        "playersTotal": 124,
+        "playersTotal": 125,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -150170,9 +150270,9 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Has Community Objectives",
                 "Overwhelmingly Positive",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -150215,7 +150315,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 535,
         "createdAt": "2024-01-05T01:14:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -150263,8 +150363,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Tower Defense"
+                "Tower Defense",
+                "Rogue-like"
             ],
             "info": []
         },
@@ -150316,7 +150416,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 34099,
         "createdAt": "2025-08-28T07:22:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 14,
@@ -150364,8 +150464,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Marble",
-                "Mini-Games"
+                "Mini-Games",
+                "Marble"
             ],
             "info": []
         },
@@ -150409,7 +150509,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4786,
         "createdAt": "2020-06-09T19:24:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 18,
@@ -150460,8 +150560,8 @@ var data =
                 "Action-Platformer"
             ],
             "info": [
-                "Overwhelmingly Positive",
-                "Curated"
+                "Curated",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -150504,7 +150604,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 575,
         "createdAt": "2021-09-24T06:03:20.000Z",
-        "updatedAt": "2026-12-12T06:48:14.000Z",
+        "updatedAt": "2026-12-12T18:25:47.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 2,
@@ -150547,8 +150647,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Reflex/Reaction",
-                "Score Attack"
+                "Score Attack",
+                "Reflex/Reaction"
             ],
             "info": []
         },
@@ -150578,7 +150678,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-03-13T23:27:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 10,
@@ -150680,7 +150780,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 164769,
         "createdAt": "2023-03-14T12:35:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 25,
@@ -150731,8 +150831,8 @@ var data =
                 "Racing"
             ],
             "info": [
-                "Has Community Objectives",
-                "Loop Featured"
+                "Loop Featured",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -150781,7 +150881,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1666,
         "createdAt": "2023-03-05T19:56:28.000Z",
-        "updatedAt": "2026-12-11T13:02:15.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 6,
@@ -150888,7 +150988,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2447,
         "createdAt": "2023-03-08T00:55:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 5,
@@ -150988,7 +151088,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1515,
         "createdAt": "2022-07-13T21:32:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 8,
@@ -151039,8 +151139,8 @@ var data =
                 "Racing"
             ],
             "info": [
-                "Has Community Objectives",
-                "Curated"
+                "Curated",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -151102,7 +151202,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-08-29T07:21:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 7,
@@ -151205,7 +151305,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 200,
         "createdAt": "2022-03-26T22:50:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 37,
         "playersStarted": 0,
@@ -151287,7 +151387,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 330,
         "createdAt": "2022-04-26T11:04:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -151335,8 +151435,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Metroidvania",
-                "2D Platformer"
+                "2D Platformer",
+                "Metroidvania"
             ],
             "info": []
         },
@@ -151380,7 +151480,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 689,
         "createdAt": "2024-11-17T10:48:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -151483,7 +151583,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7688,
         "createdAt": "2025-02-26T07:45:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 11,
@@ -151531,9 +151631,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Arena Shooter",
                 "Horror",
-                "First Person Shooter",
-                "Arena Shooter"
+                "First Person Shooter"
             ],
             "info": []
         },
@@ -151587,7 +151687,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 705,
         "createdAt": "2026-09-25T19:15:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -151635,8 +151735,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Horizontal Shoot'em'Up"
+                "Horizontal Shoot'em'Up",
+                "Rogue-like"
             ],
             "info": []
         },
@@ -151680,11 +151780,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2385,
         "createdAt": "2022-05-18T16:54:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 3,
-        "playersTotal": 82,
+        "playersTotal": 83,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -151766,7 +151866,7 @@ var data =
         "secondaryPoints": 30,
         "medianPlaytime": 4553,
         "createdAt": "2022-02-05T23:51:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 29,
         "playersStarted": 28,
@@ -151869,7 +151969,7 @@ var data =
         "secondaryPoints": 300,
         "medianPlaytime": 13084,
         "createdAt": "2022-02-05T23:47:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 27,
         "playersStarted": 26,
@@ -151917,9 +152017,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
                 "Racing",
-                "Sports"
+                "Sports",
+                "2D Platformer"
             ],
             "info": [
                 "Has Community Objectives",
@@ -151977,7 +152077,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 571,
         "createdAt": "2020-06-09T18:41:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -152072,7 +152172,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1386,
         "createdAt": "2022-02-14T06:48:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -152120,9 +152220,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Sports",
                 "2D Platformer",
-                "Racing"
+                "Racing",
+                "Sports"
             ],
             "info": []
         },
@@ -152163,7 +152263,7 @@ var data =
         "secondaryPoints": 100,
         "medianPlaytime": 55630,
         "createdAt": "2022-03-24T18:58:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 9,
         "playersStarted": 56,
@@ -152264,11 +152364,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1286,
         "createdAt": "2021-10-24T17:28:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 60,
         "playersStarted": 0,
-        "playersTotal": 495,
+        "playersTotal": 496,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -152312,8 +152412,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Score Attack",
-                "Arcade Puzzler"
+                "Arcade Puzzler",
+                "Score Attack"
             ],
             "info": [
                 "Has Community Objectives"
@@ -152378,7 +152478,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1488,
         "createdAt": "2025-08-27T20:23:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -152426,10 +152526,10 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Boss Rush",
                 "Rogue-like",
                 "Hack & Slash",
-                "Metroidvania",
-                "Boss Rush"
+                "Metroidvania"
             ],
             "info": [
                 "Has Community Objectives",
@@ -152484,7 +152584,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 484,
         "createdAt": "2023-05-13T18:00:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 49,
         "playersStarted": 0,
@@ -152589,7 +152689,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-07-22T22:52:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -152687,7 +152787,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 179,
         "createdAt": "2026-11-30T09:26:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -152735,8 +152835,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Tower Defense",
-                "Arcade Puzzler"
+                "Arcade Puzzler",
+                "Tower Defense"
             ],
             "info": [
                 "Mouse Focused",
@@ -152773,7 +152873,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2335,
         "createdAt": "2021-09-25T21:48:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -152821,8 +152921,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Miscellaneous",
-                "Rogue-like"
+                "Rogue-like",
+                "Miscellaneous"
             ],
             "info": []
         },
@@ -152855,7 +152955,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1325,
         "createdAt": "2023-04-14T03:13:47.000Z",
-        "updatedAt": "2026-12-11T14:53:26.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 212,
         "playersStarted": 0,
@@ -152903,9 +153003,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Souls-like",
                 "Metroidvania",
-                "Action-Adventure"
+                "Action-Adventure",
+                "Souls-like"
             ],
             "info": [
                 "Animal Protagonist"
@@ -152977,7 +153077,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1626,
         "createdAt": "2024-05-20T03:36:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -153076,7 +153176,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 1037,
         "createdAt": "2024-01-08T13:03:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -153168,7 +153268,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-01-23T14:24:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -153263,7 +153363,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 643,
         "createdAt": "2023-09-13T22:47:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -153314,8 +153414,8 @@ var data =
                 "Puzzle"
             ],
             "info": [
-                "Has Community Objectives",
-                "Curated"
+                "Curated",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -153348,7 +153448,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 484,
         "createdAt": "2021-08-10T15:49:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 9,
@@ -153396,9 +153496,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
                 "Boss Rush",
-                "Action-Adventure"
+                "Action-Adventure",
+                "Action-Platformer"
             ],
             "info": []
         },
@@ -153442,7 +153542,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 897,
         "createdAt": "2024-04-13T17:58:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -153490,8 +153590,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Miscellaneous",
-                "Twin Stick"
+                "Twin Stick",
+                "Miscellaneous"
             ],
             "info": []
         },
@@ -153543,7 +153643,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1612,
         "createdAt": "2020-06-09T18:59:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T00:41:54.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 19,
@@ -153633,7 +153733,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-30T18:39:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -153717,7 +153817,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 934,
         "createdAt": "2020-06-09T18:56:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -153809,7 +153909,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 882,
         "createdAt": "2022-06-01T09:51:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -153858,8 +153958,8 @@ var data =
         "CETags": {
             "genre": [
                 "Action-Platformer",
-                "Run & Gun",
-                "Avoidance"
+                "Avoidance",
+                "Run & Gun"
             ],
             "info": []
         },
@@ -153903,7 +154003,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 12565,
         "createdAt": "2024-12-17T08:51:03.000Z",
-        "updatedAt": "2026-12-12T02:45:18.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 4,
@@ -154004,7 +154104,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 556,
         "createdAt": "2023-11-10T05:14:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 6,
@@ -154114,7 +154214,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-07-12T05:14:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -154211,7 +154311,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-09-08T22:04:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
@@ -154319,7 +154419,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2184,
         "createdAt": "2023-05-06T14:41:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
@@ -154408,7 +154508,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1084,
         "createdAt": "2020-03-20T09:48:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
@@ -154502,7 +154602,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1270,
         "createdAt": "2023-03-23T09:53:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -154586,7 +154686,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1682,
         "createdAt": "2020-01-28T09:31:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 1,
@@ -154674,7 +154774,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-06-16T21:58:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -154773,7 +154873,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-17T17:37:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -154871,7 +154971,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 672,
         "createdAt": "2025-12-16T06:31:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
@@ -154973,7 +155073,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3251,
         "createdAt": "2020-06-09T20:23:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -155080,9 +155180,9 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 327,
         "createdAt": "2026-04-12T18:48:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 7,
+        "playersCompleted": 8,
         "playersStarted": 0,
         "playersTotal": 11,
         "priceData": {
@@ -155176,7 +155276,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3168,
         "createdAt": "2022-04-25T20:19:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 0,
@@ -155224,8 +155324,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Puzzle",
-                "Multitasking"
+                "Multitasking",
+                "Puzzle"
             ],
             "info": []
         },
@@ -155283,7 +155383,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1026,
         "createdAt": "2022-09-26T23:52:11.000Z",
-        "updatedAt": "2026-12-11T17:50:56.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
@@ -155380,7 +155480,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1357,
         "createdAt": "2021-12-02T02:30:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -155450,8 +155550,8 @@ var data =
             "Atmospheric",
             "Action-Adventure",
             "Puzzle Platformer",
-            "Online Co-Op",
             "Controller",
+            "Online Co-Op",
             "Indie",
             "2D"
         ],
@@ -155478,7 +155578,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2490,
         "createdAt": "2021-10-19T00:56:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -155579,7 +155679,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 400,
         "createdAt": "2022-04-19T20:15:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 103,
         "playersStarted": 0,
@@ -155686,7 +155786,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 790,
         "createdAt": "2020-01-28T08:19:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -155771,7 +155871,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 951,
         "createdAt": "2025-08-19T04:32:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -155874,7 +155974,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 664,
         "createdAt": "2024-07-28T19:58:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T18:25:47.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
@@ -155922,8 +156022,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Sports",
-                "Racing"
+                "Racing",
+                "Sports"
             ],
             "info": []
         },
@@ -155962,7 +156062,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 559,
         "createdAt": "2024-09-07T17:37:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -156010,8 +156110,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Sports",
-                "Racing"
+                "Racing",
+                "Sports"
             ],
             "info": []
         },
@@ -156050,7 +156150,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-08-19T02:41:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -156154,7 +156254,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 550,
         "createdAt": "2022-10-11T03:03:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -156249,7 +156349,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5038,
         "createdAt": "2021-01-17T22:24:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -156342,7 +156442,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1076,
         "createdAt": "2020-01-28T08:32:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -156448,7 +156548,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 661,
         "createdAt": "2024-08-31T07:23:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -156552,7 +156652,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 259,
         "createdAt": "2025-10-24T15:07:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -156600,9 +156700,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Awkward Movement",
                 "Metroidvania",
-                "2D Platformer",
-                "Awkward Movement"
+                "2D Platformer"
             ],
             "info": []
         },
@@ -156646,7 +156746,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1820,
         "createdAt": "2022-05-01T19:45:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 0,
@@ -156747,7 +156847,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1524,
         "createdAt": "2020-01-28T08:34:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 31,
@@ -156844,7 +156944,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 8912,
         "createdAt": "2022-10-05T00:26:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 5,
@@ -156852,33 +156952,33 @@ var data =
         "priceData": {
             "USD": {
                 "initial": 1799,
-                "final": 611,
-                "discountPercent": 66
+                "final": 1799,
+                "discountPercent": 0
             },
             "EUR": {
                 "initial": 1499,
-                "final": 509,
-                "discountPercent": 66
+                "final": 1499,
+                "discountPercent": 0
             },
             "GBP": {
                 "initial": 1399,
-                "final": 475,
-                "discountPercent": 66
+                "final": 1399,
+                "discountPercent": 0
             },
             "JPY": {
                 "initial": 184000,
-                "final": 62500,
-                "discountPercent": 66
+                "final": 184000,
+                "discountPercent": 0
             },
             "AUD": {
                 "initial": 2595,
-                "final": 882,
-                "discountPercent": 66
+                "final": 2595,
+                "discountPercent": 0
             },
             "CAD": {
                 "initial": 2049,
-                "final": 696,
-                "discountPercent": 66
+                "final": 2049,
+                "discountPercent": 0
             }
         },
         "milestones": {
@@ -156892,8 +156992,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Deck-Builder"
+                "Deck-Builder",
+                "Rogue-like"
             ],
             "info": [
                 "Has Community Objectives"
@@ -156946,7 +157046,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 313,
         "createdAt": "2022-10-18T23:33:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -157038,7 +157138,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 204,
         "createdAt": "2020-06-09T19:45:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 70,
         "playersStarted": 0,
@@ -157086,8 +157186,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rhythm",
-                "Miscellaneous"
+                "Miscellaneous",
+                "Rhythm"
             ],
             "info": [
                 "Has Community Objectives"
@@ -157159,7 +157259,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1180,
         "createdAt": "2020-01-28T09:55:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 31,
         "playersStarted": 0,
@@ -157239,7 +157339,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 312,
         "createdAt": "2023-02-05T04:46:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -157337,7 +157437,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 686,
         "createdAt": "2022-04-14T23:59:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -157424,7 +157524,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2915,
         "createdAt": "2020-01-28T07:36:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 55,
         "playersStarted": 27,
@@ -157476,9 +157576,9 @@ var data =
                 "Grappler"
             ],
             "info": [
+                "Has Community Objectives",
                 "Loop Featured",
-                "Curated",
-                "Has Community Objectives"
+                "Curated"
             ]
         },
         "gameTags": [
@@ -157532,7 +157632,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4479,
         "createdAt": "2026-09-25T20:31:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -157637,7 +157737,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 2210,
         "createdAt": "2024-04-13T21:08:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 3,
         "playersCompleted": 6,
         "playersStarted": 12,
@@ -157741,7 +157841,7 @@ var data =
         "secondaryPoints": 65,
         "medianPlaytime": 6530,
         "createdAt": "2024-06-26T00:44:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 3,
         "playersStarted": 5,
@@ -157840,7 +157940,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 313,
         "createdAt": "2022-05-23T04:12:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 40,
         "playersStarted": 8,
@@ -157933,7 +158033,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3005,
         "createdAt": "2024-03-08T04:06:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -158028,7 +158128,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 8634,
         "createdAt": "2026-06-21T12:06:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -158123,7 +158223,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-27T12:04:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -158171,13 +158271,13 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Boss Rush",
                 "Avoid'em'Up",
-                "Twin Stick",
-                "Boss Rush"
+                "Twin Stick"
             ],
             "info": [
-                "Uncleared",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Uncleared"
             ]
         },
         "gameTags": [
@@ -158228,7 +158328,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5621,
         "createdAt": "2023-07-14T23:40:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 10,
@@ -158280,10 +158380,10 @@ var data =
                 "Rogue-like"
             ],
             "info": [
+                "Overwhelmingly Positive",
                 "Curated",
                 "Loop Featured",
-                "Has Community Objectives",
-                "Overwhelmingly Positive"
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -158329,7 +158429,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 951,
         "createdAt": "2020-01-28T08:32:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
@@ -158417,7 +158517,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1526,
         "createdAt": "2024-03-24T01:18:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 1,
@@ -158509,7 +158609,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2685,
         "createdAt": "2022-10-11T23:50:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
@@ -158592,7 +158692,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 967,
         "createdAt": "2026-02-08T09:38:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -158687,7 +158787,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 2944,
         "createdAt": "2020-01-28T09:32:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 6,
         "playersCompleted": 75,
         "playersStarted": 119,
@@ -158806,7 +158906,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3021,
         "createdAt": "2024-05-05T00:17:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -158913,7 +159013,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 213,
         "createdAt": "2024-08-18T22:05:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -159006,7 +159106,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2940,
         "createdAt": "2024-01-27T20:35:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 1,
@@ -159104,7 +159204,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 115,
         "createdAt": "2026-04-12T23:08:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -159193,11 +159293,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 12544,
         "createdAt": "2024-10-29T04:12:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
-        "playersTotal": 287,
+        "playersTotal": 288,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -159297,7 +159397,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-10-24T18:52:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -159406,11 +159506,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 63407,
         "createdAt": "2024-10-14T14:53:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 1,
-        "playersTotal": 1250,
+        "playersTotal": 1251,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -159507,7 +159607,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1420,
         "createdAt": "2023-11-10T05:18:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 7,
@@ -159605,7 +159705,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3355,
         "createdAt": "2020-01-28T10:01:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -159693,7 +159793,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 710,
         "createdAt": "2020-01-28T09:17:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
@@ -159770,7 +159870,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1337,
         "createdAt": "2024-05-05T14:36:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 3,
@@ -159852,7 +159952,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 439,
         "createdAt": "2024-10-04T08:15:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -159944,7 +160044,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1574,
         "createdAt": "2023-12-22T20:58:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -160047,7 +160147,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5172,
         "createdAt": "2023-07-16T20:24:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 11,
@@ -160095,8 +160195,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
-                "Arena Shooter"
+                "Arena Shooter",
+                "Twin Stick"
             ],
             "info": [
                 "Has Secondary Objectives"
@@ -160156,7 +160256,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 876,
         "createdAt": "2023-04-11T01:10:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -160204,8 +160304,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Horror",
-                "Multitasking"
+                "Multitasking",
+                "Horror"
             ],
             "info": []
         },
@@ -160248,7 +160348,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3989,
         "createdAt": "2023-04-11T01:11:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -160341,10 +160441,10 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-03T16:51:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
-        "playersStarted": 1,
+        "playersStarted": 2,
         "playersTotal": 9,
         "priceData": {
             "USD": {
@@ -160430,7 +160530,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 278,
         "createdAt": "2023-05-19T00:43:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 1,
@@ -160519,7 +160619,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 403,
         "createdAt": "2023-12-04T02:03:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -160567,9 +160667,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
                 "Rogue-like",
-                "Score Attack"
+                "Score Attack",
+                "Twin Stick"
             ],
             "info": []
         },
@@ -160607,7 +160707,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 856,
         "createdAt": "2024-10-18T03:01:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -160716,7 +160816,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 648,
         "createdAt": "2026-07-11T22:14:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -160764,8 +160864,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "2D Platformer"
+                "2D Platformer",
+                "Awkward Movement"
             ],
             "info": []
         },
@@ -160821,7 +160921,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-02-26T08:30:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -160914,7 +161014,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 144,
         "createdAt": "2024-07-12T03:38:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -160999,7 +161099,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-09-22T00:25:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -161097,7 +161197,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2057,
         "createdAt": "2024-05-26T01:38:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 19,
@@ -161196,7 +161296,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1281,
         "createdAt": "2022-03-17T00:17:51.000Z",
-        "updatedAt": "2026-12-11T15:41:54.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 36,
@@ -161316,7 +161416,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 693,
         "createdAt": "2026-05-15T16:27:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -161420,7 +161520,7 @@ var data =
         "secondaryPoints": 220,
         "medianPlaytime": 6755,
         "createdAt": "2020-01-28T09:25:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 35,
@@ -161468,8 +161568,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "Boss Rush"
+                "Boss Rush",
+                "Action-Platformer"
             ],
             "info": [
                 "Has Secondary Objectives",
@@ -161516,7 +161616,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 993,
         "createdAt": "2022-09-13T17:43:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 2,
@@ -161601,7 +161701,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 468,
         "createdAt": "2022-03-21T05:20:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -161695,7 +161795,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1073,
         "createdAt": "2022-04-15T13:47:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 4,
@@ -161795,7 +161895,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1650,
         "createdAt": "2025-01-09T10:30:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -161889,7 +161989,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1285,
         "createdAt": "2020-01-28T08:34:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -161986,7 +162086,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1234,
         "createdAt": "2020-01-28T08:21:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 104,
         "playersStarted": 0,
@@ -162085,11 +162185,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2386,
         "createdAt": "2025-06-21T09:28:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
-        "playersTotal": 31,
+        "playersTotal": 32,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -162189,7 +162289,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3284,
         "createdAt": "2020-01-28T08:12:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 40,
         "playersStarted": 4,
@@ -162293,7 +162393,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-06-12T16:47:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
@@ -162392,7 +162492,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1702,
         "createdAt": "2023-10-02T14:32:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 3,
@@ -162496,7 +162596,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 672,
         "createdAt": "2025-02-26T08:37:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -162577,7 +162677,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 883,
         "createdAt": "2023-05-18T05:40:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 43,
         "playersStarted": 0,
@@ -162686,7 +162786,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-04T21:19:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -162783,7 +162883,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3077,
         "createdAt": "2022-08-20T20:06:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 6,
@@ -162831,10 +162931,10 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Grappler",
                 "Awkward Movement",
                 "3D Platformer",
-                "Foddian",
-                "Grappler"
+                "Foddian"
             ],
             "info": [
                 "Animal Protagonist"
@@ -162873,7 +162973,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 526,
         "createdAt": "2026-11-02T04:08:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -162965,7 +163065,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1847,
         "createdAt": "2020-01-28T08:10:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -163056,7 +163156,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 479,
         "createdAt": "2022-04-25T20:01:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 7,
@@ -163133,7 +163233,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 688,
         "createdAt": "2021-08-08T18:12:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -163222,7 +163322,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1073,
         "createdAt": "2020-01-28T08:35:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 29,
         "playersStarted": 0,
@@ -163323,7 +163423,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 286,
         "createdAt": "2023-01-09T14:11:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
@@ -163412,7 +163512,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 394,
         "createdAt": "2024-07-20T20:39:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -163504,7 +163604,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 8267,
         "createdAt": "2022-07-26T16:58:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
@@ -163607,7 +163707,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 13966,
         "createdAt": "2022-07-25T16:16:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 11,
@@ -163709,7 +163809,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-01-23T15:32:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -163811,7 +163911,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2020-06-09T18:39:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 20,
@@ -163905,7 +164005,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 266,
         "createdAt": "2025-08-10T23:41:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -163997,7 +164097,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2661,
         "createdAt": "2023-01-15T08:33:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 6,
@@ -164087,7 +164187,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 685,
         "createdAt": "2023-06-21T22:04:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 3,
@@ -164192,7 +164292,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 681,
         "createdAt": "2025-05-22T03:05:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 30,
@@ -164240,8 +164340,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "3D Platformer",
-                "Racing"
+                "Racing",
+                "3D Platformer"
             ],
             "info": [
                 "Overwhelmingly Positive"
@@ -164296,7 +164396,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4533,
         "createdAt": "2022-11-22T05:21:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 4,
@@ -164344,8 +164444,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rhythm",
-                "Avoid'em'Up"
+                "Avoid'em'Up",
+                "Rhythm"
             ],
             "info": [
                 "Overwhelmingly Positive",
@@ -164387,7 +164487,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1354,
         "createdAt": "2020-01-28T09:10:38.000Z",
-        "updatedAt": "2026-12-11T17:50:56.000Z",
+        "updatedAt": "2026-12-13T03:42:27.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 52,
@@ -164485,7 +164585,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 606,
         "createdAt": "2020-01-28T09:48:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -164577,7 +164677,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 871,
         "createdAt": "2023-10-13T06:36:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 3,
@@ -164651,7 +164751,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1089,
         "createdAt": "2022-09-24T06:06:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 0,
@@ -164755,7 +164855,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 703,
         "createdAt": "2022-05-07T23:33:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
@@ -164852,11 +164952,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 494,
         "createdAt": "2023-01-12T07:03:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 3,
         "playersCompleted": 9,
         "playersStarted": 3,
-        "playersTotal": 55,
+        "playersTotal": 56,
         "priceData": {
             "USD": {
                 "initial": 1099,
@@ -164903,9 +165003,9 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Has Community Objectives",
                 "Has Secondary Objectives",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -164935,7 +165035,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 862,
         "createdAt": "2020-06-25T19:48:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 49,
         "playersStarted": 0,
@@ -165027,7 +165127,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 932,
         "createdAt": "2020-06-25T20:11:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 35,
         "playersStarted": 0,
@@ -165103,7 +165203,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7910,
         "createdAt": "2020-01-28T08:42:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
@@ -165197,7 +165297,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1416,
         "createdAt": "2022-04-22T19:11:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -165280,7 +165380,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4977,
         "createdAt": "2021-08-10T15:34:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 0,
@@ -165373,7 +165473,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3486,
         "createdAt": "2020-01-28T08:40:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 0,
@@ -165460,7 +165560,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 578,
         "createdAt": "2024-01-08T20:54:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -165555,7 +165655,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 914,
         "createdAt": "2022-10-09T20:54:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 3,
@@ -165633,7 +165733,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 224,
         "createdAt": "2026-05-15T18:38:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 5,
@@ -165742,7 +165842,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1186,
         "createdAt": "2023-07-08T22:22:25.000Z",
-        "updatedAt": "2026-12-11T10:52:31.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -165849,7 +165949,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 409,
         "createdAt": "2026-05-30T22:58:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -165945,7 +166045,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 9426,
         "createdAt": "2024-12-07T09:38:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -166040,7 +166140,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-01-09T17:01:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -166136,7 +166236,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1047,
         "createdAt": "2023-10-13T06:47:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -166213,7 +166313,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 275,
         "createdAt": "2022-11-10T21:04:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -166292,7 +166392,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-12-06T06:06:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -166369,7 +166469,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-08-18T16:20:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -166450,7 +166550,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 248,
         "createdAt": "2020-01-28T08:48:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 90,
@@ -166501,12 +166601,12 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
+                "Uncleared",
                 "Has Secondary Objectives",
                 "Overwhelmingly Positive",
                 "Curated",
                 "Has Community Objectives",
-                "Requires Co-op",
-                "Uncleared"
+                "Requires Co-op"
             ]
         },
         "gameTags": [
@@ -166546,7 +166646,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1727,
         "createdAt": "2021-10-15T03:55:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 34,
         "playersStarted": 0,
@@ -166648,7 +166748,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1584,
         "createdAt": "2024-08-04T21:34:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -166696,8 +166796,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Miscellaneous",
-                "Reflex/Reaction"
+                "Reflex/Reaction",
+                "Miscellaneous"
             ],
             "info": [
                 "Animal Protagonist",
@@ -166745,7 +166845,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 235,
         "createdAt": "2024-12-06T13:56:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -166818,7 +166918,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2828,
         "createdAt": "2023-05-14T17:35:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -166924,7 +167024,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-12T05:08:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -167025,11 +167125,11 @@ var data =
         "tier": 1,
         "points": 15,
         "secondaryPoints": 0,
-        "medianPlaytime": 306,
+        "medianPlaytime": 240,
         "createdAt": "2026-10-28T21:00:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 2,
+        "playersCompleted": 3,
         "playersStarted": 0,
         "playersTotal": 66,
         "priceData": {
@@ -167128,7 +167228,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1343,
         "createdAt": "2022-04-01T20:05:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 43,
         "playersStarted": 10,
@@ -167176,9 +167276,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Arcade Puzzler",
                 "Score Attack",
-                "Tower Defense",
-                "Arcade Puzzler"
+                "Tower Defense"
             ],
             "info": [
                 "Animal Protagonist",
@@ -167218,7 +167318,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7053,
         "createdAt": "2021-07-05T21:47:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -167315,7 +167415,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-11-30T20:56:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 6,
@@ -167403,7 +167503,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2911,
         "createdAt": "2021-12-14T00:31:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 1,
@@ -167484,7 +167584,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2301,
         "createdAt": "2024-08-09T22:58:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 5,
@@ -167575,7 +167675,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 715,
         "createdAt": "2022-11-24T21:29:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -167667,7 +167767,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 666,
         "createdAt": "2025-04-14T21:39:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 6,
@@ -167752,7 +167852,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 144,
         "createdAt": "2025-10-29T02:27:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -167835,7 +167935,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 525,
         "createdAt": "2024-07-28T23:25:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -167916,7 +168016,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-07-27T08:06:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -168013,11 +168113,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3290,
         "createdAt": "2020-04-14T12:26:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
-        "playersTotal": 189,
+        "playersTotal": 190,
         "priceData": {
             "USD": {
                 "initial": 899,
@@ -168106,11 +168206,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1906,
         "createdAt": "2020-01-28T08:59:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 0,
-        "playersTotal": 203,
+        "playersTotal": 204,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -168198,7 +168298,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 339,
         "createdAt": "2024-07-28T23:25:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -168277,7 +168377,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 39,
         "createdAt": "2025-12-31T07:25:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -168372,7 +168472,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 516,
         "createdAt": "2025-01-30T08:21:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -168461,7 +168561,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 538,
         "createdAt": "2025-02-08T17:45:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 1,
@@ -168558,7 +168658,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-11-30T16:47:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -168601,7 +168701,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-05-03T11:07:02.000Z",
-        "updatedAt": "2026-12-11T17:34:29.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -168660,7 +168760,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 338,
         "createdAt": "2026-06-02T08:53:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -168676,9 +168776,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "2D Platformer",
                 "Awkward Movement",
-                "Sports",
-                "2D Platformer"
+                "Sports"
             ],
             "info": [
                 "Free"
@@ -168724,7 +168824,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 658,
         "createdAt": "2024-01-08T15:24:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -168740,12 +168840,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Miscellaneous",
-                "Autorunner",
                 "Mini-Games",
+                "Miscellaneous",
                 "Score Attack",
                 "Arcade Puzzler",
-                "Horror"
+                "Horror",
+                "Autorunner"
             ],
             "info": [
                 "Free"
@@ -168791,7 +168891,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 267,
         "createdAt": "2026-08-10T21:59:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -168854,7 +168954,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 195,
         "createdAt": "2022-08-26T18:49:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 37,
         "playersStarted": 0,
@@ -168870,8 +168970,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Movement",
-                "First Person Shooter"
+                "First Person Shooter",
+                "First Person Movement"
             ],
             "info": [
                 "Free"
@@ -168917,10 +169017,10 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1832,
         "createdAt": "2020-01-28T08:11:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
-        "playersStarted": 13,
+        "playersStarted": 14,
         "playersTotal": 226,
         "milestones": {
             "primary": 2,
@@ -168937,8 +169037,8 @@ var data =
                 "First Person Shooter"
             ],
             "info": [
-                "Free",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Free"
             ]
         },
         "gameTags": [
@@ -168978,7 +169078,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 8719,
         "createdAt": "2023-02-01T12:59:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 6,
@@ -169057,7 +169157,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3679,
         "createdAt": "2023-09-07T08:59:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 4,
@@ -169119,7 +169219,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 191,
         "createdAt": "2024-12-22T16:57:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 220,
         "playersStarted": 0,
@@ -169140,9 +169240,9 @@ var data =
                 "Resource Management"
             ],
             "info": [
-                "Overwhelmingly Positive",
                 "Female Protagonist",
-                "Free"
+                "Free",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -169185,7 +169285,7 @@ var data =
         "secondaryPoints": 80,
         "medianPlaytime": 1261,
         "createdAt": "2023-01-23T21:28:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 3,
         "playersCompleted": 42,
         "playersStarted": 0,
@@ -169251,7 +169351,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 255,
         "createdAt": "2026-05-24T05:56:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -169301,7 +169401,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 191,
         "createdAt": "2024-07-06T17:48:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -169351,7 +169451,7 @@ var data =
         "secondaryPoints": 15,
         "medianPlaytime": 179,
         "createdAt": "2022-12-28T23:42:41.000Z",
-        "updatedAt": "2026-12-11T10:11:46.000Z",
+        "updatedAt": "2026-12-12T18:25:48.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 31,
         "playersStarted": 0,
@@ -169367,13 +169467,13 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Boss Rush",
-                "Action-Platformer"
+                "Action-Platformer",
+                "Boss Rush"
             ],
             "info": [
-                "Has Community Objectives",
                 "Has Secondary Objectives",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -169414,7 +169514,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1200,
         "createdAt": "2025-11-01T20:47:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
@@ -169469,7 +169569,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2326,
         "createdAt": "2024-10-21T22:55:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -169489,8 +169589,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Free",
-                "Animal Protagonist"
+                "Animal Protagonist",
+                "Free"
             ]
         },
         "gameTags": [
@@ -169533,7 +169633,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1250,
         "createdAt": "2025-02-22T18:50:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 1,
@@ -169594,7 +169694,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3015,
         "createdAt": "2022-11-28T01:59:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 11,
@@ -169657,7 +169757,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 70122,
         "createdAt": "2022-10-31T03:50:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 56,
@@ -169732,7 +169832,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 261,
         "createdAt": "2022-12-06T06:06:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -169780,64 +169880,6 @@ var data =
     },
     {
         "gameType": 2,
-        "platformId": 4157840,
-        "CEId": "f95a80d5-443a-4804-af50-d33d716a632d",
-        "name": "Chuzzle 2",
-        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4157840/d0586aec91caedb64ae8eab97a4c82d2e734fbcb/header.jpg?t=1795629343",
-        "genre": [
-            "Strategy"
-        ],
-        "tier": 1,
-        "points": 10,
-        "secondaryPoints": 0,
-        "medianPlaytime": 0,
-        "createdAt": "2026-12-04T08:43:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
-        "playersOvercompleted": 0,
-        "playersCompleted": 2,
-        "playersStarted": 0,
-        "playersTotal": 2,
-        "milestones": {
-            "primary": 1,
-            "primaryText": "Funko Pop [10\u2605]\nObtain the \"Maximum Funk III\", \"Iron Chuzzle\" and \"Dreamy Dozen\" trophies.",
-            "secondary": 0,
-            "secondaryText": "",
-            "community": 0,
-            "communityText": "",
-            "achievements": 0
-        },
-        "CETags": {
-            "genre": [
-                "Puzzle"
-            ],
-            "info": []
-        },
-        "gameTags": [
-            "Match 3",
-            "Roguelite",
-            "Casual",
-            "Puzzle",
-            "Strategy",
-            "Perma Death",
-            "2D",
-            "Cute",
-            "Funny",
-            "Surreal",
-            "Family Friendly",
-            "Colorful",
-            "Psychedelic",
-            "Cartoon",
-            "1980s",
-            "Singleplayer",
-            "Multiplayer"
-        ],
-        "languages": {
-            "english": "I"
-        },
-        "information": "There may be changes to the objective(s) when the Steam version is released.\n\nAvailable on:\n\u2022 Apple App Store: https://apps.apple.com/us/app/chuzzle-2/id1367469846\n\u2022 Google Play Store: https://play.google.com/store/apps/details?id=com.raptisoft.Chuzzle2"
-    },
-    {
-        "gameType": 2,
         "platformId": 210870,
         "CEId": "95dc81da-a00b-48f0-9d44-a6298fd22d4d",
         "name": "Cloudberry Kingdom",
@@ -169850,7 +169892,7 @@ var data =
         "secondaryPoints": 220,
         "medianPlaytime": 11802,
         "createdAt": "2020-01-28T03:10:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 14,
@@ -169869,9 +169911,9 @@ var data =
                 "2D Platformer"
             ],
             "info": [
+                "Has Secondary Objectives",
                 "Delisted",
-                "Loop Featured",
-                "Has Secondary Objectives"
+                "Loop Featured"
             ]
         },
         "gameTags": [
@@ -169914,7 +169956,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 371,
         "createdAt": "2023-12-22T21:22:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -169930,8 +169972,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Reflex/Reaction",
-                "Score Attack"
+                "Score Attack",
+                "Reflex/Reaction"
             ],
             "info": [
                 "Mouse Focused",
@@ -169963,7 +170005,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 297,
         "createdAt": "2023-01-29T17:51:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 49,
         "playersStarted": 0,
@@ -170028,7 +170070,7 @@ var data =
         "secondaryPoints": 25,
         "medianPlaytime": 8262,
         "createdAt": "2020-03-14T13:25:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 5,
@@ -170047,8 +170089,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Delisted",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Delisted"
             ]
         },
         "gameTags": [
@@ -170093,7 +170135,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 61,
         "createdAt": "2023-04-27T01:27:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 0,
@@ -170148,7 +170190,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 580,
         "createdAt": "2024-03-25T01:22:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -170210,7 +170252,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 344,
         "createdAt": "2020-01-28T09:42:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 97,
         "playersStarted": 0,
@@ -170230,8 +170272,8 @@ var data =
                 "Awkward Movement"
             ],
             "info": [
-                "Animal Protagonist",
-                "Free"
+                "Free",
+                "Animal Protagonist"
             ]
         },
         "gameTags": [
@@ -170259,7 +170301,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 334,
         "createdAt": "2024-08-26T15:15:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -170325,7 +170367,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 888,
         "createdAt": "2023-04-08T08:40:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -170383,7 +170425,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 463,
         "createdAt": "2026-07-28T17:42:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -170399,8 +170441,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Horror",
-                "Stealth"
+                "Stealth",
+                "Horror"
             ],
             "info": [
                 "Free"
@@ -170451,7 +170493,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 334,
         "createdAt": "2021-06-14T15:07:35.000Z",
-        "updatedAt": "2026-12-12T06:48:15.000Z",
+        "updatedAt": "2026-12-13T03:42:27.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 194,
         "playersStarted": 0,
@@ -170471,8 +170513,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -170515,7 +170557,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 760,
         "createdAt": "2020-01-28T09:15:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 31,
         "playersStarted": 0,
@@ -170568,7 +170610,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 255,
         "createdAt": "2023-01-09T22:11:56.000Z",
-        "updatedAt": "2026-12-11T18:51:11.000Z",
+        "updatedAt": "2026-12-13T00:41:55.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 37,
         "playersStarted": 0,
@@ -170626,7 +170668,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 191,
         "createdAt": "2025-11-30T03:56:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -170689,7 +170731,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-07-27T16:08:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -170708,8 +170750,8 @@ var data =
                 "Deck-Builder"
             ],
             "info": [
-                "Has Community Objectives",
-                "Uncleared"
+                "Uncleared",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -170755,7 +170797,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 700,
         "createdAt": "2026-05-18T17:24:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 1,
@@ -170809,7 +170851,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 612,
         "createdAt": "2022-12-11T01:08:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -170874,7 +170916,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 304,
         "createdAt": "2023-10-02T04:47:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -170893,9 +170935,9 @@ var data =
                 "Racing"
             ],
             "info": [
-                "Animal Protagonist",
                 "Overwhelmingly Positive",
-                "Free"
+                "Free",
+                "Animal Protagonist"
             ]
         },
         "gameTags": [
@@ -170939,7 +170981,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 136,
         "createdAt": "2026-05-07T17:40:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -171101,7 +171143,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 211,
         "createdAt": "2025-02-03T17:37:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -171159,7 +171201,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 148,
         "createdAt": "2022-09-02T10:11:35.000Z",
-        "updatedAt": "2026-12-11T18:51:11.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 35,
         "playersStarted": 0,
@@ -171223,7 +171265,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 719,
         "createdAt": "2021-08-19T13:12:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -171277,7 +171319,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-08-01T03:53:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 8,
@@ -171336,7 +171378,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 271,
         "createdAt": "2022-02-23T17:17:00.000Z",
-        "updatedAt": "2026-12-12T06:48:15.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
@@ -171390,7 +171432,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 189,
         "createdAt": "2022-03-02T03:53:16.000Z",
-        "updatedAt": "2026-12-12T01:14:23.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 134,
         "playersStarted": 0,
@@ -171439,7 +171481,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 277,
         "createdAt": "2020-06-09T18:36:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T03:42:26.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 0,
@@ -171493,7 +171535,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1436,
         "createdAt": "2026-06-06T02:08:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 4,
@@ -171540,7 +171582,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 936,
         "createdAt": "2022-08-20T20:02:48.000Z",
-        "updatedAt": "2026-12-12T06:48:15.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 11,
@@ -171603,7 +171645,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 212,
         "createdAt": "2026-07-31T01:38:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -171666,7 +171708,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2556,
         "createdAt": "2022-02-28T01:41:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 8,
@@ -171722,7 +171764,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 255,
         "createdAt": "2024-09-09T18:46:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -171780,7 +171822,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 514,
         "createdAt": "2020-06-09T19:30:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 31,
         "playersStarted": 0,
@@ -171853,7 +171895,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1540,
         "createdAt": "2022-06-27T02:28:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 10,
@@ -171910,7 +171952,7 @@ var data =
         "secondaryPoints": 175,
         "medianPlaytime": 5274,
         "createdAt": "2023-11-25T16:32:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 93,
         "playersStarted": 0,
@@ -171930,10 +171972,10 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Overwhelmingly Positive",
-                "Has Community Objectives",
+                "Free",
                 "Has Secondary Objectives",
-                "Free"
+                "Overwhelmingly Positive",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -171981,7 +172023,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2704,
         "createdAt": "2022-06-01T23:22:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -172037,7 +172079,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 374,
         "createdAt": "2024-10-18T01:25:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -172056,8 +172098,8 @@ var data =
                 "Score Attack"
             ],
             "info": [
-                "Has Community Objectives",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -172096,7 +172138,7 @@ var data =
         "secondaryPoints": 40,
         "medianPlaytime": 939,
         "createdAt": "2021-10-04T04:52:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 9,
@@ -172115,9 +172157,9 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Female Protagonist",
                 "Free",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -172166,7 +172208,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1046,
         "createdAt": "2025-06-09T23:27:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -172182,10 +172224,10 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Real-Time Strategy",
                 "Turn-Based",
                 "Rogue-like",
-                "Resource Management"
+                "Resource Management",
+                "Real-Time Strategy"
             ],
             "info": [
                 "Delisted"
@@ -172233,7 +172275,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 254,
         "createdAt": "2021-08-10T17:35:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -172291,7 +172333,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 569,
         "createdAt": "2024-10-16T01:52:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 3,
@@ -172349,7 +172391,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-03-24T01:56:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 4,
@@ -172403,7 +172445,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 827,
         "createdAt": "2020-06-09T18:44:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 22,
@@ -172419,13 +172461,13 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "Beat'em'Up"
+                "Beat'em'Up",
+                "Action-Platformer"
             ],
             "info": [
+                "Free",
                 "Female Protagonist",
-                "Overwhelmingly Positive",
-                "Free"
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -172465,7 +172507,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 18594,
         "createdAt": "2022-02-18T00:44:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 65,
@@ -172484,10 +172526,10 @@ var data =
                 "First Person Movement"
             ],
             "info": [
-                "Has Community Objectives",
-                "Free",
                 "Curated",
-                "Loop Featured"
+                "Loop Featured",
+                "Has Community Objectives",
+                "Free"
             ]
         },
         "gameTags": [
@@ -172525,7 +172567,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 552,
         "createdAt": "2026-09-27T16:44:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -172577,7 +172619,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 383,
         "createdAt": "2022-04-04T15:54:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 1,
@@ -172640,7 +172682,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 511,
         "createdAt": "2022-12-16T23:07:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
@@ -172706,7 +172748,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 344,
         "createdAt": "2020-05-25T21:21:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 129,
         "playersStarted": 0,
@@ -172725,9 +172767,9 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
                 "Overwhelmingly Positive",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -172766,7 +172808,7 @@ var data =
         "secondaryPoints": 20,
         "medianPlaytime": 233,
         "createdAt": "2026-07-12T05:57:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -172785,8 +172827,8 @@ var data =
                 "Boss Rush"
             ],
             "info": [
-                "Mouse Focused",
                 "Has Community Objectives",
+                "Mouse Focused",
                 "Has Secondary Objectives"
             ]
         },
@@ -172820,11 +172862,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2219,
         "createdAt": "2024-03-28T21:15:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 100,
+        "playersTotal": 101,
         "milestones": {
             "primary": 1,
             "primaryText": "Master of the Cave [50\u2605]\nComplete all Challenges.",
@@ -172885,11 +172927,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1375,
         "createdAt": "2023-06-18T17:22:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 26,
-        "playersTotal": 1021,
+        "playersTotal": 1022,
         "milestones": {
             "primary": 2,
             "primaryText": "What the Actual Muck? [10\u2605]\nSeparately, beat the game with all players using only a rock as their weapon and tool, and without picking up any power-ups (any difficulty). / Beat the game alone without taking damage on at least Normal difficulty. \n\nSwift Escape [5\u2605]\nBeat the game in less than 10 days on Gamer difficulty. / Beat the game in less than 8 days (any difficulty). ",
@@ -172905,8 +172947,8 @@ var data =
                 "Action-Adventure"
             ],
             "info": [
-                "Has Community Objectives",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -172949,7 +172991,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 987,
         "createdAt": "2024-09-07T20:11:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -173007,7 +173049,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 201,
         "createdAt": "2024-07-12T16:38:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 47,
         "playersStarted": 0,
@@ -173074,7 +173116,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 236,
         "createdAt": "2020-01-28T08:04:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 94,
         "playersStarted": 0,
@@ -173137,7 +173179,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 345,
         "createdAt": "2023-01-29T19:52:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
@@ -173204,7 +173246,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-03-05T20:50:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -173268,7 +173310,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 209,
         "createdAt": "2025-08-01T03:17:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -173332,7 +173374,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 262,
         "createdAt": "2024-12-21T08:37:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 39,
         "playersStarted": 0,
@@ -173401,7 +173443,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 597,
         "createdAt": "2020-01-28T09:14:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T18:25:48.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 40,
         "playersStarted": 0,
@@ -173421,9 +173463,9 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Female Protagonist",
                 "Has Community Objectives",
-                "Free"
+                "Free",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -173452,7 +173494,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 149,
         "createdAt": "2022-04-22T20:14:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 32,
         "playersStarted": 0,
@@ -173501,7 +173543,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 387,
         "createdAt": "2022-11-12T17:36:24.000Z",
-        "updatedAt": "2026-12-11T17:50:54.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 96,
         "playersStarted": 0,
@@ -173554,7 +173596,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2780,
         "createdAt": "2025-09-29T21:04:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -173573,8 +173615,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Female Protagonist",
-                "Free"
+                "Free",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -173606,7 +173648,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2463,
         "createdAt": "2020-01-28T09:33:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T20:53:41.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 46,
         "playersStarted": 10,
@@ -173625,8 +173667,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Free",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Free"
             ]
         },
         "gameTags": [
@@ -173653,7 +173695,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 228,
         "createdAt": "2020-01-28T03:59:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 99,
         "playersStarted": 0,
@@ -173711,7 +173753,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1974,
         "createdAt": "2025-12-26T18:28:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -173731,8 +173773,8 @@ var data =
                 "Action-Platformer"
             ],
             "info": [
-                "Free",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Free"
             ]
         },
         "gameTags": [
@@ -173776,7 +173818,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 10636,
         "createdAt": "2022-04-30T14:20:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -173827,7 +173869,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1136,
         "createdAt": "2026-06-17T23:22:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -173847,9 +173889,9 @@ var data =
                 "Autorunner"
             ],
             "info": [
-                "Has Secondary Objectives",
                 "Free",
-                "Mouse Focused"
+                "Mouse Focused",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -173875,7 +173917,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 677,
         "createdAt": "2023-12-02T01:12:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 0,
@@ -173934,7 +173976,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 846,
         "createdAt": "2020-01-28T09:59:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 38,
         "playersStarted": 0,
@@ -173984,7 +174026,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 819,
         "createdAt": "2024-09-09T18:48:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -174046,7 +174088,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1913,
         "createdAt": "2020-06-09T18:15:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -174095,7 +174137,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1339,
         "createdAt": "2021-10-25T22:02:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -174173,7 +174215,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 731,
         "createdAt": "2022-08-06T16:08:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 4,
@@ -174230,7 +174272,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-04-14T03:30:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -174290,7 +174332,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 905,
         "createdAt": "2024-07-09T03:30:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 1,
@@ -174352,7 +174394,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1298,
         "createdAt": "2023-11-10T05:20:15.000Z",
-        "updatedAt": "2026-12-11T17:52:47.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 67,
@@ -174368,8 +174410,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "3D Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "3D Platformer"
             ],
             "info": [
                 "Animal Protagonist"
@@ -174419,7 +174461,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 154,
         "createdAt": "2020-01-28T09:39:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 69,
         "playersStarted": 0,
@@ -174435,12 +174477,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Score Attack",
-                "Rhythm"
+                "Rhythm",
+                "Score Attack"
             ],
             "info": [
-                "Has Community Objectives",
-                "Delisted"
+                "Delisted",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -174468,7 +174510,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1160,
         "createdAt": "2022-04-03T20:55:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 123,
         "playersStarted": 0,
@@ -174535,7 +174577,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 446,
         "createdAt": "2023-01-29T17:23:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 1,
@@ -174593,7 +174635,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 344,
         "createdAt": "2022-11-15T16:33:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 2,
@@ -174661,7 +174703,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 297,
         "createdAt": "2022-01-03T21:11:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 80,
         "playersStarted": 0,
@@ -174719,7 +174761,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1829,
         "createdAt": "2026-07-29T18:20:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -174778,7 +174820,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 471,
         "createdAt": "2024-08-23T09:10:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -174840,7 +174882,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 10348,
         "createdAt": "2020-02-06T03:13:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 8,
@@ -174904,11 +174946,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 316,
         "createdAt": "2023-08-07T21:59:32.000Z",
-        "updatedAt": "2026-12-11T12:47:51.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 29,
         "playersStarted": 0,
-        "playersTotal": 318,
+        "playersTotal": 319,
         "milestones": {
             "primary": 1,
             "primaryText": "In Awe of your Crateness [10\u2605]\nObtain 100% of the unlocks.",
@@ -174970,7 +175012,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 160,
         "createdAt": "2024-04-10T16:16:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -175025,7 +175067,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2591,
         "createdAt": "2024-02-25T03:47:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 7,
@@ -175075,7 +175117,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 240,
         "createdAt": "2024-09-18T16:08:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -175133,7 +175175,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 124,
         "createdAt": "2024-10-04T08:12:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -175194,7 +175236,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2418,
         "createdAt": "2021-09-07T20:19:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 1,
@@ -175242,7 +175284,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-01-24T14:17:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -175308,7 +175350,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 366,
         "createdAt": "2024-12-04T20:09:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -175369,7 +175411,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 144,
         "createdAt": "2023-06-08T15:27:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -175425,7 +175467,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 564,
         "createdAt": "2020-08-23T22:25:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 0,
@@ -175444,8 +175486,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Overwhelmingly Positive",
-                "Free"
+                "Free",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -175483,11 +175525,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 27,
         "createdAt": "2026-09-16T04:32:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
-        "playersTotal": 103,
+        "playersTotal": 106,
         "milestones": {
             "primary": 1,
             "primaryText": "Genesis For the Dead Princess [5\u2605]\nBeat the game on Lunatic difficulty without using continues.",
@@ -175540,11 +175582,11 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 714,
         "createdAt": "2026-05-25T06:24:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 4,
         "playersCompleted": 33,
         "playersStarted": 26,
-        "playersTotal": 121,
+        "playersTotal": 124,
         "milestones": {
             "primary": 3,
             "primaryText": "Scarlet Devil Vanquisher [30\u2605]\nBeat the game on Lunatic difficulty without using continues.\n\nAnd Then There Were None [10\u2605]\nBeat the Extra + Extra Phantom stage.\n\nScarlet Mist Disappeared [10\u2605]\nBeat the game on Normal difficulty or higher without using continues.",
@@ -175559,10 +175601,10 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Female Protagonist",
                 "Has Community Objectives",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Has Secondary Objectives",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -175617,7 +175659,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 406,
         "createdAt": "2023-02-09T04:23:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 16,
@@ -175674,7 +175716,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-02-03T22:26:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 30,
@@ -175753,7 +175795,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 832,
         "createdAt": "2023-02-20T00:40:11.000Z",
-        "updatedAt": "2026-12-11T17:30:58.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 13,
@@ -175831,7 +175873,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 159,
         "createdAt": "2024-08-05T02:50:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -175917,7 +175959,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2506,
         "createdAt": "2022-09-08T21:07:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 43,
         "playersStarted": 23,
@@ -175933,8 +175975,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Multitasking",
-                "Horror"
+                "Horror",
+                "Multitasking"
             ],
             "info": [
                 "Free",
@@ -175982,7 +176024,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 552,
         "createdAt": "2025-02-09T15:48:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 39,
         "playersStarted": 0,
@@ -176060,7 +176102,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 669,
         "createdAt": "2023-01-03T14:47:59.000Z",
-        "updatedAt": "2026-12-12T06:48:15.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -176130,7 +176172,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1770,
         "createdAt": "2021-08-11T00:32:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -176149,8 +176191,8 @@ var data =
                 "Horizontal Shoot'em'Up"
             ],
             "info": [
-                "Delisted",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Delisted"
             ]
         },
         "gameTags": [
@@ -176188,7 +176230,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 36416,
         "createdAt": "2024-03-19T18:22:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 24,
@@ -176204,8 +176246,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rhythm",
-                "VSRG"
+                "VSRG",
+                "Rhythm"
             ],
             "info": [
                 "Has Secondary Objectives",
@@ -176253,7 +176295,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1487,
         "createdAt": "2024-06-10T01:14:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -176269,8 +176311,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Adventure",
-                "Metroidvania"
+                "Metroidvania",
+                "Action-Adventure"
             ],
             "info": [
                 "Free"
@@ -176314,7 +176356,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-10-09T19:16:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -176333,9 +176375,9 @@ var data =
                 "Puzzle"
             ],
             "info": [
-                "Has Community Objectives",
                 "Uncleared",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -176390,7 +176432,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 624,
         "createdAt": "2024-07-18T02:02:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -176445,7 +176487,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-12-22T04:12:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 6,
@@ -176461,13 +176503,13 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Awkward Movement"
+                "Awkward Movement",
+                "2D Platformer"
             ],
             "info": [
-                "Mouse Focused",
                 "Uncleared",
-                "Free"
+                "Free",
+                "Mouse Focused"
             ]
         },
         "gameTags": [
@@ -176511,7 +176553,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 451,
         "createdAt": "2025-01-29T05:17:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 66,
         "playersStarted": 0,
@@ -176527,9 +176569,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
                 "Score Attack",
-                "Arena Shooter"
+                "Arena Shooter",
+                "Twin Stick"
             ],
             "info": [
                 "Free",
@@ -176577,7 +176619,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 11225,
         "createdAt": "2025-02-09T12:20:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
@@ -176596,9 +176638,9 @@ var data =
                 "Beat'em'Up"
             ],
             "info": [
+                "Overwhelmingly Positive",
                 "Delisted",
-                "Has Community Objectives",
-                "Overwhelmingly Positive"
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -176642,7 +176684,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 763,
         "createdAt": "2023-06-28T21:30:17.000Z",
-        "updatedAt": "2026-12-12T08:07:17.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 17,
@@ -176661,8 +176703,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -176698,11 +176740,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 690,
         "createdAt": "2020-01-28T09:02:43.000Z",
-        "updatedAt": "2026-12-11T10:11:44.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 30,
-        "playersStarted": 181,
-        "playersTotal": 725,
+        "playersStarted": 182,
+        "playersTotal": 726,
         "milestones": {
             "primary": 2,
             "primaryText": "You Have to Be the Gamer [10\u2605]\nBeat the Extra Spicy campaign in YOLO Mode.\n\nYou Have to Wear the Sunglasses [5\u2605]\nBeat the game in YOLO Mode.",
@@ -176762,7 +176804,7 @@ var data =
         "secondaryPoints": 130,
         "medianPlaytime": 625,
         "createdAt": "2021-12-01T04:39:42.000Z",
-        "updatedAt": "2026-12-11T10:11:46.000Z",
+        "updatedAt": "2026-12-12T18:25:48.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 26,
         "playersStarted": 0,
@@ -176781,9 +176823,9 @@ var data =
                 "Horror"
             ],
             "info": [
+                "Has Secondary Objectives",
                 "Free",
-                "Has Community Objectives",
-                "Has Secondary Objectives"
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -176826,7 +176868,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-06-07T21:10:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -176867,7 +176909,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-01-21T16:43:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
@@ -176883,9 +176925,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Turn-Based",
+                "Deck-Builder",
                 "Rogue-like",
-                "Deck-Builder"
+                "Turn-Based"
             ],
             "info": [
                 "Uncleared",
@@ -176930,7 +176972,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-05-10T17:20:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 17,
@@ -176949,8 +176991,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Uncleared",
-                "Free"
+                "Free",
+                "Uncleared"
             ]
         },
         "gameTags": [
@@ -176987,7 +177029,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-03-23T16:40:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 9,
@@ -177006,8 +177048,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Free",
-                "Uncleared"
+                "Uncleared",
+                "Free"
             ]
         },
         "gameTags": [
@@ -177047,11 +177089,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-03-12T10:48:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 1,
-        "playersTotal": 12,
+        "playersTotal": 13,
         "milestones": {
             "primary": 2,
             "primaryText": "Appellors [10\u2605]\nCapture all 14 Conpallors spells.\n\nBlooming Eternal [5\u2605]\nBeat the game on Lunatic without using continues.",
@@ -177102,7 +177144,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-12-22T12:58:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -177145,7 +177187,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-13T22:05:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -177188,7 +177230,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-06-08T20:34:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -177210,10 +177252,10 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "Grappler",
                 "Sports",
-                "3D Platformer"
+                "3D Platformer",
+                "Awkward Movement",
+                "Grappler"
             ],
             "info": []
         },
@@ -177233,7 +177275,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-02-22T22:02:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -177277,7 +177319,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-01-15T09:37:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -177320,7 +177362,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-24T00:43:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -177364,7 +177406,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-02-10T09:28:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -177407,7 +177449,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-31T19:59:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -177431,12 +177473,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "2D Platformer"
+                "2D Platformer",
+                "Awkward Movement"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Has Secondary Objectives"
             ]
         }
     },
@@ -177454,7 +177496,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-19T03:06:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -177497,7 +177539,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-11T18:05:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -177541,7 +177583,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-10-29T19:13:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -177565,8 +177607,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Action-Platformer"
+                "Action-Platformer",
+                "2D Platformer"
             ],
             "info": [
                 "Uncleared"
@@ -177588,7 +177630,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-08-26T14:12:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 1,
@@ -177633,7 +177675,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-08T20:30:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -177676,7 +177718,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-02-01T09:49:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -177722,7 +177764,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-10-30T16:07:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -177769,7 +177811,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-12T12:56:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -177816,7 +177858,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-14T17:18:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -177859,7 +177901,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 0,
         "createdAt": "2026-09-13T13:34:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -177904,7 +177946,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-02-22T22:20:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -177945,7 +177987,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-07-18T04:31:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -177990,7 +178032,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-08-21T20:57:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -178034,7 +178076,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-10-26T14:21:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -178077,7 +178119,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-03-12T11:22:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -178102,8 +178144,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Miscellaneous",
-                "Action-Platformer"
+                "Action-Platformer",
+                "Miscellaneous"
             ],
             "info": [
                 "Has Secondary Objectives"
@@ -178124,7 +178166,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-07-02T17:19:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -178167,7 +178209,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-09-28T17:47:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -178208,7 +178250,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 0,
         "createdAt": "2025-11-11T22:10:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -178253,7 +178295,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-09-07T17:41:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -178296,7 +178338,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-01-24T20:03:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -178339,7 +178381,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-10-15T16:47:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -178384,7 +178426,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 0,
         "createdAt": "2026-09-07T16:51:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -178427,7 +178469,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-07-30T18:56:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -178472,7 +178514,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-25T02:42:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -178515,7 +178557,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-31T20:33:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 1,
@@ -178559,7 +178601,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-09-20T19:24:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -178602,7 +178644,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-06-08T22:02:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -178645,7 +178687,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-03-12T07:47:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -178688,7 +178730,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-03-31T13:03:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -178731,7 +178773,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-08T20:43:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -178775,7 +178817,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 0,
         "createdAt": "2024-05-23T17:33:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T07:10:57.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -178802,7 +178844,8 @@ var data =
                 "Horizontal Shoot'em'Up"
             ],
             "info": [
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Has Secondary Objectives"
             ]
         }
     },
@@ -178820,7 +178863,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-08T04:06:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -178863,7 +178906,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-08-18T21:43:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -178887,8 +178930,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Shooter",
-                "Boomer Shooter"
+                "Boomer Shooter",
+                "First Person Shooter"
             ],
             "info": []
         }
@@ -178907,7 +178950,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-09-18T10:53:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -178950,7 +178993,7 @@ var data =
         "secondaryPoints": 230,
         "medianPlaytime": 0,
         "createdAt": "2025-04-15T04:45:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -178997,7 +179040,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-17T19:26:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -179040,7 +179083,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-08T18:21:29.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -179086,7 +179129,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-08-23T16:55:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -179131,7 +179174,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-06-27T12:37:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -179176,7 +179219,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 0,
         "createdAt": "2026-06-29T19:50:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -179222,7 +179265,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-08T21:00:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -179265,7 +179308,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-02-22T21:55:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -179311,7 +179354,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-03-12T11:17:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -179352,7 +179395,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-08-02T09:22:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -179395,7 +179438,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-04-14T03:37:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -179440,7 +179483,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-06-28T08:08:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -179486,7 +179529,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-10-15T16:30:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -179531,7 +179574,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-09-07T21:49:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -179574,7 +179617,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 0,
         "createdAt": "2026-05-12T05:20:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -179619,7 +179662,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-09-07T22:01:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -179662,7 +179705,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 0,
         "createdAt": "2026-08-31T21:50:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -179689,8 +179732,8 @@ var data =
                 "Horizontal Shoot'em'Up"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Animal Protagonist"
+                "Animal Protagonist",
+                "Has Secondary Objectives"
             ]
         }
     },
@@ -179708,7 +179751,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-08T20:27:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -179732,8 +179775,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Miscellaneous",
-                "Score Attack"
+                "Score Attack",
+                "Miscellaneous"
             ],
             "info": [
                 "Animal Protagonist"
@@ -179754,7 +179797,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-01-15T09:44:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -179799,7 +179842,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-01T04:16:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -179844,7 +179887,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-12-31T17:52:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -179887,7 +179930,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-21T22:15:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 1,
@@ -179932,7 +179975,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-21T22:48:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -179976,7 +180019,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-23T05:53:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -180022,7 +180065,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-01-15T10:00:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -180067,7 +180110,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 0,
         "createdAt": "2024-05-08T21:21:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -180112,7 +180155,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-02T15:20:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -180155,7 +180198,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-08-23T16:30:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -180198,7 +180241,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-06-14T19:14:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -180241,7 +180284,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-06-19T23:31:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -180284,7 +180327,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-12-23T17:18:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 2,
@@ -180325,7 +180368,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-06-19T23:38:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -180368,7 +180411,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-07-10T21:49:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -180414,7 +180457,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-05-15T17:03:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 6,
@@ -180460,7 +180503,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-07-10T06:34:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
@@ -180484,8 +180527,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rhythm",
-                "VSRG"
+                "VSRG",
+                "Rhythm"
             ],
             "info": [
                 "Uncleared"
@@ -180506,7 +180549,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-02-01T09:47:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -180550,7 +180593,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-11T18:00:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -180591,7 +180634,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-19T09:15:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -180618,8 +180661,8 @@ var data =
                 "Action-Platformer"
             ],
             "info": [
-                "Uncleared",
-                "Animal Protagonist"
+                "Animal Protagonist",
+                "Uncleared"
             ]
         },
         "information": "Game is valued with farming lives in mind."
@@ -180638,7 +180681,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-06-28T04:15:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -180681,7 +180724,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-09-08T21:27:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -180727,7 +180770,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-01-08T13:35:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -180770,7 +180813,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-08-19T03:32:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -180813,7 +180856,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-08-05T00:29:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -180858,7 +180901,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-10-24T13:48:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -180902,7 +180945,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-01-12T02:15:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -180947,7 +180990,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-01-20T12:48:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -180990,7 +181033,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 0,
         "createdAt": "2025-12-31T09:13:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -181037,7 +181080,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-07T22:01:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -181085,7 +181128,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-10-25T17:45:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -181109,8 +181152,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "Boss Rush"
+                "Boss Rush",
+                "Action-Platformer"
             ],
             "info": []
         }
@@ -181129,7 +181172,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-01-19T09:00:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 2,
         "playersStarted": 3,
@@ -181157,9 +181200,9 @@ var data =
                 "Puzzle Platformer"
             ],
             "info": [
-                "Has Secondary Objectives",
                 "Mouse Focused",
-                "Uncleared"
+                "Uncleared",
+                "Has Secondary Objectives"
             ]
         },
         "information": "For the first clearer of the \"The Kirby Benchmark\" PO, the proof requirement will be informed by the assessed value of the objective.\n\nPlease consider recording/taking the following proof: (A) video of Chapter 4, (B) screenshot of Chapter 4's result screen with RA hardcore overlay enabled, or (C) link to RA chapter 4 leaderboard showing 30000 points.\n"
@@ -181178,7 +181221,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-01-15T09:42:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -181221,7 +181264,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-08T21:05:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -181264,7 +181307,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-12-06T01:15:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -181307,7 +181350,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-27T09:30:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -181348,7 +181391,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-10-16T00:44:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -181372,14 +181415,14 @@ var data =
         },
         "CETags": {
             "genre": [
+                "2D Platformer",
                 "Mini-Games",
                 "Autorunner",
-                "Marble",
-                "2D Platformer"
+                "Marble"
             ],
             "info": [
-                "Mouse Focused",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Mouse Focused"
             ]
         }
     },
@@ -181397,7 +181440,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-09T14:33:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -181440,7 +181483,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-03-12T10:58:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -181483,7 +181526,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-07-04T07:57:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -181530,7 +181573,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-07-20T21:04:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 1,
@@ -181576,7 +181619,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-07-21T04:59:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 1,
@@ -181622,7 +181665,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-07-29T14:33:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -181649,8 +181692,8 @@ var data =
                 "Miscellaneous"
             ],
             "info": [
-                "Has Community Objectives",
-                "Animal Protagonist"
+                "Animal Protagonist",
+                "Has Community Objectives"
             ]
         }
     },
@@ -181668,7 +181711,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-04T23:50:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -181693,8 +181736,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "3D Platformer",
-                "Autorunner"
+                "Autorunner",
+                "3D Platformer"
             ],
             "info": [
                 "Has Community Objectives",
@@ -181717,7 +181760,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-08-01T05:44:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -181760,7 +181803,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-25T07:57:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -181784,8 +181827,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Sports",
-                "Mini-Games"
+                "Mini-Games",
+                "Sports"
             ],
             "info": [
                 "Has Secondary Objectives"
@@ -181806,7 +181849,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-02-01T10:00:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -181851,7 +181894,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-12-16T06:20:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -181892,7 +181935,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-10-13T06:36:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -181935,7 +181978,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-07-27T05:27:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -181981,7 +182024,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-08-01T17:55:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -182024,7 +182067,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-10-15T15:47:01.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -182070,7 +182113,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-10-15T16:15:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -182116,7 +182159,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-06-06T10:48:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -182160,7 +182203,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-09-08T22:19:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 1,
@@ -182208,7 +182251,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-02-10T09:04:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
@@ -182237,8 +182280,8 @@ var data =
                 "Run & Gun"
             ],
             "info": [
-                "Has Community Objectives",
-                "Uncleared"
+                "Uncleared",
+                "Has Community Objectives"
             ]
         },
         "information": "Mega Man Zero Series Rank Requirements Guide:\nhttps://gamefaqs.gamespot.com/gba/925724-mega-man-zero-4/faqs/60177"
@@ -182257,7 +182300,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-02-26T08:47:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -182305,7 +182348,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-09-30T05:23:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -182353,7 +182396,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-07-17T03:32:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 3,
@@ -182398,7 +182441,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-11-26T20:43:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -182442,7 +182485,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-08T20:52:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -182485,7 +182528,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-09T14:40:16.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -182528,7 +182571,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-08-15T07:51:51.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -182574,7 +182617,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-07-18T02:13:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -182617,7 +182660,7 @@ var data =
         "secondaryPoints": 40,
         "medianPlaytime": 0,
         "createdAt": "2026-08-02T21:52:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -182663,7 +182706,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-09-04T06:59:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -182708,7 +182751,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-07-18T03:54:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -182754,7 +182797,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-07-05T04:17:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -182795,7 +182838,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-22T19:02:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -182838,7 +182881,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-29T12:06:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -182862,8 +182905,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "Grappler"
+                "Grappler",
+                "Action-Platformer"
             ],
             "info": []
         }
@@ -182882,7 +182925,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-12-13T21:20:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -182928,7 +182971,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-12-07T09:09:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -182971,7 +183014,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-12-16T06:40:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -183014,7 +183057,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-07-07T05:05:32.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -183057,7 +183100,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-10-30T19:04:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -183100,7 +183143,7 @@ var data =
         "secondaryPoints": 15,
         "medianPlaytime": 0,
         "createdAt": "2024-05-11T17:56:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 3,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -183143,7 +183186,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-10-04T03:41:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -183184,7 +183227,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-09T15:07:14.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -183227,7 +183270,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-10-04T07:53:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -183270,7 +183313,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-01T04:11:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
@@ -183314,7 +183357,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-07-21T05:31:03.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -183357,7 +183400,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-17T18:49:46.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -183400,7 +183443,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-17T19:31:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -183443,7 +183486,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-07-30T19:02:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -183486,7 +183529,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-09-07T19:23:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -183529,7 +183572,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-08-12T16:29:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
@@ -183575,7 +183618,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-10T15:42:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
@@ -183618,7 +183661,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-20T03:57:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -183659,7 +183702,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-09-07T19:31:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -183700,7 +183743,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-01-18T22:09:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -183743,7 +183786,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-09T01:57:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -183787,7 +183830,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-11-09T06:03:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -183833,7 +183876,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-08T21:09:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -183876,7 +183919,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-06-07T04:57:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -183918,7 +183961,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-10-24T18:57:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -183964,7 +184007,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-02-22T22:24:58.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -184008,7 +184051,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-20T21:34:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -184053,7 +184096,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-09-07T21:27:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -184096,7 +184139,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-07-12T23:21:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
@@ -184120,8 +184163,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Mini-Games",
-                "Rhythm"
+                "Rhythm",
+                "Mini-Games"
             ],
             "info": []
         }
@@ -184140,7 +184183,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-12-15T11:59:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 14,
@@ -184185,7 +184228,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-12-18T21:23:15.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -184228,7 +184271,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-09-28T22:55:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -184271,7 +184314,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-07-28T20:08:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -184295,8 +184338,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "Run & Gun"
+                "Run & Gun",
+                "Action-Platformer"
             ],
             "info": []
         }
@@ -184315,7 +184358,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-07-27T07:59:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -184339,9 +184382,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
                 "Boss Rush",
-                "Run & Gun"
+                "Run & Gun",
+                "Action-Platformer"
             ],
             "info": []
         }
@@ -184360,7 +184403,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 0,
         "createdAt": "2026-08-31T03:27:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -184406,7 +184449,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-01-19T08:33:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -184450,7 +184493,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-11-09T05:49:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -184493,7 +184536,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-10-31T05:05:53.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -184536,7 +184579,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-09-25T19:06:28.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-13T07:13:22.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -184562,7 +184605,9 @@ var data =
             "genre": [
                 "Hack & Slash"
             ],
-            "info": []
+            "info": [
+                "Has Community Objectives"
+            ]
         }
     },
     {
@@ -184579,7 +184624,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 0,
         "createdAt": "2026-05-28T04:39:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -184622,7 +184667,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-01T04:01:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -184663,7 +184708,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-07-31T16:48:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -184710,7 +184755,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-10-26T13:08:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -184755,7 +184800,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-08-10T21:12:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -184796,7 +184841,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 0,
         "createdAt": "2026-05-27T17:41:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -184839,7 +184884,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 0,
         "createdAt": "2025-08-24T17:18:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -184863,8 +184908,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Horror",
-                "Beat'em'Up"
+                "Beat'em'Up",
+                "Horror"
             ],
             "info": [
                 "Has Secondary Objectives"
@@ -184886,7 +184931,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-02T22:39:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -184932,7 +184977,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-09-27T15:39:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -184975,7 +185020,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-02-10T08:42:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -185019,7 +185064,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-01-19T08:35:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -185065,7 +185110,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-01-24T20:43:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -185108,7 +185153,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-14T21:21:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -185149,7 +185194,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-11-11T21:43:52.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -185194,7 +185239,7 @@ var data =
         "secondaryPoints": 25,
         "medianPlaytime": 0,
         "createdAt": "2026-09-11T19:26:59.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -185240,7 +185285,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-08T20:39:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -185284,7 +185329,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-08T20:34:56.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -185328,7 +185373,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-14T00:47:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -185374,7 +185419,7 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 0,
         "createdAt": "2026-09-01T16:48:30.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -185419,7 +185464,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-01-15T09:39:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -185462,7 +185507,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-12-31T09:05:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -185507,7 +185552,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-03-15T21:14:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -185549,7 +185594,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-06-08T19:53:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -185590,7 +185635,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-13T03:15:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -185633,7 +185678,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-05-16T05:25:57.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -185676,7 +185721,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-07-30T12:59:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 31,
         "playersStarted": 8,
@@ -185718,7 +185763,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-31T14:01:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -185759,7 +185804,7 @@ var data =
         "secondaryPoints": 50,
         "medianPlaytime": 0,
         "createdAt": "2024-07-22T16:48:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 16,
@@ -185784,9 +185829,9 @@ var data =
                 "Arcade Puzzler"
             ],
             "info": [
-                "Uncleared",
                 "Has Secondary Objectives",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Uncleared"
             ]
         },
         "information": "Everything should be done in the PLUS version of the game, indicated by the PLUS text in the bottom right corner of the screen. \n\nPOs have been grouped by mode, with the mode ordering based on the peak challenge in each. The order is not meant to suggest that \"Death Defier\" (GM in Death mode) is expected to be easier than Stacking Student (Level 500 in Master mode).\n\nTo enable Item mode: While selecting Master, hold B and C, then press Start while \"READY\" is still on-screen. If the code was correctly entered, the \"NEXT\" text will pulsate when the game starts.\nTo enable the Big Block cheat, input {\u2190 Left 4\u00d7, \u2193 Down, C, B, A}."
@@ -185805,7 +185850,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-13T16:53:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -185830,8 +185875,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Beat'em'Up",
-                "Action-Adventure"
+                "Action-Adventure",
+                "Beat'em'Up"
             ],
             "info": []
         },
@@ -185851,7 +185896,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-10-05T20:12:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -185896,7 +185941,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-09-07T17:21:50.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -185937,7 +185982,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-09-27T15:46:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -185980,7 +186025,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-09T14:24:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -186025,7 +186070,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-10-16T00:32:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -186050,8 +186095,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Hack & Slash",
-                "Action-Adventure"
+                "Action-Adventure",
+                "Hack & Slash"
             ],
             "info": []
         }
@@ -186070,7 +186115,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-10-31T00:48:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -186116,7 +186161,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-07-28T19:53:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -186140,8 +186185,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Miscellaneous",
-                "Marble"
+                "Marble",
+                "Miscellaneous"
             ],
             "info": []
         }
@@ -186160,7 +186205,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-08-08T03:38:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -186205,7 +186250,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-02-01T10:12:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -186250,7 +186295,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-10-17T23:03:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -186293,7 +186338,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-10-22T18:59:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -186336,7 +186381,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-06-15T00:00:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -186379,7 +186424,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-30T21:52:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -186422,7 +186467,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-07-29T14:12:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -186466,7 +186511,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-11T18:08:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -186509,7 +186554,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-10-18T05:15:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -186554,7 +186599,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-09-28T06:48:04.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -186597,7 +186642,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-08-01T20:50:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -186621,9 +186666,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Score Attack",
+                "Sports",
                 "Racing",
-                "Sports"
+                "Score Attack"
             ],
             "info": []
         }
@@ -186642,7 +186687,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-01-18T22:04:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -186687,7 +186732,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-27T07:31:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -186733,7 +186778,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2024-05-08T21:15:55.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -186760,8 +186805,8 @@ var data =
                 "Horizontal Shoot'em'Up"
             ],
             "info": [
-                "Has Community Objectives",
-                "Uncleared"
+                "Uncleared",
+                "Has Community Objectives"
             ]
         },
         "information": "See the different ending screens here: [https://www.vgmuseum.com/end/genesis/b/wwor.htm](https://www.vgmuseum.com/end/genesis/b/wwor.htm)\n\nUnique ending for second loop on Hyper Difficulty."
@@ -186780,7 +186825,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-02-08T07:46:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -186824,7 +186869,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1488,
         "createdAt": "2026-07-10T11:36:18.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 0,
@@ -186885,7 +186930,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3524,
         "createdAt": "2020-08-28T17:22:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 22,
@@ -186901,8 +186946,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Arena Shooter",
-                "First Person Shooter"
+                "First Person Shooter",
+                "Arena Shooter"
             ],
             "info": [
                 "Requires Co-op",
@@ -186953,7 +186998,7 @@ var data =
         "secondaryPoints": 100,
         "medianPlaytime": 0,
         "createdAt": "2026-06-04T18:42:31.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -186972,9 +187017,9 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
+                "Has Secondary Objectives",
                 "Free",
-                "Has Community Objectives",
-                "Has Secondary Objectives"
+                "Has Community Objectives"
             ]
         },
         "information": "Available on https://errant-pixel-software.itch.io/aero-chimera.\n\nWarning: replays desync if using focused bombs. It's recommended to record videos of live runs."
@@ -186992,7 +187037,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-23T23:13:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -187013,10 +187058,10 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
-                "Uncleared",
                 "Free",
-                "Animal Protagonist"
+                "Animal Protagonist",
+                "Has Community Objectives",
+                "Uncleared"
             ]
         },
         "information": "Available on https://www.maddymakesgames.com/."
@@ -187034,7 +187079,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-20T20:05:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 6,
@@ -187073,7 +187118,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-20T20:06:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 3,
@@ -187110,7 +187155,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-21T17:03:37.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -187147,7 +187192,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-07-23T23:19:08.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -187180,7 +187225,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-07T08:41:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -187196,13 +187241,13 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Sports",
+                "Score Attack",
+                "Racing",
                 "Mini-Games",
                 "Turn-Based",
                 "Puzzle",
-                "Arcade Puzzler",
-                "Sports",
-                "Score Attack",
-                "Racing"
+                "Arcade Puzzler"
             ],
             "info": []
         },
@@ -187221,7 +187266,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-29T10:12:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -187260,7 +187305,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-06-18T18:28:48.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -187279,8 +187324,8 @@ var data =
                 "Autorunner"
             ],
             "info": [
-                "Has Community Objectives",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "information": "Available on the following platforms:\n\u2022 Apple App Store: https://apps.apple.com/us/app/dash-till-puff-2/id991660396\n\u2022 Google Play Store: https://play.google.com/store/apps/details?id=com.riftergames.dtp2.android"
@@ -187298,7 +187343,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-06-18T19:16:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 2,
@@ -187317,8 +187362,8 @@ var data =
                 "Autorunner"
             ],
             "info": [
-                "Has Community Objectives",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "information": "Available on the following platforms:\n\u2022 Apple App Store: https://apps.apple.com/sa/app/dash-till-puff/id925702629\n\u2022 Google Play Store: https://play.google.com/store/apps/details?id=com.riftergames.ovi.android"
@@ -187336,7 +187381,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-08T14:46:54.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -187370,7 +187415,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-06T20:28:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
@@ -187406,7 +187451,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-10T02:09:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -187425,8 +187470,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Uncleared",
-                "Animal Protagonist"
+                "Animal Protagonist",
+                "Uncleared"
             ]
         },
         "information": "## All primary objectives require you to play on Original Mode."
@@ -187444,7 +187489,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-06-23T02:55:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
@@ -187482,7 +187527,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-01T16:50:44.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
@@ -187498,8 +187543,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Turn-Based",
-                "Rogue-like"
+                "Rogue-like",
+                "Turn-Based"
             ],
             "info": [
                 "Has Community Objectives"
@@ -187520,8 +187565,8 @@ var data =
         "secondaryPoints": 35,
         "medianPlaytime": 0,
         "createdAt": "2026-05-28T17:54:07.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
-        "playersOvercompleted": 9,
+        "updatedAt": "2026-12-12T17:43:15.000Z",
+        "playersOvercompleted": 10,
         "playersCompleted": 14,
         "playersStarted": 2,
         "playersTotal": 36,
@@ -187536,8 +187581,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "VSRG",
-                "Rhythm"
+                "Rhythm",
+                "VSRG"
             ],
             "info": [
                 "Has Secondary Objectives",
@@ -187559,7 +187604,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-05T13:32:23.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -187596,7 +187641,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-05T11:54:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -187633,7 +187678,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-24T00:55:22.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 5,
@@ -187670,7 +187715,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-06-14T18:29:38.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -187705,7 +187750,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-07-16T18:47:43.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -187744,7 +187789,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 0,
         "createdAt": "2026-06-14T23:10:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 4,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -187763,9 +187808,9 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Secondary Objectives",
                 "Has Community Objectives",
-                "Free"
+                "Free",
+                "Has Secondary Objectives"
             ]
         },
         "information": "Available on https://delicious-fruit.com/ratings/game_details.php?id=22994."
@@ -187783,7 +187828,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-06-28T12:28:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -187818,7 +187863,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-11T02:04:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -187855,7 +187900,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-27T18:40:25.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -187893,7 +187938,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-10-12T07:05:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 3,
@@ -187909,9 +187954,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
                 "2D Platformer",
-                "Trapformer"
+                "Trapformer",
+                "Action-Platformer"
             ],
             "info": [
                 "Free"
@@ -187933,11 +187978,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-05T17:25:21.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
-        "playersTotal": 15,
+        "playersTotal": 16,
         "milestones": {
             "primary": 1,
             "primaryText": "Triple Delight [15\u2605]\nAchieve all platinum medals in Dedede Drum Dash. / Clear all abilities in Kirby Fighters on Very Hard. / Complete The True Arena.",
@@ -187972,7 +188017,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-10-12T07:47:17.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -188009,7 +188054,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-06-28T19:22:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -188044,11 +188089,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-07-13T08:58:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 11,
-        "playersTotal": 28,
+        "playersTotal": 29,
         "milestones": {
             "primary": 6,
             "primaryText": "Final Destination [185\u2605]\nBeat Bitcrush 5 with No High Lures enabled.\n\nA Lure Too High [75\u2605]\nBeat Bitcrush 4 (or higher) with No High Lures enabled.\n\nNight Watch [20\u2605]\nBeat all presets with all requirements.\n\nMore Than You Can Chew [70\u2605]\nBeat Bitcrush 5.\n\nBitrate [20\u2605]\nBeat Bitcrush 4 or higher.\n\nA Bit Challenging [10\u2605]\nBeat every preset from \"FNAF 1\" up to \"The Bit\" with any amount of requirements.",
@@ -188084,7 +188129,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-31T02:07:36.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -188119,7 +188164,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-01T02:36:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 21,
@@ -188158,7 +188203,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-03T08:58:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -188193,7 +188238,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-21T17:33:06.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -188231,7 +188276,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-10-04T01:29:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 5,
@@ -188269,7 +188314,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-19T19:19:02.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
@@ -188306,7 +188351,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2025-07-20T23:25:12.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -188340,7 +188385,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-14T14:53:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -188378,7 +188423,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-22T19:57:26.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
@@ -188412,7 +188457,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-10-23T00:01:34.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -188449,7 +188494,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-01T17:21:45.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -188486,7 +188531,7 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 0,
         "createdAt": "2026-07-28T18:47:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 3,
         "playersStarted": 10,
@@ -188502,8 +188547,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Mini-Games",
-                "Rhythm"
+                "Rhythm",
+                "Mini-Games"
             ],
             "info": [
                 "Has Secondary Objectives"
@@ -188524,7 +188569,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-18T17:32:33.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -188561,7 +188606,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-09-09T21:42:47.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -188596,7 +188641,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-02T19:03:35.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -188633,7 +188678,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-11T02:38:00.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -188670,7 +188715,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-23T19:41:13.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 4,
@@ -188708,7 +188753,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-03T17:41:24.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 38,
         "playersStarted": 0,
@@ -188742,7 +188787,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-10T23:43:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -188780,7 +188825,7 @@ var data =
         "secondaryPoints": 100,
         "medianPlaytime": 0,
         "createdAt": "2026-04-09T19:35:40.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 7,
         "playersCompleted": 37,
         "playersStarted": 0,
@@ -188817,7 +188862,7 @@ var data =
         "secondaryPoints": 125,
         "medianPlaytime": 0,
         "createdAt": "2026-04-01T19:12:49.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 5,
@@ -188833,8 +188878,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Score Attack",
-                "Arcade Puzzler"
+                "Arcade Puzzler",
+                "Score Attack"
             ],
             "info": [
                 "Has Community Objectives",
@@ -188856,7 +188901,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-16T17:56:27.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 6,
@@ -188895,7 +188940,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-07-10T10:26:39.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -188931,7 +188976,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-27T07:21:19.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 4,
         "playersStarted": 20,
@@ -188950,9 +188995,9 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Female Protagonist",
                 "Has Secondary Objectives",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Female Protagonist"
             ]
         }
     },
@@ -188969,7 +189014,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-25T22:01:41.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 21,
         "playersStarted": 4,
@@ -188988,9 +189033,9 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Female Protagonist",
                 "Has Secondary Objectives",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Female Protagonist"
             ]
         },
         "information": "Available on [https://shop.akbh.jp/en/collections/touhou-project/products/2100000000036](https://shop.akbh.jp/en/collections/touhou-project/products/2100000000036)."
@@ -189008,7 +189053,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-20T21:22:09.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -189047,7 +189092,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-13T17:25:05.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
@@ -189063,9 +189108,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Racing",
                 "Sports",
-                "2D Platformer"
+                "2D Platformer",
+                "Racing"
             ],
             "info": [
                 "Delisted"
@@ -189087,7 +189132,7 @@ var data =
         "secondaryPoints": 80,
         "medianPlaytime": 0,
         "createdAt": "2026-11-02T07:31:42.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 3,
@@ -189127,7 +189172,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-01T17:34:20.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -189164,7 +189209,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-05-03T21:02:11.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 2,
@@ -189180,8 +189225,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Beat'em'Up",
-                "Boss Rush"
+                "Boss Rush",
+                "Beat'em'Up"
             ],
             "info": [
                 "Has Secondary Objectives",
@@ -189193,13 +189238,13 @@ var data =
 ]
 var date =
 {
-    "day": 12,
+    "day": 13,
     "month": 12,
     "year": 2026,
     "hour": 9,
-    "minute": 29,
-    "second": 39,
-    "searchTime": 959.6146891117096
+    "minute": 22,
+    "second": 55,
+    "searchTime": 947.1851060390472
 }
 const staticTags =
 {
