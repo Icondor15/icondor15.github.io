@@ -4140,9 +4140,9 @@ var masoData =
         "description": "&quot;She was a sk8er frog&quot;",
         "tier": "1",
         "owners": 37,
-        "completions": 14,
-        "playtime": 6.699999999999998,
-        "newestCompletion": "2026-11-21T05:25:12.000Z"
+        "completions": 15,
+        "playtime": 6.582222222222222,
+        "newestCompletion": "2026-12-12T20:36:08.000Z"
     },
     "1887840": {
         "description": "American Assist Mode",
@@ -4819,9 +4819,9 @@ var masoData =
     "5271880": {
         "description": "The Rain is Nigh",
         "tier": "1",
-        "owners": 2,
-        "completions": 1,
-        "playtime": 7.483333333333333,
+        "owners": 3,
+        "completions": 2,
+        "playtime": 7.824999999999999,
         "newestCompletion": "2026-11-11T03:14:31.000Z"
     },
     "2524850": {
