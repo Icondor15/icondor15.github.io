@@ -2,95 +2,89 @@ var gameOfDay =
 {
     "game": {
         "gameType": 0,
-        "platformId": 1271280,
-        "CEId": "e9bf3920-0816-44e6-80b0-63db3022125a",
-        "name": "Rift Wizard",
-        "header": "https://cdn.akamai.steamstatic.com/steam/apps/1271280/header.jpg?t=1669170708",
+        "platformId": 257030,
+        "CEId": "1996fb85-639c-40a8-a9ed-d8b6655bd130",
+        "name": "Project Nimbus: Complete Edition",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257030/header.jpg?t=1722211688",
         "genre": [
-            "Strategy"
+            "Action"
         ],
-        "tier": 2,
-        "points": 30,
+        "tier": 1,
+        "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 5609,
-        "createdAt": "2022-12-12T05:50:10.000Z",
-        "updatedAt": "2026-12-11T07:30:39.000Z",
+        "medianPlaytime": 634,
+        "createdAt": "2025-12-13T21:45:22.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 57,
+        "playersTotal": 64,
         "priceData": {
             "USD": {
-                "initial": 1499,
-                "final": 1499,
+                "initial": 699,
+                "final": 699,
                 "discountPercent": 0
             },
             "EUR": {
-                "initial": 1249,
-                "final": 1249,
+                "initial": 689,
+                "final": 689,
                 "discountPercent": 0
             },
             "GBP": {
-                "initial": 1139,
-                "final": 1139,
+                "initial": 589,
+                "final": 589,
                 "discountPercent": 0
             },
             "JPY": {
-                "initial": 152000,
-                "final": 152000,
+                "initial": 80000,
+                "final": 80000,
                 "discountPercent": 0
             },
             "AUD": {
-                "initial": 2150,
-                "final": 2150,
+                "initial": 1025,
+                "final": 1025,
                 "discountPercent": 0
             },
             "CAD": {
-                "initial": 1749,
-                "final": 1749,
+                "initial": 899,
+                "final": 899,
                 "discountPercent": 0
             }
         },
         "milestones": {
-            "primary": 2,
-            "primaryText": "Trials and Tribulations [20\u2605]\nComplete all trials.\n\nSpellslave [10\u2605]\nWin five consecutive games.",
+            "primary": 1,
+            "primaryText": "Kibou no Hikari [10\u2605]\nComplete all campaign missions on Prepare to Die difficulty.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
             "communityText": "",
-            "achievements": 21
+            "achievements": 30
         },
         "CETags": {
             "genre": [
-                "Traditional Rogue-like"
+                "Third Person Shooter"
             ],
             "info": []
         },
         "gameTags": [
-            "Character Customization",
-            "Roguelike",
-            "Dungeon Crawler",
-            "Perma Death",
-            "Turn-Based",
-            "Magic",
-            "Turn-Based Combat",
-            "2D",
-            "Procedural Generation",
-            "Pixel Graphics",
-            "Minimalist",
-            "Fantasy",
-            "Strategy",
-            "Traditional Roguelike",
-            "Top-Down",
-            "Old School",
-            "Retro",
+            "Mechs",
+            "Action",
+            "Indie",
+            "Robots",
+            "Anime",
+            "Fast-Paced",
+            "Sci-fi",
             "Singleplayer",
+            "Flight",
+            "Great Soundtrack",
             "RPG",
-            "Indie"
+            "Female Protagonist"
         ],
         "languages": {
-            "english": "IAS"
+            "english": "IAS",
+            "japanese": "IAS",
+            "thai": "A"
         }
     }
 }
-var gameOfDayDate = '2026-12-12'
+var gameOfDayDate = '2026-12-13'
