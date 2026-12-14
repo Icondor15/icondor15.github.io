@@ -2,89 +2,93 @@ var gameOfDay =
 {
     "game": {
         "gameType": 0,
-        "platformId": 257030,
-        "CEId": "1996fb85-639c-40a8-a9ed-d8b6655bd130",
-        "name": "Project Nimbus: Complete Edition",
-        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257030/header.jpg?t=1722211688",
+        "platformId": 726510,
+        "CEId": "34c593d6-e8bd-4bd3-9fa0-73ea2258922f",
+        "name": "Heads Run",
+        "header": "https://cdn.akamai.steamstatic.com/steam/apps/726510/header.jpg?t=1635479723",
         "genre": [
-            "Action"
+            "Platformer"
         ],
         "tier": 1,
-        "points": 10,
+        "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 634,
-        "createdAt": "2025-12-13T21:45:22.000Z",
-        "updatedAt": "2026-12-12T17:43:15.000Z",
+        "medianPlaytime": 168,
+        "createdAt": "2021-12-14T00:30:01.000Z",
+        "updatedAt": "2026-12-14T05:30:13.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 2,
+        "playersCompleted": 100,
         "playersStarted": 0,
-        "playersTotal": 64,
+        "playersTotal": 154,
         "priceData": {
             "USD": {
-                "initial": 699,
-                "final": 699,
+                "initial": 99,
+                "final": 99,
                 "discountPercent": 0
             },
             "EUR": {
-                "initial": 689,
-                "final": 689,
+                "initial": 109,
+                "final": 109,
                 "discountPercent": 0
             },
             "GBP": {
-                "initial": 589,
-                "final": 589,
+                "initial": 95,
+                "final": 95,
                 "discountPercent": 0
             },
             "JPY": {
-                "initial": 80000,
-                "final": 80000,
+                "initial": 13500,
+                "final": 13500,
                 "discountPercent": 0
             },
             "AUD": {
-                "initial": 1025,
-                "final": 1025,
+                "initial": 140,
+                "final": 140,
                 "discountPercent": 0
             },
             "CAD": {
-                "initial": 899,
-                "final": 899,
+                "initial": 119,
+                "final": 119,
                 "discountPercent": 0
             }
         },
         "milestones": {
             "primary": 1,
-            "primaryText": "Kibou no Hikari [10\u2605]\nComplete all campaign missions on Prepare to Die difficulty.",
+            "primaryText": "Overwhelmingly Aesthetic [5\u2605]\nObtain all S ranks.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
             "communityText": "",
-            "achievements": 30
+            "achievements": 10
         },
         "CETags": {
             "genre": [
-                "Third Person Shooter"
+                "2D Platformer"
             ],
             "info": []
         },
         "gameTags": [
-            "Mechs",
-            "Action",
-            "Indie",
-            "Robots",
-            "Anime",
+            "2D Platformer",
             "Fast-Paced",
-            "Sci-fi",
+            "Parkour",
+            "Time Attack",
+            "Score Attack",
+            "Difficult",
+            "Horror",
+            "Indie",
+            "Pixel Graphics",
+            "Atmospheric",
+            "Platformer",
+            "Retro",
             "Singleplayer",
-            "Flight",
-            "Great Soundtrack",
-            "RPG",
-            "Female Protagonist"
+            "Action",
+            "2D",
+            "Classic",
+            "Side Scroller",
+            "Precision Platformer"
         ],
         "languages": {
-            "english": "IAS",
-            "japanese": "IAS",
-            "thai": "A"
+            "english": "I"
         }
     }
 }
-var gameOfDayDate = '2026-12-13'
+var gameOfDayDate = '2026-12-14'
