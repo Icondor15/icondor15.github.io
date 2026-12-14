@@ -120,9 +120,9 @@ var masoData =
         "description": "Short Snackington",
         "tier": "1",
         "owners": 41,
-        "completions": 26,
-        "playtime": 5.712179487179489,
-        "newestCompletion": "2025-01-08T07:37:41.000Z",
+        "completions": 27,
+        "playtime": 5.550000000000001,
+        "newestCompletion": "2026-12-13T14:31:23.000Z",
         "badges": {
             "count": 1,
             "points": 1
@@ -913,7 +913,7 @@ var masoData =
         "tier": "4",
         "owners": 104,
         "completions": 28,
-        "playtime": 30.021428571428576,
+        "playtime": 30.05416666666667,
         "newestCompletion": "2026-12-05T17:32:46.000Z"
     },
     "656970": {
@@ -1003,7 +1003,7 @@ var masoData =
     "298600": {
         "description": "Misleading",
         "tier": "1",
-        "owners": 130,
+        "owners": 131,
         "completions": 90,
         "playtime": 10.858703703703705,
         "newestCompletion": "2026-11-28T19:27:27.000Z"
@@ -1365,7 +1365,7 @@ var masoData =
         "tier": "2",
         "owners": 226,
         "completions": 159,
-        "playtime": 20.836687631027235,
+        "playtime": 20.839412997903548,
         "newestCompletion": "2026-07-13T00:08:54.000Z"
     },
     "211260": {
@@ -1989,7 +1989,7 @@ var masoData =
         "tier": "3",
         "owners": 124,
         "completions": 41,
-        "playtime": 92.96300813008129,
+        "playtime": 92.97682926829268,
         "newestCompletion": "2026-08-31T13:48:54.000Z",
         "badges": {
             "count": 2,
@@ -4819,9 +4819,9 @@ var masoData =
     "5271880": {
         "description": "The Rain is Nigh",
         "tier": "1",
-        "owners": 3,
-        "completions": 2,
-        "playtime": 7.824999999999999,
+        "owners": 4,
+        "completions": 3,
+        "playtime": 14.944444444444443,
         "newestCompletion": "2026-11-11T03:14:31.000Z"
     },
     "2524850": {
