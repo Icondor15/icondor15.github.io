@@ -2,93 +2,109 @@ var gameOfDay =
 {
     "game": {
         "gameType": 0,
-        "platformId": 726510,
-        "CEId": "34c593d6-e8bd-4bd3-9fa0-73ea2258922f",
-        "name": "Heads Run",
-        "header": "https://cdn.akamai.steamstatic.com/steam/apps/726510/header.jpg?t=1635479723",
+        "platformId": 3597580,
+        "CEId": "8c42eb1d-f0a1-4be4-a4a1-ec1c15f9417a",
+        "name": "Earthion",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3597580/0efdf4c531f6fafbb30baf2539146b65af29477d/header.jpg?t=1756932966",
         "genre": [
-            "Platformer"
+            "Bullet Hell"
         ],
-        "tier": 1,
-        "points": 5,
-        "secondaryPoints": 0,
-        "medianPlaytime": 168,
-        "createdAt": "2021-12-14T00:30:01.000Z",
-        "updatedAt": "2026-12-14T05:30:13.000Z",
+        "tier": 0,
+        "points": 0,
+        "secondaryPoints": 20,
+        "medianPlaytime": 0,
+        "createdAt": "2025-12-15T20:52:03.000Z",
+        "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 100,
+        "playersCompleted": 0,
         "playersStarted": 0,
-        "playersTotal": 154,
+        "playersTotal": 15,
         "priceData": {
             "USD": {
-                "initial": 99,
-                "final": 99,
+                "initial": 1999,
+                "final": 1999,
                 "discountPercent": 0
             },
             "EUR": {
-                "initial": 109,
-                "final": 109,
+                "initial": 1799,
+                "final": 1799,
                 "discountPercent": 0
             },
             "GBP": {
-                "initial": 95,
-                "final": 95,
+                "initial": 1499,
+                "final": 1499,
                 "discountPercent": 0
             },
             "JPY": {
-                "initial": 13500,
-                "final": 13500,
+                "initial": 298000,
+                "final": 298000,
                 "discountPercent": 0
             },
             "AUD": {
-                "initial": 140,
-                "final": 140,
+                "initial": 2999,
+                "final": 2999,
                 "discountPercent": 0
             },
             "CAD": {
-                "initial": 119,
-                "final": 119,
+                "initial": 2799,
+                "final": 2799,
                 "discountPercent": 0
             }
         },
         "milestones": {
             "primary": 1,
-            "primaryText": "Overwhelmingly Aesthetic [5\u2605]\nObtain all S ranks.",
-            "secondary": 0,
-            "secondaryText": "",
+            "primaryText": "Space Expert (UNCLEARED) [0\u2605]\nBeat the game on Hotshot difficulty having taken 50 attacks or less.",
+            "secondary": 3,
+            "secondaryText": "Earthion Elite General [0\u2605]\n1CC the game on Hotshot difficulty obtaining all possible gold medals at the same time.\n\nHotshot Mode [15\u2605]\n1CC the game on Hotshot difficulty.\n\nNormal Mode [5\u2605]\n1CC the game on Normal difficulty or higher.",
             "community": 0,
             "communityText": "",
-            "achievements": 10
+            "achievements": 26
         },
         "CETags": {
             "genre": [
-                "2D Platformer"
+                "Horizontal Shoot'em'Up"
             ],
-            "info": []
+            "info": [
+                "Overwhelmingly Positive",
+                "Has Secondary Objectives",
+                "Uncleared"
+            ]
         },
         "gameTags": [
-            "2D Platformer",
-            "Fast-Paced",
-            "Parkour",
-            "Time Attack",
-            "Score Attack",
-            "Difficult",
-            "Horror",
-            "Indie",
-            "Pixel Graphics",
-            "Atmospheric",
-            "Platformer",
-            "Retro",
-            "Singleplayer",
             "Action",
-            "2D",
-            "Classic",
+            "Retro",
+            "Shoot 'Em Up",
+            "Pixel Graphics",
+            "1990's",
+            "Space",
+            "Combat",
+            "Shooter",
+            "Female Protagonist",
+            "Music",
+            "Soundtrack",
+            "Arcade",
+            "Bullet Hell",
             "Side Scroller",
-            "Precision Platformer"
+            "2D",
+            "Anime",
+            "Stylized",
+            "Futuristic",
+            "Sci-fi",
+            "Controller"
         ],
         "languages": {
-            "english": "I"
-        }
+            "english": "I",
+            "french": "I",
+            "german": "I",
+            "italian": "I",
+            "japanese": "I",
+            "spanish": "I",
+            "brazilian": "I",
+            "latam": "I",
+            "schinese": "I",
+            "tchinese": "I"
+        },
+        "information": "Changing starting lives is allowed for all objectives.\n\nUse of passwords is NOT allowed in any objective, as they're seen as assist."
     }
 }
-var gameOfDayDate = '2026-12-14'
+var gameOfDayDate = '2026-12-15'
