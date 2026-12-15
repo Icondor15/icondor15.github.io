@@ -3883,7 +3883,7 @@ var masoData =
     "1294420": {
         "description": "\u2733 Tony Hawk's Hotline Pedro",
         "tier": "2",
-        "owners": 56,
+        "owners": 57,
         "completions": 13,
         "playtime": 11.402564102564103,
         "newestCompletion": "2026-06-09T13:08:03.000Z"
@@ -3892,8 +3892,8 @@ var masoData =
         "description": "Heartbeat... Heartbeat... Heartbeat... Heart.",
         "tier": "1",
         "owners": 68,
-        "completions": 14,
-        "playtime": 21.991666666666667,
+        "completions": 15,
+        "playtime": 20.856666666666666,
         "newestCompletion": "2026-10-29T11:34:56.000Z",
         "badges": {
             "count": 1,
@@ -4539,9 +4539,9 @@ var masoData =
     "576500": {
         "description": "Tricky Towers",
         "tier": "1",
-        "owners": 59,
-        "completions": 11,
-        "playtime": 11.787878787878787,
+        "owners": 60,
+        "completions": 12,
+        "playtime": 11.502777777777778,
         "newestCompletion": "2026-08-16T03:08:55.000Z"
     },
     "1282210": {
@@ -4563,7 +4563,7 @@ var masoData =
     "2011780": {
         "description": "Definitely a real one",
         "tier": "1",
-        "owners": 48,
+        "owners": 49,
         "completions": 23,
         "playtime": 11.0231884057971,
         "newestCompletion": "2026-04-26T16:36:42.000Z"
@@ -4611,7 +4611,7 @@ var masoData =
     "238460": {
         "description": "\ud83c\udf96\ufe0f \u2733 society if cats ruled the world (Co-op)",
         "tier": "0",
-        "owners": 148,
+        "owners": 149,
         "completions": 37,
         "playtime": 77.35585585585585,
         "newestCompletion": "2026-11-02T19:48:15.000Z",
@@ -4771,7 +4771,7 @@ var masoData =
     "612880": {
         "description": "\u272a schei\u00dfe auf mein chungus leben",
         "tier": "4",
-        "owners": 64,
+        "owners": 65,
         "completions": 8,
         "playtime": 65.57708333333333,
         "newestCompletion": "2026-07-04T05:43:47.000Z"
