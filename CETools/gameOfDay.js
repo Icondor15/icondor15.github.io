@@ -2,95 +2,91 @@ var gameOfDay =
 {
     "game": {
         "gameType": 0,
-        "platformId": 3597580,
-        "CEId": "8c42eb1d-f0a1-4be4-a4a1-ec1c15f9417a",
-        "name": "Earthion",
-        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3597580/0efdf4c531f6fafbb30baf2539146b65af29477d/header.jpg?t=1756932966",
+        "platformId": 2994880,
+        "CEId": "2468acfe-71ad-46d5-a473-e0cd446d3da9",
+        "name": "Gimmick! 2",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2994880/header.jpg?t=1735806560",
         "genre": [
-            "Bullet Hell"
+            "Platformer"
         ],
-        "tier": 0,
-        "points": 0,
-        "secondaryPoints": 20,
-        "medianPlaytime": 0,
-        "createdAt": "2025-12-15T20:52:03.000Z",
+        "tier": 1,
+        "points": 5,
+        "secondaryPoints": 0,
+        "medianPlaytime": 500,
+        "createdAt": "2025-12-16T05:05:54.000Z",
         "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 0,
+        "playersCompleted": 9,
         "playersStarted": 0,
-        "playersTotal": 15,
+        "playersTotal": 53,
         "priceData": {
             "USD": {
                 "initial": 1999,
-                "final": 1999,
-                "discountPercent": 0
+                "final": 299,
+                "discountPercent": 85
             },
             "EUR": {
-                "initial": 1799,
-                "final": 1799,
-                "discountPercent": 0
+                "initial": 1950,
+                "final": 292,
+                "discountPercent": 85
             },
             "GBP": {
-                "initial": 1499,
-                "final": 1499,
-                "discountPercent": 0
+                "initial": 1675,
+                "final": 251,
+                "discountPercent": 85
             },
             "JPY": {
-                "initial": 298000,
-                "final": 298000,
-                "discountPercent": 0
+                "initial": 264000,
+                "final": 39600,
+                "discountPercent": 85
             },
             "AUD": {
-                "initial": 2999,
-                "final": 2999,
-                "discountPercent": 0
+                "initial": 2950,
+                "final": 442,
+                "discountPercent": 85
             },
             "CAD": {
-                "initial": 2799,
-                "final": 2799,
-                "discountPercent": 0
+                "initial": 2599,
+                "final": 389,
+                "discountPercent": 85
             }
         },
         "milestones": {
             "primary": 1,
-            "primaryText": "Space Expert (UNCLEARED) [0\u2605]\nBeat the game on Hotshot difficulty having taken 50 attacks or less.",
-            "secondary": 3,
-            "secondaryText": "Earthion Elite General [0\u2605]\n1CC the game on Hotshot difficulty obtaining all possible gold medals at the same time.\n\nHotshot Mode [15\u2605]\n1CC the game on Hotshot difficulty.\n\nNormal Mode [5\u2605]\n1CC the game on Normal difficulty or higher.",
+            "primaryText": "Jumping Star [5\u2605]\nProve yourself.",
+            "secondary": 0,
+            "secondaryText": "",
             "community": 0,
             "communityText": "",
-            "achievements": 26
+            "achievements": 30
         },
         "CETags": {
             "genre": [
-                "Horizontal Shoot'em'Up"
+                "2D Platformer"
             ],
-            "info": [
-                "Overwhelmingly Positive",
-                "Has Secondary Objectives",
-                "Uncleared"
-            ]
+            "info": []
         },
         "gameTags": [
+            "Precision Platformer",
+            "Difficult",
+            "Hand-drawn",
+            "2D Platformer",
+            "Physics",
+            "Colorful",
+            "Character Customization",
+            "Cute",
+            "Puzzle Platformer",
+            "Atmospheric",
+            "Cartoony",
             "Action",
+            "Controller",
             "Retro",
-            "Shoot 'Em Up",
-            "Pixel Graphics",
-            "1990's",
-            "Space",
-            "Combat",
-            "Shooter",
-            "Female Protagonist",
-            "Music",
-            "Soundtrack",
-            "Arcade",
-            "Bullet Hell",
-            "Side Scroller",
-            "2D",
-            "Anime",
-            "Stylized",
-            "Futuristic",
-            "Sci-fi",
-            "Controller"
+            "Singleplayer",
+            "Action-Adventure",
+            "Family Friendly",
+            "Adventure",
+            "Multiple Endings",
+            "Platformer"
         ],
         "languages": {
             "english": "I",
@@ -99,12 +95,10 @@ var gameOfDay =
             "italian": "I",
             "japanese": "I",
             "spanish": "I",
-            "brazilian": "I",
-            "latam": "I",
+            "koreana": "I",
             "schinese": "I",
             "tchinese": "I"
-        },
-        "information": "Changing starting lives is allowed for all objectives.\n\nUse of passwords is NOT allowed in any objective, as they're seen as assist."
+        }
     }
 }
-var gameOfDayDate = '2026-12-15'
+var gameOfDayDate = '2026-12-16'
