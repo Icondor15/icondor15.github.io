@@ -429,7 +429,7 @@ var masoData =
         "tier": "2",
         "owners": 276,
         "completions": 151,
-        "playtime": 201.78222958057398,
+        "playtime": 201.82240618101548,
         "newestCompletion": "2026-11-03T22:38:01.000Z",
         "badges": {
             "count": 2,
@@ -676,9 +676,9 @@ var masoData =
         "description": "\u2606 LUDICROUS SPEED",
         "tier": "3",
         "owners": 53,
-        "completions": 20,
-        "playtime": 30.3625,
-        "newestCompletion": "2026-11-23T19:49:03.000Z"
+        "completions": 21,
+        "playtime": 29.799206349206347,
+        "newestCompletion": "2026-12-16T12:55:40.000Z"
     },
     "423230": {
         "description": "\u2733 An angry name for a game with the calmest character",
@@ -725,7 +725,7 @@ var masoData =
         "tier": "3",
         "owners": 61,
         "completions": 17,
-        "playtime": 131.1686274509804,
+        "playtime": 135.80686274509804,
         "newestCompletion": "2026-10-30T21:12:06.000Z",
         "badges": {
             "count": 3,
@@ -1189,7 +1189,7 @@ var masoData =
         "tier": "5",
         "owners": 198,
         "completions": 20,
-        "playtime": 1391.3666666666668,
+        "playtime": 1391.3683333333333,
         "newestCompletion": "2025-10-08T03:03:52.000Z",
         "badges": {
             "count": 3,
@@ -1249,7 +1249,7 @@ var masoData =
         "tier": "5",
         "owners": 242,
         "completions": 11,
-        "playtime": 644.7303030303029,
+        "playtime": 644.8060606060607,
         "newestCompletion": "2026-05-28T13:04:36.000Z",
         "badges": {
             "count": 3,
@@ -3723,7 +3723,7 @@ var masoData =
     "1071280": {
         "description": "\u2606 Q for Quit",
         "tier": "3",
-        "owners": 14,
+        "owners": 15,
         "completions": 9,
         "playtime": 32.82222222222222,
         "newestCompletion": "2024-05-06T03:53:10.000Z"
@@ -4835,7 +4835,7 @@ var masoData =
     "1845250": {
         "description": "Little Red Riding Tarnished",
         "tier": "1",
-        "owners": 0,
+        "owners": 1,
         "completions": 0,
         "playtime": 0,
         "newestCompletion": null
