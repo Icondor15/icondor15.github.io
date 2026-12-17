@@ -2,58 +2,58 @@ var gameOfDay =
 {
     "game": {
         "gameType": 0,
-        "platformId": 2994880,
-        "CEId": "2468acfe-71ad-46d5-a473-e0cd446d3da9",
-        "name": "Gimmick! 2",
-        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2994880/header.jpg?t=1735806560",
+        "platformId": 1147860,
+        "CEId": "3dd5dd44-94e6-4a79-b067-5890cd6f4d73",
+        "name": "UFO 50",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147860/header.jpg?t=1727302239",
         "genre": [
-            "Platformer"
+            "Arcade"
         ],
-        "tier": 1,
-        "points": 5,
+        "tier": 3,
+        "points": 70,
         "secondaryPoints": 0,
-        "medianPlaytime": 500,
-        "createdAt": "2025-12-16T05:05:54.000Z",
+        "medianPlaytime": 12565,
+        "createdAt": "2024-12-17T08:51:03.000Z",
         "updatedAt": "2026-12-12T17:43:15.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 9,
-        "playersStarted": 0,
-        "playersTotal": 53,
+        "playersCompleted": 10,
+        "playersStarted": 4,
+        "playersTotal": 263,
         "priceData": {
             "USD": {
-                "initial": 1999,
-                "final": 299,
-                "discountPercent": 85
+                "initial": 2499,
+                "final": 2499,
+                "discountPercent": 0
             },
             "EUR": {
-                "initial": 1950,
-                "final": 292,
-                "discountPercent": 85
+                "initial": 2450,
+                "final": 2450,
+                "discountPercent": 0
             },
             "GBP": {
-                "initial": 1675,
-                "final": 251,
-                "discountPercent": 85
+                "initial": 2099,
+                "final": 2099,
+                "discountPercent": 0
             },
             "JPY": {
-                "initial": 264000,
-                "final": 39600,
-                "discountPercent": 85
+                "initial": 298000,
+                "final": 298000,
+                "discountPercent": 0
             },
             "AUD": {
-                "initial": 2950,
-                "final": 442,
-                "discountPercent": 85
+                "initial": 3650,
+                "final": 3650,
+                "discountPercent": 0
             },
             "CAD": {
-                "initial": 2599,
-                "final": 389,
-                "discountPercent": 85
+                "initial": 3250,
+                "final": 3250,
+                "discountPercent": 0
             }
         },
         "milestones": {
-            "primary": 1,
-            "primaryText": "Jumping Star [5\u2605]\nProve yourself.",
+            "primary": 5,
+            "primaryText": "Really Mixing Cherries [20\u2605]\nObtain all relevant cherry disks from the Arcade category. See information.\n\nReally Hitting Cherries [15\u2605]\nObtain all relevant cherry disks from the Action category. See information section.\n\nReally Thinking About Cherries [15\u2605]\nObtain all relevant cherry disks from the Strategy category. See information section.\n\nReally Dodging Cherries [10\u2605]\nObtain all relevant cherry disks from the Bullet Hell category. See information section.\n\nReally Jumping On Cherries [10\u2605]\nObtain all relevant cherry disks from the Platformer category. See information section.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
@@ -62,31 +62,33 @@ var gameOfDay =
         },
         "CETags": {
             "genre": [
-                "2D Platformer"
+                "Mini-Games"
             ],
-            "info": []
+            "info": [
+                "Overwhelmingly Positive"
+            ]
         },
         "gameTags": [
-            "Precision Platformer",
-            "Difficult",
-            "Hand-drawn",
-            "2D Platformer",
-            "Physics",
-            "Colorful",
-            "Character Customization",
-            "Cute",
-            "Puzzle Platformer",
-            "Atmospheric",
-            "Cartoony",
-            "Action",
-            "Controller",
+            "Indie",
+            "Pixel Graphics",
             "Retro",
-            "Singleplayer",
-            "Action-Adventure",
-            "Family Friendly",
+            "Action",
+            "2D",
+            "Arcade",
+            "Strategy",
+            "RPG",
             "Adventure",
-            "Multiple Endings",
-            "Platformer"
+            "Difficult",
+            "1980s",
+            "Local Multiplayer",
+            "Casual",
+            "Minigames",
+            "2D Platformer",
+            "Puzzle",
+            "Great Soundtrack",
+            "Platformer",
+            "Roguelike",
+            "Sports"
         ],
         "languages": {
             "english": "I",
@@ -95,10 +97,9 @@ var gameOfDay =
             "italian": "I",
             "japanese": "I",
             "spanish": "I",
-            "koreana": "I",
-            "schinese": "I",
-            "tchinese": "I"
-        }
+            "brazilian": "I"
+        },
+        "information": "The relevant games by category are as follows:\n\n__Arcade:__ Magic Garden, Pingolf, Paint Chase, Bushido Ball, Planet Zoldath, Hot Foot, Onion Delivery, Campanella.\n\n__Action:__ Kick Club, Elfazar's Hat, Overbold, Fist Hell, Campanella 2, Cyber Owls.\n\n__Bullet Hell:__ Star Waspir, Caramel Caramel, Seaside Drive, Campanella 3.\n\n__Platformer:__ Ninpek, Waldorf's journey, Velgress, Rakshasa.\n\n__Strategy:__ Lords of Diskonia, Party House, Bug Hunter, Devilition."
     }
 }
-var gameOfDayDate = '2026-12-16'
+var gameOfDayDate = '2026-12-17'
