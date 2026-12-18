@@ -2,104 +2,106 @@ var gameOfDay =
 {
     "game": {
         "gameType": 0,
-        "platformId": 1147860,
-        "CEId": "3dd5dd44-94e6-4a79-b067-5890cd6f4d73",
-        "name": "UFO 50",
-        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147860/header.jpg?t=1727302239",
+        "platformId": 1303950,
+        "CEId": "a94b644f-ff63-482a-95aa-8c522cde6990",
+        "name": "Toodee and Topdee",
+        "header": "https://cdn.akamai.steamstatic.com/steam/apps/1303950/header.jpg?t=1689710444",
         "genre": [
-            "Arcade"
+            "Platformer"
         ],
-        "tier": 3,
-        "points": 70,
+        "tier": 1,
+        "points": 15,
         "secondaryPoints": 0,
-        "medianPlaytime": 12565,
-        "createdAt": "2024-12-17T08:51:03.000Z",
-        "updatedAt": "2026-12-12T17:43:15.000Z",
+        "medianPlaytime": 1394,
+        "createdAt": "2023-12-18T15:45:47.000Z",
+        "updatedAt": "2026-12-17T22:54:44.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
-        "playersStarted": 4,
-        "playersTotal": 264,
+        "playersStarted": 0,
+        "playersTotal": 176,
         "priceData": {
             "USD": {
-                "initial": 2499,
-                "final": 1749,
-                "discountPercent": 30
+                "initial": 1999,
+                "final": 799,
+                "discountPercent": 60
             },
             "EUR": {
-                "initial": 2450,
-                "final": 1715,
-                "discountPercent": 30
+                "initial": 1950,
+                "final": 780,
+                "discountPercent": 60
             },
             "GBP": {
-                "initial": 2099,
-                "final": 1469,
-                "discountPercent": 30
+                "initial": 1675,
+                "final": 670,
+                "discountPercent": 60
             },
             "JPY": {
-                "initial": 298000,
-                "final": 208600,
-                "discountPercent": 30
+                "initial": 230000,
+                "final": 92000,
+                "discountPercent": 60
             },
             "AUD": {
-                "initial": 3650,
-                "final": 2555,
-                "discountPercent": 30
+                "initial": 2950,
+                "final": 1180,
+                "discountPercent": 60
             },
             "CAD": {
-                "initial": 3250,
-                "final": 2275,
-                "discountPercent": 30
+                "initial": 2599,
+                "final": 1039,
+                "discountPercent": 60
             }
         },
         "milestones": {
-            "primary": 5,
-            "primaryText": "Really Mixing Cherries [20\u2605]\nObtain all relevant cherry disks from the Arcade category. See information.\n\nReally Hitting Cherries [15\u2605]\nObtain all relevant cherry disks from the Action category. See information section.\n\nReally Thinking About Cherries [15\u2605]\nObtain all relevant cherry disks from the Strategy category. See information section.\n\nReally Dodging Cherries [10\u2605]\nObtain all relevant cherry disks from the Bullet Hell category. See information section.\n\nReally Jumping On Cherries [10\u2605]\nObtain all relevant cherry disks from the Platformer category. See information section.",
+            "primary": 1,
+            "primaryText": "Genre Bender [15\u2605]\nCollect all white ladybugs.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
             "communityText": "",
-            "achievements": 30
+            "achievements": 20
         },
         "CETags": {
             "genre": [
-                "Mini-Games"
+                "2D Platformer",
+                "Puzzle Platformer"
             ],
-            "info": [
-                "Overwhelmingly Positive"
-            ]
+            "info": []
         },
         "gameTags": [
-            "Indie",
-            "Pixel Graphics",
-            "Retro",
-            "Action",
-            "2D",
-            "Arcade",
-            "Strategy",
-            "RPG",
-            "Adventure",
-            "Difficult",
-            "1980s",
-            "Local Multiplayer",
-            "Casual",
-            "Minigames",
-            "2D Platformer",
+            "Controller",
             "Puzzle",
-            "Great Soundtrack",
+            "Colorful",
+            "Top-Down",
+            "Puzzle Platformer",
+            "2.5D",
+            "Pixel Graphics",
+            "Local Co-Op",
+            "Difficult",
+            "Singleplayer",
+            "Precision Platformer",
+            "2D Platformer",
+            "2D",
+            "Old School",
             "Platformer",
-            "Roguelike",
-            "Sports"
+            "Indie",
+            "Side Scroller",
+            "Adventure",
+            "Action",
+            "Local Multiplayer"
         ],
         "languages": {
-            "english": "I",
-            "french": "I",
-            "german": "I",
-            "italian": "I",
-            "japanese": "I",
-            "spanish": "I",
-            "brazilian": "I"
-        },
-        "information": "The relevant games by category are as follows:\n\n__Arcade:__ Magic Garden, Pingolf, Paint Chase, Bushido Ball, Planet Zoldath, Hot Foot, Onion Delivery, Campanella.\n\n__Action:__ Kick Club, Elfazar's Hat, Overbold, Fist Hell, Campanella 2, Cyber Owls.\n\n__Bullet Hell:__ Star Waspir, Caramel Caramel, Seaside Drive, Campanella 3.\n\n__Platformer:__ Ninpek, Waldorf's journey, Velgress, Rakshasa.\n\n__Strategy:__ Lords of Diskonia, Party House, Bug Hunter, Devilition."
+            "english": "IS",
+            "french": "IS",
+            "german": "IS",
+            "italian": "IS",
+            "japanese": "IS",
+            "spanish": "IS",
+            "brazilian": "IS",
+            "hebrew": "IS",
+            "koreana": "IS",
+            "russian": "IS",
+            "schinese": "IS"
+        }
     }
 }
-var gameOfDayDate = '2026-12-17'
+var gameOfDayDate = '2026-12-18'
