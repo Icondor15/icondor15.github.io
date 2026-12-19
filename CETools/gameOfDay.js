@@ -2,106 +2,95 @@ var gameOfDay =
 {
     "game": {
         "gameType": 0,
-        "platformId": 1303950,
-        "CEId": "a94b644f-ff63-482a-95aa-8c522cde6990",
-        "name": "Toodee and Topdee",
-        "header": "https://cdn.akamai.steamstatic.com/steam/apps/1303950/header.jpg?t=1689710444",
+        "platformId": 1000030,
+        "CEId": "9241fe50-3061-47c7-8a4d-4969e55e8398",
+        "name": "Cook, Serve, Delicious! 3?!",
+        "header": "https://cdn.akamai.steamstatic.com/steam/apps/1000030/header.jpg?t=1660866300",
         "genre": [
-            "Platformer"
+            "Arcade"
         ],
-        "tier": 1,
-        "points": 15,
+        "tier": 2,
+        "points": 30,
         "secondaryPoints": 0,
-        "medianPlaytime": 1394,
-        "createdAt": "2023-12-18T15:45:47.000Z",
+        "medianPlaytime": 4144,
+        "createdAt": "2022-12-19T20:00:09.000Z",
         "updatedAt": "2026-12-17T22:54:44.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 10,
+        "playersCompleted": 9,
         "playersStarted": 0,
-        "playersTotal": 176,
+        "playersTotal": 394,
         "priceData": {
             "USD": {
                 "initial": 1999,
-                "final": 799,
-                "discountPercent": 60
+                "final": 499,
+                "discountPercent": 75
             },
             "EUR": {
-                "initial": 1950,
-                "final": 780,
-                "discountPercent": 60
+                "initial": 1679,
+                "final": 419,
+                "discountPercent": 75
             },
             "GBP": {
-                "initial": 1675,
-                "final": 670,
-                "discountPercent": 60
+                "initial": 1549,
+                "final": 387,
+                "discountPercent": 75
             },
             "JPY": {
-                "initial": 230000,
-                "final": 92000,
-                "discountPercent": 60
+                "initial": 205000,
+                "final": 51200,
+                "discountPercent": 75
             },
             "AUD": {
-                "initial": 2950,
-                "final": 1180,
-                "discountPercent": 60
+                "initial": 2895,
+                "final": 723,
+                "discountPercent": 75
             },
             "CAD": {
-                "initial": 2599,
-                "final": 1039,
-                "discountPercent": 60
+                "initial": 2279,
+                "final": 569,
+                "discountPercent": 75
             }
         },
         "milestones": {
-            "primary": 1,
-            "primaryText": "Genre Bender [15\u2605]\nCollect all white ladybugs.",
+            "primary": 2,
+            "primaryText": "Golden Roadtrip [15\u2605]\nObtain all gold on every route.\n\nMake Gordon Proud [15\u2605]\nObtain all \"perfect day using n-point menu\" achievements.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
             "communityText": "",
-            "achievements": 20
+            "achievements": 57
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Puzzle Platformer"
+                "Multitasking"
             ],
             "info": []
         },
         "gameTags": [
-            "Controller",
-            "Puzzle",
-            "Colorful",
-            "Top-Down",
-            "Puzzle Platformer",
-            "2.5D",
-            "Pixel Graphics",
-            "Local Co-Op",
+            "Typing",
+            "Management",
             "Difficult",
-            "Singleplayer",
-            "Precision Platformer",
-            "2D Platformer",
+            "Casual",
+            "Arcade",
+            "Strategy",
             "2D",
-            "Old School",
-            "Platformer",
-            "Indie",
-            "Side Scroller",
-            "Adventure",
+            "Funny",
+            "Simulation",
+            "Co-op",
+            "Comedy",
+            "Family Friendly",
             "Action",
-            "Local Multiplayer"
+            "Local Co-Op",
+            "Multiplayer",
+            "Cooking",
+            "Local Multiplayer",
+            "Singleplayer",
+            "Co-op Campaign",
+            "Fast-Paced"
         ],
         "languages": {
-            "english": "IS",
-            "french": "IS",
-            "german": "IS",
-            "italian": "IS",
-            "japanese": "IS",
-            "spanish": "IS",
-            "brazilian": "IS",
-            "hebrew": "IS",
-            "koreana": "IS",
-            "russian": "IS",
-            "schinese": "IS"
+            "english": "IAS"
         }
     }
 }
-var gameOfDayDate = '2026-12-18'
+var gameOfDayDate = '2026-12-19'
