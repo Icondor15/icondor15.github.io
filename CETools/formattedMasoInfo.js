@@ -1123,7 +1123,7 @@ var masoData =
     "437390": {
         "description": "\u272a Super fast paced hopping madness",
         "tier": "4",
-        "owners": 101,
+        "owners": 102,
         "completions": 11,
         "playtime": 22.975757575757576,
         "newestCompletion": "2024-10-16T20:51:42.000Z"
@@ -2099,7 +2099,7 @@ var masoData =
     "913060": {
         "description": "\u2606 Evangelion X Luftrausers",
         "tier": "3",
-        "owners": 31,
+        "owners": 32,
         "completions": 5,
         "playtime": 24.436666666666667,
         "newestCompletion": "2021-01-11T15:44:00.000Z"
@@ -2727,7 +2727,7 @@ var masoData =
     "1108590": {
         "description": "\u2606 Berserker Souls",
         "tier": "3",
-        "owners": 63,
+        "owners": 64,
         "completions": 15,
         "playtime": 19.546666666666667,
         "newestCompletion": "2026-06-01T07:51:26.000Z"
@@ -3935,7 +3935,7 @@ var masoData =
     "1888160": {
         "description": "\u2733 t5 without tank wheels",
         "tier": "2",
-        "owners": 27,
+        "owners": 28,
         "completions": 12,
         "playtime": 49.20833333333332,
         "newestCompletion": "2025-03-15T23:40:19.000Z"
@@ -4059,10 +4059,10 @@ var masoData =
     "2169300": {
         "description": "Touch Boulder, Get Dizzy",
         "tier": "1",
-        "owners": 10,
-        "completions": 8,
-        "playtime": 7.04375,
-        "newestCompletion": "2026-08-27T02:08:28.000Z"
+        "owners": 11,
+        "completions": 9,
+        "playtime": 6.546296296296297,
+        "newestCompletion": "2026-12-19T13:57:45.000Z"
     },
     "1488650": {
         "description": "Turn your lo mein into lo PAIN.",
@@ -4717,7 +4717,7 @@ var masoData =
         "tier": "5",
         "owners": 26,
         "completions": 4,
-        "playtime": 259.7708333333333,
+        "playtime": 262.01666666666665,
         "newestCompletion": "2026-10-22T00:59:03.000Z"
     },
     "1144200": {
@@ -4835,9 +4835,9 @@ var masoData =
     "1845250": {
         "description": "Little Red Riding Tarnished",
         "tier": "1",
-        "owners": 1,
-        "completions": 0,
-        "playtime": 0,
-        "newestCompletion": null
+        "owners": 2,
+        "completions": 1,
+        "playtime": 9.066666666666666,
+        "newestCompletion": "2026-10-12T23:29:52.000Z"
     }
 }
