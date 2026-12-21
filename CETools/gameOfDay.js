@@ -1,45 +1,91 @@
 var gameOfDay =
 {
     "game": {
-        "gameType": 3,
-        "platformId": 7040,
-        "CEId": "ef05016c-f34e-4aaf-bd54-68b454c0dea7",
-        "name": "Tetris Blast",
-        "header": "https://upload.cedb.me/ef05016c-f34e-4aaf-bd54-68b454c0dea7.png",
+        "gameType": 0,
+        "platformId": 1760640,
+        "CEId": "0e874fe7-8e60-49d3-83ba-c284dfa5268d",
+        "name": "Awakened Evil",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1760640/header.jpg?t=1710871109",
         "genre": [
-            "Arcade"
+            "Action"
         ],
-        "tier": 1,
-        "points": 5,
+        "tier": 2,
+        "points": 30,
         "secondaryPoints": 0,
-        "medianPlaytime": 0,
-        "createdAt": "2024-05-31T14:01:36.000Z",
+        "medianPlaytime": 2020,
+        "createdAt": "2024-12-21T08:39:36.000Z",
         "updatedAt": "2026-12-17T22:54:44.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 13,
+        "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 20,
-        "gameTags": [],
-        "consoleData": {
-            "name": "Game Boy",
-            "family": "Nintendo",
-            "icon": "https://static.retroachievements.org/assets/images/system/gb.png"
+        "playersTotal": 5,
+        "priceData": {
+            "USD": {
+                "initial": 799,
+                "final": 271,
+                "discountPercent": 66
+            },
+            "EUR": {
+                "initial": 779,
+                "final": 264,
+                "discountPercent": 66
+            },
+            "GBP": {
+                "initial": 669,
+                "final": 227,
+                "discountPercent": 66
+            },
+            "JPY": {
+                "initial": 92000,
+                "final": 31200,
+                "discountPercent": 66
+            },
+            "AUD": {
+                "initial": 1179,
+                "final": 400,
+                "discountPercent": 66
+            },
+            "CAD": {
+                "initial": 1049,
+                "final": 356,
+                "discountPercent": 66
+            }
         },
         "milestones": {
-            "primary": 1,
-            "primaryText": "So Anyway, I Started Blasting [5\u2605]\nDefeat all enemies in Fight mode.",
+            "primary": 2,
+            "primaryText": "Should've Stayed Asleep [20\u2605]\nBeat the game on Expert without getting a Game Over\n\nPower Nap [10\u2605]\nBeat the game in speedrun mode in under 35 minutes.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
             "communityText": "",
-            "achievements": 23
+            "achievements": 24
         },
         "CETags": {
             "genre": [
-                "Arcade Puzzler"
+                "Action-Platformer"
             ],
             "info": []
+        },
+        "gameTags": [
+            "Action",
+            "Adventure",
+            "2D",
+            "Platformer",
+            "Indie",
+            "Retro",
+            "Pixel Graphics",
+            "Difficult",
+            "Singleplayer",
+            "Side Scroller",
+            "1980s",
+            "Dark Fantasy",
+            "Fantasy",
+            "Old School",
+            "2D Platformer"
+        ],
+        "languages": {
+            "english": "I"
         }
     }
 }
-var gameOfDayDate = '2026-12-20'
+var gameOfDayDate = '2026-12-21'
