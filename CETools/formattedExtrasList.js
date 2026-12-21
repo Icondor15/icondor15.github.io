@@ -57,9 +57,9 @@ var extrasData =
     "2e0a208c-fc31-447b-a96e-e01c3c4bf6fa": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 3332,
-            "positive": 2613,
-            "negative": 719
+            "total": 3335,
+            "positive": 2614,
+            "negative": 721
         }
     },
     "c04662d6-fdcc-4b55-918b-f1d1eb0d25de": {
@@ -89,8 +89,8 @@ var extrasData =
     "50f3310d-04b0-4619-9c43-d0aa689f1303": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4714,
-            "positive": 4365,
+            "total": 4715,
+            "positive": 4366,
             "negative": 349
         },
         "dlc": {
@@ -127,9 +127,9 @@ var extrasData =
     "47ea5508-05cd-487e-99b8-81ddf629b7d4": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4600,
-            "positive": 4174,
-            "negative": 426
+            "total": 4604,
+            "positive": 4177,
+            "negative": 427
         },
         "dlc": {
             "description": "20XX Soundtrack\n\n20XX - Hawk Character DLC\n\n20XX - Draco Character DLC",
@@ -165,9 +165,9 @@ var extrasData =
     "0de65d43-2497-450a-9089-a0b20552605a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2842,
+            "total": 2843,
             "positive": 2566,
-            "negative": 276
+            "negative": 277
         },
         "dlc": {
             "description": "30XX Original Soundtrack\n\n30XX - Feline Fury DLC",
@@ -219,9 +219,9 @@ var extrasData =
     "4408b00f-eac4-4a5f-98f3-0ed3897e73a4": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1492,
-            "positive": 1345,
-            "negative": 147
+            "total": 1494,
+            "positive": 1346,
+            "negative": 148
         },
         "dlc": {
             "description": "64.0 Soundtrack",
@@ -257,16 +257,16 @@ var extrasData =
     "b8d32f16-c5f9-4cc7-a902-2adab70b65ec": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 3470,
-            "positive": 2659,
+            "total": 3473,
+            "positive": 2662,
             "negative": 811
         }
     },
     "48c7eaee-1b2d-47f7-8dc9-00f449b13500": {
         "reviews": {
             "description": "Very Positive",
-            "total": 397,
-            "positive": 320,
+            "total": 398,
+            "positive": 321,
             "negative": 77
         }
     },
@@ -311,9 +311,9 @@ var extrasData =
     "22177e06-2002-488a-8c90-fe3ff3849647": {
         "reviews": {
             "description": "Very Positive",
-            "total": 85733,
-            "positive": 80717,
-            "negative": 5016
+            "total": 85799,
+            "positive": 80779,
+            "negative": 5020
         },
         "dlc": {
             "description": "A Dance of Fire and Ice - Neo Cosmos\n\nA Dance of Fire and Ice OST\n\nA Dance of Fire and Ice - Neo Cosmos OST",
@@ -349,9 +349,9 @@ var extrasData =
     "0cdd8085-d61f-429b-a9e7-32e2ce0e73e8": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5801,
-            "positive": 5051,
-            "negative": 750
+            "total": 5804,
+            "positive": 5053,
+            "negative": 751
         }
     },
     "a38077bb-e934-4c88-b35a-5e0b438c5535": {
@@ -365,8 +365,8 @@ var extrasData =
     "21144d8d-c943-4130-8349-6e768220cfc9": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 53741,
-            "positive": 52545,
+            "total": 53755,
+            "positive": 52559,
             "negative": 1196
         },
         "dlc": {
@@ -487,8 +487,8 @@ var extrasData =
     "df703aeb-dcfe-414a-8bda-21699a851ae9": {
         "reviews": {
             "description": "Very Positive",
-            "total": 309,
-            "positive": 256,
+            "total": 310,
+            "positive": 257,
             "negative": 53
         },
         "dlc": {
@@ -617,9 +617,9 @@ var extrasData =
     "56310e0d-1a01-4a88-b540-496b4a1efe21": {
         "reviews": {
             "description": "Very Positive",
-            "total": 29271,
-            "positive": 26783,
-            "negative": 2488
+            "total": 29278,
+            "positive": 26788,
+            "negative": 2490
         }
     },
     "1b59d51b-f444-419b-a73d-a42dcd88f38f": {
@@ -695,8 +695,8 @@ var extrasData =
     "6fda7ee3-f165-48a2-9574-1529cc170d92": {
         "reviews": {
             "description": "Very Positive",
-            "total": 104,
-            "positive": 101,
+            "total": 105,
+            "positive": 102,
             "negative": 3
         },
         "dlc": {
@@ -733,9 +733,9 @@ var extrasData =
     "03543888-8ab6-42cf-b5cb-6bd6f9ee06d5": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6130,
-            "positive": 5226,
-            "negative": 904
+            "total": 6155,
+            "positive": 5250,
+            "negative": 905
         },
         "dlc": {
             "description": "Abyssus - Brinerot Pack\n\nAbyssus - Brinefrost Pack\n\nAbyssus (Original Game Soundtrack)\n\nAbyssus - Brineguard Pack\n\nAbyssus - Brinehunter Pack",
@@ -771,8 +771,8 @@ var extrasData =
     "98efcdf2-ab5b-40f2-a9a2-928724a5e31f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3533,
-            "positive": 3129,
+            "total": 3539,
+            "positive": 3135,
             "negative": 404
         },
         "dlc": {
@@ -809,8 +809,8 @@ var extrasData =
     "6d02b879-e840-43ec-9591-314ab42b86ae": {
         "reviews": {
             "description": "Very Positive",
-            "total": 868,
-            "positive": 770,
+            "total": 869,
+            "positive": 771,
             "negative": 98
         },
         "dlc": {
@@ -923,8 +923,8 @@ var extrasData =
     "025d2bfa-8a1b-4a48-9b3c-62ba34f88a09": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 2277,
-            "positive": 1678,
+            "total": 2281,
+            "positive": 1682,
             "negative": 599
         },
         "dlc": {
@@ -999,9 +999,9 @@ var extrasData =
     "1c8aea70-86e9-4b12-8bff-cfe45eb180af": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 2895,
-            "positive": 2771,
-            "negative": 124
+            "total": 2897,
+            "positive": 2772,
+            "negative": 125
         },
         "dlc": {
             "description": "Afterbeat - Soundtrack",
@@ -1037,9 +1037,9 @@ var extrasData =
     "a8783c0a-ac89-4d33-ae1d-1b387c10bd42": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 10744,
-            "positive": 8296,
-            "negative": 2448
+            "total": 10749,
+            "positive": 8300,
+            "negative": 2449
         },
         "dlc": {
             "description": "Afterimage: Soundtrack\n\nAfterimage: Artbook",
@@ -1075,9 +1075,9 @@ var extrasData =
     "4167ddc4-09d8-4dec-a83c-cdf9ef4020b8": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1078,
-            "positive": 948,
-            "negative": 130
+            "total": 1082,
+            "positive": 953,
+            "negative": 129
         },
         "dlc": {
             "description": "Agent 64 - Supporter Edition Pack",
@@ -1113,9 +1113,9 @@ var extrasData =
     "474b83ec-50e9-49c0-b9b1-e5a2245fe47b": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 724,
+            "total": 726,
             "positive": 557,
-            "negative": 167
+            "negative": 169
         }
     },
     "30b7a3a7-460e-46b4-8ed6-3acba5585d2c": {
@@ -1167,24 +1167,24 @@ var extrasData =
     "8575702b-cd01-4139-a381-9eca9f2f9cbc": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2655,
-            "positive": 2177,
+            "total": 2654,
+            "positive": 2176,
             "negative": 478
         }
     },
     "be30c038-87e7-42bb-a737-2b8babcdeec2": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1238,
-            "positive": 1086,
-            "negative": 152
+            "total": 1241,
+            "positive": 1088,
+            "negative": 153
         }
     },
     "5de045de-c895-4ffa-a9b2-2b18160ad07f": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 2920,
-            "positive": 2786,
+            "total": 2919,
+            "positive": 2785,
             "negative": 134
         },
         "dlc": {
@@ -1221,9 +1221,9 @@ var extrasData =
     "4f672da8-31d4-4825-b12b-6c62872c7920": {
         "reviews": {
             "description": "Very Positive",
-            "total": 344,
+            "total": 345,
             "positive": 282,
-            "negative": 62
+            "negative": 63
         },
         "dlc": {
             "description": "Alice Escaped! - Original Soundtrack",
@@ -1267,8 +1267,8 @@ var extrasData =
     "3cd446b2-4d4f-47f4-9af8-6ad2bd2edb2f": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 4841,
-            "positive": 4624,
+            "total": 4844,
+            "positive": 4627,
             "negative": 217
         },
         "dlc": {
@@ -1321,8 +1321,8 @@ var extrasData =
     "32e57fc5-c04e-442f-b29b-3d90c999407d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 67915,
-            "positive": 63241,
+            "total": 67948,
+            "positive": 63274,
             "negative": 4674
         },
         "dlc": {
@@ -1367,8 +1367,8 @@ var extrasData =
     "a685ad98-c39b-402c-a448-6568aae0d33d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 21959,
-            "positive": 20088,
+            "total": 21972,
+            "positive": 20101,
             "negative": 1871
         },
         "dlc": {
@@ -1456,16 +1456,16 @@ var extrasData =
         "reviews": {
             "description": "Mostly Positive",
             "total": 10790,
-            "positive": 8585,
-            "negative": 2205
+            "positive": 8583,
+            "negative": 2207
         }
     },
     "4fc06678-bd5c-4915-a70e-5877f004f686": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 967,
+            "total": 968,
             "positive": 770,
-            "negative": 197
+            "negative": 198
         },
         "dlc": {
             "description": "Alwa's Awakening Soundtrack (Deluxe Edition)",
@@ -1509,8 +1509,8 @@ var extrasData =
     "3a6ed67e-e16c-48d8-a98a-afc0d9d91aa4": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1460,
-            "positive": 1430,
+            "total": 1463,
+            "positive": 1433,
             "negative": 30
         },
         "dlc": {
@@ -1547,17 +1547,17 @@ var extrasData =
     "18401dcf-9eb3-4356-bd26-5e004dd5894d": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 9481,
+            "total": 9480,
             "positive": 7317,
-            "negative": 2164
+            "negative": 2163
         }
     },
     "2594b0b7-2198-41b4-97f4-ad8469bc5dd2": {
         "reviews": {
             "description": "Very Positive",
-            "total": 13334,
-            "positive": 12434,
-            "negative": 900
+            "total": 13374,
+            "positive": 12473,
+            "negative": 901
         }
     },
     "e175a23e-7ed7-4ba9-a7c7-705cffbe6973": {
@@ -1579,8 +1579,8 @@ var extrasData =
     "01590af4-ff79-4d88-95e6-a66bd480134c": {
         "reviews": {
             "description": "Very Positive",
-            "total": 813,
-            "positive": 751,
+            "total": 812,
+            "positive": 750,
             "negative": 62
         },
         "dlc": {
@@ -1625,17 +1625,17 @@ var extrasData =
     "127c7f28-8644-4e49-bda4-6118520cf17f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 242,
-            "positive": 224,
+            "total": 244,
+            "positive": 226,
             "negative": 18
         }
     },
     "fa1ea06b-1c60-4827-bdc0-8b69dd7c963a": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1775,
-            "positive": 1743,
-            "negative": 32
+            "total": 1779,
+            "positive": 1745,
+            "negative": 34
         },
         "dlc": {
             "description": "Angel at Dusk Original Soundtrack",
@@ -1671,9 +1671,9 @@ var extrasData =
     "2929c6cc-6f31-47e9-9ebd-f8e1e428ec12": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4318,
-            "positive": 4001,
-            "negative": 317
+            "total": 4328,
+            "positive": 4010,
+            "negative": 318
         },
         "dlc": {
             "description": "Anger Foot Soundtrack",
@@ -1709,8 +1709,8 @@ var extrasData =
     "2ede7bcf-66b2-4531-b396-c351f063e4ba": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3177,
-            "positive": 2809,
+            "total": 3176,
+            "positive": 2808,
             "negative": 368
         },
         "dlc": {
@@ -1747,8 +1747,8 @@ var extrasData =
     "a2fd702d-8896-4e0e-88e6-84104898ff8f": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 808,
-            "positive": 770,
+            "total": 809,
+            "positive": 771,
             "negative": 38
         },
         "dlc": {
@@ -1831,8 +1831,8 @@ var extrasData =
     "82c2de7a-7c68-41d1-b7e6-c99a0acc15f1": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 672,
-            "positive": 659,
+            "total": 673,
+            "positive": 660,
             "negative": 13
         }
     },
@@ -1847,17 +1847,17 @@ var extrasData =
     "0ab0eb37-0faf-475a-84eb-043ab5344f93": {
         "reviews": {
             "description": "Very Positive",
-            "total": 296,
-            "positive": 280,
+            "total": 297,
+            "positive": 281,
             "negative": 16
         }
     },
     "d9afd1fa-485a-4cda-a1b6-7dd0bf32d32a": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 4807,
-            "positive": 4578,
-            "negative": 229
+            "total": 4810,
+            "positive": 4582,
+            "negative": 228
         },
         "dlc": {
             "description": "ANTONBLAST Official Soundtrack",
@@ -1893,9 +1893,9 @@ var extrasData =
     "9de86b88-6632-40e8-b7d2-592fee970bd7": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4191,
-            "positive": 3973,
-            "negative": 218
+            "total": 4195,
+            "positive": 3976,
+            "negative": 219
         }
     },
     "7310dd11-6a13-4b92-941c-73ffe21b759f": {
@@ -1955,8 +1955,8 @@ var extrasData =
     "7c803d43-96f8-40db-b841-c1f25e101020": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2439,
-            "positive": 2167,
+            "total": 2438,
+            "positive": 2166,
             "negative": 272
         }
     },
@@ -1971,9 +1971,9 @@ var extrasData =
     "036b16db-e20b-4b51-a0bf-e3ecfb5b5e26": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 9299,
+            "total": 9300,
             "positive": 7370,
-            "negative": 1929
+            "negative": 1930
         },
         "dlc": {
             "description": "Arizona Sunshine\u00ae VR Legacy - The Damned DLC\n\nArizona Sunshine\u00ae VR Legacy - Dead Man DLC",
@@ -2017,9 +2017,9 @@ var extrasData =
     "65ae7665-90dd-4ba7-b05d-7f5fbe34cc69": {
         "reviews": {
             "description": "Very Positive",
-            "total": 87467,
-            "positive": 80270,
-            "negative": 7197
+            "total": 87708,
+            "positive": 80485,
+            "negative": 7223
         }
     },
     "211bb6fa-4564-4cd0-9a7b-4b8c9773434e": {
@@ -2033,8 +2033,8 @@ var extrasData =
     "9da48765-df04-4164-a800-1ac9ef601f10": {
         "reviews": {
             "description": "Mixed",
-            "total": 3903,
-            "positive": 2599,
+            "total": 3904,
+            "positive": 2600,
             "negative": 1304
         },
         "dlc": {
@@ -2117,8 +2117,8 @@ var extrasData =
     "9a150566-1646-4371-b28a-dddb7d392427": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1619,
-            "positive": 1462,
+            "total": 1623,
+            "positive": 1466,
             "negative": 157
         },
         "dlc": {
@@ -2193,8 +2193,8 @@ var extrasData =
     "b090a072-6648-40b4-a1eb-bd46747351cb": {
         "reviews": {
             "description": "Very Positive",
-            "total": 187,
-            "positive": 181,
+            "total": 188,
+            "positive": 182,
             "negative": 6
         },
         "dlc": {
@@ -2301,8 +2301,8 @@ var extrasData =
     "3427ac7d-17dc-43c3-a2dd-a91964588743": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6427,
-            "positive": 5915,
+            "total": 6429,
+            "positive": 5917,
             "negative": 512
         },
         "dlc": {
@@ -2491,8 +2491,8 @@ var extrasData =
     "63499c4a-fef9-48bb-98e6-a0996fe64d7c": {
         "reviews": {
             "description": "Very Positive",
-            "total": 377,
-            "positive": 337,
+            "total": 378,
+            "positive": 338,
             "negative": 40
         },
         "dlc": {
@@ -2537,9 +2537,9 @@ var extrasData =
     "63fa5368-a755-474a-b6c1-f8277d720632": {
         "reviews": {
             "description": "Very Positive",
-            "total": 227,
+            "total": 228,
             "positive": 195,
-            "negative": 32
+            "negative": 33
         }
     },
     "0e874fe7-8e60-49d3-83ba-c284dfa5268d": {
@@ -2583,8 +2583,8 @@ var extrasData =
     "0cb578fd-154a-4f50-887c-fe7343d637eb": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6701,
-            "positive": 6031,
+            "total": 6702,
+            "positive": 6032,
             "negative": 670
         },
         "dlc": {
@@ -2721,24 +2721,24 @@ var extrasData =
     "5c1f9b00-4965-47e1-9d0b-68b94c1bd507": {
         "reviews": {
             "description": "Positive",
-            "total": 28,
-            "positive": 28,
+            "total": 29,
+            "positive": 29,
             "negative": 0
         }
     },
     "e36d7abf-edcb-406f-a9cc-39423ab0b793": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2797,
-            "positive": 2520,
+            "total": 2799,
+            "positive": 2522,
             "negative": 277
         }
     },
     "5e57393b-c95a-44c5-807b-ed0c8db8066a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 14676,
-            "positive": 13688,
+            "total": 14681,
+            "positive": 13693,
             "negative": 988
         },
         "dlc": {
@@ -2776,8 +2776,8 @@ var extrasData =
         "reviews": {
             "description": "Very Positive",
             "total": 3308,
-            "positive": 2834,
-            "negative": 474
+            "positive": 2833,
+            "negative": 475
         },
         "dlc": {
             "description": "BADLAND: Game of the Year Edition - Digital Art Booklet & Ambient Soundtrack",
@@ -2821,9 +2821,9 @@ var extrasData =
     "56be6b0c-365c-4741-a60f-84743133a55a": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 203016,
-            "positive": 198589,
-            "negative": 4427
+            "total": 203207,
+            "positive": 198779,
+            "negative": 4428
         },
         "dlc": {
             "description": "Balatro Soundtrack",
@@ -2859,9 +2859,9 @@ var extrasData =
     "79fce65e-c900-4f33-8465-7af34d415f1d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3837,
-            "positive": 3582,
-            "negative": 255
+            "total": 3845,
+            "positive": 3588,
+            "negative": 257
         },
         "dlc": {
             "description": "BallisticNG - Neurodrome\n\nBallisticNG - Maceno Island\n\nBallisticNG - Outer Reaches\n\nBallisticNG - Bling Pack\n\nBallisticNG - Soundtrack\n\nBallisticNG - Neon Nights",
@@ -2959,9 +2959,9 @@ var extrasData =
     "b11d8153-0284-4596-b8fa-1d43ff5df428": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 38282,
-            "positive": 36459,
-            "negative": 1823
+            "total": 38288,
+            "positive": 36463,
+            "negative": 1825
         },
         "dlc": {
             "description": "Bastion: Original Soundtrack",
@@ -3035,25 +3035,25 @@ var extrasData =
     "e5a1b221-67c4-4ade-9e29-fa1a3e072e6d": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 90141,
-            "positive": 86877,
-            "negative": 3264
+            "total": 90213,
+            "positive": 86947,
+            "negative": 3266
         }
     },
     "01078398-a4ae-45b8-81df-75c2c950a05e": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 79993,
-            "positive": 76945,
-            "negative": 3048
+            "total": 80046,
+            "positive": 76994,
+            "negative": 3052
         }
     },
     "36d54726-10e7-4691-8023-546c9b28923b": {
         "reviews": {
             "description": "Very Positive",
-            "total": 163152,
-            "positive": 146555,
-            "negative": 16597
+            "total": 163245,
+            "positive": 146642,
+            "negative": 16603
         },
         "dlc": {
             "description": "Batman\u2122: Arkham Knight Season Pass\nBatman\u2122: Arkham Knight - A Matter of Family\nBatman\u2122: Arkham Knight - Harley Quinn Story Pack\nBatman\u2122: Arkham Knight - Red Hood Story Pack\nBatman\u2122: Arkham Knight - Prototype Batmobile Skin\nBatman\u2122: Arkham Knight - Batman Classic TV Series Batmobile Pack\nBatman\u2122: Arkham Knight - 1st Appearance Batman Skin\nBatman\u2122: Arkham Knight - Bat-Family Skin Pack\nBatman\u2122: Arkham Knight - 1989 Movie Batmobile Pack\nBatman\u2122: Arkham Knight - Crime Fighter Challenge Pack #1\nBatman\u2122: Arkham Knight - Crime Fighter Challenge Pack #2\nBatman\u2122: Arkham Knight - Crime Fighter Challenge Pack #3\nBatman\u2122: Arkham Knight - Crime Fighter Challenge Pack #4\nBatman\u2122: Arkham Knight Crime Fighter Challenge Pack #5\nBatman\u2122: Arkham Knight - GCPD Lockdown\nBatman\u2122: Arkham Knight - 2008 Tumbler Batmobile Pack\nBatman\u2122: Arkham Knight - Catwoman's Revenge\nBatman\u2122: Arkham Knight - Robin and Batmobile Skins Pack\nBatman\u2122: Arkham Knight - WayneTech Track Pack\nBatman\u2122: Arkham Knight - A Flip of a Coin\nBatman\u2122: Arkham Knight - Season of Infamy: Most Wanted Expansion\nBatman\u2122: Arkham Knight - 1970s Batman Themed Batmobile Skin\nBatman\u2122: Arkham Knight - Riddler Themed Batmobile Skin\nBatman\u2122: Arkham Knight - Original Arkham Batmobile",
@@ -3089,8 +3089,8 @@ var extrasData =
     "ff2f2dc7-aa47-4ec7-b16a-afeb405a66e8": {
         "reviews": {
             "description": "Very Positive",
-            "total": 66884,
-            "positive": 60123,
+            "total": 66924,
+            "positive": 60163,
             "negative": 6761
         },
         "dlc": {
@@ -3135,9 +3135,9 @@ var extrasData =
     "19f2706f-3019-4493-9d38-66fd7e558a02": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2845,
-            "positive": 2699,
-            "negative": 146
+            "total": 2847,
+            "positive": 2700,
+            "negative": 147
         },
         "dlc": {
             "description": "Battle Chef Brigade - Soundtrack",
@@ -3173,33 +3173,33 @@ var extrasData =
     "3d2b590a-a61c-43dd-9ef0-e3719406530b": {
         "reviews": {
             "description": "Very Positive",
-            "total": 80,
-            "positive": 71,
+            "total": 81,
+            "positive": 72,
             "negative": 9
         }
     },
     "c9dda468-5ade-4cbf-9ed2-3bdd3a0d5e68": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 73276,
-            "positive": 71214,
+            "total": 73286,
+            "positive": 71224,
             "negative": 2062
         }
     },
     "97594e7f-bde8-4f71-b4eb-32cd81675b66": {
         "reviews": {
             "description": "Very Positive",
-            "total": 33384,
-            "positive": 30863,
-            "negative": 2521
+            "total": 33410,
+            "positive": 30887,
+            "negative": 2523
         }
     },
     "c5cf600d-93b1-46a7-b077-04dd43e2d4f8": {
         "reviews": {
             "description": "Very Positive",
-            "total": 421,
+            "total": 422,
             "positive": 375,
-            "negative": 46
+            "negative": 47
         }
     },
     "4b038fb3-ba36-4599-96dc-d1ae5f081f90": {
@@ -3213,9 +3213,9 @@ var extrasData =
     "f11fa5a4-7c04-4cca-8c15-0f03abf8ede1": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 76645,
-            "positive": 73171,
-            "negative": 3474
+            "total": 76655,
+            "positive": 73179,
+            "negative": 3476
         },
         "dlc": {
             "description": "Beat Saber - System Of A Down - Chop Suey!\nBeat Saber - Three Days Grace - Animal I Have Become\nBeat Saber - Avenged Sevenfold - Bat Country\nBeat Saber - Evanescence - Bring Me to Life - Remastered 2023\nBeat Saber - Slipknot - Duality\nBeat Saber - Korn - Freak On a Leash\nBeat Saber - Pierce The Veil - King for a Day (Ft Kellin Quinn)\nBeat Saber - Bring Me The Horizon - Kingslayer feat. BABYMETAL\nBeat Saber - Bad Omens - Like A Villain\nBeat Saber - Bullet For My Valentine - Tears Don\u2019t Fall\nBeat Saber - Ray Parker Jr. - Ghostbusters\nBeat Saber - ROS\u00c9 & Bruno Mars - APT.\nBeat Saber - Doechii \u2013 NISSAN ALTIMA\nBeat Saber - Kendrick Lamar \u2013 tv off (Feat. Lefty Gunplay)\nBeat Saber - Lil Wayne \u2013 6 Foot 7 Foot (Feat. Cory Gunz)\nBeat Saber - Tommy Richman \u2013 MILLION DOLLAR BABY\nBeat Saber - Lil Nas X & Jack Harlow \u2013 INDUSTRY BABY\nBeat Saber - Cardi B \u2013 I Like It (with Bad Bunny and J Balvin)\nBeat Saber - Doja Cat \u2013 Kiss Me More (Feat. SZA)\nBeat Saber - JID \u2013 Surround Sound (Feat. 21 Savage & Baby Tate)\nBeat Saber - YUNGBLUD - Zombie\nBeat Saber - The Prodigy - Spitfire\nBeat Saber - The Prodigy - Poison\nBeat Saber - The Prodigy - Omen\nBeat Saber - The Prodigy - Invaders Must Die\nBeat Saber - The Prodigy - Firestarter\nBeat Saber - The Prodigy - Breathe\nBeat Saber - Twenty One Pilots - Stressed Out\nBeat Saber - Bad Bunny - Me Porto Bonito (feat. Chencho Corleone)\nBeat Saber - Coldplay - A Sky Full of Stars\nBeat Saber - Coldplay - feelslikeimfallinginlove\nBeat Saber - Coldplay - Adventure of a Lifetime\nBeat Saber - Coldplay - Clocks\nBeat Saber - Coldplay - GOOD FEELiNGS\nBeat Saber - Coldplay & The Chainsmokers - Something Just Like This\nBeat Saber - Coldplay - Speed of Sound\nBeat Saber - Coldplay - Talk\nBeat Saber - Coldplay - Trouble\nBeat Saber - Coldplay - Viva La Vida\nBeat Saber - Coldplay - WE PRAY (ft. Little Simz, Burna Boy, Elyanna, TINI)\nBeat Saber - Coldplay - Yellow\nBeat Saber - Billie Eilish - \"BIRDS OF A FEATHER\"\nBeat Saber - Sabrina Carpenter - \"Espresso\"\nBeat Saber - Katseye - \"Gabriela\"\nBeat Saber - Lady Gaga - \"Abracadabra\"\nBeat Saber - Andrew Gold - Spooky Scary Skeletons \u2013 Undead Tombstone Remix\nBeat Saber - Kaydence & Timbaland - \"Dumb Thingz\"\nBeat Saber - Sid Tipton & Timbaland - \"Has A Meaning\"\nBeat Saber - Wavezswavesz - \"While We\u2019re Young\"\nBeat Saber - Nash Overstreet, Karra & Common Strangers - \"What I Like\"\nBeat Saber - Bruno Martini & Timbaland - \"Famous ft. Jake Davis\"\nBeat Saber - Green Day - \"American Idiot\"\nBeat Saber - Green Day - \"Father of All...\"\nBeat Saber - Green Day - \"Boulevard Of Broken Dreams\"\nBeat Saber - Green Day - \"Holiday\"\nBeat Saber - Green Day - \"Fire, Ready, Aim\"\nBeat Saber - Green Day - \"Minority\"\nBeat Saber - Tokyo Machine \u2013 \"PLAY\"\nBeat Saber - Stephen Walking \u2013 \"Glide\"\nBeat Saber - Slushii \u2013 \"LUV U NEED U\"\nBeat Saber - Tokyo Machine \u2013 \"ROCK IT\"\nBeat Saber - Dion Timmer \u2013 \"Shiawase\"\nBeat Saber - Slushii & Dion Timmer \u2013 \"Test Me\"\nBeat Saber - Panic! at the Disco - \"The Greatest Show\"\nBeat Saber - Panic! at the Disco - \"Emperor's New Clothes\"\nBeat Saber - Panic! at the Disco - \"Victorious\"\nBeat Saber - Panic! at the Disco - \"High Hopes\"\nBeat Saber - Imagine Dragons - \"Bad Liar\"\nBeat Saber - Imagine Dragons - \"Believer\"\nBeat Saber - Imagine Dragons - \"Digital\"\nBeat Saber - Imagine Dragons - \"It's Time\"\nBeat Saber - Imagine Dragons - \"Machine\"\nBeat Saber - Imagine Dragons - \"Natural\"\nBeat Saber - Imagine Dragons - \"Radioactive\"\nBeat Saber - Imagine Dragons - \"Thunder\"\nBeat Saber - Imagine Dragons - \"Warriors\"\nBeat Saber - Imagine Dragons - \"Whatever It Takes\"\nBeat Saber - Aero Chord - \"Boundless\"\nBeat Saber - Pegboard Nerds - \"Emoji VIP\"\nBeat Saber - Tokyo Machine - \"EPIC\"\nBeat Saber - Muzzy - \"Feeling Stronger (feat. Charlotte Colley)\"\nBeat Saber - RIOT - \"Overkill\"\nBeat Saber - Rogue - \"Rattlesnake\"\nBeat Saber - Stonebank - \"Stronger (feat. Emel)\"\nBeat Saber - Kayzo - \"This Time\"\nBeat Saber - Tristam - \"Till It's Over\"\nBeat Saber - Feint - \"We Won't Be Alone (feat. Laura Brehm)\"\nBeat Saber - Linkin Park - \"Bleed It Out\"\nBeat Saber - Linkin Park - \"Breaking the Habit\"\nBeat Saber - Linkin Park - \"Faint\"\nBeat Saber - Linkin Park - \"Given Up\"\nBeat Saber - Linkin Park - \"In the End\"\nBeat Saber - Linkin Park - \"New Divide\"\nBeat Saber - Linkin Park - \"Numb\"\nBeat Saber - Linkin Park - \"One Step Closer\"\nBeat Saber - Linkin Park - \"Papercut\"\nBeat Saber - Linkin Park - \"Somewhere I Belong\"\nBeat Saber - Linkin Park - \"What I've Done\"\nBeat Saber - BTS - \"Blood Sweat & Tears\"\nBeat Saber - BTS - \"Boy With Luv (feat. Halsey)\"\nBeat Saber - BTS - \"Burning Up (Fire)\"\nBeat Saber - BTS - \"Dionysus\"\nBeat Saber - BTS - \"DNA\"\nBeat Saber - BTS - \"Dope\"\nBeat Saber - BTS - \"Dynamite\"\nBeat Saber - BTS - \"FAKE LOVE\"\nBeat Saber - BTS - \"IDOL\"\nBeat Saber - BTS - \"MIC Drop (Steve Aoki Remix)\"\nBeat Saber - BTS - \"Not Today\"\nBeat Saber - BTS - \"UGH!\"\nBeat Saber - OneRepublic - \"Counting Stars\"\nBeat Saber - Kendrick Lamar - \"DNA.\"\nBeat Saber: The Pussycat Dolls \u2013 'Don't Cha'\nBeat Saber: LMFAO ft. Lauren Bennett, GoonRock \u2013 'Party Rock Anthem'\nBeat Saber: Limp Bizkit  \u2013 'Rollin\u2019 (Air Raid Vehicle)'\nBeat Saber: Maroon 5 \u2013 'Sugar'\nBeat Saber: Gwen Stefani \u2013 'The Sweet Escape ft. Akon'\nBeat Saber: Skrillex \u2013 'Bangarang (feat. Sirah)'\nBeat Saber: Skrillex, Starrah & Four Tet \u2013 'Butterflies'\nBeat Saber: Skrillex, Justin Bieber & Don Toliver \u2013 'Don\u2019t Go'\nBeat Saber: Skrillex \u2013 'First of the Year (Equinox) '\nBeat Saber: Skrillex \u2013 'Ragga Bomb (feat. Ragga Twins)'\nBeat Saber: Skrillex \u2013 'Rock \u2018n\u2019 Roll (Will Take You to the Mountain)'\nBeat Saber: Skrillex \u2013 'Scary Monsters and Nice Sprites'\nBeat Saber: Skrillex & Wolfgang Gartner \u2013 'The Devil\u2019s Den '\nBeat Saber: Billie Eilish - 'all the good girls go to hell'\nBeat Saber: Billie Eilish - 'bad guy'\nBeat Saber: Billie Eilish - 'bellyache'\nBeat Saber: Billie Eilish - 'bury a friend'\nBeat Saber: Billie Eilish - 'Happier Than Ever'\nBeat Saber: Billie Eilish - 'I Didn't Change My Number'\nBeat Saber: Billie Eilish - 'NDA'\nBeat Saber: Billie Eilish - 'Oxytocin'\nBeat Saber: Billie Eilish - 'Therefore I Am'\nBeat Saber: Billie Eilish - 'you should see me in a crown'\nBeat Saber: Lady Gaga - 'Alejandro'\nBeat Saber: Lady Gaga - 'Bad Romance'\nBeat Saber: Lady Gaga - 'Born This Way'\nBeat Saber: Lady Gaga, Colby O\u2019Donis - 'Just Dance (feat. Colby O\u2019Donis)'\nBeat Saber: Lady Gaga - 'Paparazzi'\nBeat Saber: Lady Gaga - 'Poker Face'\nBeat Saber: Lady Gaga, Ariana Grande - 'Rain On Me (with Ariana Grande)'\nBeat Saber: Lady Gaga - 'Stupid Love'\nBeat Saber: Lady Gaga, Beyonc\u00e9 - 'Telephone (feat. Beyonc\u00e9)'\nBeat Saber: Lady Gaga - 'The Edge Of Glory'\nBeat Saber - Fall Out Boy - 'Centuries'\nBeat Saber - Fall Out Boy - 'Dance, Dance'\nBeat Saber - Fall Out Boy - 'I Don\u2019t Care'\nBeat Saber - Fall Out Boy - 'Immortals'\nBeat Saber - Fall Out Boy - 'Irresistible'\nBeat Saber - Fall Out Boy - 'My Songs Know What You Did In The Dark (Light Em Up)'\nBeat Saber - Fall Out Boy - 'This Ain\u2019t A Scene, It\u2019s An Arms Race'\nBeat Saber - Fall Out Boy - 'Thnks fr th Mmrs'\nBeat Saber - Marshmello - Alone\nBeat Saber - Martin Garrix - Animals\nBeat Saber - Bomfunk MC's - Freestyler\nBeat Saber - deadmau5 - Ghosts 'n' Stuff (feat. Rob Swire)\nBeat Saber - Madeon - Icarus\nBeat Saber - Darude - Sandstorm\nBeat Saber - Zedd - Stay The Night (feat. Hayley Williams)\nBeat Saber - Fatboy Slim - The Rockafeller Skank\nBeat Saber - Rudimental - Waiting All Night (feat. Ella Eyre)\nBeat Saber - Pendulum - Witchcraft\nBeat Saber - Lizzo - \"2 Be Loved (Am I Ready)\"\nBeat Saber - Lizzo - \"About Damn Time\"\nBeat Saber - Lizzo - \"Cuz I Love You\"\nBeat Saber - Lizzo - \"Everybody's Gay\"\nBeat Saber - Lizzo - \"Good As Hell\"\nBeat Saber - Lizzo - \"Juice\"\nBeat Saber - Lizzo - \"Tempo (feat. Missy Elliot)\"\nBeat Saber - Lizzo - \"Truth Hurts\"\nBeat Saber - Lizzo - \"Worship\"\nBeat Saber - The Weeknd - \"Blinding Lights\"\nBeat Saber - The Weeknd - \"Can't Feel My Face\"\nBeat Saber - The Weeknd - \"How Do I Make You Love Me?\"\nBeat Saber - The Weeknd - \"I Feel It Coming (Feat. Daft Punk)\"\nBeat Saber - The Weeknd, Kendrick Lamar - \"Pray For Me\"\nBeat Saber - The Weeknd - \"Sacrifice\"\nBeat Saber - The Weeknd - \"Save Your Tears\"\nBeat Saber - The Weeknd - \"Starboy\" (feat. Daft Punk)\nBeat Saber - The Weeknd - \"Take My Breath\"\nBeat Saber - The Weeknd - \"The Hills\"\nBeat Saber - Steppenwolf - \"Born To Be Wild\"\nBeat Saber - Survivor - \"Eye of the Tiger\"\nBeat Saber - Lynyrd Skynyrd - \"Free Bird\"\nBeat Saber - KISS - \"I Was Made For Lovin' You\"\nBeat Saber - The White Stripes - \"Seven Nation Army\"\nBeat Saber - Nirvana - \"Smells Like Teen Spirit\"\nBeat Saber - Guns N' Roses - \"Sweet Child O' Mine\"\nBeat Saber - Foo Fighters - \"The Pretender\"\nBeat Saber - Imagine Dragons x J.I.D - Enemy (from the series Arcane League of Legends)\nBeat Saber - Panic! At The Disco - \"Crazy = Genius\"\nBeat Saber - Panic! At The Disco - \"Dancing\u2019s Not A Crime\"\nBeat Saber - Panic! At The Disco - \"Hey Look Ma, I Made It\"\nBeat Saber - Panic! At The Disco - \"Say Amen (Saturday Night)\"\nBeat Saber - Panic! At The Disco - \"Sugar Soaker\"\nBeat Saber - Panic! At The Disco - \"Viva Las Vengeance\"\nBeat Saber - Queen - Another One Bites the Dust\nBeat Saber - Queen - Bohemian Rhapsody\nBeat Saber - Queen - Crazy Little Thing Called Love\nBeat Saber - Queen - Don\u2019t Stop Me Now\nBeat Saber - Queen - I Want It All\nBeat Saber - Queen - Killer Queen\nBeat Saber - Queen - One Vision\nBeat Saber - Queen - Somebody to Love\nBeat Saber - Queen - Stone Cold Crazy\nBeat Saber - Queen - We Are The Champions\nBeat Saber - Queen - We Will Rock You\nBeat Saber - The Weeknd - Die For You (Feat. Arianda Grande)\nBeat Saber - The Weeknd - Less Than Zero\nBeat Saber - Mike Shinoda - Already Over\nBeat Saber - Linkin Park - Crawling\nBeat Saber - Linkin Park - Fighting Myself\nBeat Saber - Mike Shinoda & Kaliee Morgue - In My Head\nBeat Saber - Linkin Park - Lost\nBeat Saber - Linkin Park - More The Victim\nBeat Saber - JAY-Z, Linkin Park - Numb/Encore\nBeat Saber - Fort Minor - Remember the Name (feat. Styles of Beyond)\nBeat Saber - The Rolling Stones - \"Angry\"\nBeat Saber - The Rolling Stones - \"Bite My Head Off\"\nBeat Saber - The Rolling Stones - \"Can\u2019t You Hear Me Knocking\"\nBeat Saber - The Rolling Stones - \"Gimme Shelter\"\nBeat Saber - The Rolling Stones - \"(I Can\u2019t Get No) Satisfaction\"\nBeat Saber - The Rolling Stones - \"Live by the Sword\"\nBeat Saber - The Rolling Stones - \"Mess it Up\"\nBeat Saber - The Rolling Stones - \"Paint It Black\"\nBeat Saber - The Rolling Stones - \"Start Me Up\"\nBeat Saber - The Rolling Stones - \"Sympathy For The Devil\"\nBeat Saber - The Rolling Stones - \"Whole Wide World\"\nBeat Saber - Daft Punk - \"Around The World\"\nBeat Saber - Daft Punk - \"Around The World / Harder Better Faster Stronger\"\nBeat Saber - Daft Punk - \"Da Funk / Daftendirekt\"\nBeat Saber - Daft Punk - \"Get Lucky (feat. Pharrell Williams and Nile Rodgers)\"\nBeat Saber - Daft Punk - \"Harder, Better, Faster, Stronger\"\nBeat Saber - Daft Punk - \"Lose Yourself to Dance (feat. Pharrell Williams)\"\nBeat Saber - Daft Punk - \"One More Time\"\nBeat Saber - Daft Punk - \"Technologic\"\nBeat Saber - Daft Punk - \"The Prime Time of Your Life/The Brainwasher/Rollin'/Alive (Live 2007)\"\nBeat Saber - Daft Punk - \"Veridis Quo\"\nBeat Saber - 2Pac - \"All Eyez On Me (feat. Big Syke)\"\nBeat Saber - Nicki Minaj - \"Anaconda\"\nBeat Saber - Snoop Dogg - \"Gin and Juice\"\nBeat Saber - Eminem - \"Godzilla (feat. Juice WRLD)\"\nBeat Saber - Outkast - \"Hey Ya!\"\nBeat Saber - The Notorious B.I.G. - \"Hypnotize\"\nBeat Saber - Dr Dre - \"Nuthin\u2019 But A \u201cG\u201d Thang\"\nBeat Saber - Grandmaster Flash & The Furious Five - \"The Message\"\nBeat Saber - Pop Smoke - \"The Woo (feat. 50 Cent, Roddy Ricch)\"\nBeat Saber - Britney Spears - \u2026Baby One More Time\nBeat Saber - Britney Spears - Circus\nBeat Saber - Britney Spears - Gimme More\nBeat Saber - Britney Spears - I\u2019m A Slave 4 U\nBeat Saber - Britney Spears - Me Against the Music (feat. Madonna)\nBeat Saber - Britney Spears - Oops!...I Did It Again\nBeat Saber - Britney Spears - Overprotected\nBeat Saber - Britney Spears x Will.I.AM - Scream and Shout (Will.I.AM)\nBeat Saber - Britney Spears - Till the World Ends - Till the World Ends\nBeat Saber - Metallica - \"Blackened\"\nBeat Saber - Britney Spears - Toxic\nBeat Saber - Britney Spears - Womanizer\nBeat Saber - Monstercat Mixtape 2 - Teminite & Skybreak - \"Accelerate\"\nBeat Saber - Monstercat Mixtape 2 - Excision & Dion Timmer - \"DABADABADABADABA\"\nBeat Saber - Monstercat Mixtape 2 - Grant & Ellis - \"Dead Man Walking\"\nBeat Saber - Monstercat Mixtape 2 - Bossfight - \"Endgame\"\nBeat Saber - Monstercat Mixtape 2 - Nitro Fun - \"Final Boss\"\nBeat Saber - Monstercat Mixtape 2 - Dyro x Conro - \"Memory Bank\"\nBeat Saber - Monstercat Mixtape 2 - F.O.O.L & Power Glove - \"Mercenary\"\nBeat Saber - Monstercat Mixtape 2 - Teddy Killerz & Pegboard Nerds - \"Pump\"\nBeat Saber - Monstercat Mixtape 2 - Tokyo Machine - \"RAD\"\nBeat Saber - Monstercat Mixtape 2 - \u00d6wnboss & Selva - \"RIOT\"\nBeat Saber - Monstercat Mixtape 2 - Sullivan King - \"Thrones of Blood\"\nBeat Saber - Monstercat Mixtape 2 - Alan Walker - \"Wake Up\"\nBeat Saber - Metallica - \"Atlas, Rise!\"\nBeat Saber - Metallica - \"Battery\"\nBeat Saber - Metallica - \"Creeping Death\"\nBeat Saber - Metallica - \"Enter Sandman\"\nBeat Saber - Metallica - \"Fade to Black\"\nBeat Saber - Metallica - \"For Whom the Bell Tolls\"\nBeat Saber - Metallica - \"Fuel\"\nBeat Saber - Metallica - \"Hit the Lights\"\nBeat Saber - Metallica - \"King Nothing\"\nBeat Saber - Metallica - \"Lux \u00c6terna\"\nBeat Saber - Metallica - \"Master of Puppets\"\nBeat Saber - Metallica - \"Nothing Else Matters\"\nBeat Saber - Metallica - \"One\"\nBeat Saber - Metallica - \"Sad But True\"\nBeat Saber - Metallica - \"Seek & Destroy\"\nBeat Saber - Metallica - \"The Unforgiven\"\nBeat Saber - Kendrick Lamar - \"Not Like Us\"",
@@ -3251,8 +3251,8 @@ var extrasData =
     "3f3267b5-e203-4033-be2a-e8be5705090e": {
         "reviews": {
             "description": "Very Positive",
-            "total": 238,
-            "positive": 238,
+            "total": 241,
+            "positive": 241,
             "negative": 0
         },
         "dlc": {
@@ -3289,8 +3289,8 @@ var extrasData =
     "f1eab776-645c-42d1-b640-244cbf4a590d": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 8327,
-            "positive": 7989,
+            "total": 8329,
+            "positive": 7991,
             "negative": 338
         }
     },
@@ -3305,8 +3305,8 @@ var extrasData =
     "7aa332da-f6ab-4583-a733-6a98b263fee0": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1309,
-            "positive": 1230,
+            "total": 1310,
+            "positive": 1231,
             "negative": 79
         },
         "dlc": {
@@ -3435,9 +3435,9 @@ var extrasData =
     "dbe8351b-b62f-40ec-884d-c0f3471d06cc": {
         "reviews": {
             "description": "Very Positive",
-            "total": 688,
-            "positive": 582,
-            "negative": 106
+            "total": 690,
+            "positive": 583,
+            "negative": 107
         },
         "dlc": {
             "description": "BioGun Soundtrack",
@@ -3473,17 +3473,17 @@ var extrasData =
     "bf95781c-7d08-4afb-b3c1-8d1791832b97": {
         "reviews": {
             "description": "Very Positive",
-            "total": 146771,
-            "positive": 137016,
-            "negative": 9755
+            "total": 146886,
+            "positive": 137117,
+            "negative": 9769
         }
     },
     "ba3b5d7a-12fd-419d-9e81-980703cb810a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 11809,
-            "positive": 10051,
-            "negative": 1758
+            "total": 11825,
+            "positive": 10065,
+            "negative": 1760
         }
     },
     "3a1cce1b-d69a-4593-bc63-91ccd29838f5": {
@@ -3611,16 +3611,16 @@ var extrasData =
     "ed562131-c414-4a72-9244-0b1fcf47d4cd": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3952,
-            "positive": 3386,
+            "total": 3953,
+            "positive": 3387,
             "negative": 566
         }
     },
     "918dc588-b5e3-4c7b-86cc-423e8bb16417": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2435,
-            "positive": 2266,
+            "total": 2436,
+            "positive": 2267,
             "negative": 169
         },
         "dlc": {
@@ -3825,9 +3825,9 @@ var extrasData =
     "395a38ab-1202-4feb-9210-cee1c8ddeb7b": {
         "reviews": {
             "description": "Very Positive",
-            "total": 69233,
-            "positive": 62180,
-            "negative": 7053
+            "total": 69334,
+            "positive": 62266,
+            "negative": 7068
         },
         "dlc": {
             "description": "Blasphemous - 'Alloy of Sin' Character Skin\n\nBlasphemous - Digital Artbook\n\nBlasphemous - Digital Comic\n\nBlasphemous - OST",
@@ -3901,9 +3901,9 @@ var extrasData =
     "e1045fb5-0258-49d8-91c3-499f6e319a2f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 13321,
-            "positive": 11793,
-            "negative": 1528
+            "total": 13475,
+            "positive": 11772,
+            "negative": 1703
         },
         "dlc": {
             "description": "BlazBlue Centralfiction - Additional Playable Character JUBEI",
@@ -3947,9 +3947,9 @@ var extrasData =
     "8be1c49f-982f-49c6-b742-8ac3b84fc05a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4749,
-            "positive": 3813,
-            "negative": 936
+            "total": 4748,
+            "positive": 3811,
+            "negative": 937
         },
         "dlc": {
             "description": "BBTAG DLC Character - Yang\n\nBBTAG DLC Character Pack Vol.1 - Platinum/Kanji/Orie\n\nBBTAG DLC Character Pack Vol.2 - Jubei/Aegis/Carmine\n\nBBTAG DLC Character Pack Vol.3 - Hakumen/NaotoShirogane/Vatista\n\nBBTAG DLC Character Pack Vol.4 - Izayoi/Mitsuru/Merkava\n\nBBTAG DLC Character Pack Vol.5 - Mai/Akihiko/Yuzuriha\n\nBBTAG DLC Character Pack Vol.6 - Nine/Labrys/Mika\n\nBBTAG DLC Color Pack 1\n\nBBTAG DLC Color Pack 2\n\nBBTAG DLC Color Pack 3\n\nBBTAG DLC Character - Blake\n\nBBTAG DLC Character Pack Vol.7 - Heart/NaotoKurogane/Teddie/Seth\n\nBlazBlue Cross Tag Battle Ver 2.0 Expansion Pack",
@@ -3993,8 +3993,8 @@ var extrasData =
     "332b9275-2ece-4642-a846-89891e9f4e9c": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2640,
-            "positive": 2205,
+            "total": 2642,
+            "positive": 2207,
             "negative": 435
         },
         "dlc": {
@@ -4031,8 +4031,8 @@ var extrasData =
     "f8ce4462-7b4f-4a35-b566-7dcbf0816008": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2010,
-            "positive": 1753,
+            "total": 2011,
+            "positive": 1754,
             "negative": 257
         },
         "dlc": {
@@ -4069,8 +4069,8 @@ var extrasData =
     "2f7cfb3e-0c58-46f0-8f08-84ac39451abb": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1916,
-            "positive": 1780,
+            "total": 1917,
+            "positive": 1781,
             "negative": 136
         }
     },
@@ -4085,8 +4085,8 @@ var extrasData =
     "c9f3e174-0fae-40f3-a660-de88a56a4ce7": {
         "reviews": {
             "description": "Very Positive",
-            "total": 161,
-            "positive": 156,
+            "total": 162,
+            "positive": 157,
             "negative": 5
         }
     },
@@ -4215,24 +4215,24 @@ var extrasData =
     "6838768e-e6b0-43e1-a68f-b18d0278b593": {
         "reviews": {
             "description": "Very Positive",
-            "total": 319,
-            "positive": 286,
+            "total": 320,
+            "positive": 287,
             "negative": 33
         }
     },
     "cf3b5e1d-9b28-4571-9e0a-1f7c76822cb2": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4565,
-            "positive": 4302,
+            "total": 4566,
+            "positive": 4303,
             "negative": 263
         }
     },
     "3aa5b7a6-1e91-4540-bf7d-4320dbf435fd": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1143,
-            "positive": 1097,
+            "total": 1144,
+            "positive": 1098,
             "negative": 46
         },
         "dlc": {
@@ -4345,9 +4345,9 @@ var extrasData =
     "48b0f27e-7d7a-44b6-87da-dc5602a55fbf": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1797,
-            "positive": 1505,
-            "negative": 292
+            "total": 1799,
+            "positive": 1506,
+            "negative": 293
         },
         "dlc": {
             "description": "B\u014d: Path of the Teal Lotus (Original Game Soundtrack)",
@@ -4399,8 +4399,8 @@ var extrasData =
     "b0a0ce28-450a-4866-9372-4f74632e2cf2": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1398,
-            "positive": 1331,
+            "total": 1400,
+            "positive": 1333,
             "negative": 67
         },
         "dlc": {
@@ -4461,8 +4461,8 @@ var extrasData =
     "6700ac41-40c8-4ead-acc1-865e04917906": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1497,
-            "positive": 1389,
+            "total": 1498,
+            "positive": 1390,
             "negative": 108
         }
     },
@@ -4515,9 +4515,9 @@ var extrasData =
     "66b12511-7552-4121-84d5-d60ac73efe23": {
         "reviews": {
             "description": "Very Positive",
-            "total": 11465,
-            "positive": 10358,
-            "negative": 1107
+            "total": 11469,
+            "positive": 10360,
+            "negative": 1109
         },
         "dlc": {
             "description": "BPM: BULLETS PER MINUTE Soundtrack",
@@ -4553,16 +4553,16 @@ var extrasData =
     "3f469144-aa2e-448d-ade6-1c7a3bf9ec19": {
         "reviews": {
             "description": "Very Positive",
-            "total": 9992,
-            "positive": 9303,
-            "negative": 689
+            "total": 9994,
+            "positive": 9304,
+            "negative": 690
         }
     },
     "39808dd6-0742-49e6-84f5-43bde8d9e3e8": {
         "reviews": {
             "description": "Very Positive",
-            "total": 8246,
-            "positive": 7798,
+            "total": 8262,
+            "positive": 7814,
             "negative": 448
         },
         "dlc": {
@@ -4637,17 +4637,17 @@ var extrasData =
     "1a688b1e-0e6f-44ba-844f-8d49b4f190b5": {
         "reviews": {
             "description": "Positive",
-            "total": 18,
-            "positive": 18,
+            "total": 19,
+            "positive": 19,
             "negative": 0
         }
     },
     "88af438b-312a-4ba8-8c81-e8097eeea7d5": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 5372,
-            "positive": 4118,
-            "negative": 1254
+            "total": 5379,
+            "positive": 4121,
+            "negative": 1258
         },
         "dlc": {
             "description": "Super Duper Ultra Redux Mixtape\n\nBread & Fred Soundtrack\n\nThe 8-Bit Editions",
@@ -4691,8 +4691,8 @@ var extrasData =
     "09f37fc3-3a2a-413c-aee6-60aaca349db4": {
         "reviews": {
             "description": "Very Positive",
-            "total": 125,
-            "positive": 125,
+            "total": 126,
+            "positive": 126,
             "negative": 0
         },
         "dlc": {
@@ -4729,8 +4729,8 @@ var extrasData =
     "c93b650a-c7f9-41cd-a0b3-c21da98aa84a": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 61291,
-            "positive": 59392,
+            "total": 61299,
+            "positive": 59400,
             "negative": 1899
         },
         "dlc": {
@@ -4767,9 +4767,9 @@ var extrasData =
     "819a4b0e-41f6-4207-b1ea-9f699db82d9b": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 125235,
-            "positive": 119839,
-            "negative": 5396
+            "total": 125342,
+            "positive": 119942,
+            "negative": 5400
         },
         "dlc": {
             "description": "Brotato: Primal Dread\n\nBrotato: Abyssal Terrors\n\nBrotato Soundtrack",
@@ -4805,9 +4805,9 @@ var extrasData =
     "b8f556db-9dad-4c38-b389-3340b1de2ec0": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 2124,
-            "positive": 2073,
-            "negative": 51
+            "total": 2127,
+            "positive": 2077,
+            "negative": 50
         },
         "dlc": {
             "description": "Brutal Orchestra Soundtrack",
@@ -4851,8 +4851,8 @@ var extrasData =
     "178214bc-2dcb-41bc-b5fc-21cf24e9f321": {
         "reviews": {
             "description": "Very Positive",
-            "total": 698,
-            "positive": 643,
+            "total": 699,
+            "positive": 644,
             "negative": 55
         }
     },
@@ -5057,8 +5057,8 @@ var extrasData =
     "46442df4-6ac4-4b6a-96e6-45e92dd7949e": {
         "reviews": {
             "description": "Very Positive",
-            "total": 406,
-            "positive": 402,
+            "total": 408,
+            "positive": 404,
             "negative": 4
         }
     },
@@ -5157,9 +5157,9 @@ var extrasData =
     "d1c998a5-e9f3-477d-988a-745dfd59af00": {
         "reviews": {
             "description": "Very Positive",
-            "total": 26971,
-            "positive": 25557,
-            "negative": 1414
+            "total": 27091,
+            "positive": 25667,
+            "negative": 1424
         },
         "dlc": {
             "description": "Cairn - Deluxe Upgrade Pack\n\nCairn - On the Trail: Deep Water\n\nCairn - Original Soundtrack\n\nOnly the Mountain from Cairn Soundtrack",
@@ -5195,17 +5195,17 @@ var extrasData =
     "ea5c1827-79de-466d-82aa-f5b5e256c524": {
         "reviews": {
             "description": "Very Positive",
-            "total": 53769,
-            "positive": 49664,
-            "negative": 4105
+            "total": 53789,
+            "positive": 49679,
+            "negative": 4110
         }
     },
     "725b36e1-3d73-4d1e-b8a6-4373895d79cb": {
         "reviews": {
             "description": "Very Positive",
-            "total": 236474,
-            "positive": 201599,
-            "negative": 34875
+            "total": 236576,
+            "positive": 201692,
+            "negative": 34884
         },
         "dlc": {
             "description": "Call of Duty\u00ae: Black Ops III - Zombies Chronicles\n\nCall of Duty\u00ae: Black Ops III - Season Pass\n\nCall of Duty\u00ae: Black Ops III - The Giant Zombies Map\n\nCall of Duty\u00ae: Black Ops III - C.O.D.E. Warriors Personalization Pack\n\nCall of Duty\u00ae: Black Ops III - C.O.D.E. Valor Calling Cards\n\nCall of Duty\u00ae: Black Ops III - C.O.D.E. Double Duty Pack\n\nCall of Duty\u00ae: Black Ops III - Der Eisendrache Zombies Map\n\nCall of Duty\u00ae: Black Ops III - Zetsubou No Shima Zombies Map\n\nCall of Duty\u00ae: Black Ops III - Gorod Krovi Zombies Map\n\nCall of Duty\u00ae: Black Ops III - Revelations Zombies Map",
@@ -5241,9 +5241,9 @@ var extrasData =
     "1656ddad-ea26-4229-b104-9454a166b84b": {
         "reviews": {
             "description": "Mixed",
-            "total": 30436,
-            "positive": 18880,
-            "negative": 11556
+            "total": 30457,
+            "positive": 18902,
+            "negative": 11555
         },
         "dlc": {
             "description": "Call of Duty\u00ae: Infinite Warfare - Season Pass\n\nCall of Duty\u00ae: Infinite Warfare - UK Special Forces VO Pack\n\nCall of Duty\u00ae: Infinite Warfare - Method Man VO Pack\n\nCall of Duty\u00ae: Infinite Warfare - Ozzy Man Reviews VO Pack\n\nCall of Duty\u00ae: Infinite Warfare - Ken Jeong VO Pack\n\nCall of Duty\u00ae: Infinite Warfare - Grandma Knows Best VO Pack",
@@ -5279,9 +5279,9 @@ var extrasData =
     "04a173b6-f44d-4057-a191-7a02a99affa0": {
         "reviews": {
             "description": "Very Positive",
-            "total": 61617,
-            "positive": 57543,
-            "negative": 4074
+            "total": 61636,
+            "positive": 57561,
+            "negative": 4075
         },
         "dlc": {
             "description": "Call of Duty\u00ae: Modern Warfare\u00ae 2 Stimulus Package\n\nCall of Duty\u00ae: Modern Warfare\u00ae 2 Resurgence Pack",
@@ -5313,16 +5313,16 @@ var extrasData =
     "650d2593-b879-4bbc-9abb-985e63c06d46": {
         "reviews": {
             "description": "Very Positive",
-            "total": 40141,
-            "positive": 35733,
-            "negative": 4408
+            "total": 40146,
+            "positive": 35739,
+            "negative": 4407
         }
     },
     "07e374e7-d0bb-4046-90da-c7350d687d42": {
         "reviews": {
             "description": "Mixed",
-            "total": 16123,
-            "positive": 8864,
+            "total": 16133,
+            "positive": 8874,
             "negative": 7259
         },
         "dlc": {
@@ -5359,9 +5359,9 @@ var extrasData =
     "6b382135-0a8c-4dba-b225-230a83940825": {
         "reviews": {
             "description": "Very Positive",
-            "total": 46859,
-            "positive": 44417,
-            "negative": 2442
+            "total": 47168,
+            "positive": 44710,
+            "negative": 2458
         }
     },
     "80a2cdf4-323c-49db-8617-dcb1edbecfd7": {
@@ -5407,9 +5407,9 @@ var extrasData =
     "d807b4a9-f957-444e-ab8e-2ea76a11cc17": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 142023,
-            "positive": 136604,
-            "negative": 5419
+            "total": 142066,
+            "positive": 136648,
+            "negative": 5418
         },
         "dlc": {
             "description": "Castle Crashers - Painter Boss Paradise\n\nCastle Crashers - Blacksmith Pack\n\nCastle Crashers - Pink Knight Pack",
@@ -5483,17 +5483,17 @@ var extrasData =
     "4ec53840-b25e-4fb6-a043-9432e78c83b6": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2762,
-            "positive": 2322,
-            "negative": 440
+            "total": 2765,
+            "positive": 2324,
+            "negative": 441
         }
     },
     "db6ad89c-2c33-4c35-b57e-f1df7ed97966": {
         "reviews": {
             "description": "Very Positive",
-            "total": 10625,
-            "positive": 8591,
-            "negative": 2034
+            "total": 10633,
+            "positive": 8601,
+            "negative": 2032
         }
     },
     "f9682057-5c46-4d44-ab30-62cbcbb0078f": {
@@ -5515,8 +5515,8 @@ var extrasData =
     "623776a6-cec8-4017-be64-5d5e30072ee1": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 466,
-            "positive": 343,
+            "total": 467,
+            "positive": 344,
             "negative": 123
         },
         "dlc": {
@@ -5553,9 +5553,9 @@ var extrasData =
     "f28c6458-c4db-4ca2-868e-ecafd000b8ff": {
         "reviews": {
             "description": "Very Positive",
-            "total": 11595,
-            "positive": 10070,
-            "negative": 1525
+            "total": 11602,
+            "positive": 10075,
+            "negative": 1527
         }
     },
     "8fb32d9e-a63f-4028-9165-35be1462828c": {
@@ -5599,16 +5599,16 @@ var extrasData =
     "d415208e-0b56-43e5-a4fc-f8d350953cb9": {
         "reviews": {
             "description": "Very Positive",
-            "total": 8423,
-            "positive": 7815,
-            "negative": 608
+            "total": 8432,
+            "positive": 7825,
+            "negative": 607
         }
     },
     "89a5a76e-3c0a-47ac-945f-99e189e8fc0a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4575,
-            "positive": 3892,
+            "total": 4579,
+            "positive": 3896,
             "negative": 683
         },
         "dlc": {
@@ -5653,9 +5653,9 @@ var extrasData =
     "1e866995-6fec-452e-81ba-1e8f8594f4ea": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 151641,
-            "positive": 147633,
-            "negative": 4008
+            "total": 151796,
+            "positive": 147783,
+            "negative": 4013
         },
         "dlc": {
             "description": "Celeste Soundtrack",
@@ -5791,8 +5791,8 @@ var extrasData =
     "49018728-d19c-48d7-b3cd-d60bfa3f1088": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1191,
-            "positive": 1081,
+            "total": 1192,
+            "positive": 1082,
             "negative": 110
         },
         "dlc": {
@@ -5829,16 +5829,16 @@ var extrasData =
     "03627781-543e-4d33-bf1e-bc2e53088083": {
         "reviews": {
             "description": "Very Positive",
-            "total": 18335,
-            "positive": 16612,
+            "total": 18350,
+            "positive": 16627,
             "negative": 1723
         }
     },
     "51431149-3450-45a5-b574-b223800b5d76": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4639,
-            "positive": 4325,
+            "total": 4640,
+            "positive": 4326,
             "negative": 314
         },
         "dlc": {
@@ -5871,9 +5871,9 @@ var extrasData =
     "e5e4d649-ef15-4909-bd26-f19b6bce7706": {
         "reviews": {
             "description": "Very Positive",
-            "total": 13930,
-            "positive": 12628,
-            "negative": 1302
+            "total": 13938,
+            "positive": 12634,
+            "negative": 1304
         },
         "dlc": {
             "description": "Chrono Ark - Summer Twilight\n\nChrono Ark - High Roller",
@@ -5909,24 +5909,24 @@ var extrasData =
     "f95a80d5-443a-4804-af50-d33d716a632d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 150,
-            "positive": 150,
+            "total": 170,
+            "positive": 170,
             "negative": 0
         }
     },
     "14639c39-4d54-4537-b9df-b3f9e7f83442": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 2168,
-            "positive": 2101,
-            "negative": 67
+            "total": 2198,
+            "positive": 2129,
+            "negative": 69
         }
     },
     "9d05f1c4-8170-4449-b2aa-01f810fca178": {
         "reviews": {
             "description": "Very Positive",
-            "total": 281,
-            "positive": 261,
+            "total": 282,
+            "positive": 262,
             "negative": 20
         },
         "dlc": {
@@ -5987,8 +5987,8 @@ var extrasData =
     "8fa87bf9-55df-48bd-8412-f9cb9094f7ec": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 40817,
-            "positive": 39252,
+            "total": 40857,
+            "positive": 39292,
             "negative": 1565
         },
         "dlc": {
@@ -6109,8 +6109,8 @@ var extrasData =
     "d301043e-b889-48b0-8658-c68087561b49": {
         "reviews": {
             "description": "Very Positive",
-            "total": 18748,
-            "positive": 17544,
+            "total": 18755,
+            "positive": 17551,
             "negative": 1204
         },
         "dlc": {
@@ -6147,8 +6147,8 @@ var extrasData =
     "6808ff5b-076b-45ff-8d61-e6261055257a": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 4509,
-            "positive": 4327,
+            "total": 4516,
+            "positive": 4334,
             "negative": 182
         },
         "dlc": {
@@ -6193,9 +6193,9 @@ var extrasData =
     "631f2d3d-a5f0-4e9f-a344-a0fc95537cfd": {
         "reviews": {
             "description": "Very Positive",
-            "total": 63134,
-            "positive": 52288,
-            "negative": 10846
+            "total": 63149,
+            "positive": 52301,
+            "negative": 10848
         },
         "dlc": {
             "description": "CODE VEIN - Season Pass\n\nCODE VEIN: Hellfire Knight\n\nCODE VEIN: Frozen Empress\n\nCODE VEIN: Lord of Thunder",
@@ -6277,9 +6277,9 @@ var extrasData =
     "019e4494-d54e-4432-a101-8455253e231a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2183,
-            "positive": 1930,
-            "negative": 253
+            "total": 2189,
+            "positive": 1933,
+            "negative": 256
         },
         "dlc": {
             "description": "Colt Canyon Soundtrack",
@@ -6369,8 +6369,8 @@ var extrasData =
     "d6edd54e-e5b6-443d-a576-09c5be1634a4": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3045,
-            "positive": 2715,
+            "total": 3048,
+            "positive": 2718,
             "negative": 330
         },
         "dlc": {
@@ -6407,8 +6407,8 @@ var extrasData =
     "9241fe50-3061-47c7-8a4d-4969e55e8398": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2321,
-            "positive": 2101,
+            "total": 2323,
+            "positive": 2103,
             "negative": 220
         },
         "dlc": {
@@ -6445,9 +6445,9 @@ var extrasData =
     "1cb060d9-d088-4ce3-b7f9-d7f29d589faf": {
         "reviews": {
             "description": "Very Positive",
-            "total": 8223,
-            "positive": 6953,
-            "negative": 1270
+            "total": 8232,
+            "positive": 6960,
+            "negative": 1272
         },
         "dlc": {
             "description": "Coromon Soundtrack\n\nCoromon Piano Collections",
@@ -6545,9 +6545,9 @@ var extrasData =
     "2f1bd762-f732-4148-bb79-d94283881040": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 31896,
-            "positive": 31204,
-            "negative": 692
+            "total": 31906,
+            "positive": 31213,
+            "negative": 693
         }
     },
     "56fe730d-ffe1-4e58-9181-3b9e59786335": {
@@ -6599,24 +6599,24 @@ var extrasData =
     "f9e8d2a5-80b1-453b-874b-3621e2e97d71": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4426,
-            "positive": 3817,
-            "negative": 609
+            "total": 4435,
+            "positive": 3824,
+            "negative": 611
         }
     },
     "c23a06b2-9fc7-49ed-9b34-05e012cdd19a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 22679,
-            "positive": 20864,
-            "negative": 1815
+            "total": 22691,
+            "positive": 20874,
+            "negative": 1817
         }
     },
     "853a5465-5c71-49c0-b294-7ab8525c9417": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6822,
-            "positive": 6111,
+            "total": 6824,
+            "positive": 6113,
             "negative": 711
         },
         "dlc": {
@@ -6653,8 +6653,8 @@ var extrasData =
     "197d8bb9-8fb5-4015-b32a-4cecec7a3c42": {
         "reviews": {
             "description": "Very Positive",
-            "total": 407,
-            "positive": 395,
+            "total": 409,
+            "positive": 397,
             "negative": 12
         },
         "dlc": {
@@ -6699,8 +6699,8 @@ var extrasData =
     "7281733e-4b55-4eab-8478-2b22ba95ed12": {
         "reviews": {
             "description": "Very Positive",
-            "total": 18685,
-            "positive": 17234,
+            "total": 18692,
+            "positive": 17241,
             "negative": 1451
         },
         "dlc": {
@@ -6745,17 +6745,17 @@ var extrasData =
     "173505ee-bd6b-4d05-8fbf-2ac426959070": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1948,
-            "positive": 1855,
+            "total": 1954,
+            "positive": 1861,
             "negative": 93
         }
     },
     "4bee903a-79bf-4992-ad58-5def2d3aa99f": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 25677,
-            "positive": 24629,
-            "negative": 1048
+            "total": 25723,
+            "positive": 24672,
+            "negative": 1051
         },
         "dlc": {
             "description": "Cruelty Squad Soundtrack",
@@ -6791,16 +6791,16 @@ var extrasData =
     "f7b13c84-0849-45c3-8aad-62fa551b0cb5": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1112,
-            "positive": 974,
+            "total": 1113,
+            "positive": 975,
             "negative": 138
         }
     },
     "16c5c355-9b1a-455a-aa6c-23193b501351": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4593,
-            "positive": 3940,
+            "total": 4595,
+            "positive": 3942,
             "negative": 653
         },
         "dlc": {
@@ -6837,17 +6837,17 @@ var extrasData =
     "c4fd2101-f21d-4d91-bc5b-241d9fbe77ba": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 3414,
-            "positive": 3311,
+            "total": 3419,
+            "positive": 3316,
             "negative": 103
         }
     },
     "222dbb63-3e42-4bd8-9528-216dd1f82ffb": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 26639,
-            "positive": 25418,
-            "negative": 1221
+            "total": 26650,
+            "positive": 25428,
+            "negative": 1222
         },
         "dlc": {
             "description": "Crypt of the NecroDancer: Hatsune Miku Character DLC\n\nCrypt of the NecroDancer: Shovel Knight Character DLC\n\nCrypt of the NecroDancer: SYNCHRONY\n\nCrypt of the NecroDancer: AMPLIFIED\n\nCrypt of the NecroDancer: Supporter Upgrade\n\nCrypt of the Necrodancer Original Danny Baranowsky Soundtrack\n\nCrypt of the NecroDancer Extended Soundtrack\n\nCrypt of the NecroDancer Extended Soundtrack 2\n\nCrypt of the NecroDancer: AMPLIFIED OST - Danny Baranowsky\n\nCrypt of the NecroDancer: AMPLIFIED OST - FamilyJules and A_Rival\n\nCrypt of the NecroDancer: AMPLIFIED OST - Virt and Girlfriend Records\n\nCrypt of the NecroDancer: AMPLIFIED OST - OC ReMix\n\nCrypt of the NecroDancer: AMPLIFIED OST - Chipzel\n\nCrypt of the NecroDancer Extras",
@@ -6899,9 +6899,9 @@ var extrasData =
     "7632d9d3-8d02-4af6-932c-0d7b59842e48": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 226029,
-            "positive": 217288,
-            "negative": 8741
+            "total": 226252,
+            "positive": 217499,
+            "negative": 8753
         },
         "dlc": {
             "description": "Cuphead - The Delicious Last Course\n\nCuphead - Official Soundtrack\n\nCuphead DLC - Official Soundtrack",
@@ -6975,8 +6975,8 @@ var extrasData =
     "04bd6f98-7896-4cbf-8812-2082c786a497": {
         "reviews": {
             "description": "Very Positive",
-            "total": 9287,
-            "positive": 7735,
+            "total": 9289,
+            "positive": 7737,
             "negative": 1552
         },
         "dlc": {
@@ -7105,8 +7105,8 @@ var extrasData =
     "1c84aedf-48e3-4e60-8e55-7bc5678e4992": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1572,
-            "positive": 1314,
+            "total": 1573,
+            "positive": 1315,
             "negative": 258
         }
     },
@@ -7121,8 +7121,8 @@ var extrasData =
     "13a0a700-21fb-42f8-9435-b3115a3f3541": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1296,
-            "positive": 1052,
+            "total": 1297,
+            "positive": 1053,
             "negative": 244
         },
         "dlc": {
@@ -7159,8 +7159,8 @@ var extrasData =
     "81360953-410d-4cdd-8cf7-baee2c3866b7": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1333,
-            "positive": 1162,
+            "total": 1334,
+            "positive": 1163,
             "negative": 171
         }
     },
@@ -7275,9 +7275,9 @@ var extrasData =
     "1ae64844-3c2d-485e-8fbe-3cbb2afa1428": {
         "reviews": {
             "description": "Very Positive",
-            "total": 826,
+            "total": 827,
             "positive": 681,
-            "negative": 145
+            "negative": 146
         },
         "dlc": {
             "description": "DARIUSBURST Chronicle Saviours - Side Arms Hyper Dyne\nDARIUSBURST Chronicle Saviours - Varth: Operation Thunderstorm\nDARIUSBURST Chronicle Saviours - Progear\nDARIUSBURST Chronicle Saviours - Battle Garegga\nDARIUSBURST Chronicle Saviours - Soukyuugurentai\nDARIUSBURST Chronicle Saviours - Mahoudaisakusen\nDARIUSBURST Chronicle Saviours - DoDonPachi Resurrection\nDARIUSBURST Chronicle Saviours - Deathsmiles\nDARIUSBURST Chronicle Saviours - ketsui\nDARIUSBURST Chronicle Saviours - Space Harrier\nDARIUSBURST Chronicle Saviours - Galaxy Force II\nDARIUSBURST Chronicle Saviours - Fantasy Zone\nDARIUSBURST Chronicle Saviours - Night Striker\nDARIUSBURST Chronicle Saviours - Metal Black\nDARIUSBURST Chronicle Saviours - RayForce\nDARIUSBURST Chronicle Saviours - Darius Odyssey Digital Guidebook",
@@ -7313,9 +7313,9 @@ var extrasData =
     "33919e7d-e394-4b2a-9f5c-c4934e94555c": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 2545,
-            "positive": 1881,
-            "negative": 664
+            "total": 2547,
+            "positive": 1882,
+            "negative": 665
         },
         "dlc": {
             "description": "Dark Devotion Soundtrack",
@@ -7323,27 +7323,27 @@ var extrasData =
             "priceData": {
                 "USD": {
                     "initial": 199,
-                    "final": 199
+                    "final": 79
                 },
                 "EUR": {
                     "initial": 159,
-                    "final": 159
+                    "final": 63
                 },
                 "GBP": {
                     "initial": 169,
-                    "final": 169
+                    "final": 67
                 },
                 "JPY": {
                     "initial": 20500,
-                    "final": 20500
+                    "final": 8200
                 },
                 "AUD": {
                     "initial": 295,
-                    "final": 295
+                    "final": 118
                 },
                 "CAD": {
                     "initial": 229,
-                    "final": 229
+                    "final": 91
                 }
             }
         }
@@ -7351,17 +7351,17 @@ var extrasData =
     "0a7ffb40-c98b-4478-a42e-2fce0cd90d95": {
         "reviews": {
             "description": "Very Positive",
-            "total": 135869,
-            "positive": 113849,
-            "negative": 22020
+            "total": 135962,
+            "positive": 113935,
+            "negative": 22027
         }
     },
     "0e001f7d-8448-4ca3-9442-c2e3423894cb": {
         "reviews": {
             "description": "Very Positive",
-            "total": 445396,
-            "positive": 420120,
-            "negative": 25276
+            "total": 445561,
+            "positive": 420283,
+            "negative": 25278
         },
         "dlc": {
             "description": "DARK SOULS\u2122 III - Season Pass\n\nDARK SOULS\u2122 III - Ashes of Ariandel\u2122\n\nDARK SOULS\u2122 III - The Ringed City\u2122",
@@ -7397,17 +7397,17 @@ var extrasData =
     "ac228995-b1eb-4a4f-bec5-d58cd2ee776f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 160674,
-            "positive": 148555,
-            "negative": 12119
+            "total": 160849,
+            "positive": 148722,
+            "negative": 12127
         }
     },
     "27dc641b-d670-458a-a9aa-a19f8314465d": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 27745,
-            "positive": 20688,
-            "negative": 7057
+            "total": 27763,
+            "positive": 20702,
+            "negative": 7061
         },
         "dlc": {
             "description": "Darkest Dungeon\u00ae II: The Binding Blade\n\nDarkest Dungeon\u00ae II: Inhuman Bondage\n\nDarkest Dungeon\u00ae II: Infernal Supporter Pack\n\nDarkest Dungeon\u00ae II: The Soundtrack\n\nDarkest Dungeon\u00ae II: Hero Origin Pack",
@@ -7451,9 +7451,9 @@ var extrasData =
     "db856d1f-deac-4797-88a4-2f6310037dfd": {
         "reviews": {
             "description": "Very Positive",
-            "total": 13937,
-            "positive": 11365,
-            "negative": 2572
+            "total": 13944,
+            "positive": 11370,
+            "negative": 2574
         },
         "dlc": {
             "description": "Darksiders Genesis - Digital Extras",
@@ -7489,8 +7489,8 @@ var extrasData =
     "c83937d2-7211-4223-a1fe-dc583236f38a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 25699,
-            "positive": 24363,
+            "total": 25717,
+            "positive": 24381,
             "negative": 1336
         },
         "dlc": {
@@ -7589,9 +7589,9 @@ var extrasData =
     "b97a37a4-4aad-4e01-99e2-1c8bdb2fc5f5": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 185878,
-            "positive": 180311,
-            "negative": 5567
+            "total": 185953,
+            "positive": 180384,
+            "negative": 5569
         },
         "dlc": {
             "description": "Dead Cells: The Queen and the Sea\n\nDead Cells: Fatal Falls\n\nDead Cells: The Bad Seed\n\nDead Cells: Rise of the Giant\n\nDead Cells: Soundtrack\n\nDead Cells: Demake Soundtrack\n\nDead Cells: Return to Castlevania\n\nDead Cells: Return to Castlevania Soundtrack",
@@ -7627,9 +7627,9 @@ var extrasData =
     "2cd12053-0da3-424d-a84a-ee1ddeb38c88": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6799,
-            "positive": 6418,
-            "negative": 381
+            "total": 6804,
+            "positive": 6422,
+            "negative": 382
         },
         "dlc": {
             "description": "Dead Estate Soundtrack",
@@ -7673,8 +7673,8 @@ var extrasData =
     "2d159713-6aa9-4a8c-a0af-45db7a020f93": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 5697,
-            "positive": 5459,
+            "total": 5699,
+            "positive": 5461,
             "negative": 238
         }
     },
@@ -7689,8 +7689,8 @@ var extrasData =
     "76896272-2b9b-4f38-b867-84f34807f71b": {
         "reviews": {
             "description": "Very Positive",
-            "total": 271,
-            "positive": 227,
+            "total": 272,
+            "positive": 228,
             "negative": 44
         }
     },
@@ -7857,9 +7857,9 @@ var extrasData =
     "6734b594-d5c4-4522-b771-107d077ce9c5": {
         "reviews": {
             "description": "Very Positive",
-            "total": 24105,
-            "positive": 22384,
-            "negative": 1721
+            "total": 24133,
+            "positive": 22406,
+            "negative": 1727
         },
         "dlc": {
             "description": "Death's Door Soundtrack\n\nDeath's Door Artbook",
@@ -7949,8 +7949,8 @@ var extrasData =
     "a774fef0-fb99-4f11-8cc5-ac39c9591220": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 638,
-            "positive": 611,
+            "total": 639,
+            "positive": 612,
             "negative": 27
         },
         "dlc": {
@@ -8063,8 +8063,8 @@ var extrasData =
     "071209da-f9f9-4cfa-aae3-0d7f9811ba9f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3351,
-            "positive": 2926,
+            "total": 3354,
+            "positive": 2929,
             "negative": 425
         },
         "dlc": {
@@ -8101,9 +8101,9 @@ var extrasData =
     "4ec1cf22-63bf-404c-b094-98e7c14892d4": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 386356,
-            "positive": 375184,
-            "negative": 11172
+            "total": 386507,
+            "positive": 375322,
+            "negative": 11185
         },
         "dlc": {
             "description": "Deep Rock Galactic - Rocked and Loaded Pack\nDeep Rock Galactic - Relic Raider Pack\nDeep Rock Galactic - Skullcrusher Pack\nDeep Rock Galactic - Order of the Deep Pack\nDeep Rock Galactic - Decontaminator Pack\nDeep Rock Galactic - Supporter II Upgrade\nDeep Rock Galactic - Biohazard Pack\nDeep Rock Galactic - Robot Rebellion Pack\nDeep Rock Galactic - Rival Tech Pack\nDeep Rock Galactic - Supporter Upgrade\nDeep Rock Galactic - Dark Future Pack\nDeep Rock Galactic - MegaCorp Pack\nDeep Rock Galactic - Roughneck Pack\nDeep Rock Galactic - Dawn of the Dread Pack\nDeep Rock Galactic - Original Soundtrack Volume I + II",
@@ -8139,9 +8139,9 @@ var extrasData =
     "9589524c-9ee6-4b20-86b2-9a715a8878f7": {
         "reviews": {
             "description": "Very Positive",
-            "total": 49422,
-            "positive": 42551,
-            "negative": 6871
+            "total": 49441,
+            "positive": 42566,
+            "negative": 6875
         },
         "dlc": {
             "description": "Deep Rock Galactic: Survivor - Knockout Expansion\n\nDeep Rock Galactic: Survivor - Heavy Duty Expansion\n\nDeep Rock Galactic: Survivor - After Hours Pack\n\nDeep Rock Galactic: Survivor - Supporter Pack",
@@ -8215,9 +8215,9 @@ var extrasData =
     "790590f1-b29b-4357-8e0f-51df2dde00ab": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 146286,
-            "positive": 143390,
-            "negative": 2896
+            "total": 146506,
+            "positive": 143600,
+            "negative": 2906
         },
         "dlc": {
             "description": "DELTARUNE Soundtrack",
@@ -8291,8 +8291,8 @@ var extrasData =
     "b2d420b9-d2ac-4736-a263-a28ef3618085": {
         "reviews": {
             "description": "Very Positive",
-            "total": 60,
-            "positive": 56,
+            "total": 61,
+            "positive": 57,
             "negative": 4
         }
     },
@@ -8307,8 +8307,8 @@ var extrasData =
     "3a07c6ce-818b-44c2-a1bd-3a72cab7a9b1": {
         "reviews": {
             "description": "Very Positive",
-            "total": 19600,
-            "positive": 17070,
+            "total": 19604,
+            "positive": 17074,
             "negative": 2530
         },
         "dlc": {
@@ -8345,16 +8345,16 @@ var extrasData =
     "676db75b-a0ff-4bb2-9d89-857bc748df83": {
         "reviews": {
             "description": "Very Positive",
-            "total": 954,
-            "positive": 769,
+            "total": 955,
+            "positive": 770,
             "negative": 185
         }
     },
     "cc266788-f70d-4342-9659-b552c8900f96": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1032,
-            "positive": 973,
+            "total": 1033,
+            "positive": 974,
             "negative": 59
         },
         "dlc": {
@@ -8399,9 +8399,9 @@ var extrasData =
     "9a499ebf-1012-4524-a864-02b70a47ab46": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 4824,
-            "positive": 4749,
-            "negative": 75
+            "total": 4859,
+            "positive": 4782,
+            "negative": 77
         },
         "dlc": {
             "description": "Denshattack! Seasonal Skin Pack\n\nDenshattack! Soundtrack",
@@ -8475,8 +8475,8 @@ var extrasData =
     "f4d85a0a-b909-4df1-9b32-7f95c2d826f7": {
         "reviews": {
             "description": "Very Positive",
-            "total": 24883,
-            "positive": 23500,
+            "total": 24913,
+            "positive": 23530,
             "negative": 1383
         },
         "dlc": {
@@ -8551,8 +8551,8 @@ var extrasData =
     "a99983bc-33c1-471d-baff-024d9b8774b3": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 3861,
-            "positive": 2962,
+            "total": 3860,
+            "positive": 2961,
             "negative": 899
         },
         "dlc": {
@@ -8643,17 +8643,17 @@ var extrasData =
     "76b60daf-0df0-4855-a576-be5cb40e61a1": {
         "reviews": {
             "description": "Very Positive",
-            "total": 30323,
-            "positive": 27867,
-            "negative": 2456
+            "total": 30335,
+            "positive": 27876,
+            "negative": 2459
         }
     },
     "01f6fc76-20b8-4de8-a8bd-19b19172d011": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 42535,
-            "positive": 32530,
-            "negative": 10005
+            "total": 42542,
+            "positive": 32539,
+            "negative": 10003
         },
         "dlc": {
             "description": "Deus Ex: Mankind Divided - System Rift\n\nDeus Ex: Mankind Divided\u2122 DLC - A Criminal Past\n\nDeus Ex: Mankind Divided\u2122 DLC - Assault Pack\n\nDeus Ex: Mankind Divided\u2122 DLC - Tactical Pack\n\nDeus Ex: Mankind Divided\u2122 DLC - Season Pass\n\nDeus Ex: Mankind Divided\u2122 Japanese Language Pack",
@@ -8697,16 +8697,16 @@ var extrasData =
     "af99607e-c1a3-4d86-a688-e9b8041e5f9f": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 855,
+            "total": 856,
             "positive": 846,
-            "negative": 9
+            "negative": 10
         }
     },
     "f572d3dd-20b2-4ef2-9dfb-067201c408fd": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 9611,
-            "positive": 9156,
+            "total": 9615,
+            "positive": 9160,
             "negative": 455
         }
     },
@@ -8751,9 +8751,9 @@ var extrasData =
     "353df979-2889-4e20-8a00-05b4569ff469": {
         "reviews": {
             "description": "Very Positive",
-            "total": 22995,
-            "positive": 20053,
-            "negative": 2942
+            "total": 23010,
+            "positive": 20064,
+            "negative": 2946
         },
         "dlc": {
             "description": "S.Nero/Dante/Vergil\n\nLady & Trish Costumes\n\nUnlock All Modes\n\n5 Blue Orbs\n\n2 Blue Orbs\n\n1 Blue Orb\n\nProud Souls (200,000)\n\nRed Orbs (300,000)\n\nDevil May Cry 4 Original Soundtrack",
@@ -8789,9 +8789,9 @@ var extrasData =
     "bacd841e-3086-4d92-a355-67cf515ddeb5": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 173458,
-            "positive": 166511,
-            "negative": 6947
+            "total": 173542,
+            "positive": 166593,
+            "negative": 6949
         },
         "dlc": {
             "description": "Devil May Cry 5 - Playable Character: Vergil\nDevil May Cry 5 - Vergil Battle Track 4-Pack\nDevil May Cry 5 - Super Vergil Unlock\nDevil May Cry 5 - Vergil EX Provocation\nDevil May Cry 5 Original Soundtrack\nDevil May Cry 5 - 1 Blue Orb\nDevil May Cry 5 - 3 Blue Orbs\nDevil May Cry 5 - 5 Blue Orbs\nDevil May Cry 5 - 100000 Red Orbs\nDevil May Cry 5 - 200000 Red Orbs\nDevil May Cry 5 - 300000 Red Orbs\nDevil May Cry 5 - 500000 Red Orbs\nDevil May Cry 5 - 1000000 Red Orbs\nDevil May Cry 5 - Super Character 3-Pack\nDevil May Cry 5 - Taunt Trio\nDevil May Cry 5 - V & Vergil Alt Colors\nDevil May Cry 5 - Alt Hero Colors\nDevil May Cry 5 - Alt Heroine Colors\nDevil May Cry 5 - Alt Style Rank Announcers\nDevil May Cry 5 - Alt Title Calls\nDevil May Cry 5 - Live Action Cutscenes\nDevil May Cry 5 - DMC1 Battle Track 3-Pack\nDevil May Cry 5 - DMC2 Battle Track 3-Pack\nDevil May Cry 5 - DMC3 Battle Track 3-Pack\nDevil May Cry 5 - DMC4 Battle Track 3-Pack\nDevil May Cry 5 - Gerbera GP01\nDevil May Cry 5 - Pasta Breaker\nDevil May Cry 5 - Sweet Surrender\nDevil May Cry 5 - Mega Buster\nDevil May Cry 5 - Cavaliere R\nDevil May Cry 5 - Monkey Business\nDevil May Cry 5 Vergil's Rebirth Sound Selection",
@@ -8827,9 +8827,9 @@ var extrasData =
     "656aaa64-33bb-43f2-a9f6-cdadb678249a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 26763,
-            "positive": 24990,
-            "negative": 1773
+            "total": 26799,
+            "positive": 25024,
+            "negative": 1775
         },
         "dlc": {
             "description": "DMCHDC Theme Stylish!\n\nDevil May Cry Original Soundtrack\n\nDevil May Cry 2 Original Soundtrack\n\nDevil May Cry 3 Original Soundtrack",
@@ -8873,9 +8873,9 @@ var extrasData =
     "31c0cea6-9d6b-45fb-be0d-6cec0c3faffa": {
         "reviews": {
             "description": "Very Positive",
-            "total": 88868,
-            "positive": 80359,
-            "negative": 8509
+            "total": 88886,
+            "positive": 80371,
+            "negative": 8515
         },
         "dlc": {
             "description": "DEVOUR: Supporter Edition\n\nDEVOUR: Soundtrack",
@@ -8911,9 +8911,9 @@ var extrasData =
     "7149f02d-a4bf-44ca-a571-7a3eafa3b8b6": {
         "reviews": {
             "description": "Very Positive",
-            "total": 11964,
-            "positive": 10655,
-            "negative": 1309
+            "total": 11967,
+            "positive": 10659,
+            "negative": 1308
         },
         "dlc": {
             "description": "Dicey Dungeons - Soundtrack\n\nDicey Dungeons Halloween Special Soundtrack\n\nDicey Dungeons Reunion Soundtrack",
@@ -9087,8 +9087,8 @@ var extrasData =
     "3cea3a49-ab0e-41b5-ab57-c1ffb999b5e9": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1644,
-            "positive": 1540,
+            "total": 1645,
+            "positive": 1541,
             "negative": 104
         },
         "dlc": {
@@ -9125,9 +9125,9 @@ var extrasData =
     "56f76b8d-a1c7-4f17-ab1d-ac9e2fefa90b": {
         "reviews": {
             "description": "Very Positive",
-            "total": 48978,
-            "positive": 43551,
-            "negative": 5427
+            "total": 48990,
+            "positive": 43562,
+            "negative": 5428
         },
         "dlc": {
             "description": "DiRT Rally 2.0 - Porsche 911 RGT Rally Spec\nDiRT Rally 2.0 - H2 RWD Double Pack\nDiRT Rally 2.0 - Opel Kadett  C GT/E\nDiRT Rally 2.0 - Monte Carlo (Rally Location)\nDiRT Rally 2.0 - Sweden (Rally Location)\nDiRT Rally 2.0 - Germany (Rally Location)\nDiRT Rally 2.0 - \u0160KODA Fabia Rally\nDiRT Rally 2.0 - Citro\u00ebn C4 Rally\nDiRT Rally 2.0 - Subaru Impreza\nDiRT Rally 2.0 - BMW M1 Procar Rally\nDiRT Rally 2.0 - Opel Manta 400\nDiRT Rally 2.0 - Ford RS200 Evolution\nDiRT Rally 2.0 - Porsche 911 SC RS\nDiRT Rally 2.0 - Lancia 037 Evo 2\nDiRT Rally 2.0 - Ford Focus RS Rally 2007\nDiRT Rally 2.0 - Season 4 Stage 1 Liveries\nDiRT Rally 2.0 - SUBARU Impreza (2001)\nDiRT Rally 2.0 - Ford Focus RS Rally 2001\nDiRT Rally 2.0 - Peugeot 306 Maxi\nDiRT Rally 2.0 - Seat Ibiza Kit Car\nDiRT Rally 2.0 - Peugeot 206 Rally\nDiRT Rally 2.0 - Volkswagen Golf Kitcar\nDiRT Rally 2.0 - Ford Fiesta RXS Evo 5\nDiRT Rally 2.0 - Greece (Rally Location)\nDiRT Rally 2.0 - Finland (Rally Location)\nDiRT Rally 2.0 - Wales (Rally Location)\nDiRT Rally 2.0 Deluxe 2.0 (Season3+4)\nDiRT Rally 2.0 - Colin McRae: FLAT OUT Pack",
@@ -9163,8 +9163,8 @@ var extrasData =
     "01c4fa87-42ec-41ab-9957-dc8dbec8e527": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1211,
-            "positive": 1126,
+            "total": 1213,
+            "positive": 1128,
             "negative": 85
         },
         "dlc": {
@@ -9201,9 +9201,9 @@ var extrasData =
     "e54077f4-c233-415f-8cd4-e32aaab4a86d": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 89427,
-            "positive": 87327,
-            "negative": 2100
+            "total": 89471,
+            "positive": 87370,
+            "negative": 2101
         },
         "dlc": {
             "description": "Dishonored: The Brigmore Witches\n\nDishonored - Void Walker Arsenal\n\nDishonored - The Knife of Dunwall\n\nDishonored: Dunwall City Trials\n\nDishonored Soundtrack",
@@ -9239,8 +9239,8 @@ var extrasData =
     "643dac16-68ce-414d-b221-eed5e9fb7162": {
         "reviews": {
             "description": "Very Positive",
-            "total": 7641,
-            "positive": 7057,
+            "total": 7645,
+            "positive": 7061,
             "negative": 584
         },
         "dlc": {
@@ -9285,8 +9285,8 @@ var extrasData =
     "8d12964e-61a6-480f-bf62-e095950720a3": {
         "reviews": {
             "description": "Very Positive",
-            "total": 33425,
-            "positive": 31148,
+            "total": 33437,
+            "positive": 31160,
             "negative": 2277
         },
         "dlc": {
@@ -9323,8 +9323,8 @@ var extrasData =
     "e1b61d7f-1ad8-46b1-86fc-20bd5f403978": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1096,
-            "positive": 1049,
+            "total": 1098,
+            "positive": 1051,
             "negative": 47
         },
         "dlc": {
@@ -9399,9 +9399,9 @@ var extrasData =
     "dcc5d1ff-675d-44f6-8411-88cb6dc513f1": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 223393,
-            "positive": 213392,
-            "negative": 10001
+            "total": 223465,
+            "positive": 213461,
+            "negative": 10004
         },
         "dlc": {
             "description": "DOOM Soundtrack",
@@ -9437,17 +9437,17 @@ var extrasData =
     "28f8bdc8-7a44-48f2-932e-47c58e57bff3": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 29670,
-            "positive": 28682,
-            "negative": 988
+            "total": 29690,
+            "positive": 28701,
+            "negative": 989
         }
     },
     "5d268c17-5bd0-4eeb-b40f-adc3a0289072": {
         "reviews": {
             "description": "Very Positive",
-            "total": 218689,
-            "positive": 199842,
-            "negative": 18847
+            "total": 218750,
+            "positive": 199900,
+            "negative": 18850
         },
         "dlc": {
             "description": "DOOM Eternal: The Ancient Gods Expansion Pack\n\nDOOM Eternal: The Ancient Gods - Part One\n\nDOOM Eternal: The Ancient Gods - Part Two\n\nDOOM Eternal: Complete Cosmetic Pack",
@@ -9483,9 +9483,9 @@ var extrasData =
     "282eac56-698b-41ee-a53d-7e44c38abeb5": {
         "reviews": {
             "description": "Very Positive",
-            "total": 48408,
-            "positive": 42925,
-            "negative": 5483
+            "total": 48479,
+            "positive": 42983,
+            "negative": 5496
         },
         "dlc": {
             "description": "DOOM: The Dark Ages | Revelations\n\nDOOM: The Dark Ages - Premium Content\n\nDOOM: The Dark Ages - Premium Upgrade",
@@ -9521,8 +9521,8 @@ var extrasData =
     "9d1b327f-9642-4553-9ebe-427b4e810759": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 29831,
-            "positive": 28725,
+            "total": 29842,
+            "positive": 28736,
             "negative": 1106
         },
         "dlc": {
@@ -9621,9 +9621,9 @@ var extrasData =
     "4ae515b7-97b6-40a6-98d5-9822fa31de98": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 8700,
-            "positive": 8392,
-            "negative": 308
+            "total": 8701,
+            "positive": 8394,
+            "negative": 307
         }
     },
     "b84c079f-d721-4baa-8d51-07876c632131": {
@@ -9691,9 +9691,9 @@ var extrasData =
     "8aa24a57-015d-4e7c-a937-c7ade09b499e": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1190,
-            "positive": 1145,
-            "negative": 45
+            "total": 1195,
+            "positive": 1149,
+            "negative": 46
         },
         "dlc": {
             "description": "DRAINUS Original Soundtrack",
@@ -9729,8 +9729,8 @@ var extrasData =
     "2e8d4686-44a7-44a4-8381-1ad0ad034df3": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1766,
-            "positive": 1444,
+            "total": 1769,
+            "positive": 1447,
             "negative": 322
         }
     },
@@ -9745,8 +9745,8 @@ var extrasData =
     "f7b44384-96d2-43d0-b0d2-83169b621c73": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1943,
-            "positive": 1880,
+            "total": 1945,
+            "positive": 1882,
             "negative": 63
         }
     },
@@ -9793,8 +9793,8 @@ var extrasData =
     "72f008e8-723e-4191-9624-5d6efe0d1a1e": {
         "reviews": {
             "description": "Very Positive",
-            "total": 488,
-            "positive": 417,
+            "total": 489,
+            "positive": 418,
             "negative": 71
         },
         "dlc": {
@@ -9831,8 +9831,8 @@ var extrasData =
     "e3c308ea-6efc-4b98-9b44-6be55424f002": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 39123,
-            "positive": 37782,
+            "total": 39126,
+            "positive": 37785,
             "negative": 1341
         }
     },
@@ -9917,9 +9917,9 @@ var extrasData =
     "69948e60-5b7c-43be-b00f-597e01142ecb": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4355,
-            "positive": 3898,
-            "negative": 457
+            "total": 4360,
+            "positive": 3902,
+            "negative": 458
         },
         "dlc": {
             "description": "Dungeon Clawler - Supporter Pack\n\nDungeon Clawler Soundtrack",
@@ -9955,16 +9955,16 @@ var extrasData =
     "d31aa34f-855c-4566-821d-79a3147aba94": {
         "reviews": {
             "description": "Very Positive",
-            "total": 223,
-            "positive": 214,
+            "total": 224,
+            "positive": 215,
             "negative": 9
         }
     },
     "fc7fbe60-d534-41c6-a566-76eadc6767e1": {
         "reviews": {
             "description": "Very Positive",
-            "total": 14094,
-            "positive": 12006,
+            "total": 14095,
+            "positive": 12007,
             "negative": 2088
         },
         "dlc": {
@@ -10233,9 +10233,9 @@ var extrasData =
     "4b8efe4e-5b3e-4602-9c1a-dd68e4d62610": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 931,
-            "positive": 713,
-            "negative": 218
+            "total": 932,
+            "positive": 715,
+            "negative": 217
         },
         "dlc": {
             "description": "Egging On Soundtrack",
@@ -10325,17 +10325,17 @@ var extrasData =
     "23e98cde-9c42-46e0-9b36-aa50ab1db77d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 294,
-            "positive": 290,
+            "total": 295,
+            "positive": 291,
             "negative": 4
         }
     },
     "06af14b9-161b-4d47-bf84-f028fe2a39ca": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1174408,
-            "positive": 1093608,
-            "negative": 80800
+            "total": 1175201,
+            "positive": 1094338,
+            "negative": 80863
         },
         "dlc": {
             "description": "ELDEN RING Tarnished Pack\n\nELDEN RING Shadow of the Erdtree Premium Bundle\n\nELDEN RING Shadow of the Erdtree",
@@ -10371,9 +10371,9 @@ var extrasData =
     "3b1bcce0-4491-4d54-80be-e228791bc27e": {
         "reviews": {
             "description": "Very Positive",
-            "total": 194419,
-            "positive": 158953,
-            "negative": 35466
+            "total": 194576,
+            "positive": 159083,
+            "negative": 35493
         },
         "dlc": {
             "description": "ELDEN RING NIGHTREIGN The Forsaken Hollows",
@@ -10409,8 +10409,8 @@ var extrasData =
     "2754d0dc-590b-4bdf-bd02-c54467093d8e": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3160,
-            "positive": 2708,
+            "total": 3163,
+            "positive": 2711,
             "negative": 452
         },
         "dlc": {
@@ -10447,16 +10447,16 @@ var extrasData =
     "0b47b11d-d98d-4e5b-8b39-4eb176843ba2": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 4530,
-            "positive": 3296,
-            "negative": 1234
+            "total": 4534,
+            "positive": 3299,
+            "negative": 1235
         }
     },
     "b015cba1-eddd-4e35-b7ce-21a61a29f7c9": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2223,
-            "positive": 1954,
+            "total": 2224,
+            "positive": 1955,
             "negative": 269
         },
         "dlc": {
@@ -10547,8 +10547,8 @@ var extrasData =
     "bdd1b48b-2199-4d23-aaa7-fea72ec00c6f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 7171,
-            "positive": 6724,
+            "total": 7175,
+            "positive": 6728,
             "negative": 447
         },
         "dlc": {
@@ -10585,8 +10585,8 @@ var extrasData =
     "9d6b1b9e-fab1-4537-971c-453d147f746a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5030,
-            "positive": 4536,
+            "total": 5037,
+            "positive": 4543,
             "negative": 494
         },
         "dlc": {
@@ -10623,8 +10623,8 @@ var extrasData =
     "c02ab048-9e97-4dc6-a93e-cad11ae6f613": {
         "reviews": {
             "description": "Very Positive",
-            "total": 46850,
-            "positive": 43893,
+            "total": 46876,
+            "positive": 43919,
             "negative": 2957
         },
         "dlc": {
@@ -10661,9 +10661,9 @@ var extrasData =
     "851ac2b3-eb04-409e-be71-af5f0b822e5b": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 19383,
-            "positive": 18463,
-            "negative": 920
+            "total": 19397,
+            "positive": 18476,
+            "negative": 921
         },
         "dlc": {
             "description": "ENDER MAGNOLIA: Bloom in the Mist Soundtrack",
@@ -10699,16 +10699,16 @@ var extrasData =
     "85e5d2d8-bdd0-4df3-8a60-8bc6d01ac0d5": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 90424,
-            "positive": 85943,
-            "negative": 4481
+            "total": 90455,
+            "positive": 85972,
+            "negative": 4483
         }
     },
     "f726715b-f46d-49f0-a512-83632d26bdbc": {
         "reviews": {
             "description": "Very Positive",
-            "total": 198,
-            "positive": 184,
+            "total": 200,
+            "positive": 186,
             "negative": 14
         }
     },
@@ -10785,8 +10785,8 @@ var extrasData =
     "fe3319e1-e122-4154-aa4d-68e29b737606": {
         "reviews": {
             "description": "Very Positive",
-            "total": 321,
-            "positive": 308,
+            "total": 322,
+            "positive": 309,
             "negative": 13
         },
         "dlc": {
@@ -10907,8 +10907,8 @@ var extrasData =
     "3faa1091-47c1-4144-ae59-e0fbb8bc354c": {
         "reviews": {
             "description": "Very Positive",
-            "total": 14114,
-            "positive": 13408,
+            "total": 14116,
+            "positive": 13410,
             "negative": 706
         },
         "dlc": {
@@ -10945,9 +10945,9 @@ var extrasData =
     "321e41af-fbc6-4cc3-878a-603004861e12": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 2428,
-            "positive": 1793,
-            "negative": 635
+            "total": 2430,
+            "positive": 1794,
+            "negative": 636
         },
         "dlc": {
             "description": "Everhood 2 Soundtrack",
@@ -10983,9 +10983,9 @@ var extrasData =
     "ec4172f6-8262-4146-8924-19a6b37e9f4e": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 11542,
-            "positive": 9029,
-            "negative": 2513
+            "total": 11545,
+            "positive": 9030,
+            "negative": 2515
         },
         "dlc": {
             "description": "EVERSPACE\u2122 - Encounters\n\nEVERSPACE\u2122 - Upgrade to Deluxe Edition",
@@ -11021,8 +11021,8 @@ var extrasData =
     "ac0b410d-20c7-47c7-8ed5-e6291c3f87f9": {
         "reviews": {
             "description": "Very Positive",
-            "total": 565,
-            "positive": 493,
+            "total": 566,
+            "positive": 494,
             "negative": 72
         }
     },
@@ -11105,9 +11105,9 @@ var extrasData =
     "39c14553-79be-4e08-84c6-5fae6c5f862a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5498,
-            "positive": 4928,
-            "negative": 570
+            "total": 5505,
+            "positive": 4933,
+            "negative": 572
         },
         "dlc": {
             "description": "Exo One Soundtrack",
@@ -11151,8 +11151,8 @@ var extrasData =
     "260e26af-4953-4d48-bfc3-a249837abd01": {
         "reviews": {
             "description": "Very Positive",
-            "total": 67,
-            "positive": 64,
+            "total": 68,
+            "positive": 65,
             "negative": 3
         }
     },
@@ -11167,8 +11167,8 @@ var extrasData =
     "2aa6284d-1a31-4b26-9742-7737f690fc73": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1068,
-            "positive": 965,
+            "total": 1071,
+            "positive": 968,
             "negative": 103
         }
     },
@@ -11213,8 +11213,8 @@ var extrasData =
     "633ec626-b1a3-4564-a270-2678e627db59": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1623,
-            "positive": 1407,
+            "total": 1624,
+            "positive": 1408,
             "negative": 216
         },
         "dlc": {
@@ -11289,9 +11289,9 @@ var extrasData =
     "e63469ee-64ba-4f85-9267-eeafe2c8d778": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4869,
-            "positive": 4445,
-            "negative": 424
+            "total": 4876,
+            "positive": 4450,
+            "negative": 426
         }
     },
     "05b7fd04-ba65-4574-bd61-ccf6284e1267": {
@@ -11305,9 +11305,9 @@ var extrasData =
     "df0fe4d5-269b-4b85-a262-0135597d0a69": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3263,
-            "positive": 2975,
-            "negative": 288
+            "total": 3266,
+            "positive": 2977,
+            "negative": 289
         },
         "dlc": {
             "description": "Fight'N Rage Original Soundtrack Gold Edition",
@@ -11343,8 +11343,8 @@ var extrasData =
     "37770c9d-2600-44f9-aecf-436958019de8": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4007,
-            "positive": 3597,
+            "total": 4008,
+            "positive": 3598,
             "negative": 410
         },
         "dlc": {
@@ -11381,9 +11381,9 @@ var extrasData =
     "d82090c5-f478-4fcd-83e0-0e3dc1b946c0": {
         "reviews": {
             "description": "Very Positive",
-            "total": 57914,
-            "positive": 49757,
-            "negative": 8157
+            "total": 58118,
+            "positive": 49912,
+            "negative": 8206
         },
         "dlc": {
             "description": "FINAL FANTASY VII REMAKE Original Soundtrack\n\nFINAL FANTASY VII REMAKE Original Soundtrack Plus\n\nFINAL FANTASY VII REMAKE INTERGRADE Original Soundtrack\n\nFINAL FANTASY VII REMAKE Orchestral Arrangement Album\n\nFINAL FANTASY VII REMAKE ACOUSTIC ARRANGEMENTS",
@@ -11419,17 +11419,17 @@ var extrasData =
     "16d16e46-a967-42ae-a82a-d1b42a842356": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 1054,
-            "positive": 792,
+            "total": 1057,
+            "positive": 795,
             "negative": 262
         }
     },
     "edaa5e7e-b27a-40d3-a826-2b55fe2b3a33": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2150,
-            "positive": 1898,
-            "negative": 252
+            "total": 2152,
+            "positive": 1899,
+            "negative": 253
         },
         "dlc": {
             "description": "First Cut: Samurai Duel Soundtrack",
@@ -11489,25 +11489,25 @@ var extrasData =
     "4ebd3f97-a120-4961-89f4-ea1bd3de16cc": {
         "reviews": {
             "description": "Very Positive",
-            "total": 26593,
-            "positive": 24898,
-            "negative": 1695
+            "total": 26607,
+            "positive": 24911,
+            "negative": 1696
         }
     },
     "849b5379-3bdc-4b4a-a786-f916c6ed2022": {
         "reviews": {
             "description": "Very Positive",
-            "total": 17279,
-            "positive": 16048,
-            "negative": 1231
+            "total": 17290,
+            "positive": 16058,
+            "negative": 1232
         }
     },
     "b95b6f0e-dd84-43cd-a483-66099b7604dc": {
         "reviews": {
             "description": "Very Positive",
-            "total": 12782,
-            "positive": 11480,
-            "negative": 1302
+            "total": 12786,
+            "positive": 11486,
+            "negative": 1300
         }
     },
     "9a14ce78-a1fd-48a1-b0f0-08c8c7c8f44c": {
@@ -11521,8 +11521,8 @@ var extrasData =
     "e728297f-d814-4440-89ee-2da8dcf9851c": {
         "reviews": {
             "description": "Very Positive",
-            "total": 581,
-            "positive": 522,
+            "total": 582,
+            "positive": 523,
             "negative": 59
         }
     },
@@ -11637,8 +11637,8 @@ var extrasData =
     "b18b698a-bcac-479b-9224-e4e8c322b2ea": {
         "reviews": {
             "description": "Very Positive",
-            "total": 387,
-            "positive": 373,
+            "total": 390,
+            "positive": 376,
             "negative": 14
         }
     },
@@ -11683,8 +11683,8 @@ var extrasData =
     "63da3a97-7726-4a34-985d-c44a0542ccc0": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1065,
-            "positive": 982,
+            "total": 1066,
+            "positive": 983,
             "negative": 83
         },
         "dlc": {
@@ -11737,8 +11737,8 @@ var extrasData =
     "382845dd-d6b2-4316-a178-9299df60753b": {
         "reviews": {
             "description": "Very Positive",
-            "total": 77,
-            "positive": 77,
+            "total": 78,
+            "positive": 78,
             "negative": 0
         },
         "dlc": {
@@ -11783,8 +11783,8 @@ var extrasData =
     "a57d1929-f26f-4b90-8917-3184977698f4": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4923,
-            "positive": 4670,
+            "total": 4926,
+            "positive": 4673,
             "negative": 253
         },
         "dlc": {
@@ -11853,9 +11853,9 @@ var extrasData =
     "30fc3451-ad90-4603-b33e-4606c4783ba5": {
         "reviews": {
             "description": "Very Positive",
-            "total": 139493,
-            "positive": 129384,
-            "negative": 10109
+            "total": 139576,
+            "positive": 129458,
+            "negative": 10118
         },
         "dlc": {
             "description": "Frostpunk: The Last Autumn\n\nFrostpunk: The Rifts\n\nFrostpunk: On The Edge\n\nFrostpunk Original Soundtrack\n\nFrostpunk Digital Artbook\n\nFrostpunk Expansions Original Soundtrack\n\nCircles EP: Frostpunk Edition",
@@ -11929,9 +11929,9 @@ var extrasData =
     "07f1f861-9e2a-4606-966d-bf2b9312348e": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 79327,
-            "positive": 75391,
-            "negative": 3936
+            "total": 79338,
+            "positive": 75401,
+            "negative": 3937
         },
         "dlc": {
             "description": "FTL: Faster Than Light - Soundtrack",
@@ -11975,9 +11975,9 @@ var extrasData =
     "13983ef6-551b-4b56-858a-878c14663746": {
         "reviews": {
             "description": "Very Positive",
-            "total": 14171,
-            "positive": 12747,
-            "negative": 1424
+            "total": 14177,
+            "positive": 12752,
+            "negative": 1425
         },
         "dlc": {
             "description": "Furi - Onnamusha\n\nFuri Original Soundtrack\n\nFuri - Digital Artbook",
@@ -12145,8 +12145,8 @@ var extrasData =
     "76ee4be2-007a-4df5-a452-a4fb040553e1": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 722,
-            "positive": 708,
+            "total": 723,
+            "positive": 709,
             "negative": 14
         },
         "dlc": {
@@ -12183,9 +12183,9 @@ var extrasData =
     "a231cb13-3eb0-46b2-8f71-6e933efacebf": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2463,
-            "positive": 2291,
-            "negative": 172
+            "total": 2471,
+            "positive": 2298,
+            "negative": 173
         },
         "dlc": {
             "description": "Garden of Witches - Original Soundtrack",
@@ -12221,16 +12221,16 @@ var extrasData =
     "1e2b4f12-228a-4786-8876-f04faba55134": {
         "reviews": {
             "description": "Very Positive",
-            "total": 15182,
-            "positive": 13271,
-            "negative": 1911
+            "total": 15188,
+            "positive": 13279,
+            "negative": 1909
         }
     },
     "44fb7709-ae78-4d42-98db-b5d94f91e365": {
         "reviews": {
             "description": "Very Positive",
-            "total": 397,
-            "positive": 354,
+            "total": 396,
+            "positive": 353,
             "negative": 43
         },
         "dlc": {
@@ -12283,9 +12283,9 @@ var extrasData =
     "7a3e8454-1da2-4de2-b031-92af6e0fb397": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1348,
+            "total": 1349,
             "positive": 1269,
-            "negative": 79
+            "negative": 80
         },
         "dlc": {
             "description": "Gem Defender: Soyjak Survivors Soundtrack",
@@ -12321,16 +12321,16 @@ var extrasData =
     "1f67cb6d-926b-4af5-877e-73d3050d4684": {
         "reviews": {
             "description": "Very Positive",
-            "total": 672322,
-            "positive": 624584,
-            "negative": 47738
+            "total": 673144,
+            "positive": 625331,
+            "negative": 47813
         }
     },
     "c2890535-acb2-415a-9b36-36c27394c250": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1614,
-            "positive": 1450,
+            "total": 1613,
+            "positive": 1449,
             "negative": 164
         }
     },
@@ -12383,9 +12383,9 @@ var extrasData =
     "91419d6e-9a44-4990-8b5e-30abdc71c90b": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3742,
-            "positive": 3328,
-            "negative": 414
+            "total": 3746,
+            "positive": 3333,
+            "negative": 413
         }
     },
     "fbc64727-02af-4607-8f29-c50d93d8723b": {
@@ -12437,16 +12437,16 @@ var extrasData =
     "00e18e29-db63-44a2-964a-2d51771a5ae3": {
         "reviews": {
             "description": "Very Positive",
-            "total": 83398,
-            "positive": 68639,
-            "negative": 14759
+            "total": 83454,
+            "positive": 68682,
+            "negative": 14772
         }
     },
     "73cccbab-366f-4265-be1d-27beb24d8392": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1485,
-            "positive": 1236,
+            "total": 1486,
+            "positive": 1237,
             "negative": 249
         }
     },
@@ -12461,9 +12461,9 @@ var extrasData =
     "cf5d020d-4a16-4fa0-bfcf-ffb728ae3c14": {
         "reviews": {
             "description": "Very Positive",
-            "total": 67435,
-            "positive": 61449,
-            "negative": 5986
+            "total": 67451,
+            "positive": 61461,
+            "negative": 5990
         },
         "dlc": {
             "description": "Ghostrunner - Project_Hel\n\nGhostrunner - Winter Pack\n\nGhostrunner - Metal OX Pack\n\nGhostrunner - Neon Pack\n\nGhostrunner - Soundtrack\n\nGhostrunner - Digital Artbook\n\nGhostrunner - Halloween Pack",
@@ -12499,9 +12499,9 @@ var extrasData =
     "9e2656bd-090a-43d4-992d-49511cd978b1": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 11894,
-            "positive": 9477,
-            "negative": 2417
+            "total": 11904,
+            "positive": 9483,
+            "negative": 2421
         },
         "dlc": {
             "description": "Ghostrunner 2 - Season Pass\n\nGhostrunner 2 - Anniversary Pack\n\nGhostrunner 2 - Endless Moto Mode\n\nGhostrunner 2 - Heat Pack\n\nGhostrunner 2 - Dragon Pack\n\nGhostrunner 2 - Ice Pack\n\nGhostrunner 2 Soundtrack",
@@ -12537,9 +12537,9 @@ var extrasData =
     "a5785166-0669-4dbf-adc7-72ca73a91449": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 1620,
+            "total": 1621,
             "positive": 1223,
-            "negative": 397
+            "negative": 398
         },
         "dlc": {
             "description": "Ghosts 'n Goblins Resurrection Original Soundtrack",
@@ -12583,8 +12583,8 @@ var extrasData =
     "2081ebfa-8919-4b78-a3af-2a6a73783ba0": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 1932,
-            "positive": 1495,
+            "total": 1933,
+            "positive": 1496,
             "negative": 437
         },
         "dlc": {
@@ -12775,17 +12775,17 @@ var extrasData =
     "acb39d1f-e5d3-4aff-8c87-445e68e33eb6": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 189085,
-            "positive": 181327,
-            "negative": 7758
+            "total": 189296,
+            "positive": 181528,
+            "negative": 7768
         }
     },
     "139c7833-9ca9-47c4-a9b5-c03bd8d34f62": {
         "reviews": {
             "description": "Very Positive",
-            "total": 52561,
-            "positive": 46802,
-            "negative": 5759
+            "total": 52682,
+            "positive": 46912,
+            "negative": 5770
         },
         "dlc": {
             "description": "God of War Ragnar\u00f6k Soundtrack\n\nGod of War Ragnar\u00f6k - Digital Deluxe Edition Upgrade\n\nGod of War Ragnar\u00f6k - Digital Artbook",
@@ -12821,9 +12821,9 @@ var extrasData =
     "0da927de-a778-413c-b88d-af505bcb1cd4": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 2960,
+            "total": 2959,
             "positive": 2083,
-            "negative": 877
+            "negative": 876
         }
     },
     "1609f25e-60bf-4d3e-8fdc-9daf19b367e3": {
@@ -12837,8 +12837,8 @@ var extrasData =
     "bd4f1822-cb18-4929-a469-f378c5520214": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4222,
-            "positive": 3795,
+            "total": 4223,
+            "positive": 3796,
             "negative": 427
         },
         "dlc": {
@@ -12875,8 +12875,8 @@ var extrasData =
     "1b8d9991-e77a-46e7-ae22-3b68cb3fa527": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1641,
-            "positive": 1326,
+            "total": 1644,
+            "positive": 1329,
             "negative": 315
         },
         "dlc": {
@@ -13111,32 +13111,32 @@ var extrasData =
     "95eaae55-9caa-4de7-8e6a-ab02db5f7e0a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 213651,
-            "positive": 178256,
-            "negative": 35395
+            "total": 214103,
+            "positive": 178621,
+            "negative": 35482
         }
     },
     "cfbcee8c-3bf0-4a0b-8a3a-e295bb991a08": {
         "reviews": {
             "description": "Very Positive",
-            "total": 12302,
-            "positive": 11607,
+            "total": 12354,
+            "positive": 11659,
             "negative": 695
         }
     },
     "4717fa6a-eef6-4144-ba49-ba2714209c1f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1557,
-            "positive": 1437,
+            "total": 1561,
+            "positive": 1441,
             "negative": 120
         }
     },
     "cf271e89-9171-4ef3-bcb8-756f45fc1a6f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2362,
-            "positive": 2243,
+            "total": 2365,
+            "positive": 2246,
             "negative": 119
         }
     },
@@ -13151,8 +13151,8 @@ var extrasData =
     "9dda4581-5c83-4151-9bc2-cbb9f773a8c7": {
         "reviews": {
             "description": "Very Positive",
-            "total": 986,
-            "positive": 837,
+            "total": 987,
+            "positive": 838,
             "negative": 149
         },
         "dlc": {
@@ -13189,8 +13189,8 @@ var extrasData =
     "47fddf78-71fd-4d00-a70d-d0a745fdf7c7": {
         "reviews": {
             "description": "Very Positive",
-            "total": 268,
-            "positive": 257,
+            "total": 269,
+            "positive": 258,
             "negative": 11
         },
         "dlc": {
@@ -13251,9 +13251,9 @@ var extrasData =
     "a1a9a09d-e490-4312-be20-b360f3f5fb2a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6972,
-            "positive": 6381,
-            "negative": 591
+            "total": 6985,
+            "positive": 6392,
+            "negative": 593
         },
         "dlc": {
             "description": "Gravity Circuit Soundtrack",
@@ -13435,9 +13435,9 @@ var extrasData =
     "7d6e2143-b1e6-47f8-8cf6-bdc83d761325": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6911,
-            "positive": 5849,
-            "negative": 1062
+            "total": 6916,
+            "positive": 5853,
+            "negative": 1063
         },
         "dlc": {
             "description": "GRIME - Soundtrack\n\nGRIME - Score (Ambiances from the Game)",
@@ -13511,8 +13511,8 @@ var extrasData =
     "177ac6c6-92d7-4200-9b91-cf7c96aa9993": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5226,
-            "positive": 4427,
+            "total": 5229,
+            "positive": 4430,
             "negative": 799
         },
         "dlc": {
@@ -13549,8 +13549,8 @@ var extrasData =
     "a3f590e7-261b-4ba6-8abf-198bd92c2ecc": {
         "reviews": {
             "description": "Mixed",
-            "total": 1610,
-            "positive": 1073,
+            "total": 1611,
+            "positive": 1074,
             "negative": 537
         },
         "dlc": {
@@ -13587,17 +13587,17 @@ var extrasData =
     "f9417583-4d74-46e4-8472-9365bc694297": {
         "reviews": {
             "description": "Very Positive",
-            "total": 67449,
-            "positive": 56516,
-            "negative": 10933
+            "total": 67474,
+            "positive": 56534,
+            "negative": 10940
         }
     },
     "c11ca766-d7e2-4d88-b7f7-6bf9c296ab24": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3416,
-            "positive": 3112,
-            "negative": 304
+            "total": 3419,
+            "positive": 3114,
+            "negative": 305
         },
         "dlc": {
             "description": "Guacamelee! 2 - The Proving Grounds (Challenge Level)\n\nGuacamelee! 2 - Three Enemigos Character Pack\n\nGuacamelee! 2 - Soundtrack",
@@ -13649,8 +13649,8 @@ var extrasData =
     "451fd27d-d7dd-4a37-a654-1849d5fa81ec": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 7817,
-            "positive": 7520,
+            "total": 7819,
+            "positive": 7522,
             "negative": 297
         }
     },
@@ -13703,8 +13703,8 @@ var extrasData =
     "3f22c917-c087-41f9-9cf9-2f663b00d1b4": {
         "reviews": {
             "description": "Positive",
-            "total": 14,
-            "positive": 12,
+            "total": 15,
+            "positive": 13,
             "negative": 2
         }
     },
@@ -13757,9 +13757,9 @@ var extrasData =
     "bd3b5df5-89e7-496d-b1b5-ca2503cf9921": {
         "reviews": {
             "description": "Very Positive",
-            "total": 104339,
-            "positive": 97025,
-            "negative": 7314
+            "total": 104365,
+            "positive": 97043,
+            "negative": 7322
         },
         "dlc": {
             "description": "Gunfire Reborn - Lunar Melody\n\nGunfire Reborn - Echoes From Primal Grove\n\nGunfire Reborn - Realm of Frost and Inkwash\n\nGunfire Reborn - Artisan and Magician\n\nGunfire Reborn - Visitors of Spirit Realm",
@@ -13833,8 +13833,8 @@ var extrasData =
     "80fb883b-230a-4f9a-9637-d42ebe582549": {
         "reviews": {
             "description": "Very Positive",
-            "total": 254,
-            "positive": 233,
+            "total": 255,
+            "positive": 234,
             "negative": 21
         },
         "dlc": {
@@ -13933,9 +13933,9 @@ var extrasData =
     "847d86f5-65c6-4f68-b5a7-ed0c8de895f4": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 312248,
-            "positive": 305921,
-            "negative": 6327
+            "total": 312394,
+            "positive": 306056,
+            "negative": 6338
         },
         "dlc": {
             "description": "Hades Original Soundtrack",
@@ -13971,9 +13971,9 @@ var extrasData =
     "06124772-8d53-412a-b2b1-c2fac5c66e7d": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 126730,
-            "positive": 121328,
-            "negative": 5402
+            "total": 126844,
+            "positive": 121439,
+            "negative": 5405
         },
         "dlc": {
             "description": "Hades II Original Soundtrack",
@@ -14009,17 +14009,17 @@ var extrasData =
     "e235fb6a-3b7e-42be-ab03-b5834719d9a9": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3633,
-            "positive": 3251,
-            "negative": 382
+            "total": 3637,
+            "positive": 3254,
+            "negative": 383
         }
     },
     "6391af2f-26d4-44eb-a685-aeb3575f6825": {
         "reviews": {
             "description": "Very Positive",
-            "total": 265419,
-            "positive": 244017,
-            "negative": 21402
+            "total": 265512,
+            "positive": 244104,
+            "negative": 21408
         },
         "dlc": {
             "description": "Halo: Reach\n\nHalo: Combat Evolved Anniversary\n\nHalo 2: Anniversary\n\nHalo 3\n\nHalo 3: ODST\n\nHalo 4",
@@ -14117,16 +14117,16 @@ var extrasData =
     "51897b7f-16cc-4603-a04c-a0c3b130a8a8": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 9588,
-            "positive": 9297,
-            "negative": 291
+            "total": 9649,
+            "positive": 9352,
+            "negative": 297
         }
     },
     "2ccddc1f-ab60-4b40-9d22-09c07e943414": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4956,
-            "positive": 4040,
+            "total": 4957,
+            "positive": 4041,
             "negative": 916
         },
         "dlc": {
@@ -14171,9 +14171,9 @@ var extrasData =
     "78861008-9de2-4808-8ae6-2300ede92a07": {
         "reviews": {
             "description": "Very Positive",
-            "total": 30900,
-            "positive": 26118,
-            "negative": 4782
+            "total": 30939,
+            "positive": 26152,
+            "negative": 4787
         },
         "dlc": {
             "description": "Hatred: Subscribe or Die - comic book\n\nHatred : Black Label - comic book",
@@ -14205,9 +14205,9 @@ var extrasData =
     "90675a65-03e1-4bdf-ba97-68f47cd8d30a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 24434,
-            "positive": 23169,
-            "negative": 1265
+            "total": 24461,
+            "positive": 23194,
+            "negative": 1267
         },
         "dlc": {
             "description": "Hatsune Miku: Project DIVA Mega Mix+ Item Unlock Key\n\nHatsune Miku: Project DIVA Mega Mix+ Extra Song Pack",
@@ -14243,9 +14243,9 @@ var extrasData =
     "ddd9c722-8428-44ff-b4dd-ee29c11b28a4": {
         "reviews": {
             "description": "Very Positive",
-            "total": 10951,
-            "positive": 9396,
-            "negative": 1555
+            "total": 10956,
+            "positive": 9399,
+            "negative": 1557
         },
         "dlc": {
             "description": "Have a Nice Death Soundtrack\n\nHave a Nice Death - Digital Artbook",
@@ -14327,8 +14327,8 @@ var extrasData =
     "94243607-ce48-4b1c-bd4b-bf36b4af3b00": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 4618,
-            "positive": 4392,
+            "total": 4621,
+            "positive": 4395,
             "negative": 226
         },
         "dlc": {
@@ -14449,8 +14449,8 @@ var extrasData =
     "9f0dc07a-4134-4645-b931-5e11490caab7": {
         "reviews": {
             "description": "Very Positive",
-            "total": 184,
-            "positive": 169,
+            "total": 185,
+            "positive": 170,
             "negative": 15
         },
         "dlc": {
@@ -14495,9 +14495,9 @@ var extrasData =
     "20000e35-317d-4f7e-aeb7-6f7c900e0272": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 4545,
-            "positive": 3296,
-            "negative": 1249
+            "total": 4547,
+            "positive": 3297,
+            "negative": 1250
         },
         "dlc": {
             "description": "Hellpoint Soundtrack\n\nHellpoint Digital Artbook\n\nHellpoint: Blue Sun",
@@ -14603,8 +14603,8 @@ var extrasData =
     "af9d0fc3-4e13-4a65-847d-1ab3e6043e52": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 2341,
-            "positive": 1870,
+            "total": 2343,
+            "positive": 1872,
             "negative": 471
         },
         "dlc": {
@@ -14641,9 +14641,9 @@ var extrasData =
     "4f4671a5-70e2-41c3-87dc-f93b67ae08c6": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 36309,
-            "positive": 35192,
-            "negative": 1117
+            "total": 36325,
+            "positive": 35206,
+            "negative": 1119
         },
         "dlc": {
             "description": "Hi-Fi RUSH Deluxe Edition Upgrade Pack\n\nHi-Fi RUSH Original Game Soundtrack\n\nHi-Fi RUSH: Bossplay Costume Pack\n\nHi-Fi RUSH: Teamplay Costume Pack\n\nHi-Fi RUSH: Traditional Garb Costume Pack\n\nHi-Fi RUSH B-Sides",
@@ -14687,8 +14687,8 @@ var extrasData =
     "1bfa67c1-e30b-46e7-9e20-4d5608e99c13": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1564,
-            "positive": 1350,
+            "total": 1565,
+            "positive": 1351,
             "negative": 214
         },
         "dlc": {
@@ -14733,9 +14733,9 @@ var extrasData =
     "a4fcfc21-bdb6-44dd-bbce-153ac073b49f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 73424,
-            "positive": 64285,
-            "negative": 9139
+            "total": 73554,
+            "positive": 64414,
+            "negative": 9140
         },
         "dlc": {
             "description": "HITMAN WOA - Rockstar Pack\nHITMAN WOA - The Host Pack\nHITMAN WOA - Alter Ego Pack\nHITMAN WOA - The Herbalist Pack\nHITMAN WOA - The Getaway Pack\nHITMAN WOA - The Wizard Pack\nHITMAN WOA - World Champions Pack\nHITMAN WOA - The Banker Pack\nHITMAN WOA - Patient Zero Requiem Pack\nHITMAN WOA - The Splitter Pack\nHITMAN WOA - The Drop Pack\nHITMAN WOA - The Undying Pack\nHITMAN WOA - Sarajevo Six Campaign Pack\nHITMAN WOA - Trinity Pack\nHITMAN WOA - Street Art Pack\nHITMAN WOA - Makeshift Pack",
@@ -14771,16 +14771,16 @@ var extrasData =
     "64148887-a4d1-4671-b5d6-bb38318c1785": {
         "reviews": {
             "description": "Very Positive",
-            "total": 64921,
-            "positive": 60530,
-            "negative": 4391
+            "total": 64961,
+            "positive": 60568,
+            "negative": 4393
         }
     },
     "e9703281-3909-40f0-8075-9ddc796536c0": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5677,
-            "positive": 5002,
+            "total": 5680,
+            "positive": 5005,
             "negative": 675
         },
         "dlc": {
@@ -14817,8 +14817,8 @@ var extrasData =
     "b708fd70-da32-442e-876f-4bdbaec1e923": {
         "reviews": {
             "description": "Very Positive",
-            "total": 961,
-            "positive": 886,
+            "total": 963,
+            "positive": 888,
             "negative": 75
         }
     },
@@ -14833,9 +14833,9 @@ var extrasData =
     "ec1f8e58-b184-496c-a9aa-678876d9dc7b": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 574207,
-            "positive": 556463,
-            "negative": 17744
+            "total": 575069,
+            "positive": 557281,
+            "negative": 17788
         },
         "dlc": {
             "description": "Hollow Knight - Official Soundtrack\n\nHollow Knight - Gods & Nightmares",
@@ -14871,9 +14871,9 @@ var extrasData =
     "68a54e83-a273-4b5f-967e-972175999a3e": {
         "reviews": {
             "description": "Very Positive",
-            "total": 449999,
-            "positive": 405601,
-            "negative": 44398
+            "total": 451347,
+            "positive": 406892,
+            "negative": 44455
         },
         "dlc": {
             "description": "Hollow Knight: Silksong - Official Soundtrack",
@@ -14963,17 +14963,17 @@ var extrasData =
     "c4dbc40a-3f0c-484c-a406-035e9b8eab24": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6198,
-            "positive": 5773,
+            "total": 6201,
+            "positive": 5776,
             "negative": 425
         }
     },
     "31bfc2a7-3ed7-467a-a46e-15464c3ab44c": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 130846,
-            "positive": 126628,
-            "negative": 4218
+            "total": 130961,
+            "positive": 126735,
+            "negative": 4226
         },
         "dlc": {
             "description": "Hotline Miami Soundtrack",
@@ -15009,9 +15009,9 @@ var extrasData =
     "0993071e-dafa-49fb-8351-e7fa2b0d6aa8": {
         "reviews": {
             "description": "Very Positive",
-            "total": 81952,
-            "positive": 77127,
-            "negative": 4825
+            "total": 81991,
+            "positive": 77164,
+            "negative": 4827
         },
         "dlc": {
             "description": "Hotline Miami 2: Wrong Number - Soundtrack",
@@ -15081,8 +15081,8 @@ var extrasData =
     "abd1d3ca-c5b6-4378-b080-07af285d04a7": {
         "reviews": {
             "description": "Very Positive",
-            "total": 654,
-            "positive": 614,
+            "total": 655,
+            "positive": 615,
             "negative": 40
         }
     },
@@ -15105,9 +15105,9 @@ var extrasData =
     "450cd83d-5f5e-42b7-b5d7-4c31c681e574": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4513,
-            "positive": 4281,
-            "negative": 232
+            "total": 4518,
+            "positive": 4285,
+            "negative": 233
         },
         "dlc": {
             "description": "HUNTDOWN Soundtrack",
@@ -15159,9 +15159,9 @@ var extrasData =
     "2fd3b039-1434-4d7d-a22a-5900358fae70": {
         "reviews": {
             "description": "Very Positive",
-            "total": 19434,
-            "positive": 18055,
-            "negative": 1379
+            "total": 19442,
+            "positive": 18061,
+            "negative": 1381
         },
         "dlc": {
             "description": "Hyper Light Drifter Original Soundtrack",
@@ -15197,8 +15197,8 @@ var extrasData =
     "c5911d48-a274-4830-af99-54898c6f4e94": {
         "reviews": {
             "description": "Very Positive",
-            "total": 437,
-            "positive": 436,
+            "total": 438,
+            "positive": 437,
             "negative": 1
         },
         "dlc": {
@@ -15335,17 +15335,17 @@ var extrasData =
     "678ee54f-fdd8-48f9-8ad6-286e3c9715b5": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 5961,
-            "positive": 4631,
+            "total": 5963,
+            "positive": 4633,
             "negative": 1330
         }
     },
     "58f7e1e6-3248-40c2-b7be-5edabf6cdae1": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 4098,
-            "positive": 3000,
-            "negative": 1098
+            "total": 4102,
+            "positive": 3003,
+            "negative": 1099
         },
         "dlc": {
             "description": "I Am Fish Soundtrack",
@@ -15381,8 +15381,8 @@ var extrasData =
     "f54a5dc4-9e51-4679-bcbf-f93a228d3614": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 5843,
-            "positive": 5701,
+            "total": 5851,
+            "positive": 5709,
             "negative": 142
         },
         "dlc": {
@@ -15443,8 +15443,8 @@ var extrasData =
     "b0c4c8b6-abda-4862-9f8a-b6e4fcb76487": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6856,
-            "positive": 6136,
+            "total": 6859,
+            "positive": 6139,
             "negative": 720
         },
         "dlc": {
@@ -15489,8 +15489,8 @@ var extrasData =
     "cacb7f38-f6a6-4fab-bf4f-b70d9a6ef21c": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5082,
-            "positive": 4384,
+            "total": 5085,
+            "positive": 4387,
             "negative": 698
         },
         "dlc": {
@@ -15603,24 +15603,24 @@ var extrasData =
     "a45b68b5-6bb2-408b-94d6-a8eb2d945257": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 4095,
-            "positive": 3993,
-            "negative": 102
+            "total": 4117,
+            "positive": 4012,
+            "negative": 105
         }
     },
     "3ad152d0-13e1-4e5c-b4b0-a59f3911a316": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2404,
+            "total": 2405,
             "positive": 2279,
-            "negative": 125
+            "negative": 126
         }
     },
     "e6b1065c-8f0f-4bdc-828d-ac99651a8c53": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 220,
-            "positive": 175,
+            "total": 221,
+            "positive": 176,
             "negative": 45
         }
     },
@@ -15635,8 +15635,8 @@ var extrasData =
     "3f7762c5-f958-4477-ac25-da113acf08e6": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3358,
-            "positive": 2996,
+            "total": 3360,
+            "positive": 2998,
             "negative": 362
         },
         "dlc": {
@@ -15727,9 +15727,9 @@ var extrasData =
     "be852ca3-ce4a-483a-8dfa-a45222a62c4e": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 4496,
-            "positive": 3191,
-            "negative": 1305
+            "total": 4501,
+            "positive": 3194,
+            "negative": 1307
         }
     },
     "6ae87bdc-a20f-4309-838a-94d9c33133b1": {
@@ -15773,9 +15773,9 @@ var extrasData =
     "b4ed62be-7552-4fd9-a029-9a8f32c4565f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1579,
+            "total": 1578,
             "positive": 1276,
-            "negative": 303
+            "negative": 302
         },
         "dlc": {
             "description": "INK - Soundtrack + Art",
@@ -15873,9 +15873,9 @@ var extrasData =
     "7b40692a-c9cd-4540-9e47-6942fb02c321": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 151486,
-            "positive": 146638,
-            "negative": 4848
+            "total": 151773,
+            "positive": 146914,
+            "negative": 4859
         },
         "dlc": {
             "description": "Inscryption Soundtrack",
@@ -15919,9 +15919,9 @@ var extrasData =
     "f0106021-568b-4bc0-9fa4-62e1c4e0d8b2": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 998,
+            "total": 1000,
             "positive": 788,
-            "negative": 210
+            "negative": 212
         },
         "dlc": {
             "description": "Insurmountable - Supporter Pack",
@@ -15957,8 +15957,8 @@ var extrasData =
     "0701886d-5002-4850-ae10-d14dd0191403": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5714,
-            "positive": 5145,
+            "total": 5715,
+            "positive": 5146,
             "negative": 569
         },
         "dlc": {
@@ -16003,8 +16003,8 @@ var extrasData =
     "01cb7f0b-3aa5-450e-9ecc-e7a341597536": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5821,
-            "positive": 5311,
+            "total": 5822,
+            "positive": 5312,
             "negative": 510
         },
         "dlc": {
@@ -16087,9 +16087,9 @@ var extrasData =
     "e22ebaee-0574-4701-873d-fc2bcb6822a3": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 242,
-            "positive": 189,
-            "negative": 53
+            "total": 247,
+            "positive": 191,
+            "negative": 56
         },
         "dlc": {
             "description": "IRON SOL Soundtrack",
@@ -16133,24 +16133,24 @@ var extrasData =
     "4eeaf4a6-cb29-4b4c-85a5-2db67ba1d865": {
         "reviews": {
             "description": "Very Positive",
-            "total": 16831,
-            "positive": 15891,
+            "total": 16832,
+            "positive": 15892,
             "negative": 940
         }
     },
     "bfe63068-5399-4617-8ffe-263d0cc4b601": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 2437,
-            "positive": 2390,
+            "total": 2438,
+            "positive": 2391,
             "negative": 47
         }
     },
     "417acf66-e743-4138-a67b-59058503e262": {
         "reviews": {
             "description": "Very Positive",
-            "total": 445,
-            "positive": 400,
+            "total": 446,
+            "positive": 401,
             "negative": 45
         }
     },
@@ -16211,9 +16211,9 @@ var extrasData =
     "b5634b13-11e2-47f3-94fe-2f908c0c31ae": {
         "reviews": {
             "description": "Very Positive",
-            "total": 254,
+            "total": 253,
             "positive": 222,
-            "negative": 32
+            "negative": 31
         },
         "dlc": {
             "description": "Jamestown+ OST",
@@ -16257,8 +16257,8 @@ var extrasData =
     "b03c99b8-1205-42bc-9631-be0be8f9458f": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1098,
-            "positive": 1061,
+            "total": 1099,
+            "positive": 1062,
             "negative": 37
         },
         "dlc": {
@@ -16295,24 +16295,24 @@ var extrasData =
     "7854630c-6075-4ee9-a7d7-ff74e04faa6a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 64,
-            "positive": 58,
+            "total": 65,
+            "positive": 59,
             "negative": 6
         }
     },
     "c4b0b053-a3d4-4141-8e9d-71871353da03": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1269,
-            "positive": 1170,
+            "total": 1270,
+            "positive": 1171,
             "negative": 99
         }
     },
     "de875c4b-6083-4d81-9e43-10c1499595b6": {
         "reviews": {
             "description": "Very Positive",
-            "total": 147,
-            "positive": 142,
+            "total": 148,
+            "positive": 143,
             "negative": 5
         },
         "dlc": {
@@ -16365,8 +16365,8 @@ var extrasData =
     "86e01ceb-2f0c-4ba7-8789-595d24cd53b1": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 8578,
-            "positive": 6611,
+            "total": 8579,
+            "positive": 6612,
             "negative": 1967
         },
         "dlc": {
@@ -16449,9 +16449,9 @@ var extrasData =
     "4217e27f-a6c9-4389-b219-8711a25b0886": {
         "reviews": {
             "description": "Very Positive",
-            "total": 13626,
-            "positive": 12227,
-            "negative": 1399
+            "total": 13640,
+            "positive": 12236,
+            "negative": 1404
         },
         "dlc": {
             "description": "Jump King - Soundtrack",
@@ -16541,8 +16541,8 @@ var extrasData =
     "ee810c8f-d5c8-4a4b-9200-b89ea4a83901": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2138,
-            "positive": 1963,
+            "total": 2139,
+            "positive": 1964,
             "negative": 175
         }
     },
@@ -16557,9 +16557,9 @@ var extrasData =
     "f2571e56-0b55-472d-a318-9c8775c4c5eb": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 26540,
-            "positive": 25897,
-            "negative": 643
+            "total": 26560,
+            "positive": 25916,
+            "negative": 644
         },
         "dlc": {
             "description": "Just Shapes & Beats - Monstercat Track Selection",
@@ -16641,9 +16641,9 @@ var extrasData =
     "79247a42-1309-495a-bf19-7028940bbace": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 1552,
-            "positive": 1112,
-            "negative": 440
+            "total": 1557,
+            "positive": 1114,
+            "negative": 443
         },
         "dlc": {
             "description": "KAMITSUBAKI CITY ENSEMBLE - Extension Pack No.4  feat. V.I.P\nKAMITSUBAKI CITY ENSEMBLE - Extension Pack No.5  feat. V.W.P\nKAMITSUBAKI CITY ENSEMBLE - Extra Pack  feat. V.I.P with V.W.P\nKAMITSUBAKI CITY ENSEMBLE - Extension Pack No.6  feat. V.I.P\nKAMITSUBAKI CITY ENSEMBLE - Extension Pack No.7  feat. V.W.P\nKAMITSUBAKI CITY ENSEMBLE - Extra Pack \"HARDCORE TANO*C Remix\"\nKAMITSUBAKI CITY ENSEMBLE - Season Pass 2024\nKAMITSUBAKI CITY ENSEMBLE -Extension Pack No.1  feat. V.W.P\nKAMITSUBAKI CITY ENSEMBLE - Extension Pack No.2  feat. V.I.P\nKAMITSUBAKI CITY ENSEMBLE - Extension Pack No.3  feat. V.W.P\nKAMITSUBAKI CITY ENSEMBLE - Season Pass Vol. 2\nKAMITSUBAKI CITY ENSEMBLE - Extension Pack No.8  feat. V.I.P\nKAMITSUBAKI CITY ENSEMBLE - Extension Pack No.9  feat. V.W.P\nKAMITSUBAKI CITY ENSEMBLE - Extra Pack  feat. ASU\nKAMITSUBAKI CITY ENSEMBLE - Extension Pack No.10  feat. V.I.P\nKAMITSUBAKI CITY ENSEMBLE - Extra Pack  feat. ARU\nKAMITSUBAKI CITY ENSEMBLE - Extension Pack No.11 feat. V.W.P\nKAMITSUBAKI CITY ENSEMBLE - Extension Pack No.12 feat. V.I.P\nKAMITSUBAKI CITY ENSEMBLE - Extension Pack No.13 feat. V.W.P\nKAMITSUBAKI CITY ENSEMBLE - Extra Pack feat. Special DLC\nKAMITSUBAKI CITY ENSEMBLE - Extra Pack feat. Animation Vol.1\nKAMITSUBAKI CITY ENSEMBLE - Extra Pack feat. Animation Vol.2",
@@ -16733,17 +16733,17 @@ var extrasData =
     "2d59032b-6074-4fab-87de-fdd0e31b7b4d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6766,
-            "positive": 6314,
-            "negative": 452
+            "total": 6771,
+            "positive": 6317,
+            "negative": 454
         }
     },
     "1d41d4eb-b72f-42cf-a02c-e356edb5442e": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 76820,
-            "positive": 75195,
-            "negative": 1625
+            "total": 76860,
+            "positive": 75234,
+            "negative": 1626
         },
         "dlc": {
             "description": "Katana ZERO Soundtrack",
@@ -16779,8 +16779,8 @@ var extrasData =
     "bcc69398-dfb1-44a6-89b2-248b101c7035": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 17259,
-            "positive": 16789,
+            "total": 17266,
+            "positive": 16796,
             "negative": 470
         },
         "dlc": {
@@ -16817,9 +16817,9 @@ var extrasData =
     "57bcb19c-1a43-4156-b66e-1d950a622006": {
         "reviews": {
             "description": "Very Positive",
-            "total": 17844,
-            "positive": 16410,
-            "negative": 1434
+            "total": 17859,
+            "positive": 16423,
+            "negative": 1436
         },
         "dlc": {
             "description": "Kena: Bridge Of Spirits - Deluxe Pack\n\nKena: Bridge of Spirits Soundtrack",
@@ -16855,8 +16855,8 @@ var extrasData =
     "a095da2a-05c7-419a-b4bd-9890bcb5b937": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1569,
-            "positive": 1474,
+            "total": 1570,
+            "positive": 1475,
             "negative": 95
         },
         "dlc": {
@@ -16893,8 +16893,8 @@ var extrasData =
     "2ba9d050-5da3-47df-8878-6f54ecb2da7a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2641,
-            "positive": 2377,
+            "total": 2651,
+            "positive": 2387,
             "negative": 264
         },
         "dlc": {
@@ -16939,8 +16939,8 @@ var extrasData =
     "64312957-bbd9-4476-9146-5834a97690e5": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2069,
-            "positive": 1937,
+            "total": 2072,
+            "positive": 1940,
             "negative": 132
         },
         "dlc": {
@@ -16976,10 +16976,10 @@ var extrasData =
     },
     "fa3112dd-e6ec-4406-8cbd-9c2bc9f1221d": {
         "reviews": {
-            "description": "Overwhelmingly Positive",
-            "total": 3310,
-            "positive": 3145,
-            "negative": 165
+            "description": "Very Positive",
+            "total": 3314,
+            "positive": 3148,
+            "negative": 166
         }
     },
     "50002fa2-2d45-4455-8879-59d3380b77f4": {
@@ -16993,8 +16993,8 @@ var extrasData =
     "6e2f3ac9-588f-40f9-b006-f9c91b1e55b4": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 569,
-            "positive": 548,
+            "total": 570,
+            "positive": 549,
             "negative": 21
         }
     },
@@ -17009,8 +17009,8 @@ var extrasData =
     "2f0c11dd-0339-49c9-ad57-fa9df01250a4": {
         "reviews": {
             "description": "Mixed",
-            "total": 206,
-            "positive": 131,
+            "total": 207,
+            "positive": 132,
             "negative": 75
         }
     },
@@ -17025,25 +17025,25 @@ var extrasData =
     "46d964eb-3baa-471a-9df4-55c99e4cef55": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1835,
-            "positive": 1747,
+            "total": 1841,
+            "positive": 1753,
             "negative": 88
         }
     },
     "e223bcdd-30ff-424f-b4a8-267ab235f285": {
         "reviews": {
             "description": "Very Positive",
-            "total": 13830,
-            "positive": 12076,
-            "negative": 1754
+            "total": 13856,
+            "positive": 12099,
+            "negative": 1757
         }
     },
     "cd381922-1863-478b-b886-94b30ceb3158": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3410,
-            "positive": 3073,
-            "negative": 337
+            "total": 3419,
+            "positive": 3081,
+            "negative": 338
         }
     },
     "3163bac7-6291-4a10-8e21-df8b2a116f88": {
@@ -17141,8 +17141,8 @@ var extrasData =
     "445c29a1-2357-4d51-8157-3a27aa77c8c5": {
         "reviews": {
             "description": "Very Positive",
-            "total": 689,
-            "positive": 586,
+            "total": 690,
+            "positive": 587,
             "negative": 103
         }
     },
@@ -17195,9 +17195,9 @@ var extrasData =
     "081c5f7d-b5c1-4f4d-9fa6-6eeafda71c20": {
         "reviews": {
             "description": "Very Positive",
-            "total": 43344,
-            "positive": 40312,
-            "negative": 3032
+            "total": 43377,
+            "positive": 40342,
+            "negative": 3035
         },
         "dlc": {
             "description": "KovaaK's Anime Pack\n\nKovaaK's Tracking Trainer",
@@ -17271,8 +17271,8 @@ var extrasData =
     "f68d54b2-e202-4f2a-a038-025e9f0ea41e": {
         "reviews": {
             "description": "Very Positive",
-            "total": 210,
-            "positive": 199,
+            "total": 212,
+            "positive": 201,
             "negative": 11
         },
         "dlc": {
@@ -17309,8 +17309,8 @@ var extrasData =
     "33dad5f5-db18-408f-b85f-466cd20653c7": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 2660,
-            "positive": 2119,
+            "total": 2662,
+            "positive": 2121,
             "negative": 541
         },
         "dlc": {
@@ -17347,8 +17347,8 @@ var extrasData =
     "b02ef375-b497-497f-b254-80247634e1d6": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1102,
-            "positive": 944,
+            "total": 1103,
+            "positive": 945,
             "negative": 158
         },
         "dlc": {
@@ -17401,8 +17401,8 @@ var extrasData =
     "1abf89db-7a49-4493-a866-ad6bb3f403b5": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 2483,
-            "positive": 2373,
+            "total": 2484,
+            "positive": 2374,
             "negative": 110
         },
         "dlc": {
@@ -17439,8 +17439,8 @@ var extrasData =
     "b834061d-34b8-4c73-8017-d65780e2ead3": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 3082,
-            "positive": 2160,
+            "total": 3083,
+            "positive": 2161,
             "negative": 922
         },
         "dlc": {
@@ -17477,24 +17477,24 @@ var extrasData =
     "e51888ca-756f-4b6f-a00e-1417ffcc8d0a": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 69056,
-            "positive": 66557,
+            "total": 69102,
+            "positive": 66603,
             "negative": 2499
         }
     },
     "d89eac1b-d042-485b-9f92-7e20aa5bf337": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1074207,
-            "positive": 1047519,
-            "negative": 26688
+            "total": 1074988,
+            "positive": 1048270,
+            "negative": 26718
         }
     },
     "1d72f369-2608-4992-96ce-6bb696e4a085": {
         "reviews": {
             "description": "Very Positive",
-            "total": 87,
-            "positive": 81,
+            "total": 88,
+            "positive": 82,
             "negative": 6
         },
         "dlc": {
@@ -17531,16 +17531,16 @@ var extrasData =
     "b259f9d1-5efe-44a9-bf2d-df506ef654ff": {
         "reviews": {
             "description": "Positive",
-            "total": 32,
-            "positive": 32,
+            "total": 33,
+            "positive": 33,
             "negative": 0
         }
     },
     "ac8b9dc6-4593-4dfc-bf38-cc0d7d67d1aa": {
         "reviews": {
             "description": "Very Positive",
-            "total": 306,
-            "positive": 267,
+            "total": 307,
+            "positive": 268,
             "negative": 39
         },
         "dlc": {
@@ -17577,24 +17577,24 @@ var extrasData =
     "bb4ce5e7-6d78-4a89-8fbd-97cbd46904d3": {
         "reviews": {
             "description": "Very Positive",
-            "total": 468,
-            "positive": 434,
+            "total": 469,
+            "positive": 435,
             "negative": 34
         }
     },
     "44db292a-ff55-4549-8708-5e256eb68636": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6060,
-            "positive": 5706,
+            "total": 6059,
+            "positive": 5705,
             "negative": 354
         }
     },
     "c416132f-7098-435f-b752-523da1a3cda5": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 6743,
-            "positive": 6543,
+            "total": 6748,
+            "positive": 6548,
             "negative": 200
         },
         "dlc": {
@@ -17631,16 +17631,16 @@ var extrasData =
     "466374e9-db1f-4758-90fd-d4d804def67d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1451,
-            "positive": 1334,
-            "negative": 117
+            "total": 1455,
+            "positive": 1336,
+            "negative": 119
         }
     },
     "3fa0356b-f027-48e6-8923-d279b6e65b7b": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1145,
-            "positive": 1076,
+            "total": 1146,
+            "positive": 1077,
             "negative": 69
         },
         "dlc": {
@@ -17723,9 +17723,9 @@ var extrasData =
     "a2f42487-5b7f-4427-bbb3-cd7a047d6031": {
         "reviews": {
             "description": "Very Positive",
-            "total": 85743,
-            "positive": 78498,
-            "negative": 7245
+            "total": 85827,
+            "positive": 78563,
+            "negative": 7264
         },
         "dlc": {
             "description": "Lies of P: Overture\n\nLies of P: Prince of Krat Cosmetics Pack\n\nLies of P : Soundtrack",
@@ -17777,16 +17777,16 @@ var extrasData =
     "646379a8-6012-4091-9488-61c6e090c963": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 3652,
-            "positive": 2801,
+            "total": 3654,
+            "positive": 2803,
             "negative": 851
         }
     },
     "8c6551c6-e391-46c6-a028-db438c2e6ef0": {
         "reviews": {
             "description": "Very Positive",
-            "total": 429,
-            "positive": 396,
+            "total": 430,
+            "positive": 397,
             "negative": 33
         },
         "dlc": {
@@ -17869,9 +17869,9 @@ var extrasData =
     "0c503c16-eadc-44a9-97a2-10ce32aab0ff": {
         "reviews": {
             "description": "Very Positive",
-            "total": 62777,
-            "positive": 57838,
-            "negative": 4939
+            "total": 62813,
+            "positive": 57870,
+            "negative": 4943
         }
     },
     "d699c43c-dee3-422e-a48f-0827db4afa3d": {
@@ -17885,17 +17885,17 @@ var extrasData =
     "5a89f6cf-656d-4c5c-845f-ce0efd5a7c7a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 858,
-            "positive": 806,
-            "negative": 52
+            "total": 860,
+            "positive": 807,
+            "negative": 53
         }
     },
     "f8532223-4bd9-4da4-965b-d48aef58df94": {
         "reviews": {
             "description": "Very Positive",
-            "total": 117111,
-            "positive": 110983,
-            "negative": 6128
+            "total": 117127,
+            "positive": 110997,
+            "negative": 6130
         },
         "dlc": {
             "description": "Little Nightmares - Secrets of The Maw Expansion Pass\n\nLittle Nightmares The Depths DLC\n\nLittle Nightmares The Hideaway DLC\n\nLittle Nightmares The Residence DLC\n\nLittle Nightmares - Scarecrow Sack\n\nLittle Nightmares - Upside-down Teapot\n\nLittle Nightmares - Tengu Mask\n\nLittle Nightmares - Fox Mask\n\nLittle Nightmares \u2013 Original Soundtrack",
@@ -17932,8 +17932,8 @@ var extrasData =
         "reviews": {
             "description": "Very Positive",
             "total": 2290,
-            "positive": 2110,
-            "negative": 180
+            "positive": 2111,
+            "negative": 179
         },
         "dlc": {
             "description": "Little Noah: Scion of Paradise DLC 1: Avatar, Lilliput, and Accessory Pack\n\n\u30ea\u30c8\u30eb \u30ce\u30a2\u3000\u697d\u5712\u306e\u5f8c\u7d99\u8005\u3000DLC\u7b2c2\u5f3e \u30a2\u30cb\u30de\u30fb\u30a2\u30b9\u30c8\u30e9\u30eb\u30fb\u30a2\u30af\u30bb\u30b5\u30ea\u30d1\u30c3\u30af",
@@ -17969,8 +17969,8 @@ var extrasData =
     "dc9e2542-0e9d-448c-94cd-dc388826e419": {
         "reviews": {
             "description": "Very Positive",
-            "total": 10070,
-            "positive": 8488,
+            "total": 10068,
+            "positive": 8486,
             "negative": 1582
         },
         "dlc": {
@@ -18007,16 +18007,16 @@ var extrasData =
     "b4f611f8-60ff-4d7d-b2b8-b173333d7ea1": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1205,
-            "positive": 1001,
+            "total": 1206,
+            "positive": 1002,
             "negative": 204
         }
     },
     "13a9fa4e-a31e-40f7-a12c-e0311f8f209d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3136,
-            "positive": 2838,
+            "total": 3134,
+            "positive": 2836,
             "negative": 298
         },
         "dlc": {
@@ -18053,9 +18053,9 @@ var extrasData =
     "bb08f5c7-ac2c-4ba5-a101-14299a5826b5": {
         "reviews": {
             "description": "Mixed",
-            "total": 58056,
-            "positive": 39630,
-            "negative": 18426
+            "total": 58139,
+            "positive": 39701,
+            "negative": 18438
         },
         "dlc": {
             "description": "Lords of the Fallen - Legendary Pack\n\nLords of the Fallen - Dark Crusader Starting Class",
@@ -18091,8 +18091,8 @@ var extrasData =
     "1911cbc7-33a1-4c08-9cf7-10ba362b133e": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3450,
-            "positive": 3232,
+            "total": 3459,
+            "positive": 3241,
             "negative": 218
         },
         "dlc": {
@@ -18193,8 +18193,8 @@ var extrasData =
     "f918d346-5a60-4a8e-a707-d1c465689d2b": {
         "reviews": {
             "description": "Very Positive",
-            "total": 193,
-            "positive": 180,
+            "total": 196,
+            "positive": 183,
             "negative": 13
         },
         "dlc": {
@@ -18231,8 +18231,8 @@ var extrasData =
     "283628ff-600e-4daa-8e80-e6c76766b039": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1193,
-            "positive": 1080,
+            "total": 1194,
+            "positive": 1081,
             "negative": 113
         },
         "dlc": {
@@ -18415,9 +18415,9 @@ var extrasData =
     "49228d19-1573-48a0-a0fd-43b904029618": {
         "reviews": {
             "description": "Very Positive",
-            "total": 952,
-            "positive": 895,
-            "negative": 57
+            "total": 954,
+            "positive": 896,
+            "negative": 58
         },
         "dlc": {
             "description": "Lumines Arise Original Soundtrack\n\nLumines Arise Digital Deluxe DLC",
@@ -18537,16 +18537,16 @@ var extrasData =
     "fc978e2a-14ab-4687-939f-8222899613d3": {
         "reviews": {
             "description": "Very Positive",
-            "total": 13118,
-            "positive": 11159,
-            "negative": 1959
+            "total": 13120,
+            "positive": 11160,
+            "negative": 1960
         }
     },
     "8523512d-2ade-4fc3-91e6-7d58397f1f9c": {
         "reviews": {
             "description": "Very Positive",
-            "total": 177,
-            "positive": 161,
+            "total": 178,
+            "positive": 162,
             "negative": 16
         }
     },
@@ -18645,9 +18645,9 @@ var extrasData =
     "d39341ae-7e98-41e9-98b7-fe1b4784cb09": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1069,
-            "positive": 994,
-            "negative": 75
+            "total": 1071,
+            "positive": 995,
+            "negative": 76
         }
     },
     "4b204d8e-2d76-4dd2-86fa-266bb56ab535": {
@@ -18867,8 +18867,8 @@ var extrasData =
     "d0406ec0-8b86-4516-8a09-deb9c6ab055b": {
         "reviews": {
             "description": "Very Positive",
-            "total": 779,
-            "positive": 739,
+            "total": 780,
+            "positive": 740,
             "negative": 40
         }
     },
@@ -18921,17 +18921,17 @@ var extrasData =
     "e1c2e037-de07-47a3-9bd1-3e30cc98f235": {
         "reviews": {
             "description": "Very Positive",
-            "total": 65613,
-            "positive": 57143,
-            "negative": 8470
+            "total": 65652,
+            "positive": 57176,
+            "negative": 8476
         }
     },
     "e28f6d20-4d96-4e90-8b18-5bb49d369370": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5627,
-            "positive": 5016,
-            "negative": 611
+            "total": 5650,
+            "positive": 5031,
+            "negative": 619
         },
         "dlc": {
             "description": "Mega Man 11 Original Soundtrack\n\nWily Numbers: Instrumental Stage Tracks",
@@ -18967,9 +18967,9 @@ var extrasData =
     "419fc861-8c46-456b-8936-f5916a31d462": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5508,
-            "positive": 4771,
-            "negative": 737
+            "total": 5521,
+            "positive": 4783,
+            "negative": 738
         },
         "dlc": {
             "description": "Mega Man Sound Collection\n\nMega Man 2 Sound Collection\n\nMega Man 3 Sound Collection\n\nMega Man 4 Sound Collection\n\nMega Man 5 Sound Collection\n\nMega Man 6 Sound Collection",
@@ -19005,8 +19005,8 @@ var extrasData =
     "f8517c43-8de2-4e71-89d2-f0065dee36fa": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1915,
-            "positive": 1626,
+            "total": 1916,
+            "positive": 1627,
             "negative": 289
         },
         "dlc": {
@@ -19043,9 +19043,9 @@ var extrasData =
     "954b0522-5371-403c-8f6d-3c0930a5ef15": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 2525,
-            "positive": 1938,
-            "negative": 587
+            "total": 2526,
+            "positive": 1940,
+            "negative": 586
         },
         "dlc": {
             "description": "Mega Man X5 Sound Collection\n\nMega Man X6 Sound Collection\n\nMega Man X7 Sound Collection\n\nMega Man X8 Sound Collection",
@@ -19081,8 +19081,8 @@ var extrasData =
     "a27109df-3c27-410e-9947-915d2634a866": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 2882,
-            "positive": 2220,
+            "total": 2883,
+            "positive": 2221,
             "negative": 662
         },
         "dlc": {
@@ -19119,9 +19119,9 @@ var extrasData =
     "463f2415-71d9-4ccb-8569-86f623401530": {
         "reviews": {
             "description": "Very Positive",
-            "total": 8280,
-            "positive": 7807,
-            "negative": 473
+            "total": 8287,
+            "positive": 7813,
+            "negative": 474
         }
     },
     "55372512-755d-4848-92fa-2731a45b5857": {
@@ -19135,40 +19135,40 @@ var extrasData =
     "b3e7f083-fc7d-459f-b564-850580aa4958": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 89717,
-            "positive": 86169,
-            "negative": 3548
+            "total": 89737,
+            "positive": 86191,
+            "negative": 3546
         }
     },
     "1040f54f-9ccb-4e28-8777-2a757bb0d4f5": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6460,
-            "positive": 5403,
+            "total": 6472,
+            "positive": 5415,
             "negative": 1057
         }
     },
     "a69e3192-3ee0-45b2-8c90-86e724f63837": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5028,
-            "positive": 4539,
-            "negative": 489
+            "total": 5043,
+            "positive": 4553,
+            "negative": 490
         }
     },
     "ce0b2e25-8f4d-4559-8542-2c968e45c745": {
         "reviews": {
             "description": "Very Positive",
-            "total": 7322,
-            "positive": 6569,
-            "negative": 753
+            "total": 7329,
+            "positive": 6578,
+            "negative": 751
         }
     },
     "1be7132e-148b-4a74-bd2f-e0d3f407246e": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5380,
-            "positive": 4788,
+            "total": 5381,
+            "positive": 4789,
             "negative": 592
         },
         "dlc": {
@@ -19205,8 +19205,8 @@ var extrasData =
     "5d6f2e97-7218-4376-b14d-33f4f011f78f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4057,
-            "positive": 3560,
+            "total": 4058,
+            "positive": 3561,
             "negative": 497
         },
         "dlc": {
@@ -19243,8 +19243,8 @@ var extrasData =
     "30e16434-716d-4b76-8bff-07c4c8be170e": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 17180,
-            "positive": 16454,
+            "total": 17192,
+            "positive": 16466,
             "negative": 726
         },
         "dlc": {
@@ -19281,8 +19281,8 @@ var extrasData =
     "1b01e709-0189-4e7c-8795-1b8e31733d5e": {
         "reviews": {
             "description": "Very Positive",
-            "total": 908,
-            "positive": 817,
+            "total": 909,
+            "positive": 818,
             "negative": 91
         },
         "dlc": {
@@ -19327,8 +19327,8 @@ var extrasData =
     "f05b3b48-4609-4df8-a253-f097cf0cdb64": {
         "reviews": {
             "description": "Very Positive",
-            "total": 122,
-            "positive": 116,
+            "total": 123,
+            "positive": 117,
             "negative": 6
         },
         "dlc": {
@@ -19365,8 +19365,8 @@ var extrasData =
     "78309f28-e4f1-4bec-b3ed-cfa63122ee29": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2865,
-            "positive": 2549,
+            "total": 2867,
+            "positive": 2551,
             "negative": 316
         },
         "dlc": {
@@ -19457,8 +19457,8 @@ var extrasData =
     "0b81217a-9952-4166-9dc3-558c9aa6cf45": {
         "reviews": {
             "description": "Very Positive",
-            "total": 747,
-            "positive": 697,
+            "total": 751,
+            "positive": 701,
             "negative": 50
         },
         "dlc": {
@@ -19495,17 +19495,17 @@ var extrasData =
     "dcd63490-9800-4ec4-a4ef-dd570240f7c3": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 600,
-            "positive": 586,
+            "total": 601,
+            "positive": 587,
             "negative": 14
         }
     },
     "1db32c26-001a-40b6-a7f4-b8a4e0a80323": {
         "reviews": {
             "description": "Very Positive",
-            "total": 10732,
-            "positive": 9538,
-            "negative": 1194
+            "total": 10789,
+            "positive": 9589,
+            "negative": 1200
         },
         "dlc": {
             "description": "Mina the Hollower Soundtrack",
@@ -19603,17 +19603,17 @@ var extrasData =
     "aea1d4db-a91c-440a-9cf5-7415fa36f280": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 16911,
-            "positive": 16235,
+            "total": 16912,
+            "positive": 16236,
             "negative": 676
         }
     },
     "3abab330-f9dd-40ce-9454-1ea0410ef1c9": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 24863,
-            "positive": 23933,
-            "negative": 930
+            "total": 24880,
+            "positive": 23948,
+            "negative": 932
         }
     },
     "d22aa842-4808-41b1-a02f-b1444f827b8a": {
@@ -19627,9 +19627,9 @@ var extrasData =
     "5a48ef0a-eade-4b13-a6cd-a63f01cc3c11": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6495,
-            "positive": 5477,
-            "negative": 1018
+            "total": 6519,
+            "positive": 5491,
+            "negative": 1028
         }
     },
     "3819697c-6048-49a6-8eae-e4a6cd0b225d": {
@@ -19659,8 +19659,8 @@ var extrasData =
     "8c92197d-249b-4446-8636-c758779463a9": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5080,
-            "positive": 4660,
+            "total": 5079,
+            "positive": 4659,
             "negative": 420
         },
         "dlc": {
@@ -19705,9 +19705,9 @@ var extrasData =
     "f2b43481-5675-4785-b27f-5596893c2207": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3350,
-            "positive": 3081,
-            "negative": 269
+            "total": 3353,
+            "positive": 3083,
+            "negative": 270
         },
         "dlc": {
             "description": "Momodora: Moonlit Farewell Official Soundtrack",
@@ -19743,9 +19743,9 @@ var extrasData =
     "971e23ef-f40f-4f50-aa9f-ba5ccf4e6d91": {
         "reviews": {
             "description": "Very Positive",
-            "total": 12056,
-            "positive": 11221,
-            "negative": 835
+            "total": 12060,
+            "positive": 11226,
+            "negative": 834
         },
         "dlc": {
             "description": "Momodora: Reverie Under the Moonlight OST",
@@ -19781,9 +19781,9 @@ var extrasData =
     "46217abd-fa12-4ba1-8f3c-ff760a7d3917": {
         "reviews": {
             "description": "Very Positive",
-            "total": 129846,
-            "positive": 108665,
-            "negative": 21181
+            "total": 129951,
+            "positive": 108760,
+            "negative": 21191
         },
         "dlc": {
             "description": "Monster Hunter Rise: Sunbreak\nMonster Hunter Rise: Sunbreak Deluxe Kit\nMONSTER HUNTER RISE Deluxe Kit\nMonster Hunter Rise - \"Wild Head\" Hunter layered armor piece\nMonster Hunter Rise - \"Wild Body\" Hunter layered armor piece\nMonster Hunter Rise - \"Wild Arms\" Hunter layered armor piece\nMonster Hunter Rise - \"Wild Waist\" Hunter layered armor piece\nMonster Hunter Rise - \"Wild Legs\" Hunter layered armor piece\nMonster Hunter Rise - \"Rondine\" Hunter layered armor set\nMonster Hunter Rise - \"Mechanical\" face paint\nMonster Hunter Rise - \"Risen\" face paint\nMonster Hunter Rise - \"Bahari Locks\" hairstyle\nMonster Hunter Rise - \"Asymmetric Cut\" hairstyle\nMonster Hunter Rise - Hunter Voice: Oboro\nMonster Hunter Rise - Hunter Voice: Jae\nMonster Hunter Rise - \"Stage & Title Music: Chill Version\" BGM\nMonster Hunter Rise - \"Special Stickers 14\" sticker set\nMonster Hunter Rise - \"Lance Gunn\" Hunter layered armor set\nMonster Hunter Rise - \"Ran Page\" Hunter layered armor set\nMonster Hunter Rise - \"Minoto\" Hunter layered armor set\nMonster Hunter Rise - \"Kit T.\" Palico layered armor set\nMonster Hunter Rise - \"Pup R.\" Palamute layered armor set\nMonster Hunter Rise - \"Model Walk\" gesture set\nMonster Hunter Rise - Musical Pose Set\nMonster Hunter Rise - \"Palico\" makeup\nMonster Hunter Rise - \"Cohoot\" face paint\nMonster Hunter Rise - \"Jae Cut\" hairstyle\nMonster Hunter Rise - \"Elegant\" hairstyle\nMonster Hunter Rise - Hunter Voice: Minayle\nMonster Hunter Rise - Hunter Voice: Tadori\nMonster Hunter Rise - \"Monster & Stage Music: Chiptune Version\" BGM\nMonster Hunter Rise - \"Special Stickers 13\" sticker set\nMonster Hunter Rise - \"Velkhana Costume\" Palamute layered armor set\nMonster Hunter Rise - \"Fluffy Fur Hat\" Hunter layered armor piece\nMonster Hunter Rise - \"Fluffy Fur Robe\" Hunter layered armor piece\nMonster Hunter Rise - \"Fluffy Fur Gloves\" Hunter layered armor piece\nMonster Hunter Rise - \"Fluffy Fur Belt\" Hunter layered armor piece\nMonster Hunter Rise - \"Fluffy Fur Boots\" Hunter layered armor piece\nMonster Hunter Rise - \"Hinoa\" Hunter layered armor set\nMonster Hunter Rise - \"Felyne Fluffy Fur\" Palico layered armor set\nMonster Hunter Rise - \"Canyne Fluffy Fur\" Palamute layered armor set\nMonster Hunter Rise - \"Wild & Elegant\" gesture set\nMonster Hunter Rise - \"Attack\" Pose Set 2\nMonster Hunter Rise - \"High-brows\" makeup\nMonster Hunter Rise - \"Mizutsune\" face paint\nMonster Hunter Rise - \"Princely Tail\" hairstyle\nMonster Hunter Rise - \"Princess Curls\" hairstyle\nMonster Hunter Rise - Hunter Voice: Kagami\nMonster Hunter Rise - Hunter Voice: Chichae\nMonster Hunter Rise - Hunter Voice: Bahari\nMonster Hunter Rise - \"Proof of a Hero & Monster Music: Various Arrangements\" BGM\nMonster Hunter Rise - \"Special Stickers 12\" sticker set\nMonster Hunter Rise - \"Stuffed Rathalos\" Hunter layered weapon (Great Sword)\nMonster Hunter Rise - \"Stuffed Nargacuga\" Hunter layered weapon (Long Sword)\nMonster Hunter Rise - \"Stuffed Zinogre\" Hunter layered weapon (Sword & Shield)\nMonster Hunter Rise - \"Stuffed Goss Harag\" Hunter layered weapon (Dual Blades)\nMonster Hunter Rise - \"Stuffed Malzeno\" Hunter layered weapon (Lance)\nMonster Hunter Rise - \"Stuffed Magnamalo\" Hunter layered weapon (Gunlance)\nMonster Hunter Rise - \"Stuffed Diablos\" Hunter layered weapon (Hammer)\nMonster Hunter Rise - \"Stuffed Tigrex\" Hunter layered weapon (Hunting Horn)\nMonster Hunter Rise - \"Stuffed Lunagaron\" Hunter layered weapon (Switch Axe)\nMonster Hunter Rise - \"Stuffed Garangolm\" Hunter layered weapon (Charge Blade)\nMonster Hunter Rise - \"Stuffed Rakna-Kadaki\" Hunter layered weapon (Insect Glaive)\nMonster Hunter Rise - \"Stuffed Khezu\" Hunter layered weapon (Light Bowgun)\nMonster Hunter Rise - \"Stuffed Mizutsune\" Hunter layered weapon (Heavy Bowgun)\nMonster Hunter Rise - \"Stuffed Rajang\" Hunter layered weapon (Bow)\nMonster Hunter Rise - \"Fall Scarf\" Hunter layered Armor Piece\nMonster Hunter Rise - \"Fall Jacket\" Hunter layered Armor Piece\nMonster Hunter Rise - \"Fall Sleeves\" Hunter layered Armor Piece\nMonster Hunter Rise - \"Fall Waist\" Hunter layered Armor Piece\nMonster Hunter Rise - \"Fall Pants\" Hunter layered Armor Piece\nMonster Hunter Rise - \"Arlow\" Hunter layered armor set\nMonster Hunter Rise - \"Felyne Fall\" Palico Layered Armor Set\nMonster Hunter Rise - \"Canyne Fall\" Palamute Layered Armor Set\nMonster Hunter Rise - \"Acrobat\" gesture set\nMonster Hunter Rise - \"Unique\" Pose Set\nMonster Hunter Rise - \"Ghost\" face paint\nMonster Hunter Rise - \"Wide Eyeline\" makeup\nMonster Hunter Rise - \"Arlow Dreads\" hairstyle\nMonster Hunter Rise - \"Fluffy Long\" hairstyle\nMonster Hunter Rise - Hunter Voice: Luchika\nMonster Hunter Rise - Hunter Voice: Arlow\nMonster Hunter Rise - \"Monster & Elgado Music: Jazz Version\" BGM\nMonster Hunter Rise - \"Special Stickers 11\" sticker set\nMonster Hunter Rise - \"Lost Code: Asca\" Hunter layered weapon (Great Sword)\nMonster Hunter Rise - \"Lost Code: Kiri\" Hunter layered weapon (Long Sword)\nMonster Hunter Rise - \"Lost Code: Carnhan\" Hunter layered weapon (Sword & Shield)\nMonster Hunter Rise - \"Lost Code: Rah\" Hunter layered weapon (Dual Blades)\nMonster Hunter Rise - \"Lost Code: Mia\" Hunter layered weapon (Lance)\nMonster Hunter Rise - \"Lost Code: Nir\" Hunter layered weapon (Gunlance)\nMonster Hunter Rise - \"Lost Code: Mjo\" Hunter layered weapon (Hammer)\nMonster Hunter Rise - \"Lost Code: Alos\" Hunter layered weapon (Hunting Horn)\nMonster Hunter Rise - \"Lost Code: Labr\" Hunter layered weapon (Switch Axe)\nMonster Hunter Rise - \"Lost Code: Sara\" Hunter layered weapon (Charge Blade)\nMonster Hunter Rise - \"Lost Code: Telth\" Hunter layered weapon (Insect Glaive)\nMonster Hunter Rise - \"Lost Code: Kera\" Hunter layered weapon (Light Bowgun)\nMonster Hunter Rise - \"Lost Code: Jura\" Hunter layered weapon (Heavy Bowgun)\nMonster Hunter Rise - \"Lost Code: Iru\" Hunter layered weapon (Bow)\nMonster Hunter Rise - \"Summer Hat\" Hunter layered armor piece\nMonster Hunter Rise - \"Summer Top\" Hunter layered armor piece\nMonster Hunter Rise - \"Summer Bracelets\" Hunter layered armor piece\nMonster Hunter Rise - \"Summer Belt\" Hunter layered armor piece\nMonster Hunter Rise - \"Summer Pants\" Hunter layered armor piece\nMonster Hunter Rise - \"Fiorayne\" Hunter layered armor set\nMonster Hunter Rise - \"Utsushi\" Hunter layered armor set\nMonster Hunter Rise - \"F Summer\" Palico layered armor set\nMonster Hunter Rise - \"C Summer\" Palamute layered armor set\nMonster Hunter Rise - \"For the Fans\" gesture set\nMonster Hunter Rise - \"MC\" Pose Set\nMonster Hunter Rise - \"Malzeno Menace\" face paint\nMonster Hunter Rise - \"Single Stroke Cheek\" makeup\nMonster Hunter Rise - \"Spiribird Edge\" hairstyle\nMonster Hunter Rise - \"Fiorayne Short\" hairstyle\nMonster Hunter Rise - Hunter Voice: Fiorayne\nMonster Hunter Rise - Hunter Voice: Galleus\nMonster Hunter Rise - \"Monster & Title Music: Piano Version\" BGM\nMonster Hunter Rise - \"Monster Hunter Series Bases Pt. 2\" BGM\nMonster Hunter Rise - \"Special Stickers 10\" sticker set\nMonster Hunter Rise - \"Relunea Glasses\" Hunter layered armor piece\nMonster Hunter Rise - \"Relunea Jacket\" Hunter layered armor piece\nMonster Hunter Rise - \"Relunea Bottoms\" Hunter layered armor piece\nMonster Hunter Rise - \"F Academic\" Palico layered armor set\nMonster Hunter Rise - \"C Academic\" Palamute layered armor set\nMonster Hunter Rise - \"Graceful Dance\" gesture set\nMonster Hunter Rise - \"Chase\" pose set\nMonster Hunter Rise - \"Wild Pompadour\" hairstyle\nMonster Hunter Rise - \"Braided\" hairstyle\nMonster Hunter Rise - \"Fierce Eyes\" face paint\nMonster Hunter Rise - \"Pawprint\" face paint\nMonster Hunter Rise - \"Special Stickers 9\" sticker set\nMonster Hunter Rise - One Character Edit Voucher (Batch 2)\nMonster Hunter Rise - Two Character Edit Vouchers (Batch 2)\nMonster Hunter Rise - Three Character Edit Vouchers (Batch 2)\nMonster Hunter Rise - \"Kamura Cloak Garb\" Hunter layered armor piece\nMonster Hunter Rise - \"Kamura Cloak Braces\" Hunter layered armor piece\nMonster Hunter Rise - \"Topknot Soul\" hairstyle\nMonster Hunter Rise - Hunter Voice: Royal Pain\nMonster Hunter Rise - Hunter Voice: Mood Swings\nMonster Hunter Rise - \"Felyne Stealth Hood\" Hunter layered armor piece\nMonster Hunter Rise - \"Pretty Present\" Cohoot outfit\nMonster Hunter Rise - \"Special Stickers 8\" sticker set\nMonster Hunter Rise - \"Reverent Wrap\" Hunter layered armor piece\nMonster Hunter Rise - \"Bow Necklace\" Hunter layered armor piece\nMonster Hunter Rise - \"Leather Choker\" Hunter layered armor piece\nMonster Hunter Rise - \"Benevolent Bandage\" Hunter layered armor piece\nMonster Hunter Rise - \"Frilled Choker\" Hunter layered armor piece\nMonster Hunter Rise - \"Hinoa Long\" hairstyle\nMonster Hunter Rise - \"Minoto Long\" hairstyle\nMonster Hunter Rise - \"Monster Music: Rock Version\" BGM\nMONSTER HUNTER RISE - \"Gorgeous Earrings\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Spiribird Earrings\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Woofpurr Earrings\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Bunny Dango Earrings\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Kunai Earrings\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Reindeer Party\" Cohoot outfit\nMONSTER HUNTER RISE - \"Special Stickers 7\" sticker set\nMONSTER HUNTER RISE - \"Bombadgy Mask\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Royal Dreads\" hairstyle\nMONSTER HUNTER RISE - \"Utsushi Cut\" hairstyle\nMONSTER HUNTER RISE - \"DLC 15\" hairstyle\nMONSTER HUNTER RISE - \"DLC 16\" hairstyle\nMONSTER HUNTER RISE - \"DLC 17\" hairstyle\nMONSTER HUNTER RISE - Hunter Voice: Big Bro\nMONSTER HUNTER RISE - Hunter Voice: Cool Girl\nMONSTER HUNTER RISE - \"Special Stickers 6\" Sticker set\nMONSTER HUNTER RISE - \"Special Stickers 5\" Sticker set\nMONSTER HUNTER RISE - \"Special Stickers 4\" Sticker set\nMONSTER HUNTER RISE - \"Floral Mask\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Floral Yukata\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Floral Sleeves\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Floral Zori\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"F Floral Yukata\" Palico layered armor piece\nMONSTER HUNTER RISE - \"C Floral Yukata\" Palamute layered armor piece\nMONSTER HUNTER RISE - \"Traditional Dance\" gesture set\nMONSTER HUNTER RISE - \"Cursed Flame\" face paint\nMONSTER HUNTER RISE - \"Third Eye\" face paint\nMONSTER HUNTER RISE - \"Bob with Hairband\" hairstyle\nMONSTER HUNTER RISE - Hunter Voice: Kagero the Merchant\nMONSTER HUNTER RISE - Hunter Voice: Rondine the Trader\nMONSTER HUNTER RISE - \"Kamura Village: Summer Remix\" BGM\nMONSTER HUNTER RISE - \"Summery Sailor\" Cohoot outfit\nMONSTER HUNTER RISE - \"Puffy Penguin\" Cohoot outfit\nMONSTER HUNTER RISE - \"Special Stickers 3\" Sticker set\nMONSTER HUNTER RISE - \"Felyne Ears\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Felyne Tail\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Canyne Mask\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Canyne Tail\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Canyne Mask\" Palico layered armor piece\nMONSTER HUNTER RISE - \"Felyne Mask\" Palamute layered armor piece\nMONSTER HUNTER RISE - \"Hide\" Pose Set\nMONSTER HUNTER RISE - \"Using the Wall\" Pose Set\nMONSTER HUNTER RISE - \"Stitches\" face paint\nMONSTER HUNTER RISE - \"Cheek Tusk\" face paint\nMONSTER HUNTER RISE - \"Delicate Beauty\" hairstyle\nMONSTER HUNTER RISE - \"Noble Short\" hairstyle\nMONSTER HUNTER RISE - Hunter Voice: Buddy Handler Iori\nMONSTER HUNTER RISE - Hunter Voice: Yomogi the Chef\nMONSTER HUNTER RISE - \"Monster Hunter Series Bases\" BGM\nMONSTER HUNTER RISE - \"Monster Music: Dance Version\" BGM\nMONSTER HUNTER RISE - \"Out on the Hunt\" Cohoot outfit\nMONSTER HUNTER RISE - \"Li'l Wingdrake\" Cohoot outfit\nMONSTER HUNTER RISE - \"Special Stickers 2\" Sticker Set\nMONSTER HUNTER RISE - \"Swallow Shirt\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Swallow Gloves\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Swallow Boots\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Bell Collar\" Palico layered armor piece\nMONSTER HUNTER RISE - \"Spiked Collar\" Palico layered armor piece\nMONSTER HUNTER RISE - \"Heart Collar\" Palico layered armor piece\nMONSTER HUNTER RISE - \"Bow Collar\" Palico layered armor piece\nMONSTER HUNTER RISE - \"Bone Collar\" Palamute layered armor piece\nMONSTER HUNTER RISE - \"Spiked Collar\" Palamute layered armor piece\nMONSTER HUNTER RISE - \"Heart Collar\" Palamute layered armor piece\nMONSTER HUNTER RISE - \"Bow Collar\" Palamute layered armor piece\nMONSTER HUNTER RISE - \"Delightful Dance\" gesture set\nMONSTER HUNTER RISE - \"Idol\" pose set\nMONSTER HUNTER RISE - \"Petit Face\" makeup\nMONSTER HUNTER RISE - \"Tear\" face paint\nMONSTER HUNTER RISE - \"Samurai\" hairstyle\nMONSTER HUNTER RISE - \"Twin Ponytails\" hairstyle\nMONSTER HUNTER RISE - Hunter Voice: Fugen the Elder\nMONSTER HUNTER RISE - Hunter Voice: Minoto the Hub Maiden\nMONSTER HUNTER RISE - \"Yukumo Village\" BGM\nMONSTER HUNTER RISE - \"Kamura Village: Piano version\" BGM\nMONSTER HUNTER RISE - \"Ace Pilot\" Cohoot outfit\nMONSTER HUNTER RISE - \"Menacing Macaw\" Cohoot outfit\nMONSTER HUNTER RISE - One Character Edit Voucher\nMONSTER HUNTER RISE - Two Character Edit Vouchers\nMONSTER HUNTER RISE - Three Character Edit Vouchers\nMONSTER HUNTER RISE - One Character Edit Voucher (Free)\nMONSTER HUNTER RISE - \"Special Stickers 1\" Sticker set\nMONSTER HUNTER RISE - \"Fox Mask\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Theater Wig\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Wyverian Earrings\" Hunter layered armor piece\nMONSTER HUNTER RISE - \"Nine Tails\" Palico layered armor set\nMONSTER HUNTER RISE - \"Long Coat Costume\" Palamute layered armor set\nMONSTER HUNTER RISE - \"High Five\" gesture\nMONSTER HUNTER RISE - \"Attack\" pose set\nMONSTER HUNTER RISE - \"Hurt\" pose set\nMONSTER HUNTER RISE - \"Eye Shadow\" makeup\nMONSTER HUNTER RISE - \"Hero\" face paint\nMONSTER HUNTER RISE - \"Spread Wings\" makeup\nMONSTER HUNTER RISE - \"Airy Short Bob\" hairstyle\nMONSTER HUNTER RISE - \"Beachy Waves\" hairstyle\nMONSTER HUNTER RISE - \"Great Baggi Crest\" hairstyle\nMONSTER HUNTER RISE - Hunter Voice: Master Utsushi\nMONSTER HUNTER RISE - Hunter Voice: Hinoa the Quest Maiden\nMONSTER HUNTER RISE - \"Wind-up Cohoot\" Cohoot outfit\nMONSTER HUNTER RISE - \"Fluffy Hood\" Cohoot outfit\nMonster Hunter Rise: Sunbreak Original Soundtrack\nMonster Hunter Rise Extra Tracks II\nMonster Hunter Rise Original Soundtrack\nMonster Hunter Rise Extra Tracks",
@@ -19819,9 +19819,9 @@ var extrasData =
     "c8906347-17c6-4712-9e4f-b57fb8e591ac": {
         "reviews": {
             "description": "Very Positive",
-            "total": 522516,
-            "positive": 464147,
-            "negative": 58369
+            "total": 522706,
+            "positive": 464324,
+            "negative": 58382
         },
         "dlc": {
             "description": "Monster Hunter World: Iceborne\nMonster Hunter: World Original Soundtrack\nMonster Hunter: World - High Resolution Texture Pack\nMonster Hunter: World - Additional Gesture Bundle 1\nMonster Hunter: World - Hairstyle: Provisions Manager\nMonster Hunter: World - Hairstyle: Field Team Leader\nMonster Hunter: World - The Handler's Guildmarm Costume\nMonster Hunter: World - Deluxe Kit\nMonster Hunter: World - The Handler's Astera 3 Star Chef Coat\nMonster Hunter: World - The Handler's Mischievous Dress\nMonster Hunter: World - Hairstyle: The Handler\nMonster Hunter: World - Hairstyle: The Admiral\nMonster Hunter: World - Free Character Edit Voucher\nMonster Hunter: World - Sticker Set: Mega Man Set\nMonster Hunter: World - Character Edit Voucher: Single Voucher\nMonster Hunter: World - Character Edit Voucher: Two-Voucher Pack\nMonster Hunter: World - Character Edit Voucher: Three-Voucher Pack\nMonster Hunter: World - Gesture: Devil May Cry Dual Guns\nMonster Hunter: World - Sticker Set: Devil May Cry Set\nMonster Hunter: World - The Handler's Winter Spirit Coat\nMonster Hunter: World - Free Sticker Set: Mingle Hunter\nMonster Hunter: World - Free Gesture: Happy Hunting!\nMonster Hunter: World - The Handler's Friendly Felyne Costume\nMonster Hunter: World - The Handler's Busy Bee Dress\nMonster Hunter: World - The Handler's Sunshine Pareo\nMonster Hunter World: Iceborne Deluxe Kit\nMonster Hunter: World - Character & Palico Edit Voucher: Single Voucher\nMonster Hunter: World - Character & Palico Edit Voucher: Two-Voucher Pack\nMonster Hunter: World - Character & Palico Edit Voucher: Three-Voucher Pack\nMonster Hunter: World - Palico Edit Voucher: Single Voucher\nMonster Hunter: World - Palico Edit Voucher: Two-Voucher Pack\nMonster Hunter: World - Palico Edit Voucher: Three-Voucher Pack\nMonster Hunter: World - Sticker Set: Hunter Items Set\nMonster Hunter: World - Sticker Set: Monster Statuses Set\nMonster Hunter: World - Pose Set: Crouching\nMonster Hunter: World - Pose Set: Unique\nMonster Hunter: World - The Handler's Kokoto Gal's Costume\nMonster Hunter World: Iceborne - MHW:I Sticker Set: Iceborne Monsters Set\nMonster Hunter World: Iceborne - MHW:I Room Decor: Cute Decor Set\nMonster Hunter World: Iceborne - MHW:I Room Decor: Giant Stuffed Doll Set\nMonster Hunter World: Iceborne - MHW:I Music Player: Additional BGM Set Vol. 1\nMonster Hunter: World - The Handler's Tyrant Costume\nMonster Hunter: World - Sticker Set: Raccoon City Set\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Nergigante\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Kushala Daora\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Dodogama\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Rathalos\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Anjanath\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Tobi-Kadachi\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Barioth\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Banbaro\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Boaboa\nMonster Hunter World: Iceborne - MHW:I Music Player: Raccoon City Collaboration - Black Impact\nMonster Hunter: World - The Handler's Graceful Short Dress\nMonster Hunter: World - The Handler's Techno Handler Costume\nMonster Hunter: World - Sticker Set: Lynian Set\nMonster Hunter: World - MHW:I Gesture Pack: Swag Dance Set\nMonster Hunter: World - MHW:I Gesture Pack: Clean Dance Set\nMonster Hunter: World - MHW:I Gesture Pack: Hype Up Set\nMonster Hunter: World - Pose Set: Weapon Pose (3)\nMonster Hunter World: Iceborne - Hairstyle: Wild Pompadour\nMonster Hunter World: Iceborne - Hairstyle: Mysterious Samurai\nMonster Hunter World: Iceborne - Hairstyle: Artful Buzz\nMonster Hunter World: Iceborne - Hairstyle: Hime Cut\nMonster Hunter World: Iceborne - Hairstyle: Light & Wavy\nMonster Hunter World: Iceborne - Hairstyle: Semi-long Up\nMonster Hunter World: Iceborne - Hairstyle: Great Mohawk\nMonster Hunter World: Iceborne - Hairstyle: Pleasant Ponytail\nMonster Hunter World: Iceborne - Hairstyle: Short Bob\nMonster Hunter World: Iceborne - Hairstyle: Long & Wavy\nMonster Hunter World: Iceborne - MHW:I Room Decor: Intimate Decor Set\nMonster Hunter World: Iceborne - MHW: I Room Decor: Lighting Set\nMonster Hunter World: Iceborne - MHW:I Special Monster Figure: Grand Appreciation Fest\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Velkhana\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Legiana\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Beotodus\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Nargacuga\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Pukei-Pukei\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Grimalkyne\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Glavenus\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Rathian\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Kulu-Ya-Ku\nMonster Hunter World: Iceborne - MHW:I Music Player: Additional BGM Set Vol. 2\nMonster Hunter World: Iceborne - MHW:I Music Player: Additional BGM Set Vol. 3\nMonster Hunter World: Iceborne - Pendant: Stuffed Felyne Teddy\nMonster Hunter World: Iceborne - Pendant: Stuffed Melynx Teddy\nMonster Hunter World: Iceborne - Pendant: White Felyne Teddy\nMonster Hunter World: Iceborne - Pendant: Pink Felyne Teddy\nMonster Hunter World: Iceborne - Pendant: Grape Felyne Teddy\nMonster Hunter World: Iceborne - Pendant: Mint Felyne Teddy\nMonster Hunter World: Iceborne - Pendant: Orange Felyne Teddy\nMonster Hunter World: Iceborne - Pendant: Moly Pendant - Luck\nMonster Hunter World: Iceborne - Pendant: Moly Pendant - Health\nMonster Hunter World: Iceborne - Pendant: Moly Pendant - Safety\nMonster Hunter World: Iceborne - Pendant: Moly Pendant - Love\nMonster Hunter World: Iceborne - Pendant: Moly Pendant - Protection\nMonster Hunter World: Iceborne - Pendant: Moly Pendant - Passion\nMonster Hunter World: Iceborne - Pendant: Moly Pendant - Peace\nMonster Hunter World: Iceborne - Hairstyle: Commander\nMonster Hunter World: Iceborne - Hairstyle: Excitable A-Lister\nMonster Hunter World: Iceborne - Hairstyle: Analytics Director\nMonster Hunter World: Iceborne - Hairstyle: The Seeker\nMonster Hunter World: Iceborne - Hairstyle: Serious Handler\nMonster Hunter World: Iceborne - Hairstyle: Third Fleet Master\nMonster Hunter World: Iceborne - Hairstyle: The Tracker\nMonster Hunter: World - Sticker Set: Friendly Greetings Set\nMonster Hunter World: Iceborne - Pendant: Pukei Strap\nMonster Hunter World: Iceborne - Pendant: Coral Pukei Strap\nMonster Hunter World: Iceborne - Pendant: Swinging Rajang\nMonster Hunter World: Iceborne - Pendant: Swinging Furious Rajang\nMonster Hunter World: Iceborne - Pendant: Strollin' Paolumu\nMonster Hunter World: Iceborne - Pendant: Strollin' Nightshade\nMonster Hunter World: Iceborne - Pendant: Flying Meduso\nMonster Hunter World: Iceborne - Pendant: Flying Meduso Colony\nMonster Hunter World: Iceborne - Pendant: Red Balloon\nMonster Hunter World: Iceborne - Pendant: Red & White Balloons\nMonster Hunter World: Iceborne - Pendant: Rainbow Balloons\nMonster Hunter World: Iceborne - MHW:I Room Decor: Splendid Decor Set\nMonster Hunter World: Iceborne - MHW:I Room Decor: Lil' Bit of Glamour Decor Set\nMonster Hunter World: Iceborne - MHW:I Room Decor: Mini Model Set\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Zinogre\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Yian Garuga\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Girros & Great Girros\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Namielle\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Paolumu\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Tzitzi-Ya-Ku\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Jyuratodus\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Barroth\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Diablos\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Safi'jiiva\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Xeno'jiiva\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Wulg\nMonster Hunter World: Iceborne - MHW:I Music Player: Additional BGM Set Vol. 4\nMonster Hunter World: Iceborne - MHW:I Music Player: Additional BGM Set Vol. 5\nMonster Hunter: World - The Handler's Rose Vestido\nMonster Hunter World: Iceborne - Hairstyle: Half Ponytail\nMonster Hunter World: Iceborne - Hairstyle: Fluffy Mop\nMonster Hunter World: Iceborne - Hairstyle: Rath-a-like\nMonster Hunter World: Iceborne - Hairstyle: Wandering Samurai\nMonster Hunter World: Iceborne - Pendant: Emerald Kulve Heart\nMonster Hunter World: Iceborne - Pendant: Ruby Kulve Heart\nMonster Hunter World: Iceborne - Pendant: Crystal Kulve Heart\nMonster Hunter World: Iceborne - Pendant: Topaz Kulve Heart\nMonster Hunter World: Iceborne - Pendant: Sapphire Kulve Heart\nMonster Hunter World: Iceborne - Pendant: Rosegem Kulve Heart\nMonster Hunter World: Iceborne - MHW:I Music Player: Additional BGM Set Vol. 6\nMonster Hunter World: Iceborne - MHW:I Music Player: Additional BGM Set Vol. 7\nMonster Hunter World: Iceborne - Pendant: Gold Heavenly Dragon\nMonster Hunter World: Iceborne - Pendant: Silver Heavenly Dragon\nMonster Hunter World: Iceborne - Pendant: Ruby Crystal Knife\nMonster Hunter World: Iceborne - Pendant: Amber Crystal Knife\nMonster Hunter World: Iceborne - Pendant: Azure Crystal Knife\nMonster Hunter World: Iceborne - Pendant: Phantom Azure Butterflies\nMonster Hunter World: Iceborne - Pendant: Phantom Jade Butterflies\nMonster Hunter World: Iceborne - Pendant: Phantom Magenta Butterflies\nMonster Hunter World: Iceborne - Pendant: Fulgurbugs\nMonster Hunter World: Iceborne - Pendant: Dracophage Bugs\nMonster Hunter World: Iceborne - MHW:I Room Decor: Poogie Set\nMonster Hunter World: Iceborne - MHW:I Room Decor: Felyne Set\nMonster Hunter World: Iceborne - MHW:I Room Decor: Pukei-Pukei Set\nMonster Hunter World: Iceborne - MHW:I Room Decor: Boaboa Set\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Tigrex\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Odogaron\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Radobaan\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Rajang\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Kirin\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Vaal Hazak\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Teostra\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Gajalakas & King Gajalaka\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Brachydios\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Lavasioth\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Downy Crakes & Aptonoths\nMonster Hunter: World - The Handler's Festive Samba Costume\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Kulve Taroth\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Bazelgeuse\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Deviljho\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Shara Ishvalda 1\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Shara Ishvalda 2\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Alatreon\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Fatalis\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Lunastra\nMonster Hunter World: Iceborne - MHW:I Monster Figure: Uragaan\nMonster Hunter World: Iceborne - Pendant: Mechanical Gold Watch\nMonster Hunter World: Iceborne - Pendant: Mechanical Silver Watch\nMonster Hunter World: Iceborne - Pendant: Blazing Glavenus Candle\nMonster Hunter World: Iceborne - Pendant: Shocked Kulu-Ya-Ku\nMonster Hunter World: Iceborne - Pendant: Super-8 Mini (Player 1)\nMonster Hunter World: Iceborne - Pendant: Super-8 Mini (Player 2)\nMonster Hunter World: Iceborne - Pendant: Heavenly Hog\nMonster Hunter World: Iceborne - Pendant: Beelzeboar\nMonster Hunter World: Iceborne - Pendant: Meowscular Gains Chain\nMonster Hunter World: Iceborne - MHW:I Room Decor: Beotodus Skull\nMonster Hunter: World - The Handler's Chun-Li Costume\nMonster Hunter: World - Gesture: Hadoken!\nMonster Hunter: World - Gesture: Shoryuken!\nMonster Hunter: World - Sticker Set: Street Fighter V\nMonster Hunter: World - The Handler's Cute Demoness Costume\nMonster Hunter World: Iceborne - Pendant: Velkhana Snow Talisman\nMHW:I -  Free Content Collection Pack\nMonster Hunter World: Iceborne - Pendant: MH Riders - Kirin",
@@ -19857,9 +19857,9 @@ var extrasData =
     "6abf7a67-82ad-4843-95e1-38f51fda347c": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 23042,
-            "positive": 22082,
-            "negative": 960
+            "total": 23045,
+            "positive": 22086,
+            "negative": 959
         },
         "dlc": {
             "description": "Monster Train: The Last Divinity DLC\n\nMonster Train Soundtrack",
@@ -19895,9 +19895,9 @@ var extrasData =
     "2cb6825c-bc43-41f8-9ddc-2eb30739a55f": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 10611,
-            "positive": 10112,
-            "negative": 499
+            "total": 10627,
+            "positive": 10127,
+            "negative": 500
         },
         "dlc": {
             "description": "Monster Train 2: The Punished\n\nMonster Train 2: Destiny of the Railforged\n\nMonster Train 2 Soundtrack\n\nMonster Train 2 Digital Compendium",
@@ -19933,8 +19933,8 @@ var extrasData =
     "7d71c6b0-5ffe-4c5e-b8dd-6e44ef803a96": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3819,
-            "positive": 3461,
+            "total": 3820,
+            "positive": 3462,
             "negative": 358
         },
         "dlc": {
@@ -20009,8 +20009,8 @@ var extrasData =
     "b00d351b-53cd-4676-a872-aae961a81f96": {
         "reviews": {
             "description": "Very Positive",
-            "total": 189,
-            "positive": 175,
+            "total": 190,
+            "positive": 176,
             "negative": 14
         },
         "dlc": {
@@ -20047,9 +20047,9 @@ var extrasData =
     "869b0b40-e4c8-404e-8648-0b4ec86a55ed": {
         "reviews": {
             "description": "Mixed",
-            "total": 12224,
-            "positive": 8216,
-            "negative": 4008
+            "total": 12229,
+            "positive": 8220,
+            "negative": 4009
         },
         "dlc": {
             "description": "Mortal Shell: The Virtuous Cycle",
@@ -20085,8 +20085,8 @@ var extrasData =
     "4f8b6c71-0d00-4c52-a23e-73d65122a985": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5940,
-            "positive": 5571,
+            "total": 5941,
+            "positive": 5572,
             "negative": 369
         },
         "dlc": {
@@ -20161,8 +20161,8 @@ var extrasData =
     "02b0f595-281d-41a4-93ba-98dc669c2c17": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2390,
-            "positive": 1919,
+            "total": 2391,
+            "positive": 1920,
             "negative": 471
         },
         "dlc": {
@@ -20215,8 +20215,8 @@ var extrasData =
     "f24bff96-21a9-4af2-93b1-da948b0f9e6a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1740,
-            "positive": 1534,
+            "total": 1741,
+            "positive": 1535,
             "negative": 206
         },
         "dlc": {
@@ -20337,9 +20337,9 @@ var extrasData =
     "6b161c1c-20f1-4e47-a951-d6cb48c7398a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 123988,
-            "positive": 113506,
-            "negative": 10482
+            "total": 124018,
+            "positive": 113532,
+            "negative": 10486
         },
         "dlc": {
             "description": "Muse Dash - Muse Plus",
@@ -20375,8 +20375,8 @@ var extrasData =
     "5c38966c-a509-46ec-b09a-8289bb8f655c": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1599,
-            "positive": 1552,
+            "total": 1600,
+            "positive": 1553,
             "negative": 47
         },
         "dlc": {
@@ -20459,8 +20459,8 @@ var extrasData =
     "4faaba0b-c835-4e53-91c6-619e562cd145": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6911,
-            "positive": 6163,
+            "total": 6916,
+            "positive": 6168,
             "negative": 748
         },
         "dlc": {
@@ -20551,9 +20551,9 @@ var extrasData =
     "8f312ee6-38f3-4661-ad28-79393fae123a": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 28640,
-            "positive": 27330,
-            "negative": 1310
+            "total": 28644,
+            "positive": 27333,
+            "negative": 1311
         },
         "dlc": {
             "description": "My Friend Pedro Soundtrack",
@@ -20589,8 +20589,8 @@ var extrasData =
     "2ff3706c-7a37-4e5f-b86c-88f2a9e60fd7": {
         "reviews": {
             "description": "Very Positive",
-            "total": 287,
-            "positive": 246,
+            "total": 288,
+            "positive": 247,
             "negative": 41
         }
     },
@@ -20621,8 +20621,8 @@ var extrasData =
     "2d1e8f62-de86-45a4-878b-7a6ca0522ebc": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1388,
-            "positive": 1318,
+            "total": 1391,
+            "positive": 1321,
             "negative": 70
         },
         "dlc": {
@@ -20691,8 +20691,8 @@ var extrasData =
     "0576f721-9be1-4f9d-b296-6cb4627caf51": {
         "reviews": {
             "description": "Very Positive",
-            "total": 23668,
-            "positive": 20315,
+            "total": 23672,
+            "positive": 20319,
             "negative": 3353
         },
         "dlc": {
@@ -20737,8 +20737,8 @@ var extrasData =
     "23dfa792-591a-4f55-99ae-1c34180b22c8": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 21317,
-            "positive": 20850,
+            "total": 21336,
+            "positive": 20869,
             "negative": 467
         },
         "dlc": {
@@ -20829,32 +20829,32 @@ var extrasData =
     "7c27ea8d-ad3c-4a61-888b-6fe8519a0e2a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2213,
-            "positive": 1924,
+            "total": 2215,
+            "positive": 1926,
             "negative": 289
         }
     },
     "08c87060-3364-442b-84ba-512210c4b9a3": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 907,
-            "positive": 896,
+            "total": 917,
+            "positive": 906,
             "negative": 11
         }
     },
     "22575e2e-e226-4dab-86c5-45c6f35e1abb": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3009,
-            "positive": 2661,
+            "total": 3010,
+            "positive": 2662,
             "negative": 348
         }
     },
     "348f99c2-7397-42c5-8788-45a82feea1b5": {
         "reviews": {
             "description": "Very Positive",
-            "total": 428,
-            "positive": 365,
+            "total": 429,
+            "positive": 366,
             "negative": 63
         },
         "dlc": {
@@ -20899,9 +20899,9 @@ var extrasData =
     "6bc41790-c17f-416a-b1d8-2422f76c303c": {
         "reviews": {
             "description": "Very Positive",
-            "total": 47647,
-            "positive": 44989,
-            "negative": 2658
+            "total": 47712,
+            "positive": 45045,
+            "negative": 2667
         },
         "dlc": {
             "description": "Nine Sols Soundtrack\n\nNine Sols Digital Art Book",
@@ -20937,17 +20937,17 @@ var extrasData =
     "d3dc267b-9117-44b8-93e6-d2aa8edd956f": {
         "reviews": {
             "description": "Mixed",
-            "total": 2102,
-            "positive": 1319,
+            "total": 2104,
+            "positive": 1321,
             "negative": 783
         }
     },
     "477cb789-73c7-4935-a5d4-209fa4055877": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2833,
-            "positive": 2609,
-            "negative": 224
+            "total": 2839,
+            "positive": 2616,
+            "negative": 223
         },
         "dlc": {
             "description": "NINJA GAIDEN: Ragebound (Original Game Soundtrack)",
@@ -21029,25 +21029,25 @@ var extrasData =
     "629e1cf8-eb2e-482e-a933-2a45a1ba4306": {
         "reviews": {
             "description": "Very Positive",
-            "total": 51103,
-            "positive": 44606,
-            "negative": 6497
+            "total": 51116,
+            "positive": 44613,
+            "negative": 6503
         }
     },
     "ceeb091a-405b-40b0-a436-3337d90859a2": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 39427,
-            "positive": 31069,
-            "negative": 8358
+            "total": 39443,
+            "positive": 31077,
+            "negative": 8366
         }
     },
     "3ac6028f-ba9c-46de-89b1-5f69494d6295": {
         "reviews": {
             "description": "Very Positive",
-            "total": 558,
-            "positive": 491,
-            "negative": 67
+            "total": 560,
+            "positive": 494,
+            "negative": 66
         },
         "dlc": {
             "description": "Nitro Kid: Complete Soundtrack",
@@ -21129,9 +21129,9 @@ var extrasData =
     "0c10c492-c431-41fb-9fbf-89526130b3f4": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 90300,
-            "positive": 85898,
-            "negative": 4402
+            "total": 90345,
+            "positive": 85942,
+            "negative": 4403
         },
         "dlc": {
             "description": "Noita Official Soundtrack",
@@ -21205,8 +21205,8 @@ var extrasData =
     "b9e2218a-da8d-406a-98da-9acd6987aa41": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1908,
-            "positive": 1876,
+            "total": 1916,
+            "positive": 1884,
             "negative": 32
         }
     },
@@ -21283,8 +21283,8 @@ var extrasData =
     "560f90ca-7cc0-421e-8082-41cd3e178827": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 20036,
-            "positive": 19225,
+            "total": 20046,
+            "positive": 19235,
             "negative": 811
         },
         "dlc": {
@@ -21329,9 +21329,9 @@ var extrasData =
     "a088700a-9de9-4e92-9ecd-b2ecb9df66c9": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1834,
+            "total": 1835,
             "positive": 1640,
-            "negative": 194
+            "negative": 195
         },
         "dlc": {
             "description": "Nyaruru Soundtrack",
@@ -21459,8 +21459,8 @@ var extrasData =
     "247f746b-b7e9-49c6-a430-98f78fce2876": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3699,
-            "positive": 3158,
+            "total": 3700,
+            "positive": 3159,
             "negative": 541
         },
         "dlc": {
@@ -21505,9 +21505,9 @@ var extrasData =
     "7a0e50f2-ca95-4c86-bdfe-cf93abbde11f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 133,
+            "total": 134,
             "positive": 128,
-            "negative": 5
+            "negative": 6
         },
         "dlc": {
             "description": "Oeuvre (Oeuf Soundtrack) ",
@@ -21583,8 +21583,8 @@ var extrasData =
     "6cd5fb52-b137-448f-9203-ed74cd524e9e": {
         "reviews": {
             "description": "Very Positive",
-            "total": 976,
-            "positive": 900,
+            "total": 977,
+            "positive": 901,
             "negative": 76
         },
         "dlc": {
@@ -21675,16 +21675,16 @@ var extrasData =
     "00ba2cbf-b243-4444-8958-f665c98972b6": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1735,
+            "total": 1734,
             "positive": 1688,
-            "negative": 47
+            "negative": 46
         }
     },
     "a19ce969-d5d9-4498-ab56-7f310b472c09": {
         "reviews": {
             "description": "Very Positive",
-            "total": 592,
-            "positive": 483,
+            "total": 593,
+            "positive": 484,
             "negative": 109
         }
     },
@@ -21699,8 +21699,8 @@ var extrasData =
     "dbef7e77-3a6e-49a6-9bd9-dd8221c57b94": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1715,
-            "positive": 1559,
+            "total": 1719,
+            "positive": 1563,
             "negative": 156
         },
         "dlc": {
@@ -21737,8 +21737,8 @@ var extrasData =
     "abca1d86-9702-4ff6-aa44-8a2e0cfa5cc2": {
         "reviews": {
             "description": "Very Positive",
-            "total": 220,
-            "positive": 180,
+            "total": 221,
+            "positive": 181,
             "negative": 40
         },
         "dlc": {
@@ -21783,16 +21783,16 @@ var extrasData =
     "c835878a-f73e-4049-9eb2-7653c5525767": {
         "reviews": {
             "description": "Mixed",
-            "total": 1137,
-            "positive": 788,
+            "total": 1140,
+            "positive": 791,
             "negative": 349
         }
     },
     "d1ffc786-4077-4deb-9a3f-a7ef8a119165": {
         "reviews": {
             "description": "Very Positive",
-            "total": 172,
-            "positive": 140,
+            "total": 173,
+            "positive": 141,
             "negative": 32
         },
         "dlc": {
@@ -21837,8 +21837,8 @@ var extrasData =
     "742a51d5-e5f1-4d80-84fb-08bd0ea13a32": {
         "reviews": {
             "description": "Very Positive",
-            "total": 7685,
-            "positive": 7169,
+            "total": 7687,
+            "positive": 7171,
             "negative": 516
         },
         "dlc": {
@@ -21921,9 +21921,9 @@ var extrasData =
     "c0d6be9e-5ba0-4cd8-b35c-ab9bbdd6baa9": {
         "reviews": {
             "description": "Very Positive",
-            "total": 972,
-            "positive": 863,
-            "negative": 109
+            "total": 971,
+            "positive": 861,
+            "negative": 110
         }
     },
     "80cc7d3f-e902-4775-ad9c-456182e0f969": {
@@ -21983,17 +21983,17 @@ var extrasData =
     "5ab3d9ae-a1e6-4606-b6a7-207b9c304ee7": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1663,
-            "positive": 1637,
+            "total": 1666,
+            "positive": 1640,
             "negative": 26
         }
     },
     "1f710a58-25f6-4f40-aab1-efa9c88874c5": {
         "reviews": {
             "description": "Very Positive",
-            "total": 73027,
-            "positive": 69371,
-            "negative": 3656
+            "total": 73075,
+            "positive": 69415,
+            "negative": 3660
         },
         "dlc": {
             "description": "Ori and the Blind Forest (Original Soundtrack)\n\nOri and the Blind Forest (Additional Soundtrack)",
@@ -22029,9 +22029,9 @@ var extrasData =
     "2330b737-ee21-4c36-a282-e3730553d457": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 155356,
-            "positive": 149678,
-            "negative": 5678
+            "total": 155466,
+            "positive": 149783,
+            "negative": 5683
         },
         "dlc": {
             "description": "Ori and the Will of the Wisps Soundtrack",
@@ -22067,8 +22067,8 @@ var extrasData =
     "f0cd2fd5-dee7-47d2-9fe2-cddc5ec77138": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4045,
-            "positive": 3751,
+            "total": 4048,
+            "positive": 3754,
             "negative": 294
         },
         "dlc": {
@@ -22151,9 +22151,9 @@ var extrasData =
     "dbb075b3-a4cf-46ca-ae81-db8a8fee0a20": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 142926,
-            "positive": 137838,
-            "negative": 5088
+            "total": 143145,
+            "positive": 138049,
+            "negative": 5096
         },
         "dlc": {
             "description": "Outlast: Whistleblower DLC",
@@ -22189,9 +22189,9 @@ var extrasData =
     "ea50306a-12d2-4654-889d-b37ea20407bc": {
         "reviews": {
             "description": "Very Positive",
-            "total": 66079,
-            "positive": 59973,
-            "negative": 6106
+            "total": 66155,
+            "positive": 60039,
+            "negative": 6116
         }
     },
     "9ef9628e-6f00-43e1-9ade-ea6b831776db": {
@@ -22205,9 +22205,9 @@ var extrasData =
     "cb546dc4-30ca-46fe-bcdb-d648df1e8462": {
         "reviews": {
             "description": "Very Positive",
-            "total": 16939,
-            "positive": 15175,
-            "negative": 1764
+            "total": 16973,
+            "positive": 15203,
+            "negative": 1770
         },
         "dlc": {
             "description": "Overcooked - The Lost Morsel",
@@ -22243,9 +22243,9 @@ var extrasData =
     "535d2f2f-ed84-4d60-92e6-1059440eee17": {
         "reviews": {
             "description": "Very Positive",
-            "total": 85904,
-            "positive": 77636,
-            "negative": 8268
+            "total": 86028,
+            "positive": 77738,
+            "negative": 8290
         },
         "dlc": {
             "description": "Overcooked! 2 - Season Pass\n\nOvercooked! 2 - Night of the Hangry Horde\n\nOvercooked! 2 - Carnival of Chaos\n\nOvercooked! 2 - Campfire Cook Off\n\nOvercooked! 2 - Surf 'n' Turf\n\nOvercooked! 2 - Too Many Cooks Pack",
@@ -22281,8 +22281,8 @@ var extrasData =
     "bafc13bb-3ff4-44ec-b31d-fbb1bab2df25": {
         "reviews": {
             "description": "Positive",
-            "total": 16,
-            "positive": 16,
+            "total": 17,
+            "positive": 17,
             "negative": 0
         }
     },
@@ -22419,17 +22419,17 @@ var extrasData =
     "3f305891-7f81-43be-8aa4-a23bfa646cec": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 2492,
+            "total": 2494,
             "positive": 1753,
-            "negative": 739
+            "negative": 741
         }
     },
     "69c28740-3189-4de7-8c5b-cf805f12ac22": {
         "reviews": {
             "description": "Very Positive",
-            "total": 42929,
-            "positive": 36896,
-            "negative": 6033
+            "total": 42939,
+            "positive": 36902,
+            "negative": 6037
         }
     },
     "06dafbb9-81a3-4621-b1a6-4ea40e95ad6f": {
@@ -22443,9 +22443,9 @@ var extrasData =
     "841a87d2-da4f-436b-ada8-1d4ba520ef97": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 32967,
-            "positive": 31626,
-            "negative": 1341
+            "total": 32981,
+            "positive": 31638,
+            "negative": 1343
         },
         "dlc": {
             "description": "Paint the Town Red VR\n\nPaint the Town Red Soundtrack",
@@ -22741,9 +22741,9 @@ var extrasData =
     "557c467d-243c-4179-9fc9-6256f3cc071a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 677187,
-            "positive": 605421,
-            "negative": 71766
+            "total": 677397,
+            "positive": 605599,
+            "negative": 71798
         },
         "dlc": {
             "description": "PAYDAY 2: Under the Hammer Heist\nPAYDAY 2: Espionage Weapon Pack\nPAYDAY 2: Jacket Character Pack\nPAYDAY 2: Crude Awakening Heist\nPAYDAY 2: Chinatown Music Pack\nPAYDAY 2: McShay Weapon Pack 4\nPAYDAY 2: Lawless Tailor Pack\nPAYDAY 2: Hostile Takeover Heist\nPAYDAY 2: McShay Weapon Pack 3\nPAYDAY 2: McShay Mod Pack\nPAYDAY 2: Street Smart Tailor Pack\nPAYDAY 2: Lost in Transit Heist\nPAYDAY 2: McShay Weapon Pack 2\nPAYDAY 2: High Octane Tailor Pack\nPAYDAY 2: Tijuana Music Pack\nPAYDAY 2: Midland Ranch Heist\nPAYDAY 2: McShay Weapon Pack\nPAYDAY 2: Southbound Tailor Pack\nPAYDAY 2: Mountain Master Heist\nPAYDAY 2: Golden Dagger Tailor Pack\nPAYDAY 2: Jiu Feng Smuggler Pack 4\nPAYDAY 2: Winter Ghosts Tailor Pack\nPAYDAY 2: Black Cat Heist\nPAYDAY 2: Mega City Tailor Pack\nPAYDAY 2: Jiu Feng Smuggler Pack 3\nPAYDAY 2: The Ukrainian Prisoner Heist\nPAYDAY 2: Guardians Tailor Pack\nPAYDAY 2: Jiu Feng Smuggler Pack 2\nPAYDAY 2: Dragon Pack\nPAYDAY 2: Jiu Feng Smuggler Pack\nPAYDAY 2: Buluc's Mansion Heist\nPAYDAY 2: Tailor Pack 3\nPAYDAY 2: Weapon Color Pack 3\nPAYDAY 2: Gunslinger Weapon Pack\nPAYDAY 2: Breakfast in Tijuana Heist\nPAYDAY 2: Weapon Color Pack 2\nPAYDAY 2: Fugitive Weapon Pack\nPAYDAY 2: San Mart\u00edn Bank Heist\nPAYDAY 2: Federales Weapon Pack\nPAYDAY 2: Tailor Pack 2\nPAYDAY 2: Weapon Color Pack 1\nPAYDAY 2: Border Crossing Heist\nPAYDAY 2: Cartel Optics Mod Pack\nPAYDAY 2: h3h3 Character Pack\nPAYDAY 2: Tailor Pack 1\nPAYDAY 2: Gage Russian Weapon Pack\nPAYDAY 2: Scarface Heist\nPAYDAY 2: Gage Spec Ops Pack\nPAYDAY 2: The Biker Heist\nPAYDAY 2: Biker Character Pack\nPAYDAY 2: Sydney Character Pack\nPAYDAY 2: Wolf Pack\nPAYDAY 2: The Goat Simulator Heist\nPAYDAY 2: Gage Chivalry Pack\nPAYDAY 2: Yakuza Character Pack\nPAYDAY 2: Gage Ninja Pack\nPAYDAY 2: Sokol Character Pack\nPAYDAY 2: The Golden Grin Casino Heist\nPAYDAY 2: The Alesso Heist\nPAYDAY 2: The Butcher's Western Pack\nPAYDAY 2: The Butcher's BBQ Pack\nPAYDAY 2: The Butcher's AK/CAR Mod Pack\nPAYDAY 2: The OVERKILL Pack\nPAYDAY 2: Dragan Character Pack\nPAYDAY 2: The Bomb Heists\nPAYDAY 2: Clover Character Pack\nPAYDAY 2: The Diamond Heist\nPAYDAY 2: Gage Historical Pack\nPAYDAY 2: Hotline Miami\nPAYDAY 2: Gage Assault Pack\nPAYDAY 2: Gage Shotgun Pack\nPAYDAY 2: The Big Bank Heist\nPAYDAY 2: Gage Sniper Pack\nPAYDAY 2: Gage Mod Courier\nPAYDAY 2: Gage Weapon Pack #02\nPAYDAY 2: Gage Weapon Pack #01\nPAYDAY 2: Armored Transport\nPAYDAY 2 VR",
@@ -22779,9 +22779,9 @@ var extrasData =
     "d5eb5c07-2a2e-4312-ae4b-d2c393400d06": {
         "reviews": {
             "description": "Very Positive",
-            "total": 41151,
-            "positive": 38402,
-            "negative": 2749
+            "total": 41162,
+            "positive": 38410,
+            "negative": 2752
         },
         "dlc": {
             "description": "PAYDAY\u2122 The Heist: Wolfpack DLC\n\nPAYDAY: The Heist Soundtrack",
@@ -22817,9 +22817,9 @@ var extrasData =
     "5665cd78-b3e5-4627-9d92-214c2d317e47": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2470,
-            "positive": 2309,
-            "negative": 161
+            "total": 2468,
+            "positive": 2308,
+            "negative": 160
         },
         "dlc": {
             "description": "Peace, Death! - Soundtrack\n\nPeace, Death! Hand of F",
@@ -22855,16 +22855,16 @@ var extrasData =
     "2122531e-7f5a-4c96-a329-28c3f12aa94d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 397112,
-            "positive": 375342,
-            "negative": 21770
+            "total": 397798,
+            "positive": 375984,
+            "negative": 21814
         }
     },
     "511d2ddd-c6b1-48ec-9ec2-f5597b3f131c": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 3861,
-            "positive": 3758,
+            "total": 3867,
+            "positive": 3764,
             "negative": 103
         },
         "dlc": {
@@ -22901,24 +22901,24 @@ var extrasData =
     "fc2a85fc-690c-4e44-8c07-3e60137b8a58": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 15075,
-            "positive": 14707,
-            "negative": 368
+            "total": 15095,
+            "positive": 14726,
+            "negative": 369
         }
     },
     "02efdfd7-887f-45d2-bf7b-c8bc5698dfb0": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 3556,
-            "positive": 3437,
+            "total": 3559,
+            "positive": 3440,
             "negative": 119
         }
     },
     "169145ac-065e-4499-8aa5-b793337a9a16": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1324,
-            "positive": 1137,
+            "total": 1326,
+            "positive": 1139,
             "negative": 187
         },
         "dlc": {
@@ -22971,17 +22971,17 @@ var extrasData =
     "b2ca529b-1661-4bf7-849e-f95efe3859fd": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4844,
-            "positive": 4262,
+            "total": 4847,
+            "positive": 4265,
             "negative": 582
         }
     },
     "a4525844-9b42-4b2b-ba36-4888ef14974c": {
         "reviews": {
             "description": "Very Positive",
-            "total": 18614,
-            "positive": 16065,
-            "negative": 2549
+            "total": 18630,
+            "positive": 16073,
+            "negative": 2557
         },
         "dlc": {
             "description": "Persona\u00ae 5 Strikers - All-Out Attack Pack\n\nPersona\u00ae 5 Strikers - Legacy BGM Pack",
@@ -23033,16 +23033,16 @@ var extrasData =
     "a43b5ec1-bc33-4130-ba6e-0d3141d22d14": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1699,
-            "positive": 1523,
+            "total": 1700,
+            "positive": 1524,
             "negative": 176
         }
     },
     "7dcb3557-802b-4531-89a8-763bdc9b3fad": {
         "reviews": {
             "description": "Very Positive",
-            "total": 267,
-            "positive": 257,
+            "total": 268,
+            "positive": 258,
             "negative": 10
         },
         "dlc": {
@@ -23087,8 +23087,8 @@ var extrasData =
     "cbbbc23d-c2b9-4e91-99f2-0ac449eb32cb": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 4829,
-            "positive": 4775,
+            "total": 4831,
+            "positive": 4777,
             "negative": 54
         },
         "dlc": {
@@ -23125,8 +23125,8 @@ var extrasData =
     "a5df6091-89d8-404a-bba1-10e93550c292": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1521,
-            "positive": 1473,
+            "total": 1523,
+            "positive": 1475,
             "negative": 48
         }
     },
@@ -23241,9 +23241,9 @@ var extrasData =
     "50d89c40-3346-4ec2-a83e-6417c8630b72": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 73613,
-            "positive": 72349,
-            "negative": 1264
+            "total": 73645,
+            "positive": 72380,
+            "negative": 1265
         },
         "dlc": {
             "description": "Pizza Tower Soundtrack",
@@ -23317,9 +23317,9 @@ var extrasData =
     "34a1c10a-a086-47b2-ac7f-994808188a63": {
         "reviews": {
             "description": "Very Positive",
-            "total": 28600,
-            "positive": 27022,
-            "negative": 1578
+            "total": 28632,
+            "positive": 27053,
+            "negative": 1579
         }
     },
     "e504a6d1-d146-46e4-9b5f-fe94e56a3916": {
@@ -23333,8 +23333,8 @@ var extrasData =
     "24168f3e-8197-4167-a463-f73fec4590cb": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 724,
-            "positive": 716,
+            "total": 726,
+            "positive": 718,
             "negative": 8
         },
         "dlc": {
@@ -23379,8 +23379,8 @@ var extrasData =
     "963fb20d-8282-45aa-9e2c-e5bd7a1fedef": {
         "reviews": {
             "description": "Very Positive",
-            "total": 276,
-            "positive": 244,
+            "total": 277,
+            "positive": 245,
             "negative": 32
         }
     },
@@ -23411,9 +23411,9 @@ var extrasData =
     "aa2711fd-7d14-45b1-9db9-838c5d855272": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6511,
-            "positive": 5421,
-            "negative": 1090
+            "total": 6514,
+            "positive": 5425,
+            "negative": 1089
         }
     },
     "642ad5b1-8ce1-4627-b1ff-0e8e5e1f5410": {
@@ -23435,8 +23435,8 @@ var extrasData =
     "5866fb09-4b5e-41cf-88b6-ac53e0628b7f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 9848,
-            "positive": 8341,
+            "total": 9851,
+            "positive": 8344,
             "negative": 1507
         },
         "dlc": {
@@ -23535,9 +23535,9 @@ var extrasData =
     "35d705c9-5dc5-4857-a35e-998da34bd760": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 202108,
-            "positive": 199134,
-            "negative": 2974
+            "total": 202323,
+            "positive": 199346,
+            "negative": 2977
         },
         "dlc": {
             "description": "Portal Soundtrack\n\nPortal with RTX",
@@ -23573,17 +23573,17 @@ var extrasData =
     "dfd173bf-2875-4f43-8f31-7bf893900023": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 12559,
-            "positive": 12152,
-            "negative": 407
+            "total": 12569,
+            "positive": 12161,
+            "negative": 408
         }
     },
     "58bba60a-6d41-43d8-ba3e-58bd25de62d4": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 140852,
-            "positive": 136562,
-            "negative": 4290
+            "total": 141020,
+            "positive": 136728,
+            "negative": 4292
         },
         "dlc": {
             "description": "POSTAL 2: Paradise Lost\n\nPOSTAL 2 - Official Soundtrack",
@@ -23619,8 +23619,8 @@ var extrasData =
     "109aefc8-6dfe-4b57-aea2-65e8ab33849f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 8487,
-            "positive": 7828,
+            "total": 8489,
+            "positive": 7830,
             "negative": 659
         },
         "dlc": {
@@ -23657,17 +23657,17 @@ var extrasData =
     "36a16992-03e3-466c-a29c-344fc96d0c41": {
         "reviews": {
             "description": "Very Positive",
-            "total": 972,
-            "positive": 859,
+            "total": 973,
+            "positive": 860,
             "negative": 113
         }
     },
     "3e705a97-7fa6-4d97-801d-a199c4e80f99": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 61829,
-            "positive": 59763,
-            "negative": 2066
+            "total": 62060,
+            "positive": 59983,
+            "negative": 2077
         },
         "dlc": {
             "description": "PRAGMATA: Mega Man Pack\n\nPRAGMATA: Shelter Variety Pack\n\nPRAGMATA Original Soundtrack",
@@ -23773,9 +23773,9 @@ var extrasData =
     "97fcd97e-70ce-4a39-927d-d050e181acbd": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6296,
-            "positive": 5475,
-            "negative": 821
+            "total": 6302,
+            "positive": 5480,
+            "negative": 822
         },
         "dlc": {
             "description": "Project Warlock - Soundtrack",
@@ -23865,9 +23865,9 @@ var extrasData =
     "6981b2c6-209c-457f-9733-8cec6f9891ba": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 19676,
-            "positive": 19033,
-            "negative": 643
+            "total": 19703,
+            "positive": 19058,
+            "negative": 645
         },
         "dlc": {
             "description": "Pseudoregalia Original Soundtrack",
@@ -23919,9 +23919,9 @@ var extrasData =
     "fa852e1e-59d3-4dd8-bea1-72bc3c572ebe": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 1000,
+            "total": 998,
             "positive": 749,
-            "negative": 251
+            "negative": 249
         }
     },
     "446ad264-b5cb-4f8a-bfa6-34a30685bf37": {
@@ -24057,16 +24057,16 @@ var extrasData =
     "6078595e-f017-49bf-b962-d289a5e38001": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2937,
-            "positive": 2421,
+            "total": 2944,
+            "positive": 2428,
             "negative": 516
         }
     },
     "1a2417bd-edcf-408d-a4a7-8968c80d5d64": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5584,
-            "positive": 4728,
+            "total": 5585,
+            "positive": 4729,
             "negative": 856
         }
     },
@@ -24119,8 +24119,8 @@ var extrasData =
     "4f5f309e-3875-461d-b883-a710046e5581": {
         "reviews": {
             "description": "Very Positive",
-            "total": 466,
-            "positive": 387,
+            "total": 465,
+            "positive": 386,
             "negative": 79
         },
         "dlc": {
@@ -24165,8 +24165,8 @@ var extrasData =
     "480c39b3-97f4-4dc6-8571-902b42496ec2": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 4169,
-            "positive": 3994,
+            "total": 4173,
+            "positive": 3998,
             "negative": 175
         }
     },
@@ -24249,8 +24249,8 @@ var extrasData =
     "a65afd14-3063-43af-bdc8-68040442331d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 185,
-            "positive": 176,
+            "total": 187,
+            "positive": 178,
             "negative": 9
         }
     },
@@ -24265,9 +24265,9 @@ var extrasData =
     "f10ddec9-49cc-43d2-8149-3e960eb7acd4": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 11975,
-            "positive": 11612,
-            "negative": 363
+            "total": 11991,
+            "positive": 11625,
+            "negative": 366
         },
         "dlc": {
             "description": "Rabbit and Steel Soundtrack\n\nRabbit and Steel Extra Mode Soundtrack",
@@ -24311,8 +24311,8 @@ var extrasData =
     "f349949e-5606-48c8-b9a0-12a78d9ed71f": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 12308,
-            "positive": 11716,
+            "total": 12309,
+            "positive": 11717,
             "negative": 592
         },
         "dlc": {
@@ -24487,8 +24487,8 @@ var extrasData =
     "2ef84e31-28e2-4b2e-8c97-e4a613d3389a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 419,
-            "positive": 363,
+            "total": 420,
+            "positive": 364,
             "negative": 56
         },
         "dlc": {
@@ -24525,8 +24525,8 @@ var extrasData =
     "f52f156d-4ca1-41ba-b256-a028da59d58c": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 30,
-            "positive": 21,
+            "total": 31,
+            "positive": 22,
             "negative": 9
         },
         "dlc": {
@@ -24571,9 +24571,9 @@ var extrasData =
     "71e93a1b-1e24-484c-8aaa-1685908ea0b4": {
         "reviews": {
             "description": "Very Positive",
-            "total": 59676,
-            "positive": 55823,
-            "negative": 3853
+            "total": 59768,
+            "positive": 55907,
+            "negative": 3861
         },
         "dlc": {
             "description": "Rain World: The Watcher\n\nRain World: Downpour\n\nRain World - Soundtrack\n\nRain World: Downpour - Soundtrack\n\nRain World: The Watcher - Soundtrack\n\nRain World Soundtrack - Alphas, Gems, and Junk\n\nRain World Soundtrack - Ambients and Instrumentals\n\nRain World Soundtrack - Songs and Rhythms",
@@ -24663,9 +24663,9 @@ var extrasData =
     "bfbc4b13-2a5a-45ca-a99a-8f6b425d5129": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 2485,
+            "total": 2484,
             "positive": 1901,
-            "negative": 584
+            "negative": 583
         },
         "dlc": {
             "description": "Raw Data - OST",
@@ -24717,9 +24717,9 @@ var extrasData =
     "ed24952c-ab02-4adb-8305-fdf54e0166de": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 356373,
-            "positive": 282580,
-            "negative": 73793
+            "total": 356813,
+            "positive": 282997,
+            "negative": 73816
         },
         "dlc": {
             "description": "Ready or Not: The Fifth Gate\n\nReady or Not: Boiling Point\n\nReady or Not: Dark Waters\n\nReady or Not: Home Invasion\n\nReady or Not: Official Soundtrack\n\nReady or Not: Aftermath Set",
@@ -24755,9 +24755,9 @@ var extrasData =
     "9357297c-ae7d-4997-9472-a205bd602732": {
         "reviews": {
             "description": "Very Positive",
-            "total": 7761,
-            "positive": 6371,
-            "negative": 1390
+            "total": 7767,
+            "positive": 6376,
+            "negative": 1391
         },
         "dlc": {
             "description": "Rebel Inc: Escalation - Dollars & Disasters\n\nRebel Inc: Escalation - Sand & Secrets\n\nRebel Inc: Escalation - Soundtrack",
@@ -24831,8 +24831,8 @@ var extrasData =
     "51741d94-2d19-4738-8a1f-887e0bd0e9fa": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1568,
-            "positive": 1305,
+            "total": 1569,
+            "positive": 1306,
             "negative": 263
         },
         "dlc": {
@@ -24953,9 +24953,9 @@ var extrasData =
     "29fa4641-6af7-4758-83b2-0cfadb34e344": {
         "reviews": {
             "description": "Very Positive",
-            "total": 58143,
-            "positive": 48953,
-            "negative": 9190
+            "total": 58184,
+            "positive": 48990,
+            "negative": 9194
         },
         "dlc": {
             "description": "Remnant: From the Ashes - Swamps of Corsus\n\nRemnant: From the Ashes - Subject 2923",
@@ -25029,17 +25029,17 @@ var extrasData =
     "01206a9d-7c9d-4b43-ab2d-ccf1822b7b17": {
         "reviews": {
             "description": "Very Positive",
-            "total": 37892,
-            "positive": 34977,
-            "negative": 2915
+            "total": 37930,
+            "positive": 35012,
+            "negative": 2918
         }
     },
     "3b3472f0-374a-495e-a175-ebee3de910a7": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 20599,
-            "positive": 16452,
-            "negative": 4147
+            "total": 20628,
+            "positive": 16474,
+            "negative": 4154
         },
         "dlc": {
             "description": "Resident Evil 0 Costume Pack 1\n\nResident Evil 0 Costume Pack 2\n\nResident Evil 0 Costume Pack 3\n\nResident Evil 0 Costume Pack 4\n\nResident Evil 0 Fan Design T-shirt Pack\n\nResident Evil 0 \"Shadow of Fear\" Rebecca T-shirt\n\nt-\u30b7\u30e3\u30c4\u3000\u300eGEO\u300f\u30b3\u30e9\u30dc\n\nt-\u30b7\u30e3\u30c4\u3000\u300eWonderGOO\u300f\u30b3\u30e9\u30dc\n\nt-\u30b7\u30e3\u30c4\u3000\u300eJoshin\u300f\u30b3\u30e9\u30dc\n\nt-\u30b7\u30e3\u30c4\u3000\u300e\u9031\u520a\u5c11\u5e74\u30c1\u30e3\u30f3\u30d4\u30aa\u30f3\u300f\u30b3\u30e9\u30dc",
@@ -25075,9 +25075,9 @@ var extrasData =
     "2282102c-cca7-46bd-b3b3-07c850bda822": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 231826,
-            "positive": 224922,
-            "negative": 6904
+            "total": 232136,
+            "positive": 225224,
+            "negative": 6912
         },
         "dlc": {
             "description": "Resident Evil 2 - Leon Costume: Arklay Sheriff\n\nResident Evil 2 - Leon Costume: Noir\n\nResident Evil 2 - Leon Costume: 98'\n\nResident Evil 2 - Claire Costume: Military\n\nResident Evil 2 - Claire Costume: Noir\n\nResident Evil 2 - Claire Costume: Elza Walker\n\nResident Evil 2 - Claire Costume: 98'\n\nResident Evil 2 - Deluxe Weapon: Samurai Edge - Chris Model\n\nResident Evil 2 - Deluxe Weapon: Samurai Edge - Jill Model\n\nResident Evil 2 - Deluxe Weapon: Samurai Edge - Albert Model\n\nResident Evil 2 - Original Ver. Soundtrack Swap\n\nResident Evil 2 - All In-game Rewards Unlocked\n\nResident Evil 2 Original Soundtrack",
@@ -25113,9 +25113,9 @@ var extrasData =
     "970ecb86-18be-45c2-85be-15bdc7cfc358": {
         "reviews": {
             "description": "Very Positive",
-            "total": 130361,
-            "positive": 108931,
-            "negative": 21430
+            "total": 130513,
+            "positive": 109059,
+            "negative": 21454
         },
         "dlc": {
             "description": "RESIDENT EVIL 3 - Classic Costume Pack\n\nResident Evil 3 Special Soundtrack\n\nResident Evil 3 - All In-game Rewards Unlock\n\nResident Evil Resistance - Male Survivor Costume: Leon S. Kennedy\n\nResident Evil Resistance - Female Survivor Costume: Claire Redfield",
@@ -25151,9 +25151,9 @@ var extrasData =
     "adad0535-2c3a-413f-a2b3-fb67f0ad7728": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 293543,
-            "positive": 285896,
-            "negative": 7647
+            "total": 294164,
+            "positive": 286505,
+            "negative": 7659
         },
         "dlc": {
             "description": "Resident Evil 4 - Separate Ways\nResident Evil 4 Original Soundtrack\nResident Evil 4 - The Mercenaries\nResident Evil 4 Treasure Map: Expansion\nResident Evil 4 Leon & Ashley Costumes: 'Casual'\nResident Evil 4 Leon & Ashley Costumes: 'Romantic'\nResident Evil 4 Leon Costume & Filter: 'Hero'\nResident Evil 4 Leon Costume & Filter: 'Villain'\nResident Evil 4 'Original Ver.' Soundtrack Swap\nResident Evil 4 Deluxe Weapon: 'Sentinel Nine'\nResident Evil 4 Deluxe Weapon: 'Skull Shaker'\nResident Evil 4 Leon Accessory: 'Sunglasses (Sporty)'\nResident Evil 4 Weapon Exclusive Upgrade Ticket x1 (A)\nResident Evil 4 Weapon Exclusive Upgrade Ticket x1 (B)\nResident Evil 4 Weapon Exclusive Upgrade Ticket x1 (C)\nResident Evil 4 Weapon Exclusive Upgrade Ticket x1 (D)\nResident Evil 4 Weapon Exclusive Upgrade Ticket x1 (E)\nResident Evil 4 Weapon Exclusive Upgrade Ticket x1 (F)\nResident Evil 4 Weapon Exclusive Upgrade Ticket x3 (A)\nResident Evil 4 Weapon Exclusive Upgrade Ticket x3 (B)\nResident Evil 4 Weapon Exclusive Upgrade Ticket x3 (C)\nResident Evil 4 Weapon Exclusive Upgrade Ticket x3 (D)\nResident Evil 4 Weapon Exclusive Upgrade Ticket x5 (A)\nResident Evil 4 Attach\u00e9 Case: 'Gold'\nResident Evil 4 Attach\u00e9 Case: 'Classic'\nResident Evil 4 Charm: 'Handgun Ammo'\nResident Evil 4 Charm: 'Green Herb'",
@@ -25189,17 +25189,17 @@ var extrasData =
     "3aa4a76f-2c49-436a-89df-20151640da8a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 100567,
-            "positive": 94798,
-            "negative": 5769
+            "total": 100652,
+            "positive": 94882,
+            "negative": 5770
         }
     },
     "5ad5712d-30c5-488f-82f2-42faace9e07a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 70496,
-            "positive": 61289,
-            "negative": 9207
+            "total": 70596,
+            "positive": 61374,
+            "negative": 9222
         },
         "dlc": {
             "description": "Resident Evil 5 - UNTOLD STORIES BUNDLE",
@@ -25235,9 +25235,9 @@ var extrasData =
     "9a457867-09f2-4fc7-9258-91359f3a74f5": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 131081,
-            "positive": 124914,
-            "negative": 6167
+            "total": 131233,
+            "positive": 125055,
+            "negative": 6178
         },
         "dlc": {
             "description": "Not A Hero\n\nEnd of Zoe\n\nResident Evil 7 - Season Pass\n\nBanned Footage Vol.1\n\nBanned Footage Vol.2\n\nResident Evil 7 biohazard Original Soundtrack",
@@ -25273,9 +25273,9 @@ var extrasData =
     "9dfff5f2-479b-48fc-aee1-a19cc28db7a5": {
         "reviews": {
             "description": "Very Positive",
-            "total": 11348,
+            "total": 11349,
             "positive": 9174,
-            "negative": 2174
+            "negative": 2175
         }
     },
     "66f5c64b-093e-4118-8b40-7096737ce90a": {
@@ -25319,9 +25319,9 @@ var extrasData =
     "208f2524-e870-4161-980d-6f81e431ab7e": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2459,
-            "positive": 1993,
-            "negative": 466
+            "total": 2461,
+            "positive": 1994,
+            "negative": 467
         },
         "dlc": {
             "description": "Revita Soundtrack",
@@ -25357,8 +25357,8 @@ var extrasData =
     "9e9d3cd1-d0e1-4ac8-8067-8c0cf596791d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 410,
-            "positive": 371,
+            "total": 411,
+            "positive": 372,
             "negative": 39
         }
     },
@@ -25381,8 +25381,8 @@ var extrasData =
     "28977539-4671-4634-8683-b5a192bf0059": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 28047,
-            "positive": 27537,
+            "total": 28060,
+            "positive": 27550,
             "negative": 510
         },
         "dlc": {
@@ -25435,9 +25435,9 @@ var extrasData =
     "fb1ef8b0-a9b0-4f4b-a0f3-843397e4c906": {
         "reviews": {
             "description": "Very Positive",
-            "total": 799,
+            "total": 800,
             "positive": 744,
-            "negative": 55
+            "negative": 56
         },
         "dlc": {
             "description": "RHYTHM SPROUT Soundtrack",
@@ -25481,17 +25481,17 @@ var extrasData =
     "81ce0fce-af1d-4ab9-bdce-2bb1c62554b7": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 2549,
-            "positive": 1913,
-            "negative": 636
+            "total": 2552,
+            "positive": 1915,
+            "negative": 637
         }
     },
     "473fc1c0-fe8b-4049-93ad-f25af100d664": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6833,
-            "positive": 6428,
-            "negative": 405
+            "total": 6863,
+            "positive": 6454,
+            "negative": 409
         },
         "dlc": {
             "description": "Rift of the NecroDancer: hololive production Music Pack 2\nRift of the NecroDancer: hololive - \"PSYCHO\" - Hakos Baelz\nRift of the NecroDancer: Mystery Skulls Music Pack\nRift of the NecroDancer: Hatsune Miku Music Pack 2\nRift of the NecroDancer: Hatsune Miku 2 - \"My One and Oni\" - Danny Baranowsky\nRift of the NecroDancer: UNDERTALE Music Pack\nRift of the NecroDancer: Hatsune Miku Music Pack\nRift of the NecroDancer: K/DA (Riot Games) Music Pack\nRift of the NecroDancer: Omega Strikers Music Pack\nRift of the NecroDancer: Omega Strikers - \"The Girl Who Glitched (Ai.Mi's Theme)\" - Garrett Williamson\nRift of the NecroDancer: Among Us - \"Sought (Seek Remix) - Danny Baranowsky\nRift of the NecroDancer: OST Volume 2 Music Pack\nRift of the NecroDancer: OST Vol. 2 - \"Ultra Creepy\" - Danny Baranowsky\nRift of the NecroDancer: Supporter Upgrade\nRift of the NecroDancer: UNDERTALE - \"Spider Dance\" - Toby Fox\nRift of the NecroDancer: Pizza Tower Music Pack\nRift of the NecroDancer: Celeste Music Pack\nRift of the NecroDancer: Monstercat Music Pack\nRift of the NecroDancer: Shovel Knight Music Pack\nRift of the NecroDancer: Friday Night Funkin' Music Pack\nRift of the NecroDancer: hololive Music Pack\nRift of the NecroDancer: Everhood Music Pack\nRift of the NecroDancer: Hatsune Miku - \"Too Real\" - Danny Baranowsky\nRift of the NecroDancer - Friday Night Funkin' - \"Dad Battle\" - Kawai Sprite\nRift of the NecroDancer: Shovel Knight - \"Main Theme\" - Jake Kaufman\nRift of the NecroDancer: VA-11 Hall-A Music Pack\nRift of the NecroDancer: VA-11 Hall-A - \"YLIAD\" - Garoad\nRift of the NecroDancer: Spin Rhythm XD - \"The Magician\" - Seejay\nRift of the NecroDancer: Everhood - \"Powers of Destruction\"\nRift of the NecroDancer: hololive - \"REFLECT\"\nRift of the NecroDancer: UNBEATABLE - \"WORN OUT TAPES [tally-ho version]\" - peak divide ft. Rachel Lake\nRift of the NecroDancer: OST - Volume 1",
@@ -25543,9 +25543,9 @@ var extrasData =
     "9f270605-375b-4f31-a3fd-6fa7d5c4cb98": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5131,
-            "positive": 4690,
-            "negative": 441
+            "total": 5136,
+            "positive": 4694,
+            "negative": 442
         },
         "dlc": {
             "description": "Ring of Pain Soundtrack",
@@ -25627,9 +25627,9 @@ var extrasData =
     "5bd04a9d-76a9-40c3-8890-3f4231372e65": {
         "reviews": {
             "description": "Very Positive",
-            "total": 159727,
-            "positive": 150445,
-            "negative": 9282
+            "total": 159878,
+            "positive": 150588,
+            "negative": 9290
         }
     },
     "6a514ba5-8c76-4eb2-8034-8d9915a56e7c": {
@@ -25673,8 +25673,8 @@ var extrasData =
     "e8e6fd4f-e3d3-4012-9645-adc0816a2bbb": {
         "reviews": {
             "description": "Very Positive",
-            "total": 29862,
-            "positive": 27780,
+            "total": 29861,
+            "positive": 27779,
             "negative": 2082
         },
         "dlc": {
@@ -25711,9 +25711,9 @@ var extrasData =
     "0ade411b-db3d-42ad-a5e8-d9748e57f062": {
         "reviews": {
             "description": "Very Positive",
-            "total": 358535,
-            "positive": 336533,
-            "negative": 22002
+            "total": 358653,
+            "positive": 336645,
+            "negative": 22008
         },
         "dlc": {
             "description": "Risk of Rain 2: Hallowed Concepts\n\nRisk of Rain 2: Alloyed Collective\n\nRisk of Rain 2: Seekers of the Storm\n\nRisk of Rain 2: Survivors of the Void\n\nRisk of Rain 2 Soundtrack\n\nRisk of Rain 2: Survivors of the Void - Soundtrack\n\nRisk of Rain 2: Seekers of the Storm - Soundtrack",
@@ -25749,8 +25749,8 @@ var extrasData =
     "4c5271e1-3f6b-4308-a357-278604828a62": {
         "reviews": {
             "description": "Very Positive",
-            "total": 28860,
-            "positive": 25978,
+            "total": 28862,
+            "positive": 25980,
             "negative": 2882
         },
         "dlc": {
@@ -26039,9 +26039,9 @@ var extrasData =
     "15e7e8bf-dbd9-4e72-bb3a-585fa509da32": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 24710,
-            "positive": 23546,
-            "negative": 1164
+            "total": 24722,
+            "positive": 23557,
+            "negative": 1165
         },
         "dlc": {
             "description": "Roboquest: Soundtrack\n\nRoboquest - Digital Art Book",
@@ -26078,15 +26078,15 @@ var extrasData =
         "reviews": {
             "description": "Very Positive",
             "total": 4159,
-            "positive": 3831,
-            "negative": 328
+            "positive": 3832,
+            "negative": 327
         }
     },
     "ce9ccceb-7be0-4b88-abd0-efcf391b16b2": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3765,
-            "positive": 3239,
+            "total": 3766,
+            "positive": 3240,
             "negative": 526
         },
         "dlc": {
@@ -26123,9 +26123,9 @@ var extrasData =
     "51578568-92bd-4be8-b2a0-a40c83465403": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 1791,
-            "positive": 1341,
-            "negative": 450
+            "total": 1795,
+            "positive": 1343,
+            "negative": 452
         },
         "dlc": {
             "description": "Rock of Ages III Original Soundtrack\n\nRock of Ages III Original Soundtrack (High Quality)",
@@ -26177,8 +26177,8 @@ var extrasData =
     "81d72fd5-75c3-40c9-92fa-2afa81c7dc31": {
         "reviews": {
             "description": "Very Positive",
-            "total": 303,
-            "positive": 300,
+            "total": 304,
+            "positive": 301,
             "negative": 3
         }
     },
@@ -26223,24 +26223,24 @@ var extrasData =
     "d48fe070-aaf4-46cc-8eb6-4471b110c4b9": {
         "reviews": {
             "description": "Very Positive",
-            "total": 18927,
+            "total": 18929,
             "positive": 17466,
-            "negative": 1461
+            "negative": 1463
         }
     },
     "bb1fa551-7757-49d1-a3fd-be3aa9d6fa4c": {
         "reviews": {
             "description": "Very Positive",
-            "total": 15232,
-            "positive": 13836,
+            "total": 15236,
+            "positive": 13840,
             "negative": 1396
         }
     },
     "d39bc0c4-b2c6-4af4-b811-23dd33d84b67": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4676,
-            "positive": 3913,
+            "total": 4679,
+            "positive": 3916,
             "negative": 763
         },
         "dlc": {
@@ -26277,8 +26277,8 @@ var extrasData =
     "b1e90e70-74a0-4ec3-83d1-6eae858d3729": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2302,
-            "positive": 2046,
+            "total": 2304,
+            "positive": 2048,
             "negative": 256
         }
     },
@@ -26431,8 +26431,8 @@ var extrasData =
     "7aed2d4c-b9b5-4a5a-b8cb-0d3820e28232": {
         "reviews": {
             "description": "Positive",
-            "total": 31,
-            "positive": 28,
+            "total": 30,
+            "positive": 27,
             "negative": 3
         },
         "dlc": {
@@ -26477,9 +26477,9 @@ var extrasData =
     "f0215f83-f990-4a87-901f-309d8faab396": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 5657,
-            "positive": 5379,
-            "negative": 278
+            "total": 5694,
+            "positive": 5411,
+            "negative": 283
         },
         "dlc": {
             "description": "Rubinite Soundtrack",
@@ -26515,9 +26515,9 @@ var extrasData =
     "11916b2b-09f8-4108-a276-9372acebf18c": {
         "reviews": {
             "description": "Very Positive",
-            "total": 12668,
-            "positive": 11245,
-            "negative": 1423
+            "total": 12674,
+            "positive": 11248,
+            "negative": 1426
         },
         "dlc": {
             "description": "RUINER Official Soundtrack",
@@ -26691,9 +26691,9 @@ var extrasData =
     "b5cfb737-310f-4427-8ea4-2674687a5c4a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1807,
+            "total": 1808,
             "positive": 1611,
-            "negative": 196
+            "negative": 197
         },
         "dlc": {
             "description": "Rusted Moss Artbook\n\nRusted Moss Soundtrack",
@@ -26729,9 +26729,9 @@ var extrasData =
     "138a892f-2b85-4109-a950-7d21468e8ec9": {
         "reviews": {
             "description": "Very Positive",
-            "total": 454,
+            "total": 455,
             "positive": 371,
-            "negative": 83
+            "negative": 84
         }
     },
     "819714fa-c27d-4cd7-b55e-466e97f6dd9d": {
@@ -26761,9 +26761,9 @@ var extrasData =
     "d189bd84-f8d8-49a1-ba5b-929e717b7a15": {
         "reviews": {
             "description": "Very Positive",
-            "total": 22104,
-            "positive": 19734,
-            "negative": 2370
+            "total": 22114,
+            "positive": 19743,
+            "negative": 2371
         }
     },
     "58f3a81d-31ae-44f0-9ee1-35c7fe7071db": {
@@ -26777,9 +26777,9 @@ var extrasData =
     "b87adbf6-8114-4a6d-b756-dc580ee8468d": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 46128,
-            "positive": 44854,
-            "negative": 1274
+            "total": 46161,
+            "positive": 44886,
+            "negative": 1275
         },
         "dlc": {
             "description": "SANABI: A Haunted Day\n\nSANABI Soundtrack",
@@ -26823,9 +26823,9 @@ var extrasData =
     "c5d73eca-ba3f-47a6-8bdf-02f579c81353": {
         "reviews": {
             "description": "Very Positive",
-            "total": 318,
-            "positive": 289,
-            "negative": 29
+            "total": 322,
+            "positive": 292,
+            "negative": 30
         }
     },
     "a6293afe-29f3-432a-97ff-fe8712248193": {
@@ -26931,16 +26931,16 @@ var extrasData =
     "9b367456-4a64-488c-b6df-c7c0c26ce914": {
         "reviews": {
             "description": "Very Positive",
-            "total": 183,
+            "total": 184,
             "positive": 172,
-            "negative": 11
+            "negative": 12
         }
     },
     "e0b1d8e4-33d5-418b-be9f-58d13ab1af61": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 8990,
-            "positive": 8680,
+            "total": 8991,
+            "positive": 8681,
             "negative": 310
         },
         "dlc": {
@@ -26985,8 +26985,8 @@ var extrasData =
     "3522ccc0-7f9a-46d2-a6c1-2481bddf0ee4": {
         "reviews": {
             "description": "Very Positive",
-            "total": 799,
-            "positive": 667,
+            "total": 800,
+            "positive": 668,
             "negative": 132
         }
     },
@@ -27001,8 +27001,8 @@ var extrasData =
     "3238d1e7-a0d6-4a08-9c80-c0584b02a6bd": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3321,
-            "positive": 2868,
+            "total": 3323,
+            "positive": 2870,
             "negative": 453
         },
         "dlc": {
@@ -27047,8 +27047,8 @@ var extrasData =
     "66fe501a-f832-4dc6-b02c-45f6cfdb03a1": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1417,
-            "positive": 1261,
+            "total": 1419,
+            "positive": 1263,
             "negative": 156
         }
     },
@@ -27101,17 +27101,17 @@ var extrasData =
     "25667c9b-98bb-4e42-826d-d97d3a2c74ea": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 363830,
-            "positive": 346587,
-            "negative": 17243
+            "total": 364063,
+            "positive": 346796,
+            "negative": 17267
         }
     },
     "4ab2b4e2-144e-455c-a57e-eaf85abdc0d4": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1003,
-            "positive": 963,
-            "negative": 40
+            "total": 1007,
+            "positive": 966,
+            "negative": 41
         },
         "dlc": {
             "description": "Sektori Official Soundtrack",
@@ -27147,9 +27147,9 @@ var extrasData =
     "906bf957-f917-4887-bdec-e1806abe7886": {
         "reviews": {
             "description": "Very Positive",
-            "total": 15139,
-            "positive": 14377,
-            "negative": 762
+            "total": 15170,
+            "positive": 14406,
+            "negative": 764
         }
     },
     "732d4583-5334-402e-a115-08d9f355218a": {
@@ -27171,9 +27171,9 @@ var extrasData =
     "d72f3933-9a97-402b-a8fb-61b157ed0b04": {
         "reviews": {
             "description": "Very Positive",
-            "total": 28901,
-            "positive": 25468,
-            "negative": 3433
+            "total": 28906,
+            "positive": 25472,
+            "negative": 3434
         },
         "dlc": {
             "description": "Serious Sam 3: Jewel of the Nile\n\nSerious Sam 3 Bonus Content DLC",
@@ -27209,24 +27209,24 @@ var extrasData =
     "bcef0c70-bef5-4c12-8cd9-17ba43d22d95": {
         "reviews": {
             "description": "Very Positive",
-            "total": 18054,
-            "positive": 15041,
-            "negative": 3013
+            "total": 18058,
+            "positive": 15042,
+            "negative": 3016
         }
     },
     "11e5e8e3-f092-4674-8c9d-fd7d7eb4bdb9": {
         "reviews": {
             "description": "Very Positive",
-            "total": 9192,
-            "positive": 8548,
+            "total": 9199,
+            "positive": 8555,
             "negative": 644
         }
     },
     "0e6514ab-2bce-4ff7-a1de-32c70a6f9835": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5409,
-            "positive": 4979,
+            "total": 5415,
+            "positive": 4985,
             "negative": 430
         },
         "dlc": {
@@ -27279,8 +27279,8 @@ var extrasData =
     "bff50fde-a66c-47ad-a683-98fce90d6306": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3074,
-            "positive": 2903,
+            "total": 3075,
+            "positive": 2904,
             "negative": 171
         },
         "dlc": {
@@ -27317,8 +27317,8 @@ var extrasData =
     "aa911d83-3b96-4141-b808-f6a23fa29489": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2223,
-            "positive": 2007,
+            "total": 2224,
+            "positive": 2008,
             "negative": 216
         },
         "dlc": {
@@ -27355,9 +27355,9 @@ var extrasData =
     "20322d61-5f6d-4725-9469-66df9fd455e5": {
         "reviews": {
             "description": "Very Positive",
-            "total": 967,
-            "positive": 851,
-            "negative": 116
+            "total": 971,
+            "positive": 854,
+            "negative": 117
         },
         "dlc": {
             "description": "Shadow Corridor 2 DLC - \u30ab\u30eb\u30bf\uff06\u30a2\u30d0\u30bf\u30fc\u30d1\u30c3\u30af\n\nShadow Corridor 2  DLC - \u30d2\u30b0\u30e9\u30b7\u306e\u56de\u5eca\u30fb\u8ffd\u52a0\u30ab\u30eb\u30bf\n\nShadow Corridor 2 \u96e8\u30ce\u56db\u8469 Soundtrack",
@@ -27393,24 +27393,24 @@ var extrasData =
     "835abc39-a266-411f-9f34-4ef5e3c21ba6": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1632,
-            "positive": 1527,
+            "total": 1634,
+            "positive": 1529,
             "negative": 105
         }
     },
     "7727645c-ac96-4314-93d4-fe0ef83487cc": {
         "reviews": {
             "description": "Very Positive",
-            "total": 90480,
-            "positive": 76473,
-            "negative": 14007
+            "total": 90580,
+            "positive": 76555,
+            "negative": 14025
         }
     },
     "ac0fab33-fa22-44be-adec-d3614e5192c7": {
         "reviews": {
             "description": "Very Positive",
-            "total": 26823,
-            "positive": 24647,
+            "total": 26828,
+            "positive": 24652,
             "negative": 2176
         },
         "dlc": {
@@ -27501,9 +27501,9 @@ var extrasData =
     "55e4d7f8-9951-4863-bf6e-afd859998125": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 2333,
-            "positive": 2223,
-            "negative": 110
+            "total": 2336,
+            "positive": 2225,
+            "negative": 111
         },
         "dlc": {
             "description": "Shattered Pixel Dungeon Soundtrack",
@@ -27585,8 +27585,8 @@ var extrasData =
     "29c0f245-0552-4aa5-84d8-280085ac69e1": {
         "reviews": {
             "description": "Very Positive",
-            "total": 218,
-            "positive": 182,
+            "total": 219,
+            "positive": 183,
             "negative": 36
         },
         "dlc": {
@@ -27661,8 +27661,8 @@ var extrasData =
     "e2b9863c-44ff-4c72-b69f-3cc5d9e08c03": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 1557,
-            "positive": 1227,
+            "total": 1558,
+            "positive": 1228,
             "negative": 330
         },
         "dlc": {
@@ -27875,9 +27875,9 @@ var extrasData =
     "651632fe-874a-41f6-a379-f3896feb69ef": {
         "reviews": {
             "description": "Very Positive",
-            "total": 7597,
-            "positive": 6908,
-            "negative": 689
+            "total": 7607,
+            "positive": 6916,
+            "negative": 691
         },
         "dlc": {
             "description": "Shotgun King: The Final Checkmate Soundtrack",
@@ -27921,9 +27921,9 @@ var extrasData =
     "f243c055-9657-4e64-8e64-492d27f03e1f": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 17032,
-            "positive": 16244,
-            "negative": 788
+            "total": 17033,
+            "positive": 16246,
+            "negative": 787
         },
         "dlc": {
             "description": "Shovel Knight: Treasure Trove Soundtrack Collection",
@@ -27997,9 +27997,9 @@ var extrasData =
     "53c4e85f-4e43-4d51-823e-cabe21302e88": {
         "reviews": {
             "description": "Very Positive",
-            "total": 30516,
-            "positive": 27977,
-            "negative": 2539
+            "total": 30572,
+            "positive": 28025,
+            "negative": 2547
         },
         "dlc": {
             "description": "Sifu Deluxe Cosmetic Pack\n\nThe Sound of Sifu\n\nThe Art of Sifu",
@@ -28043,9 +28043,9 @@ var extrasData =
     "0935082f-3189-4d1a-9230-d1ba41badffa": {
         "reviews": {
             "description": "Mixed",
-            "total": 698,
+            "total": 699,
             "positive": 445,
-            "negative": 253
+            "negative": 254
         }
     },
     "056e10c5-3640-4fd7-876a-a8000637e7d8": {
@@ -28067,8 +28067,8 @@ var extrasData =
     "27231b8f-889d-4b78-9286-ff0cf434d97a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 214,
-            "positive": 205,
+            "total": 215,
+            "positive": 206,
             "negative": 9
         }
     },
@@ -28121,9 +28121,9 @@ var extrasData =
     "e14c381f-b333-4792-9bb7-0439f3d34860": {
         "reviews": {
             "description": "Very Positive",
-            "total": 57935,
-            "positive": 54032,
-            "negative": 3903
+            "total": 57939,
+            "positive": 54035,
+            "negative": 3904
         },
         "dlc": {
             "description": "Skul: The Hero Slayer - Mythology Pack\n\nSkul: The Hero Slayer Soundtrack",
@@ -28197,8 +28197,8 @@ var extrasData =
     "6d74d6f6-7717-4827-aa3e-de0d2b0b9129": {
         "reviews": {
             "description": "Very Positive",
-            "total": 32555,
-            "positive": 28595,
+            "total": 32562,
+            "positive": 28602,
             "negative": 3960
         },
         "dlc": {
@@ -28243,9 +28243,9 @@ var extrasData =
     "0821c9da-3d94-4e05-9bfc-44f5f4ca8739": {
         "reviews": {
             "description": "Very Positive",
-            "total": 674,
-            "positive": 578,
-            "negative": 96
+            "total": 676,
+            "positive": 579,
+            "negative": 97
         }
     },
     "905781a9-c246-4fe0-8bde-c6eec95bb960": {
@@ -28335,17 +28335,17 @@ var extrasData =
     "ea897b12-27bd-43cd-a04e-9ae4a06b9f08": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2183,
-            "positive": 1993,
-            "negative": 190
+            "total": 2185,
+            "positive": 1992,
+            "negative": 193
         }
     },
     "bbbd8427-e108-4677-bfeb-3ea14b395c46": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 511,
-            "positive": 388,
-            "negative": 123
+            "total": 513,
+            "positive": 389,
+            "negative": 124
         },
         "dlc": {
             "description": "Slave Zero X Soundtrack\n\nSlave Zero X - PC-themed Shou skin\n\nSlave Zero X - Digital Comic and Artbook",
@@ -28381,9 +28381,9 @@ var extrasData =
     "f5002235-3248-453d-93b8-b96736bb4712": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 221259,
-            "positive": 215587,
-            "negative": 5672
+            "total": 221377,
+            "positive": 215698,
+            "negative": 5679
         },
         "dlc": {
             "description": "Slay the Spire - Soundtrack",
@@ -28419,8 +28419,8 @@ var extrasData =
     "5d413ab9-5a78-4f6b-a897-e223a48847bc": {
         "reviews": {
             "description": "Very Positive",
-            "total": 9454,
-            "positive": 8320,
+            "total": 9455,
+            "positive": 8321,
             "negative": 1134
         },
         "dlc": {
@@ -28457,8 +28457,8 @@ var extrasData =
     "648c3e5f-3f90-42f7-99bf-81f714facaed": {
         "reviews": {
             "description": "Very Positive",
-            "total": 344,
-            "positive": 290,
+            "total": 345,
+            "positive": 291,
             "negative": 54
         },
         "dlc": {
@@ -28527,8 +28527,8 @@ var extrasData =
     "2eb68ba5-37b4-447e-b015-1ffaaa64efb8": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 3361,
-            "positive": 2684,
+            "total": 3362,
+            "positive": 2685,
             "negative": 677
         }
     },
@@ -28559,8 +28559,8 @@ var extrasData =
     "8089c7b4-1638-4ed9-ad97-cc4a2f03286d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1547,
-            "positive": 1388,
+            "total": 1548,
+            "positive": 1389,
             "negative": 159
         },
         "dlc": {
@@ -28605,8 +28605,8 @@ var extrasData =
     "6391ea44-f68e-45f7-9c1d-16420a6cb0dc": {
         "reviews": {
             "description": "Very Positive",
-            "total": 849,
-            "positive": 710,
+            "total": 854,
+            "positive": 715,
             "negative": 139
         },
         "dlc": {
@@ -28689,8 +28689,8 @@ var extrasData =
     "15dad01b-d40b-4c41-a635-4025f440edc5": {
         "reviews": {
             "description": "Very Positive",
-            "total": 17954,
-            "positive": 16763,
+            "total": 17959,
+            "positive": 16768,
             "negative": 1191
         },
         "dlc": {
@@ -28723,9 +28723,9 @@ var extrasData =
     "55b8746d-0642-4d11-aca0-a9f8e7c4c6ef": {
         "reviews": {
             "description": "Very Positive",
-            "total": 29036,
-            "positive": 25901,
-            "negative": 3135
+            "total": 29064,
+            "positive": 25924,
+            "negative": 3140
         },
         "dlc": {
             "description": "SONIC ADVENTURE 2: BATTLE",
@@ -28761,17 +28761,17 @@ var extrasData =
     "15e19c86-8a9b-409a-9f21-1da650e1b94c": {
         "reviews": {
             "description": "Very Positive",
-            "total": 19134,
-            "positive": 17532,
-            "negative": 1602
+            "total": 19154,
+            "positive": 17551,
+            "negative": 1603
         }
     },
     "c7b42e5c-0519-4734-a517-0d1708cd1b47": {
         "reviews": {
             "description": "Mixed",
-            "total": 8783,
-            "positive": 5207,
-            "negative": 3576
+            "total": 8786,
+            "positive": 5208,
+            "negative": 3578
         },
         "dlc": {
             "description": "Sanic T-Shirts DLC\n\nPersona 5 Costume DLC\n\nShadow Costume DLC\n\nEpisode Shadow DLC\n\nSEGA Pack DLC\n\nSuper Sonic DLC",
@@ -28807,16 +28807,16 @@ var extrasData =
     "8f991572-ee0e-4d33-a3e7-43d8c804b7e7": {
         "reviews": {
             "description": "Mixed",
-            "total": 5700,
-            "positive": 3521,
-            "negative": 2179
+            "total": 5703,
+            "positive": 3522,
+            "negative": 2181
         }
     },
     "6b5832bb-74ab-4c09-b20e-aad4afbd8e5c": {
         "reviews": {
             "description": "Very Positive",
-            "total": 29364,
-            "positive": 27577,
+            "total": 29390,
+            "positive": 27603,
             "negative": 1787
         },
         "dlc": {
@@ -28853,17 +28853,17 @@ var extrasData =
     "95fa3a05-6beb-4ebc-8ec1-0c614293dfdd": {
         "reviews": {
             "description": "Mostly Negative",
-            "total": 3972,
-            "positive": 1570,
-            "negative": 2402
+            "total": 3977,
+            "positive": 1571,
+            "negative": 2406
         }
     },
     "2eca1b87-caf9-4967-be6b-9a52522f976d": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 16374,
-            "positive": 15773,
-            "negative": 601
+            "total": 16394,
+            "positive": 15792,
+            "negative": 602
         },
         "dlc": {
             "description": "SONIC X SHADOW GENERATIONS: Sonic the Hedgehog 3 Movie Pack\n\nSONIC X SHADOW GENERATIONS: Sonic Jam Legacy Skin\n\nSONIC X SHADOW GENERATIONS: Art Book with Mini Soundtrack\n\nSONIC X SHADOW GENERATIONS: Extra Content Pack",
@@ -28937,8 +28937,8 @@ var extrasData =
     "cca83e28-7e1a-4a61-a6de-77fa30cfdc24": {
         "reviews": {
             "description": "Mixed",
-            "total": 3219,
-            "positive": 2234,
+            "total": 3222,
+            "positive": 2237,
             "negative": 985
         },
         "dlc": {
@@ -28983,9 +28983,9 @@ var extrasData =
     "db7c0ad7-2f6c-43c3-9cf6-2cac551cee66": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 1162,
+            "total": 1163,
             "positive": 849,
-            "negative": 313
+            "negative": 314
         }
     },
     "7918bc97-0c7b-48f9-b833-e9d781b91b95": {
@@ -29075,8 +29075,8 @@ var extrasData =
     "15cd9caa-7f2e-4ec9-bf49-cfffccb6b557": {
         "reviews": {
             "description": "Very Positive",
-            "total": 490,
-            "positive": 441,
+            "total": 491,
+            "positive": 442,
             "negative": 49
         }
     },
@@ -29091,16 +29091,16 @@ var extrasData =
     "4d4d8d6a-afdd-4378-b250-1bf3c4d86c59": {
         "reviews": {
             "description": "Very Positive",
-            "total": 185,
-            "positive": 182,
+            "total": 187,
+            "positive": 184,
             "negative": 3
         }
     },
     "0e6e530b-58c3-4525-8e2d-cebb00541d4a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1513,
-            "positive": 1391,
+            "total": 1514,
+            "positive": 1392,
             "negative": 122
         }
     },
@@ -29223,9 +29223,9 @@ var extrasData =
     "f07bc03c-472d-4042-addf-03de29dbf080": {
         "reviews": {
             "description": "Very Positive",
-            "total": 37240,
-            "positive": 35008,
-            "negative": 2232
+            "total": 37242,
+            "positive": 35009,
+            "negative": 2233
         },
         "dlc": {
             "description": "SpeedRunners - Civil Dispute! Character Pack\n\nSpeedRunners - Youtuber Pack 1\n\nSpeedRunners - Youtuber Pack 2",
@@ -29261,8 +29261,8 @@ var extrasData =
     "0d8ce05a-b646-427b-ac68-31d7ae04d27e": {
         "reviews": {
             "description": "Positive",
-            "total": 40,
-            "positive": 39,
+            "total": 41,
+            "positive": 40,
             "negative": 1
         }
     },
@@ -29277,17 +29277,17 @@ var extrasData =
     "09fbf7f1-f244-4d42-be42-69a77d360ec5": {
         "reviews": {
             "description": "Very Positive",
-            "total": 16716,
-            "positive": 15402,
+            "total": 16719,
+            "positive": 15405,
             "negative": 1314
         }
     },
     "3f2fc86a-dd04-4d7d-bd38-21522ce7865f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 22169,
-            "positive": 20569,
-            "negative": 1600
+            "total": 22178,
+            "positive": 20577,
+            "negative": 1601
         },
         "dlc": {
             "description": "Spelunky 2 Soundtrack",
@@ -29323,9 +29323,9 @@ var extrasData =
     "80acd6d1-1c21-42c2-8d16-3425655b579f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6537,
-            "positive": 6060,
-            "negative": 477
+            "total": 6543,
+            "positive": 6065,
+            "negative": 478
         },
         "dlc": {
             "description": "SpiderHeck - Show Your Support",
@@ -29361,8 +29361,8 @@ var extrasData =
     "1b1be0c6-5088-4f26-8c1a-2b92a989efbe": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 4270,
-            "positive": 4143,
+            "total": 4271,
+            "positive": 4144,
             "negative": 127
         },
         "dlc": {
@@ -29469,8 +29469,8 @@ var extrasData =
     "3ab06a37-44b3-46bc-8850-a3712a03bd4d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1213,
-            "positive": 1125,
+            "total": 1215,
+            "positive": 1127,
             "negative": 88
         },
         "dlc": {
@@ -29591,9 +29591,9 @@ var extrasData =
     "a18081e7-5e03-43e5-9948-105d978b2b44": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 4110,
-            "positive": 3947,
-            "negative": 163
+            "total": 4114,
+            "positive": 3950,
+            "negative": 164
         }
     },
     "e206d5bb-72fd-48de-9641-f3f5d8fa8d4d": {
@@ -29653,8 +29653,8 @@ var extrasData =
     "79fafe6f-5c42-4aba-a020-9d97ded264ee": {
         "reviews": {
             "description": "Very Positive",
-            "total": 441,
-            "positive": 400,
+            "total": 442,
+            "positive": 401,
             "negative": 41
         }
     },
@@ -29693,8 +29693,8 @@ var extrasData =
     "66b4a1be-b77e-4a2b-9872-ac695081e091": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 3409,
-            "positive": 3306,
+            "total": 3411,
+            "positive": 3308,
             "negative": 103
         }
     },
@@ -29739,9 +29739,9 @@ var extrasData =
     "c98bced4-e6d7-4034-8e85-5208d1487f8d": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1057770,
-            "positive": 1041796,
-            "negative": 15974
+            "total": 1058721,
+            "positive": 1042733,
+            "negative": 15988
         },
         "dlc": {
             "description": "Stardew Valley Soundtrack",
@@ -29777,9 +29777,9 @@ var extrasData =
     "6590df1e-b7e2-46ac-ab5d-b5628406fa4f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 238,
+            "total": 239,
             "positive": 222,
-            "negative": 16
+            "negative": 17
         },
         "dlc": {
             "description": "Stardust Galaxy Warriors: Stellar Climax - Soundtrack\n\nStardust Galaxy Warriors - Strike Update Soundtrack",
@@ -29815,8 +29815,8 @@ var extrasData =
     "d6e07abc-58d9-4ffa-a436-6525e90235be": {
         "reviews": {
             "description": "Very Positive",
-            "total": 708,
-            "positive": 630,
+            "total": 707,
+            "positive": 629,
             "negative": 78
         },
         "dlc": {
@@ -29967,9 +29967,9 @@ var extrasData =
     "a28536f3-626a-4aa3-85c1-543ad5ceef71": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 9229,
-            "positive": 8813,
-            "negative": 416
+            "total": 9235,
+            "positive": 8818,
+            "negative": 417
         },
         "dlc": {
             "description": "SteamWorld Dig 2 OST Feat. El Huervo",
@@ -30005,8 +30005,8 @@ var extrasData =
     "32f4eafa-dd04-4d7b-8b5f-88993b39a075": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6294,
-            "positive": 5907,
+            "total": 6297,
+            "positive": 5910,
             "negative": 387
         },
         "dlc": {
@@ -30159,9 +30159,9 @@ var extrasData =
     "93cdb4e2-141d-497e-8857-86f411d9cdb4": {
         "reviews": {
             "description": "Very Positive",
-            "total": 11428,
+            "total": 11427,
             "positive": 9635,
-            "negative": 1793
+            "negative": 1792
         },
         "dlc": {
             "description": "Strange Brigade - Season Pass\n\nStrange Brigade - Secret Service Weapons Pack\n\nStrange Brigade - Gentleman Explorer Character Pack\n\nStrange Brigade - Texas Cowboy Character Pack\n\nStrange Brigade - American Aviatrix Character Expansion Pack\n\nStrange Brigade - The Thrice Damned 1: Isle of the Dead\n\nStrange Brigade - The Thrice Damned 2: The Sunken Kingdom\n\nStrange Brigade - Japanese Naval Officer Character Expansion Pack\n\nStrange Brigade - Maharani Huntress Character Expansion Pack\n\nStrange Brigade - The Thrice Damned 3: Great Pyramid of Bes",
@@ -30259,8 +30259,8 @@ var extrasData =
     "256ec130-6f8c-46f6-b0e3-d690b9ea9f92": {
         "reviews": {
             "description": "Very Positive",
-            "total": 967,
-            "positive": 855,
+            "total": 971,
+            "positive": 859,
             "negative": 112
         }
     },
@@ -30305,8 +30305,8 @@ var extrasData =
     "73b7bbf4-f872-46e6-bd75-b348737669aa": {
         "reviews": {
             "description": "Very Positive",
-            "total": 402,
-            "positive": 395,
+            "total": 404,
+            "positive": 397,
             "negative": 7
         },
         "dlc": {
@@ -30427,16 +30427,16 @@ var extrasData =
     "8d3a779e-ce66-4f90-aee4-79badc1b6694": {
         "reviews": {
             "description": "Positive",
-            "total": 27,
-            "positive": 26,
+            "total": 26,
+            "positive": 25,
             "negative": 1
         }
     },
     "58025692-ffe1-4996-8bae-dade878e8868": {
         "reviews": {
             "description": "Very Positive",
-            "total": 493,
-            "positive": 443,
+            "total": 492,
+            "positive": 442,
             "negative": 50
         },
         "dlc": {
@@ -30473,8 +30473,8 @@ var extrasData =
     "e55d67c0-7198-4cfe-a06c-e6b29e695a0f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5202,
-            "positive": 4247,
+            "total": 5203,
+            "positive": 4248,
             "negative": 955
         },
         "dlc": {
@@ -30535,9 +30535,9 @@ var extrasData =
     "2344f80a-d718-4300-ac4c-797e126f097c": {
         "reviews": {
             "description": "Very Positive",
-            "total": 427,
-            "positive": 383,
-            "negative": 44
+            "total": 429,
+            "positive": 384,
+            "negative": 45
         },
         "dlc": {
             "description": "Super Alloy Ranger - Digital Artbook",
@@ -30589,9 +30589,9 @@ var extrasData =
     "05d31dda-14ce-4b42-85d0-ce260a8379f0": {
         "reviews": {
             "description": "Very Positive",
-            "total": 12735,
-            "positive": 10833,
-            "negative": 1902
+            "total": 12749,
+            "positive": 10844,
+            "negative": 1905
         }
     },
     "ef102261-6ec4-4325-819a-620f7b70c793": {
@@ -30681,8 +30681,8 @@ var extrasData =
     "cab0da6c-23e3-4f9d-8ad4-6dcdcc84fc8d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 546,
-            "positive": 438,
+            "total": 547,
+            "positive": 439,
             "negative": 108
         }
     },
@@ -30783,8 +30783,8 @@ var extrasData =
     "b895c098-e2b1-4073-ba4c-e55fbd50d2b9": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 25233,
-            "positive": 24434,
+            "total": 25239,
+            "positive": 24440,
             "negative": 799
         }
     },
@@ -30983,8 +30983,8 @@ var extrasData =
     "3a32bb28-8d9f-4af1-ae4e-9d0eab7d968d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 39750,
-            "positive": 37404,
+            "total": 39772,
+            "positive": 37426,
             "negative": 2346
         },
         "dlc": {
@@ -31021,17 +31021,17 @@ var extrasData =
     "7f1728c5-0428-497c-96bd-bf443d608d32": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1082,
-            "positive": 961,
+            "total": 1086,
+            "positive": 965,
             "negative": 121
         }
     },
     "b6d65b4d-43e0-4547-9439-810f581b01fb": {
         "reviews": {
             "description": "Mixed",
-            "total": 2288,
+            "total": 2290,
             "positive": 1326,
-            "negative": 962
+            "negative": 964
         },
         "dlc": {
             "description": "Super Meat Boy Forever Soundtrack",
@@ -31143,8 +31143,8 @@ var extrasData =
     "0c162f64-f9b9-4923-9597-0b7c36ba63fd": {
         "reviews": {
             "description": "Positive",
-            "total": 30,
-            "positive": 30,
+            "total": 31,
+            "positive": 31,
             "negative": 0
         },
         "dlc": {
@@ -31413,24 +31413,24 @@ var extrasData =
     "633d7ddf-c346-42c1-a5d6-9666f2a05e49": {
         "reviews": {
             "description": "Very Positive",
-            "total": 41092,
-            "positive": 37643,
+            "total": 41112,
+            "positive": 37663,
             "negative": 3449
         }
     },
     "21f7d48b-7f70-4a34-8960-4d1320b28fc2": {
         "reviews": {
             "description": "Very Positive",
-            "total": 9806,
-            "positive": 7992,
-            "negative": 1814
+            "total": 9808,
+            "positive": 7993,
+            "negative": 1815
         }
     },
     "d227fc8d-cfc0-481f-b58c-266c95a927fd": {
         "reviews": {
             "description": "Very Positive",
-            "total": 12905,
-            "positive": 10806,
+            "total": 12906,
+            "positive": 10807,
             "negative": 2099
         },
         "dlc": {
@@ -31467,9 +31467,9 @@ var extrasData =
     "71a9ee46-e8ff-4736-9c37-275536a9fec4": {
         "reviews": {
             "description": "Very Positive",
-            "total": 34797,
-            "positive": 32900,
-            "negative": 1897
+            "total": 34827,
+            "positive": 32927,
+            "negative": 1900
         },
         "dlc": {
             "description": "Superliminal Double-Album Soundtrack",
@@ -31513,16 +31513,16 @@ var extrasData =
     "ae35cd6f-476c-421f-ba6d-82d97b96aeb6": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 647,
+            "total": 648,
             "positive": 503,
-            "negative": 144
+            "negative": 145
         }
     },
     "5b850aee-4ee8-43dd-8e6d-054f4d1666e1": {
         "reviews": {
             "description": "Very Positive",
-            "total": 17042,
-            "positive": 13957,
+            "total": 17048,
+            "positive": 13963,
             "negative": 3085
         }
     },
@@ -31553,8 +31553,8 @@ var extrasData =
     "683ca5f4-e633-4d40-b3c0-068c7cf8f4fb": {
         "reviews": {
             "description": "Very Positive",
-            "total": 406,
-            "positive": 385,
+            "total": 409,
+            "positive": 388,
             "negative": 21
         },
         "dlc": {
@@ -31591,9 +31591,9 @@ var extrasData =
     "a29b9402-f55f-4650-b520-c1a35751424e": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6595,
-            "positive": 6149,
-            "negative": 446
+            "total": 6606,
+            "positive": 6159,
+            "negative": 447
         }
     },
     "84d8ae66-58ba-490c-ad50-44b27a151a4a": {
@@ -31607,9 +31607,9 @@ var extrasData =
     "b52c64a3-79ca-4b70-9b0d-39f7cc45c53b": {
         "reviews": {
             "description": "Very Positive",
-            "total": 13177,
-            "positive": 12368,
-            "negative": 809
+            "total": 13183,
+            "positive": 12373,
+            "negative": 810
         },
         "dlc": {
             "description": "SYNTHETIK - Supporter Pack",
@@ -31683,8 +31683,8 @@ var extrasData =
     "06da9a84-9187-4d6b-8882-6ec45e5ee7ae": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2391,
-            "positive": 2128,
+            "total": 2392,
+            "positive": 2129,
             "negative": 263
         },
         "dlc": {
@@ -31767,9 +31767,9 @@ var extrasData =
     "92c8c25e-67e2-4bb3-a666-77971669932b": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1734,
-            "positive": 1462,
-            "negative": 272
+            "total": 1742,
+            "positive": 1469,
+            "negative": 273
         },
         "dlc": {
             "description": "Taiko no Tatsujin: Rhythm Festival - Anime Songs Collection Vol. 3\nTaiko no Tatsujin: Rhythm Festival - Anime Songs Collection Vol. 2\nTaiko no Tatsujin: Rhythm Festival - 2020s Pops Pack Vol. 3\nTaiko no Tatsujin: Rhythm Festival - KASANE TETO Pack Vol. 2\nTaiko no Tatsujin: Rhythm Festival - 2000 Series Pack Vol. 2\nTaiko no Tatsujin: Rhythm Festival - 90s Pops Pack\nTaiko no Tatsujin: Rhythm Festival - Anime Pack Vol. 7\nTaiko no Tatsujin: Rhythm Festival - HATSUNE MIKU Pack Vol. 7\nTaiko no Tatsujin: Rhythm Festival - [Chiikawa Anime] Collab. Pack\nTaiko no Tatsujin: Rhythm Festival - Anime Songs Collection\nTaiko no Tatsujin: Rhythm Festival - Pops Collection\nTaiko no Tatsujin: Rhythm Festival - Vocaloid\u2122 Songs Collection\nTaiko no Tatsujin: Rhythm Festival - Namco Game Music Pack\nTaiko no Tatsujin: Rhythm Festival - Kids' Pack Vol. 5\nTaiko no Tatsujin: Rhythm Festival - 2000s Pops Pack Vol. 2\nTaiko no Tatsujin: Rhythm Festival - HATSUNE MIKU Pack Vol. 6\nTaiko no Tatsujin: Rhythm Festival - 2000 Series Pack Vol. 1\nTaiko no Tatsujin: Rhythm Festival - 2020s Pops Pack Vol. 2\nTaiko no Tatsujin: Rhythm Festival - Anime Pack Vol. 6\nTaiko no Tatsujin: Rhythm Festival - Kids' Pack Vol. 4\nTaiko no Tatsujin: Rhythm Festival - Tamagotchi Collab Pack\nTaiko no Tatsujin: Rhythm Festival - Classical Pack\nTaiko no Tatsujin: Rhythm Festival - KAWAII Pop Idol Pack\nTaiko no Tatsujin: Rhythm Festival - 2020s Pops Pack\nTaiko no Tatsujin: Rhythm Festival - KAGAMINE RIN, KAGAMINE LEN Pack\nTaiko no Tatsujin: Rhythm Festival - Timeless Hits Pack\nTaiko no Tatsujin: Rhythm Festival - Touhou Project Arrangements Pack Vol. 2\nTaiko no Tatsujin: Rhythm Festival - KASANE TETO Pack\nTaiko no Tatsujin: Rhythm Festival - Anime Pack Vol. 5\nTaiko no Tatsujin: Rhythm Festival - Crayon Shin-chan Theme Songs Pack\nTaiko no Tatsujin: Rhythm Festival - Touhou Project Arrangements Pack Vol. 1\nTaiko no Tatsujin: Rhythm Festival - Kids' Pack Vol. 3\nTaiko no Tatsujin: Rhythm Festival - Anime Pack Vol. 4\nTaiko no Tatsujin: Rhythm Festival - Anime Pack Vol. 1\nTaiko no Tatsujin: Rhythm Festival - Anime Pack Vol. 2\nTaiko no Tatsujin: Rhythm Festival - Anime Pack Vol. 3\nTaiko no Tatsujin: Rhythm Festival - STUDIO GHIBLI Pack\nTaiko no Tatsujin: Rhythm Festival - STUDIO GHIBLI Pack Vol. 2\nTaiko no Tatsujin: Rhythm Festival - DRAGON BALL Anime Songs Pack\nTaiko no Tatsujin: Rhythm Festival - One Piece Anime 25th Anniversary Collab. Pack\nTaiko no Tatsujin: Rhythm Festival - ONE PIECE Anime Songs Pack\nTaiko no Tatsujin: Rhythm Festival - HATSUNE MIKU Pack Vol. 1\nTaiko no Tatsujin: Rhythm Festival - HATSUNE MIKU Pack Vol. 2\nTaiko no Tatsujin: Rhythm Festival - HATSUNE MIKU Pack Vol. 3\nTaiko no Tatsujin: Rhythm Festival - HATSUNE MIKU Pack Vol. 4\nTaiko no Tatsujin: Rhythm Festival - HATSUNE MIKU Pack Vol. 5\nTaiko no Tatsujin: Rhythm Festival - Kids' Pack Vol. 1\nTaiko no Tatsujin: Rhythm Festival - Kids' Pack Vol. 2\nTaiko no Tatsujin: Rhythm Festival - 2000s Pops Pack\nTaiko no Tatsujin: Rhythm Festival - KAMEN RIDER Opening Theme Songs Pack\nTaiko no Tatsujin: Rhythm Festival - SPY\u00d7FAMILY Pack",
@@ -31805,9 +31805,9 @@ var extrasData =
     "b5c37089-55a1-4cd5-81d4-1202bf2d649b": {
         "reviews": {
             "description": "Very Positive",
-            "total": 15638,
-            "positive": 13699,
-            "negative": 1939
+            "total": 15659,
+            "positive": 13715,
+            "negative": 1944
         },
         "dlc": {
             "description": "Tails of Iron - Crimson Knight DLC\n\nTails of Iron - Soundtrack\n\nTails of Iron - Artbook",
@@ -31881,8 +31881,8 @@ var extrasData =
     "278d11dd-b071-4f84-b230-7cca7f38cafc": {
         "reviews": {
             "description": "Very Positive",
-            "total": 7614,
-            "positive": 7185,
+            "total": 7618,
+            "positive": 7189,
             "negative": 429
         },
         "dlc": {
@@ -31935,17 +31935,17 @@ var extrasData =
     "df6a2a71-2bbb-4bd9-ab4a-a51049d13a73": {
         "reviews": {
             "description": "Very Positive",
-            "total": 759,
-            "positive": 675,
+            "total": 760,
+            "positive": 676,
             "negative": 84
         }
     },
     "6b59c0ef-4973-4766-85c9-7a04ae185204": {
         "reviews": {
             "description": "Very Positive",
-            "total": 528,
-            "positive": 443,
-            "negative": 85
+            "total": 530,
+            "positive": 444,
+            "negative": 86
         }
     },
     "104bd545-7ba7-4825-a618-f85586bfb8d3": {
@@ -31959,9 +31959,9 @@ var extrasData =
     "0691dcc6-5d17-4223-80f0-a9c74da1c0f5": {
         "reviews": {
             "description": "Very Positive",
-            "total": 661,
+            "total": 662,
             "positive": 619,
-            "negative": 42
+            "negative": 43
         }
     },
     "d2fc42ab-e8bc-4964-8395-06073fb091d3": {
@@ -31975,8 +31975,8 @@ var extrasData =
     "97024af3-5ddb-4c59-81bc-42aecb40e9e4": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 3532,
-            "positive": 2571,
+            "total": 3531,
+            "positive": 2570,
             "negative": 961
         }
     },
@@ -31991,9 +31991,9 @@ var extrasData =
     "f191e27e-6a6e-4323-b35a-442c32819b05": {
         "reviews": {
             "description": "Very Positive",
-            "total": 15179,
-            "positive": 14311,
-            "negative": 868
+            "total": 15187,
+            "positive": 14317,
+            "negative": 870
         },
         "dlc": {
             "description": "Teenage Mutant Ninja Turtles: Shredder's Revenge - Radical Reptiles\n\nTeenage Mutant Ninja Turtles: Shredder's Revenge - Dimension Shellshock",
@@ -32083,9 +32083,9 @@ var extrasData =
     "7447bfb5-a791-4f76-a99c-412e97098e24": {
         "reviews": {
             "description": "Very Positive",
-            "total": 12614,
-            "positive": 10901,
-            "negative": 1713
+            "total": 12627,
+            "positive": 10913,
+            "negative": 1714
         },
         "dlc": {
             "description": "Tempest Rising: The Veti\u2019s Wrath\n\nTempest Rising - Map Editor",
@@ -32129,8 +32129,8 @@ var extrasData =
     "4872dad7-c222-4f88-80ed-a34851649025": {
         "reviews": {
             "description": "Very Positive",
-            "total": 77,
-            "positive": 76,
+            "total": 78,
+            "positive": 77,
             "negative": 1
         }
     },
@@ -32183,9 +32183,9 @@ var extrasData =
     "d28e20d0-b092-45c6-8c5b-25e448b09215": {
         "reviews": {
             "description": "Very Positive",
-            "total": 9176,
-            "positive": 8667,
-            "negative": 509
+            "total": 9186,
+            "positive": 8676,
+            "negative": 510
         },
         "dlc": {
             "description": "Tetris\u00ae Effect: Connected Digital Deluxe DLC\n\nTetris\u00ae Effect: Connected Original Soundtrack",
@@ -32229,8 +32229,8 @@ var extrasData =
     "61591deb-f0bb-4635-b8a6-d5552384ebbb": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4120,
-            "positive": 3665,
+            "total": 4121,
+            "positive": 3666,
             "negative": 455
         },
         "dlc": {
@@ -32351,8 +32351,8 @@ var extrasData =
     "7d99fc2d-2728-454e-a8e7-8d173f0f710c": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1696,
-            "positive": 1480,
+            "total": 1697,
+            "positive": 1481,
             "negative": 216
         }
     },
@@ -32367,9 +32367,9 @@ var extrasData =
     "99d2b728-2c5d-47da-a42a-ccd1b8949525": {
         "reviews": {
             "description": "Very Positive",
-            "total": 63183,
-            "positive": 59766,
-            "negative": 3417
+            "total": 63196,
+            "positive": 59775,
+            "negative": 3421
         },
         "dlc": {
             "description": "Binding of Isaac: Wrath of the Lamb",
@@ -32405,9 +32405,9 @@ var extrasData =
     "15d4f1f5-106c-4f0f-88fd-2447c5c311f2": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 475884,
-            "positive": 459124,
-            "negative": 16760
+            "total": 476476,
+            "positive": 459662,
+            "negative": 16814
         },
         "dlc": {
             "description": "The Binding of Isaac: Repentance+\n\nThe Binding of Isaac: Repentance\n\nThe Binding of Isaac: Afterbirth\n\nThe Binding of Isaac: Afterbirth+\n\nThe Binding of Isaac: Rebirth - Soundtrack",
@@ -32497,8 +32497,8 @@ var extrasData =
     "4d4ff35b-dac3-4372-8272-15d0fbb14132": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 684,
-            "positive": 666,
+            "total": 685,
+            "positive": 667,
             "negative": 18
         }
     },
@@ -32543,8 +32543,8 @@ var extrasData =
     "38f9d39b-6b50-4bb8-91a5-83fc815c2163": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3584,
-            "positive": 2986,
+            "total": 3585,
+            "positive": 2987,
             "negative": 598
         },
         "dlc": {
@@ -32581,8 +32581,8 @@ var extrasData =
     "e192ebe3-7144-4bb2-b498-524830611cae": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1939,
-            "positive": 1851,
+            "total": 1938,
+            "positive": 1850,
             "negative": 88
         }
     },
@@ -32597,9 +32597,9 @@ var extrasData =
     "94e05c0b-ff23-46b1-aca9-bae9058466a8": {
         "reviews": {
             "description": "Very Positive",
-            "total": 8180,
+            "total": 8181,
             "positive": 7130,
-            "negative": 1050
+            "negative": 1051
         },
         "dlc": {
             "description": "The Dungeon Of Naheulbeuk - Back To The Futon\n\nThe Dungeon Of Naheulbeuk: The Amulet Of Chaos - Season Pass\n\nThe Dungeon Of Naheulbeuk: The Amulet Of Chaos Soundtrack\n\nThe Dungeon Of Naheulbeuk - Splat Jaypak's Arenas\n\nThe Dungeon Of Naheulbeuk: Ruins Of Limis\n\nThe Dungeon Of Naheulbeuk: The Amulet Of Chaos - Goodies Pack",
@@ -32635,8 +32635,8 @@ var extrasData =
     "2f6ee5c4-671e-46a1-86a2-2658c609246d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3575,
-            "positive": 3351,
+            "total": 3576,
+            "positive": 3352,
             "negative": 224
         },
         "dlc": {
@@ -32673,17 +32673,17 @@ var extrasData =
     "8b9fcbe3-b305-4eb4-a9e4-868c8b2f0d48": {
         "reviews": {
             "description": "Very Positive",
-            "total": 768,
-            "positive": 668,
+            "total": 769,
+            "positive": 669,
             "negative": 100
         }
     },
     "a3092524-b7af-4bb3-b85a-bbbdaef37a5f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 34346,
-            "positive": 29283,
-            "negative": 5063
+            "total": 34364,
+            "positive": 29297,
+            "negative": 5067
         },
         "dlc": {
             "description": "The Evil Within: The Assignment\n\nThe Evil Within - The Consequence\n\nThe Evil Within: The Executioner\n\nThe Evil Within - Soundtrack",
@@ -32719,9 +32719,9 @@ var extrasData =
     "2dd524ca-1c99-4a3d-bd6c-44a01279eb7f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 31381,
-            "positive": 28883,
-            "negative": 2498
+            "total": 31391,
+            "positive": 28891,
+            "negative": 2500
         }
     },
     "e79b43d4-66f0-4cc5-8fbf-90f35ed7de49": {
@@ -32735,9 +32735,9 @@ var extrasData =
     "1ec3cc07-7b89-42d2-8ca5-c2dbcb1abc13": {
         "reviews": {
             "description": "Very Positive",
-            "total": 33600,
-            "positive": 28710,
-            "negative": 4890
+            "total": 33626,
+            "positive": 28737,
+            "negative": 4889
         },
         "dlc": {
             "description": "The First Berserker: Khazan Deluxe Bonus\n\nThe First Berserker: Khazan Sound Track & Art Book",
@@ -32811,16 +32811,16 @@ var extrasData =
     "b8d3fcbe-2ce7-44db-88e9-71dbb1eab543": {
         "reviews": {
             "description": "Very Positive",
-            "total": 61,
-            "positive": 50,
+            "total": 62,
+            "positive": 51,
             "negative": 11
         }
     },
     "25879a34-4a15-429e-bb16-52069dfc47f1": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1135,
-            "positive": 1044,
+            "total": 1136,
+            "positive": 1045,
             "negative": 91
         },
         "dlc": {
@@ -32857,8 +32857,8 @@ var extrasData =
     "6c7eaf6c-59d2-4c2f-b3d5-843bcb0cc058": {
         "reviews": {
             "description": "Mixed",
-            "total": 663,
-            "positive": 389,
+            "total": 665,
+            "positive": 391,
             "negative": 274
         }
     },
@@ -32941,8 +32941,8 @@ var extrasData =
     "a0d3a472-f4df-41c2-a3a2-2e96a60f68e3": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2979,
-            "positive": 2528,
+            "total": 2981,
+            "positive": 2530,
             "negative": 451
         }
     },
@@ -33011,9 +33011,9 @@ var extrasData =
     "6c0f3d61-3046-48bd-88fd-5eac74f01306": {
         "reviews": {
             "description": "Very Positive",
-            "total": 13466,
-            "positive": 12463,
-            "negative": 1003
+            "total": 13473,
+            "positive": 12469,
+            "negative": 1004
         },
         "dlc": {
             "description": "The Messenger Soundtrack - Disc I: The Past [8-Bit]\n\nThe Messenger Soundtrack - Disc II: The Future [16-Bit]\n\nThe Messenger EP by Keiji Yamagishi\n\nThe Messenger - Picnic Panic DLC\n\nThe Messenger Soundtrack - Disc III: Picnic Panic",
@@ -33049,9 +33049,9 @@ var extrasData =
     "733d1a04-444b-41b7-8ad6-2bd71e297704": {
         "reviews": {
             "description": "Very Positive",
-            "total": 412,
+            "total": 413,
             "positive": 341,
-            "negative": 71
+            "negative": 72
         },
         "dlc": {
             "description": "The Metronomicon - Soundtrack\n\nThe Metronomicon - Score\n\nThe Metronomicon - Chiptune Challenge Pack 1\n\nThe Metronomicon - Indie Game Challenge Pack 1\n\nThe Metronomicon - Chiptune Challenge Pack 2\n\nThe Metronomicon - J-Punch Challenge Pack\n\nThe Metronomicon - Deck the Dubstep\n\nThe Metronomicon - The End Records Challenge Pack",
@@ -33125,8 +33125,8 @@ var extrasData =
     "49ebe0dc-a6fd-44c8-9a01-aabf0ed98c69": {
         "reviews": {
             "description": "Very Positive",
-            "total": 593,
-            "positive": 475,
+            "total": 594,
+            "positive": 476,
             "negative": 118
         }
     },
@@ -33141,9 +33141,9 @@ var extrasData =
     "320cf073-420b-4ae1-9756-cffc45a53e06": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4370,
-            "positive": 3709,
-            "negative": 661
+            "total": 4379,
+            "positive": 3717,
+            "negative": 662
         },
         "dlc": {
             "description": "The Plucky Squire Soundtrack\n\nThe Plucky Squire - Digital Art Book",
@@ -33179,8 +33179,8 @@ var extrasData =
     "b685f395-ea21-477c-97a6-d517c6cfc89a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 98,
-            "positive": 97,
+            "total": 102,
+            "positive": 101,
             "negative": 1
         },
         "dlc": {
@@ -33233,8 +33233,8 @@ var extrasData =
     "645cb0b5-3967-49d9-884e-05b91d1a41b5": {
         "reviews": {
             "description": "Very Positive",
-            "total": 553,
-            "positive": 458,
+            "total": 556,
+            "positive": 461,
             "negative": 95
         },
         "dlc": {
@@ -33279,9 +33279,9 @@ var extrasData =
     "9885e972-2a91-4391-88dc-13c67f0a3c01": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 12459,
-            "positive": 9278,
-            "negative": 3181
+            "total": 12472,
+            "positive": 9288,
+            "negative": 3184
         },
         "dlc": {
             "description": "The Surge - The Good, the Bad and the Augmented Expansion\n\nThe Surge - A Walk in the Park DLC\n\nThe Surge - CREO Special Employee Kit\n\nThe Surge - Fire & Ice Weapon Pack\n\nThe Surge - Cutting Edge Pack",
@@ -33317,9 +33317,9 @@ var extrasData =
     "40849373-5f26-4115-93eb-e2645185480f": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 9765,
-            "positive": 7336,
-            "negative": 2429
+            "total": 9773,
+            "positive": 7342,
+            "negative": 2431
         },
         "dlc": {
             "description": "The Surge 2 - Season Pass\n\nThe Surge 2 - The Kraken Expansion\n\nThe Surge 2 - URBN Gear Pack\n\nThe Surge 2 - Public Enemy Weapon Pack\n\nThe Surge 2 - Future Shock Weapon Pack\n\nThe Surge 2 - JCPD Gear Pack\n\nThe Surge 2 - Jericho's Legacy Gear Pack",
@@ -33431,16 +33431,16 @@ var extrasData =
     "93847607-3a88-46a1-8834-c75482290eb0": {
         "reviews": {
             "description": "Very Positive",
-            "total": 21936,
-            "positive": 18495,
-            "negative": 3441
+            "total": 21951,
+            "positive": 18509,
+            "negative": 3442
         }
     },
     "98e500cb-119d-458d-beb8-1f4901d32f29": {
         "reviews": {
             "description": "Very Positive",
-            "total": 912,
-            "positive": 792,
+            "total": 913,
+            "positive": 793,
             "negative": 120
         },
         "dlc": {
@@ -33477,8 +33477,8 @@ var extrasData =
     "92b8ec28-1282-4113-9fb7-1e078996fa00": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1063,
-            "positive": 1045,
+            "total": 1065,
+            "positive": 1047,
             "negative": 18
         }
     },
@@ -33523,9 +33523,9 @@ var extrasData =
     "cdcc1402-4bae-4552-b07c-62f70590d263": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 24171,
-            "positive": 18025,
-            "negative": 6146
+            "total": 24178,
+            "positive": 18030,
+            "negative": 6148
         },
         "dlc": {
             "description": "THIEF: The Bank Heist\n\nTHIEF DLC: The Forsaken - Challenge Map\n\nTHIEF DLC: Booster Pack - Opportunist\n\nTHIEF DLC: Booster Pack - Predator\n\nTHIEF DLC: Booster Pack - Ghost\n\nThief: Japanese Language Pack",
@@ -33645,8 +33645,8 @@ var extrasData =
     "ab6f6ce4-97c7-4e3b-ac66-a0574e4ac062": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4440,
-            "positive": 4074,
+            "total": 4441,
+            "positive": 4075,
             "negative": 366
         },
         "dlc": {
@@ -33699,9 +33699,9 @@ var extrasData =
     "43ddf3a2-9905-4c4f-ae0b-01e761e1372a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 10423,
-            "positive": 8512,
-            "negative": 1911
+            "total": 10432,
+            "positive": 8517,
+            "negative": 1915
         },
         "dlc": {
             "description": "Thymesia Original Soundtrack\n\nThymesia - Artbook",
@@ -33761,8 +33761,8 @@ var extrasData =
     "a861fa8d-f313-44b2-afc2-43340602438b": {
         "reviews": {
             "description": "Very Positive",
-            "total": 11154,
-            "positive": 10388,
+            "total": 11153,
+            "positive": 10387,
             "negative": 766
         }
     },
@@ -33823,9 +33823,9 @@ var extrasData =
     "efc0b59f-6275-4ca2-96bf-c15a7a948eb0": {
         "reviews": {
             "description": "Very Positive",
-            "total": 296,
-            "positive": 241,
-            "negative": 55
+            "total": 298,
+            "positive": 242,
+            "negative": 56
         },
         "dlc": {
             "description": "Tiny Thor Soundtrack",
@@ -33861,9 +33861,9 @@ var extrasData =
     "2c48916a-d8e6-45ba-a990-3bc55ea15355": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 14018,
-            "positive": 11023,
-            "negative": 2995
+            "total": 14026,
+            "positive": 11029,
+            "negative": 2997
         },
         "dlc": {
             "description": "Titan Souls Soundtrack & Special Edition Content",
@@ -34069,25 +34069,25 @@ var extrasData =
     "f4db0788-4f8a-40f3-aab4-a819c30317ee": {
         "reviews": {
             "description": "Very Positive",
-            "total": 122,
-            "positive": 118,
+            "total": 121,
+            "positive": 117,
             "negative": 4
         }
     },
     "b7630e28-f5bd-4a90-8556-942bcdfbaf58": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 878,
-            "positive": 850,
+            "total": 880,
+            "positive": 852,
             "negative": 28
         }
     },
     "251e0184-1172-43b8-bc42-bcbffc5b3b4b": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2570,
-            "positive": 2117,
-            "negative": 453
+            "total": 2576,
+            "positive": 2120,
+            "negative": 456
         },
         "dlc": {
             "description": "Touhou Danmaku Kagura Phantasia Lost: Toby Fox & ZUN \"U.N. Owen Was Hero?\"\nTouhou Danmaku Kagura Phantasia Lost: Extra Song Pack Vol. 1\nTouhou Danmaku Kagura Phantasia Lost: Extra Song Pack Vol. 2\nTouhou Danmaku Kagura Phantasia Lost: Extra Song Pack Vol. 3\nTouhou Danmaku Kagura Phantasia Lost: Extra Song Pack Vol. 4\nTouhou Danmaku Kagura Phantasia Lost: Extra Song Pack Vol. 5\nTouhou Danmaku Kagura Phantasia Lost: Extra Song Pack Vol. 6\nTouhou Danmaku Kagura Phantasia Lost: Extra Song Pack Vol. 7\nTouhou Danmaku Kagura Phantasia Lost: Extra Song Pack Vol. 8\nTouhou Danmaku Kagura Phantasia Lost: Extra Song Pack Vol. 9\nTouhou Danmaku Kagura Phantasia Lost: Extra Song Pack Vol. 10\nTouhou Danmaku Kagura Phantasia Lost: Extra Song Pack Vol. 11\nTouhou Danmaku Kagura Phantasia Lost: Extra Song Pack Vol. 12\nTouhou Danmaku Kagura Phantasia Lost: Extra Song Pack Vol. 13\nTouhou Danmaku Kagura Phantasia Lost: Extra Song Pack Vol. 14\nTouhou Danmaku Kagura Phantasia Lost: Extra Song Pack Vol. 15\nTouhou Danmaku Kagura Phantasia Lost: Extra Song Pack Vol. 16\nTouhou Danmaku Kagura Phantasia Lost: Extra Song Pack Vol. 17\nTouhou Danmaku Kagura Phantasia Lost: Extra Song Pack Vol. 18\nTouhou Danmaku Kagura Phantasia Lost: Unlock All Songs\nTouhou Danmaku Kagura Phantasia Lost: Soundtrack\nTouhou Danmaku Kagura Phantasia Lost: Digital Artbook\nTouhou Danmaku Kagura Phantasia Lost: Touhou Mystia's Izakaya Collab \"Beneath the Purple Cherry Blossoms Once Again\"",
@@ -34131,8 +34131,8 @@ var extrasData =
     "bc0401bf-baff-43c4-9160-f0a7dca5b4dc": {
         "reviews": {
             "description": "Very Positive",
-            "total": 419,
-            "positive": 398,
+            "total": 418,
+            "positive": 397,
             "negative": 21
         },
         "dlc": {
@@ -34185,17 +34185,17 @@ var extrasData =
     "c4e82c1c-0ba0-4a84-9e95-86cb6db7e171": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1669,
-            "positive": 1633,
+            "total": 1671,
+            "positive": 1635,
             "negative": 36
         }
     },
     "114195e1-46f7-4590-9b68-a7a2047a6ac0": {
         "reviews": {
             "description": "Very Positive",
-            "total": 481,
+            "total": 482,
             "positive": 465,
-            "negative": 16
+            "negative": 17
         },
         "dlc": {
             "description": "\u4e1c\u65b9\u7948\u534e\u68a6\uff5eElegant Impermanence of Sakura Soundtrack",
@@ -34239,8 +34239,8 @@ var extrasData =
     "bdf6da4e-bf27-4a40-bce8-4a9c60831b6f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 872,
-            "positive": 794,
+            "total": 873,
+            "positive": 795,
             "negative": 78
         }
     },
@@ -34271,8 +34271,8 @@ var extrasData =
     "373d7e88-04ad-42f5-9a87-8e91858f20e9": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1338,
-            "positive": 1218,
+            "total": 1340,
+            "positive": 1220,
             "negative": 120
         },
         "dlc": {
@@ -34309,8 +34309,8 @@ var extrasData =
     "b91662b1-1b77-4b85-b6a1-5a7aff9d8ce0": {
         "reviews": {
             "description": "Very Positive",
-            "total": 466,
-            "positive": 447,
+            "total": 467,
+            "positive": 448,
             "negative": 19
         }
     },
@@ -34325,8 +34325,8 @@ var extrasData =
     "2f907622-a2be-450d-a2aa-9a5ac1818b7f": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 4549,
-            "positive": 4475,
+            "total": 4548,
+            "positive": 4474,
             "negative": 74
         }
     },
@@ -34341,9 +34341,9 @@ var extrasData =
     "8b1f7594-eaae-4f15-99e9-d0602fdb6b3d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 21937,
-            "positive": 19651,
-            "negative": 2286
+            "total": 21943,
+            "positive": 19652,
+            "negative": 2291
         },
         "dlc": {
             "description": "Tower Unite - Supporter Pack\n\nTower Unite - Original Soundtrack\n\nTower Unite - Supporter Pack 2",
@@ -34379,9 +34379,9 @@ var extrasData =
     "6d210be2-50de-49f4-a533-8eb5fa0c6bbc": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3662,
-            "positive": 3477,
-            "negative": 185
+            "total": 3664,
+            "positive": 3478,
+            "negative": 186
         },
         "dlc": {
             "description": "TowerFall Dark World Expansion",
@@ -34463,16 +34463,16 @@ var extrasData =
     "56b11b90-aa75-41b6-8378-ef243d0e865b": {
         "reviews": {
             "description": "Mixed",
-            "total": 1626,
-            "positive": 1083,
-            "negative": 543
+            "total": 1628,
+            "positive": 1084,
+            "negative": 544
         }
     },
     "6e6edb7f-6def-45d1-af53-8af86535282f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1881,
-            "positive": 1533,
+            "total": 1883,
+            "positive": 1535,
             "negative": 348
         }
     },
@@ -34519,8 +34519,8 @@ var extrasData =
     "e3f715a2-b645-4e6f-8d3c-df8c92d4672d": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 3164,
-            "positive": 2254,
+            "total": 3166,
+            "positive": 2256,
             "negative": 910
         },
         "dlc": {
@@ -34557,9 +34557,9 @@ var extrasData =
     "f61954cd-1d07-4af4-b8cc-3db6a22f3b09": {
         "reviews": {
             "description": "Very Positive",
-            "total": 20508,
-            "positive": 18988,
-            "negative": 1520
+            "total": 20538,
+            "positive": 19015,
+            "negative": 1523
         },
         "dlc": {
             "description": "Trepang2 - Season Pass\n\nTrepang2 - Survival Mode DLC\n\nTrepang2 - Soundtrack\n\nTrepang2 - Bladekisser DLC",
@@ -34611,17 +34611,17 @@ var extrasData =
     "c65c5160-1eeb-4ffe-bf59-891e4eb68579": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 2454,
-            "positive": 1835,
+            "total": 2455,
+            "positive": 1836,
             "negative": 619
         }
     },
     "b94450d9-99a1-4139-abca-8cbb86493535": {
         "reviews": {
             "description": "Mixed",
-            "total": 2516,
-            "positive": 1689,
-            "negative": 827
+            "total": 2518,
+            "positive": 1690,
+            "negative": 828
         },
         "dlc": {
             "description": "Trials Fusion Season Pass\n\nTrials Fusion - Awesome Level Max\n\nTrials Fusion - After the Incident\n\nTrials Fusion - Riders of the Rustlands\n\nTrials Fusion - Empire of the Sky\n\nTrials Fusion - Welcome to the Abyss\n\nTrials Fusion - Fault One Zero\n\nTrials Fusion - Fire in the Deep",
@@ -34673,9 +34673,9 @@ var extrasData =
     "1e9a0bcc-4211-4ec4-8e93-6cc275dab6db": {
         "reviews": {
             "description": "Mixed",
-            "total": 3188,
+            "total": 3187,
             "positive": 1977,
-            "negative": 1211
+            "negative": 1210
         },
         "dlc": {
             "description": "Trials\u00ae Rising - Expansion Pass\n\nTrials\u00ae Rising Sixty-Six\n\nTrials\u00ae Rising - Crash & Sunburn\n\nTrials Rising - Starter Pack 2",
@@ -34711,9 +34711,9 @@ var extrasData =
     "1007daa0-7424-4c8f-88b5-15e06693b842": {
         "reviews": {
             "description": "Very Positive",
-            "total": 16573,
-            "positive": 14944,
-            "negative": 1629
+            "total": 16579,
+            "positive": 14948,
+            "negative": 1631
         },
         "dlc": {
             "description": "Indie Friends Pack\n\nSpirit Animal Pack\n\nTricky Towers - Gem Bricks\n\nTricky Towers - Galaxy Bricks\n\nTricky Towers - Holographic Bricks\n\nTricky Towers - Candy Bricks\n\nTricky Towers - Original Soundtrack",
@@ -34757,8 +34757,8 @@ var extrasData =
     "566c0c0c-3cf3-4c42-8f57-75b42481647c": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 11349,
-            "positive": 11115,
+            "total": 11355,
+            "positive": 11121,
             "negative": 234
         },
         "dlc": {
@@ -34803,8 +34803,8 @@ var extrasData =
     "0104879d-b399-4640-ba51-d6625cfd362c": {
         "reviews": {
             "description": "Very Positive",
-            "total": 148,
-            "positive": 136,
+            "total": 149,
+            "positive": 137,
             "negative": 12
         }
     },
@@ -34849,9 +34849,9 @@ var extrasData =
     "544e8a12-3cc5-4ce6-8018-dfa962f1fd45": {
         "reviews": {
             "description": "Very Positive",
-            "total": 19289,
-            "positive": 17529,
-            "negative": 1760
+            "total": 19317,
+            "positive": 17552,
+            "negative": 1765
         },
         "dlc": {
             "description": "TUNIC (Original Game Soundtrack)",
@@ -34887,9 +34887,9 @@ var extrasData =
     "0815306d-01e5-4030-9c3c-6d67570b89d1": {
         "reviews": {
             "description": "Very Positive",
-            "total": 7678,
-            "positive": 7199,
-            "negative": 479
+            "total": 7686,
+            "positive": 7204,
+            "negative": 482
         },
         "dlc": {
             "description": "Turbo Overkill (Selections from the Original Game Soundtrack)\n\nTurbo Overkill - \"Art of Paradise\" Digital Art Book\n\nTurbo Overkill - \"Original Syn\" Prequel Comic",
@@ -35025,9 +35025,9 @@ var extrasData =
     "c07bb0bf-b830-4229-aab6-0cf8ca5ad7e8": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4172,
-            "positive": 3663,
-            "negative": 509
+            "total": 4177,
+            "positive": 3667,
+            "negative": 510
         },
         "dlc": {
             "description": "The Typing of the Dead: Overkill - Silver Screen DLC\n\nThe Typing of The Dead: Overkill - Shakespeare DLC\n\nThe Typing of the Dead: Overkill - Filth DLC\n\nThe Typing of the Dead: Overkill - Love at First Bite DLC\n\nThe Typing of the Dead: Overkill - Dancing with the Dead DLC",
@@ -35105,8 +35105,8 @@ var extrasData =
     "3059bfed-6560-40e5-80f8-dde4d996e389": {
         "reviews": {
             "description": "Very Positive",
-            "total": 478,
-            "positive": 442,
+            "total": 479,
+            "positive": 443,
             "negative": 36
         },
         "dlc": {
@@ -35142,10 +35142,10 @@ var extrasData =
     },
     "3dd5dd44-94e6-4a79-b067-5890cd6f4d73": {
         "reviews": {
-            "description": "Very Positive",
-            "total": 7658,
-            "positive": 7275,
-            "negative": 383
+            "description": "Overwhelmingly Positive",
+            "total": 7661,
+            "positive": 7279,
+            "negative": 382
         },
         "dlc": {
             "description": "UFO 50 Soundtrack",
@@ -35189,16 +35189,16 @@ var extrasData =
     "401e5be9-6dcc-470d-9094-97f6d96b943a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 8043,
-            "positive": 7385,
-            "negative": 658
+            "total": 8052,
+            "positive": 7393,
+            "negative": 659
         }
     },
     "c2b7c9a4-95cf-49ff-90df-be85c8f9f682": {
         "reviews": {
             "description": "Very Positive",
-            "total": 17314,
-            "positive": 15685,
+            "total": 17326,
+            "positive": 15697,
             "negative": 1629
         },
         "dlc": {
@@ -35243,9 +35243,9 @@ var extrasData =
     "d4a63dd5-1e76-4f60-925f-5b64b28f6e37": {
         "reviews": {
             "description": "Very Positive",
-            "total": 246,
+            "total": 247,
             "positive": 228,
-            "negative": 18
+            "negative": 19
         }
     },
     "1321be32-9c25-43c1-9894-580edce227c0": {
@@ -35267,9 +35267,9 @@ var extrasData =
     "02976ae0-6ab9-4b3e-84d2-93c3221459c2": {
         "reviews": {
             "description": "Very Positive",
-            "total": 9441,
-            "positive": 8818,
-            "negative": 623
+            "total": 9466,
+            "positive": 8842,
+            "negative": 624
         },
         "dlc": {
             "description": "UNBEATABLE - The Jamie Paige Content Companion\n\nUNBEATABLE - Breakout Edition Upgrade",
@@ -35351,9 +35351,9 @@ var extrasData =
     "da803a2c-69d5-4e66-aa40-d52ee38a873a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 8220,
+            "total": 8222,
             "positive": 7510,
-            "negative": 710
+            "negative": 712
         },
         "dlc": {
             "description": "Unepic - OST",
@@ -35397,8 +35397,8 @@ var extrasData =
     "c026c669-6f4d-4131-aa85-3e8740becfc3": {
         "reviews": {
             "description": "Very Positive",
-            "total": 19909,
-            "positive": 18538,
+            "total": 19915,
+            "positive": 18544,
             "negative": 1371
         },
         "dlc": {
@@ -35435,17 +35435,17 @@ var extrasData =
     "79b127e4-8362-4fa7-b8fd-5354515c7dc7": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5688,
-            "positive": 5146,
+            "total": 5692,
+            "positive": 5150,
             "negative": 542
         }
     },
     "4582341b-a5bc-460a-bdef-b2f4351f96cc": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 9449,
-            "positive": 7373,
-            "negative": 2076
+            "total": 9461,
+            "positive": 7383,
+            "negative": 2078
         }
     },
     "d5863239-58a1-4f49-b8ac-4772d7a6fdc9": {
@@ -35489,9 +35489,9 @@ var extrasData =
     "a5252cda-034d-4ec4-8ccc-029817aef04a": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 25830,
-            "positive": 24619,
-            "negative": 1211
+            "total": 25876,
+            "positive": 24659,
+            "negative": 1217
         }
     },
     "ddf046b5-50ac-4af6-9e96-ac07b26ebfb6": {
@@ -35643,8 +35643,8 @@ var extrasData =
     "c8c5f2d0-518a-4539-ab45-27cd6246e073": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2888,
-            "positive": 2369,
+            "total": 2890,
+            "positive": 2371,
             "negative": 519
         },
         "dlc": {
@@ -35681,8 +35681,8 @@ var extrasData =
     "73b43c5e-d713-4be7-8033-03c918fc60de": {
         "reviews": {
             "description": "Very Positive",
-            "total": 495,
-            "positive": 456,
+            "total": 496,
+            "positive": 457,
             "negative": 39
         },
         "dlc": {
@@ -35757,9 +35757,9 @@ var extrasData =
     "b9bc0425-8162-48b7-86e9-4d1b85bc0477": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 25782,
-            "positive": 19996,
-            "negative": 5786
+            "total": 25794,
+            "positive": 20004,
+            "negative": 5790
         },
         "dlc": {
             "description": "Vampyr - The Hunters Heirlooms DLC",
@@ -35795,8 +35795,8 @@ var extrasData =
     "1e019628-b1d7-4b0c-9c6e-4927df4a1ae4": {
         "reviews": {
             "description": "Very Positive",
-            "total": 8114,
-            "positive": 7270,
+            "total": 8123,
+            "positive": 7279,
             "negative": 844
         }
     },
@@ -35941,8 +35941,8 @@ var extrasData =
     "572378f1-4415-4903-8c4d-a00dd623eebf": {
         "reviews": {
             "description": "Very Positive",
-            "total": 719,
-            "positive": 632,
+            "total": 721,
+            "positive": 634,
             "negative": 87
         },
         "dlc": {
@@ -35979,9 +35979,9 @@ var extrasData =
     "2b040806-6e44-445a-b06f-43635b641e5a": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 5983,
-            "positive": 5846,
-            "negative": 137
+            "total": 6025,
+            "positive": 5885,
+            "negative": 140
         },
         "dlc": {
             "description": "VHOLUME Soundtrack",
@@ -36071,8 +36071,8 @@ var extrasData =
     "d9a10ee7-8363-4710-b6de-83554acf68e1": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3734,
-            "positive": 3407,
+            "total": 3741,
+            "positive": 3414,
             "negative": 327
         },
         "dlc": {
@@ -36109,8 +36109,8 @@ var extrasData =
     "4bdb1152-8c88-4ba5-9670-a54d337ebdca": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4242,
-            "positive": 4002,
+            "total": 4248,
+            "positive": 4008,
             "negative": 240
         },
         "dlc": {
@@ -36147,8 +36147,8 @@ var extrasData =
     "a78199c8-6047-4913-969d-3480233b9bb9": {
         "reviews": {
             "description": "Very Positive",
-            "total": 161,
-            "positive": 157,
+            "total": 163,
+            "positive": 159,
             "negative": 4
         },
         "dlc": {
@@ -36185,9 +36185,9 @@ var extrasData =
     "7c564583-401b-418e-85d7-705696a1d29d": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 4986,
-            "positive": 4812,
-            "negative": 174
+            "total": 4987,
+            "positive": 4815,
+            "negative": 172
         }
     },
     "bb0b4d8b-803e-418b-9ed3-6d33c5e189fd": {
@@ -36225,8 +36225,8 @@ var extrasData =
     "e7b09b01-e52f-443e-97a3-cd1aac854b3f": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 10642,
-            "positive": 10238,
+            "total": 10645,
+            "positive": 10241,
             "negative": 404
         }
     },
@@ -36279,8 +36279,8 @@ var extrasData =
     "a48cbaa2-a0b4-4f28-b711-0bf5c85af610": {
         "reviews": {
             "description": "Mixed",
-            "total": 2184,
-            "positive": 1422,
+            "total": 2185,
+            "positive": 1423,
             "negative": 762
         }
     },
@@ -36325,9 +36325,9 @@ var extrasData =
     "f1e663fb-cf49-4f86-b7f4-325bf872eed2": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 143194,
-            "positive": 103080,
-            "negative": 40114
+            "total": 143340,
+            "positive": 103196,
+            "negative": 40144
         },
         "dlc": {
             "description": "Warhammer 40,000: Darktide - Sisters Novitiate Class\n\nWarhammer 40,000: Darktide - Sisters Novitiate Class Deluxe Edition\n\nWarhammer 40,000: Darktide - Skitarii Class\n\nWarhammer 40,000: Darktide - Skitarii Class Deluxe Edition\n\nWarhammer 40,000: Darktide - Hive Scum Class\n\nWarhammer 40,000: Darktide - Arbites Class\n\nWarhammer 40,000: Darktide - Imperial Edition Upgrade\n\nWarhammer 40,000: Darktide - Arbites Class Deluxe Edition\n\nWarhammer 40,000: Darktide - Hive Scum Class Deluxe Edition\n\nWarhammer 40,000: Darktide - Arbites Class Cosmetic Upgrade\n\nWarhammer 40,000: Darktide - Hive Scum Class Cosmetic Upgrade\n\nWarhammer 40,000: Darktide - Skitarii Class Cosmetic Upgrade\n\nWarhammer 40,000: Darktide - Sisters Novitiate Class Cosmetic Upgrade",
@@ -36363,9 +36363,9 @@ var extrasData =
     "44ae7921-c340-433d-b425-a736405585bb": {
         "reviews": {
             "description": "Very Positive",
-            "total": 238904,
-            "positive": 201470,
-            "negative": 37434
+            "total": 239159,
+            "positive": 201720,
+            "negative": 37439
         },
         "dlc": {
             "description": "Warhammer 40,000: Space Marine 2 - Deathwatch Champion Pack\nWarhammer 40,000: Space Marine 2 - Mortifactors Cosmetic Pack\nWarhammer 40,000: Space Marine 2 - Season Pass 3\nWarhammer 40,000: Space Marine 2 - Exorcists Cosmetic Pack\nWarhammer 40,000: Space Marine 2 - Space Wolves Champion Pack\nWarhammer 40,000: Space Marine 2 - Salamanders Champion Pack 2\nWarhammer 40,000: Space Marine 2 - Raptors Cosmetic Pack \nWarhammer 40,000: Space Marine 2 - Iron Hands Chapter Pack\nWarhammer 40,000: Space Marine 2 - Raven Guard Champion Pack\nWarhammer 40,000: Space Marine 2 - Season Pass 2\nWarhammer 40,000: Space Marine 2 - Carcharodons Cosmetic Pack\nWarhammer 40,000: Space Marine 2 - Chapter Voice Pack\nWarhammer 40,000: Space Marine 2 - Blood Angels Champion Pack\nWarhammer 40,000: Space Marine 2 - Salamanders Cosmetic Pack\nWarhammer 40,000: Space Marine 2 - Ultramarines Champion Pack\nWarhammer 40,000: Space Marine 2 - Black Templars Champion Pack\nWarhammer 40,000: Space Marine 2 - Imperial Fists Cosmetic Pack\nWarhammer 40,000: Space Marine 2 - Blood Angels Cosmetic Pack\nWarhammer 40,000: Space Marine 2 - White Scars Chapter Pack\nWarhammer 40,000: Space Marine 2 - Imperial Fists Champion Pack\nWarhammer 40,000: Space Marine 2 - Space Wolves Chapter Pack\nWarhammer 40,000: Space Marine 2 - Raven Guard Cosmetic Pack\nWarhammer 40,000: Space Marine 2 - Salamanders Champion Pack\nWarhammer 40,000: Space Marine 2 - Dark Angels Chapter Pack\nWarhammer 40,000: Space Marine 2 - Season Pass\nWarhammer 40,000: Space Marine 2 - Original Soundtrack\nWarhammer 40,000: Space Marine 2 - The Art and Making of\nWarhammer 40,000: Space Marine 2 - Ultramarines Cosmetic Pack\nWarhammer 40,000: Space Marine 2 - Macragge\u2019s Chosen DLC\nWarhammer 40,000: Space Marine 2 - 4K Texture Pack",
@@ -36401,9 +36401,9 @@ var extrasData =
     "13ed1e64-45a2-4022-b780-4d7535a6c2ba": {
         "reviews": {
             "description": "Very Positive",
-            "total": 148471,
-            "positive": 126263,
-            "negative": 22208
+            "total": 148511,
+            "positive": 126301,
+            "negative": 22210
         },
         "dlc": {
             "description": "Warhammer: Vermintide 2 - Chaos Wastes\nWarhammer: Vermintide 2 - Versus\nWarhammer: Vermintide 2 - Collector's Edition Upgrade\nWarhammer: Vermintide 2 - Necromancer Career\nWarhammer: Vermintide 2 - Warrior Priest Career\nWarhammer: Vermintide 2 - Sister of the Thorn\nWarhammer: Vermintide 2 - Outcast Engineer Career\nWarhammer: Vermintide 2 - Grail Knight Career\nWarhammer: Vermintide 2 - Winds of Magic\nWarhammer: Vermintide 2 - Back to Ubersreik\nWarhammer: Vermintide 2 - Shadows Over B\u00f6genhafen\nWarhammer: Vermintide 2 - Forgotten Relics Pack\nWarhammer: Vermintide 2 - Return to the Reik\nWarhammer: Vermintide 2 - Verminous Dreams\nWarhammer: Vermintide 2 - Karak Azgaraz\nWarhammer: Vermintide 2 - A Treacherous Adventure",
@@ -36485,8 +36485,8 @@ var extrasData =
     "3cf23b8c-d846-4c4f-9241-e01606714a3c": {
         "reviews": {
             "description": "Very Positive",
-            "total": 73,
-            "positive": 64,
+            "total": 74,
+            "positive": 65,
             "negative": 9
         },
         "dlc": {
@@ -36569,9 +36569,9 @@ var extrasData =
     "316118c4-2ea7-416e-a4c0-94bb21cc20f0": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 2750,
-            "positive": 2628,
-            "negative": 122
+            "total": 2753,
+            "positive": 2630,
+            "negative": 123
         },
         "dlc": {
             "description": "We Love Katamari REROLL+ Royal Reverie - Katamari Damacy Series Music Bundle",
@@ -36654,16 +36654,16 @@ var extrasData =
         "reviews": {
             "description": "Very Positive",
             "total": 3553,
-            "positive": 2990,
-            "negative": 563
+            "positive": 2991,
+            "negative": 562
         }
     },
     "72a42cfb-127e-41f0-8ab0-f11cf57826df": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 786,
+            "total": 788,
             "positive": 610,
-            "negative": 176
+            "negative": 178
         },
         "dlc": {
             "description": "Welcome to the Game III - Tanner Maid Outfit\n\nWelcome to the Game III - Tanner Cat Outfit\n\nWelcome to the Game III - Tanner Mankini Outfit\n\nWelcome to the Game III - Tanner Swim Trunks Outfit\n\nWelcome to the Game III - Tanner Classy Outfit",
@@ -36715,8 +36715,8 @@ var extrasData =
     "818fc063-ff18-424f-a137-aba61c12ef18": {
         "reviews": {
             "description": "Very Positive",
-            "total": 941,
-            "positive": 798,
+            "total": 943,
+            "positive": 800,
             "negative": 143
         },
         "dlc": {
@@ -36799,8 +36799,8 @@ var extrasData =
     "56cdff16-5a42-4dd1-b582-e1070ad258f0": {
         "reviews": {
             "description": "Very Positive",
-            "total": 92,
-            "positive": 90,
+            "total": 96,
+            "positive": 94,
             "negative": 2
         },
         "dlc": {
@@ -36845,8 +36845,8 @@ var extrasData =
     "25535059-80db-40b5-ac18-63fd89ba5e38": {
         "reviews": {
             "description": "Very Positive",
-            "total": 18382,
-            "positive": 17387,
+            "total": 18386,
+            "positive": 17391,
             "negative": 995
         },
         "dlc": {
@@ -36883,8 +36883,8 @@ var extrasData =
     "04cc44cb-0041-4294-aa4c-bd9d9224b990": {
         "reviews": {
             "description": "Very Positive",
-            "total": 8933,
-            "positive": 7418,
+            "total": 8934,
+            "positive": 7419,
             "negative": 1515
         },
         "dlc": {
@@ -36921,8 +36921,8 @@ var extrasData =
     "93365482-c865-4e26-b09b-869ec227d7af": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 2852,
-            "positive": 2763,
+            "total": 2855,
+            "positive": 2766,
             "negative": 89
         },
         "dlc": {
@@ -36999,8 +36999,8 @@ var extrasData =
     "b5a46b96-0e23-43af-907f-78e813908d67": {
         "reviews": {
             "description": "Very Positive",
-            "total": 175,
-            "positive": 162,
+            "total": 176,
+            "positive": 163,
             "negative": 13
         }
     },
@@ -37015,9 +37015,9 @@ var extrasData =
     "5e24270b-d52d-436a-aa1f-e7e4946bdafe": {
         "reviews": {
             "description": "Very Positive",
-            "total": 21133,
+            "total": 21134,
             "positive": 19119,
-            "negative": 2014
+            "negative": 2015
         },
         "dlc": {
             "description": "Wizard of Legend - Soundtrack",
@@ -37053,9 +37053,9 @@ var extrasData =
     "a3941987-5902-472d-84ec-83e821ba9078": {
         "reviews": {
             "description": "Mixed",
-            "total": 29719,
-            "positive": 14883,
-            "negative": 14836
+            "total": 29730,
+            "positive": 14893,
+            "negative": 14837
         },
         "dlc": {
             "description": "Wo Long: Fallen Dynasty Season Pass\n\nWo Long: Fallen Dynasty Battle of Zhongyuan\n\nWo Long: Fallen Dynasty Conqueror of Jiangdong\n\nWo Long: Fallen Dynasty Upheaval in Jingxiang",
@@ -37091,9 +37091,9 @@ var extrasData =
     "845397fe-4f40-422c-b735-f6a8ca724d7d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 50407,
-            "positive": 41018,
-            "negative": 9389
+            "total": 50463,
+            "positive": 41063,
+            "negative": 9400
         },
         "dlc": {
             "description": "Wolfenstein II: The Freedom Chronicles - Episode 1\n\nWolfenstein II: The Freedom Chronicles - Episode 2\n\nWolfenstein II: The Freedom Chronicles - Episode 3\n\nWolfenstein II: The Freedom Chronicles - Season Pass",
@@ -37129,9 +37129,9 @@ var extrasData =
     "5852f4f5-40f0-41b8-a594-9417d8332b1d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 24202,
-            "positive": 21856,
-            "negative": 2346
+            "total": 24222,
+            "positive": 21875,
+            "negative": 2347
         }
     },
     "574bbb72-f82f-4398-8c3b-2167af18b7eb": {
@@ -37213,8 +37213,8 @@ var extrasData =
     "8501dbcb-efc7-47db-956d-24c8eb91391b": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6653,
-            "positive": 6282,
+            "total": 6655,
+            "positive": 6284,
             "negative": 371
         },
         "dlc": {
@@ -37359,8 +37359,8 @@ var extrasData =
     "fe9c6fa0-1a18-4df2-9130-ea795a1e5aa1": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6029,
-            "positive": 5690,
+            "total": 6032,
+            "positive": 5693,
             "negative": 339
         }
     },
@@ -37383,9 +37383,9 @@ var extrasData =
     "8127e699-4f5e-4ddb-815a-1cc96e15a44d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 59019,
-            "positive": 55001,
-            "negative": 4018
+            "total": 59035,
+            "positive": 55015,
+            "negative": 4020
         },
         "dlc": {
             "description": "XCOM: Enemy Within\n\nXCOM: Enemy Unknown - Slingshot Pack\n\nXCOM: Enemy Unknown - Elite Soldier Pack",
@@ -37421,8 +37421,8 @@ var extrasData =
     "0caef657-87fb-48a7-a964-1b84d7931cc2": {
         "reviews": {
             "description": "Very Positive",
-            "total": 110552,
-            "positive": 93702,
+            "total": 110581,
+            "positive": 93731,
             "negative": 16850
         },
         "dlc": {
@@ -37559,16 +37559,16 @@ var extrasData =
     "c37c4d5d-5058-41a4-962b-d6ab0302d96e": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1989,
-            "positive": 1923,
+            "total": 1991,
+            "positive": 1925,
             "negative": 66
         }
     },
     "43d68032-5c98-4bec-8142-7b39e1bca64b": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 693,
-            "positive": 681,
+            "total": 696,
+            "positive": 684,
             "negative": 12
         },
         "dlc": {
@@ -37605,8 +37605,8 @@ var extrasData =
     "8a9c8f92-d732-4b5d-bbc2-e31e758b530e": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1462,
-            "positive": 1171,
+            "total": 1468,
+            "positive": 1177,
             "negative": 291
         },
         "dlc": {
@@ -37743,25 +37743,25 @@ var extrasData =
     "e77c672e-3f9a-4509-9e73-2bd09d93348c": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3126,
+            "total": 3127,
             "positive": 2785,
-            "negative": 341
+            "negative": 342
         }
     },
     "80266d6e-e413-40f2-9f99-1e81c2b653d2": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 630,
-            "positive": 602,
+            "total": 632,
+            "positive": 604,
             "negative": 28
         }
     },
     "be895e91-9503-4d71-af30-0b558f0a5c72": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3694,
-            "positive": 3436,
-            "negative": 258
+            "total": 3696,
+            "positive": 3437,
+            "negative": 259
         }
     },
     "ded6ecc6-23ce-4965-91d0-d4504206976e": {
@@ -37805,9 +37805,9 @@ var extrasData =
     "f92a34e3-4b1e-4f4c-87d1-a16aed8ee8a0": {
         "reviews": {
             "description": "Very Positive",
-            "total": 7149,
-            "positive": 6464,
-            "negative": 685
+            "total": 7157,
+            "positive": 6469,
+            "negative": 688
         },
         "dlc": {
             "description": "Ys VIII: Lacrimosa of DANA - Free Set 1\nYs VIII: Lacrimosa of DANA - Advanced Accessory Set\nYs VIII: Lacrimosa of DANA - Bottled Potion Set\nYs VIII: Lacrimosa of DANA - Castaway Start Dash Set\nYs VIII: Lacrimosa of DANA - Economy Ingredient Set\nYs VIII: Lacrimosa of DANA - Elixir Set 1\nYs VIII: Lacrimosa of DANA - Elixir Set 2\nYs VIII: Lacrimosa of DANA - Elixir Set 3\nYs VIII: Lacrimosa of DANA - Elixir Set 4\nYs VIII: Lacrimosa of DANA - Elixir Set 5\nYs VIII: Lacrimosa of DANA - Fish Bait Set 1\nYs VIII: Lacrimosa of DANA - Fish Bait Set 2\nYs VIII: Lacrimosa of DANA - Fish Bait Set 3\nYs VIII: Lacrimosa of DANA - Free Set 2\nYs VIII: Lacrimosa of DANA - Laxia's \u201cEternian Scholar\u201d Costume\nYs VIII: Lacrimosa of DANA - Premium Material Set\nYs VIII: Lacrimosa of DANA - Ripe Fruit Set\nYs VIII: Lacrimosa of DANA - Status Recovery Set\nYs VIII: Lacrimosa of DANA - HQ Texture Pack\nYs VIII: Lacrimosa of DANA - Tempest Set 1\nYs VIII: Lacrimosa of DANA - Tempest Set 2\nYs VIII: Lacrimosa of DANA - Tempest Set 3\nYs VIII: Lacrimosa of DANA - Tempest Set 4\nYs VIII: Lacrimosa of DANA - Tempest Set 5\nYs VIII: Lacrimosa of DANA - Useful Accessory Set",
@@ -37843,9 +37843,9 @@ var extrasData =
     "c79122bc-5f0a-46a8-acea-c6edcab8768e": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2173,
-            "positive": 2038,
-            "negative": 135
+            "total": 2175,
+            "positive": 2039,
+            "negative": 136
         }
     },
     "94441651-0630-44a1-a07b-626e5a4144f2": {
@@ -37867,9 +37867,9 @@ var extrasData =
     "5e9eb60f-5d3c-499e-826d-738ec2860a03": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5813,
-            "positive": 5422,
-            "negative": 391
+            "total": 5888,
+            "positive": 5494,
+            "negative": 394
         },
         "dlc": {
             "description": "Yunyun Syndrome!? Rhythm Psychosis - Extra Song Pack feat. Touhou Project\n\nYunyun Syndrome!? Rhythm Psychosis - Extra Pack feat. HARDCORE TANO*C BGM\n\nYunyun Syndrome!? Rhythm Psychosis - Extra Song Pack feat. Nanahira\n\nYunyun Syndrome!? Rhythm Psychosis - Extra Song Pack feat. Rish\n\nYunyun Syndrome!? Rhythm Psychosis - Extra Song Pack feat. FrontWing\n\nYunyun Syndrome!? Rhythm Psychosis Original Soundtrack\n\nYunyun Syndrome!? Rhythm Psychosis - Digital Artbook\n\nYunyun Syndrome!? Rhythm Psychosis - Extra Song Pack feat. KOTOKO\n\nYunyun Syndrome!? Rhythm Psychosis - Extra Song Pack feat. YUZUSOFT",
@@ -37905,9 +37905,9 @@ var extrasData =
     "aa8cdb6a-2bdd-4a49-b1eb-3ba80312666f": {
         "reviews": {
             "description": "Very Positive",
-            "total": 9675,
-            "positive": 9186,
-            "negative": 489
+            "total": 9681,
+            "positive": 9191,
+            "negative": 490
         }
     },
     "fac259c0-8895-4560-94a9-f914ea557551": {
@@ -38043,8 +38043,8 @@ var extrasData =
     "3bb6be9a-e29d-460f-8c5a-57813c943ef6": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 90,
-            "positive": 64,
+            "total": 91,
+            "positive": 65,
             "negative": 26
         }
     },
@@ -38097,8 +38097,8 @@ var extrasData =
     "7d72903a-66c2-4490-8fea-3bbfcecf7a3d": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3984,
-            "positive": 3385,
+            "total": 3985,
+            "positive": 3386,
             "negative": 599
         }
     },
@@ -38129,33 +38129,33 @@ var extrasData =
     "9b19f0ae-94aa-431e-8a99-aac9ddc2f60e": {
         "reviews": {
             "description": "Very Positive",
-            "total": 697,
-            "positive": 634,
-            "negative": 63
+            "total": 700,
+            "positive": 636,
+            "negative": 64
         }
     },
     "4b087341-f8b8-45ad-b3c5-ec579d0cc954": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 7085,
-            "positive": 6767,
+            "total": 7105,
+            "positive": 6787,
             "negative": 318
         }
     },
     "4ac81312-f142-4fdf-b461-0ed989b070c1": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3661,
-            "positive": 3463,
+            "total": 3671,
+            "positive": 3473,
             "negative": 198
         }
     },
     "f722baf5-4c1a-4fa3-9482-5ce6db203c73": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3023,
-            "positive": 2488,
-            "negative": 535
+            "total": 3026,
+            "positive": 2490,
+            "negative": 536
         }
     },
     "07968eba-cf6e-4735-bc7a-1561944f6d84": {
@@ -38255,27 +38255,27 @@ var extrasData =
             "priceData": {
                 "USD": {
                     "initial": 199,
-                    "final": 199
+                    "final": 77
                 },
                 "EUR": {
                     "initial": 159,
-                    "final": 159
+                    "final": 62
                 },
                 "GBP": {
                     "initial": 169,
-                    "final": 169
+                    "final": 65
                 },
                 "JPY": {
                     "initial": 20500,
-                    "final": 20500
+                    "final": 7900
                 },
                 "AUD": {
                     "initial": 295,
-                    "final": 295
+                    "final": 115
                 },
                 "CAD": {
                     "initial": 229,
-                    "final": 229
+                    "final": 89
                 }
             }
         }
@@ -38337,9 +38337,9 @@ var extrasData =
     "5c8d026f-7782-48b0-8ecc-d79c210d1b91": {
         "reviews": {
             "description": "Very Positive",
-            "total": 39384,
-            "positive": 36595,
-            "negative": 2789
+            "total": 39393,
+            "positive": 36603,
+            "negative": 2790
         },
         "dlc": {
             "description": "Warm Snow - The End Of Karma\n\n\u6696\u96ea Warm Snow - \u70ec\u68a6\n\n\u6696\u96ea Warm Snow - \u5b98\u65b9\u7f8e\u672f\u8bbe\u5b9a\u96c6\n\n\u6696\u96ea Warm Snow Soundtrack",
@@ -38375,8 +38375,8 @@ var extrasData =
     "5899c831-4dfd-42ee-9be4-b690b07bfa70": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1533,
-            "positive": 1473,
+            "total": 1535,
+            "positive": 1475,
             "negative": 60
         },
         "dlc": {
@@ -38385,27 +38385,27 @@ var extrasData =
             "priceData": {
                 "USD": {
                     "initial": 299,
-                    "final": 299
+                    "final": 89
                 },
                 "EUR": {
                     "initial": 239,
-                    "final": 239
+                    "final": 71
                 },
                 "GBP": {
                     "initial": 209,
-                    "final": 209
+                    "final": 62
                 },
                 "JPY": {
                     "initial": 31000,
-                    "final": 31000
+                    "final": 9300
                 },
                 "AUD": {
                     "initial": 450,
-                    "final": 450
+                    "final": 135
                 },
                 "CAD": {
                     "initial": 339,
-                    "final": 339
+                    "final": 101
                 }
             }
         }
@@ -38413,8 +38413,8 @@ var extrasData =
     "181f90a2-15ff-40b3-a41b-c861dc39f9e7": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 2671,
-            "positive": 2585,
+            "total": 2674,
+            "positive": 2588,
             "negative": 86
         },
         "dlc": {
@@ -38645,9 +38645,9 @@ var extrasData =
     "4597fd09-c43c-4b7a-9a1b-14993eb01d70": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 20255,
-            "positive": 19517,
-            "negative": 738
+            "total": 20280,
+            "positive": 19540,
+            "negative": 740
         },
         "dlc": {
             "description": "Awaria: Artbook + Babeczki Recipe",
@@ -38683,16 +38683,16 @@ var extrasData =
     "989b037e-7746-45a3-bf50-e86c190192a0": {
         "reviews": {
             "description": "Very Positive",
-            "total": 18402,
-            "positive": 17013,
-            "negative": 1389
+            "total": 18430,
+            "positive": 17039,
+            "negative": 1391
         }
     },
     "557b763b-dc15-4c18-aa24-39278976cec9": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 51,
-            "positive": 39,
+            "total": 52,
+            "positive": 40,
             "negative": 12
         },
         "dlc": {
@@ -38737,8 +38737,8 @@ var extrasData =
     "19903188-b0cc-4dc0-855f-3d048d8a5845": {
         "reviews": {
             "description": "Very Positive",
-            "total": 145,
-            "positive": 136,
+            "total": 146,
+            "positive": 137,
             "negative": 9
         }
     },
@@ -38837,9 +38837,9 @@ var extrasData =
     "f5911e24-699d-4cc1-a1cf-735d0f362e59": {
         "reviews": {
             "description": "Mixed",
-            "total": 821167,
-            "positive": 483617,
-            "negative": 337550
+            "total": 821845,
+            "positive": 483987,
+            "negative": 337858
         },
         "dlc": {
             "description": "Call of Duty\u00ae: Modern Warfare\u00ae 4 - BlackCell (Season 1)\nCall of Duty League\u2122 - M80 Boston Team Pack 2027\nCall of Duty League\u2122 - Carolina Royal Ravens Team Pack 2027\nCall of Duty League\u2122 - Los Angeles Thieves Team Pack 2027\nCall of Duty League\u2122 - FaZe Vegas Team Pack 2027\nCall of Duty League\u2122 - Miami Heretics Team Pack 2027\nCall of Duty League\u2122 - G2 Minnesota Team Pack 2027\nCall of Duty League\u2122 - Cloud9 New York Team Pack 2027\nCall of Duty League\u2122 - Paris Gentle Mates Team Pack 2027\nCall of Duty League\u2122 - Riyadh Falcons Team Pack 2027\nCall of Duty League\u2122 - Toronto KOI Team Pack 2027\nCall of Duty League\u2122 - OpTic Texas Team Pack 2027\nCall of Duty League\u2122 - Vancouver Surge Team Pack 2027\nCall of Duty\u00ae: Modern Warfare\u00ae 4 - Emerald Reaper: Starter Pack\nCall of Duty Endowment (C.O.D.E.) Valor Pack\nCall of Duty Endowment (C.O.D.E.) Navigator: Tracer Pack\nCall of Duty\u00ae: Black Ops 7 - Command Force: Starter Pack\nCall of Duty\u00ae: Black Ops 7 - Arachnid's Mark: Starter Pack\nCall of Duty Endowment (C.O.D.E.) Legacy: Tracer Pack\nCall of Duty\u00ae: Black Ops 6 - Tracer Pack: ReANIMEted Ultra Skin\nCall of Duty Endowment (C.O.D.E.) United Force: Tracer Pack\nCall of Duty\u00ae: Black Ops 6 - Hella Fresh: Starter Pack\nCall of Duty\u00ae: Modern Warfare\u00ae III - Tracer Pack: Nuptial Nightmare Ultra Skin Pro Pack\nCall of Duty\u00ae: Modern Warfare\u00ae III - Tracer Pack: Ghost Punk Pro Pack\nCall of Duty\u00ae: Modern Warfare\u00ae III - Tracer Pack: Underboss Pro Pack\nCall of Duty\u00ae: Modern Warfare\u00ae III - Tracer Pack: Zodiac: Cancer Pro Pack\nCall of Duty\u00ae: Modern Warfare\u00ae III - Tracer Pack: Custom Molded Ultra Skin Pro Pack\nCall of Duty\u00ae: Modern Warfare\u00ae III - Tracer Pack: Trash Talk 2.0 Ultra Skin Pro Pack\nCall of Duty Endowment (C.O.D.E.) - Knight Recon: Tracer Pack\nCall of Duty\u00ae: Modern Warfare\u00ae III - Cyberjunkie: Pro Pack\nCall of Duty\u00ae: Modern Warfare\u00ae III - Emerald Pro Pack\nCall of Duty\u00ae: Modern Warfare\u00ae III - Nova 6 Pro Pack\nCall of Duty\u00ae: Modern Warfare\u00ae III - Tech Luxe Pro Pack\nCall of Duty\u00ae: Modern Warfare\u00ae III - Moto Freak Pro Pack\nCall of Duty Endowment (C.O.D.E.) - Warrior Pack\nCall of Duty\u00ae: Modern Warfare\u00ae II - Pumpkin Patch: Pro Pack\nCall of Duty\u00ae: Modern Warfare\u00ae II - Cosmic Traveler: Pro Pack\nCall of Duty\u00ae: Modern Warfare\u00ae II - Gunslinger Ghost\nCall of Duty\u00ae: Modern Warfare\u00ae II - Graffiti Tactical: Pro Pack\nCall of Duty\u00ae: Modern Warfare\u00ae II - Griffin: Pro Pack\nCall of Duty\u00ae: Modern Warfare\u00ae II - Demon Deer: Pro Pack\nCall of Duty Endowment (C.O.D.E.) - Valkyrie Pack\nCall of Duty\u00ae: Modern Warfare\u00ae II - Manticore: Pro Pack\nCall of Duty\u00ae: Modern Warfare\u00ae II - Itadakimasu: Starter Pack\nCall of Duty\u00ae: Modern Warfare\u00ae II - Urban Veteran: Pro Pack\nCall of Duty\u00ae: Modern Warfare\u00ae II - Dune Stalker: Starter Pack\nCall of Duty\u00ae: Modern Warfare\u00ae II - Desert Rogue: Pro Pack\nCall of Duty Endowment (C.O.D.E.) - Protector Pack",
@@ -38929,8 +38929,8 @@ var extrasData =
     "3600d04d-f319-4763-be11-08fb24970c15": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3662,
-            "positive": 3167,
+            "total": 3660,
+            "positive": 3165,
             "negative": 495
         }
     },
@@ -39045,17 +39045,17 @@ var extrasData =
     "ba752049-b975-44b3-8f5a-279779b4d9f9": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1149,
-            "positive": 1009,
+            "total": 1150,
+            "positive": 1010,
             "negative": 140
         }
     },
     "d5b52d31-5dee-4f0b-9fa8-3c41c76c0063": {
         "reviews": {
             "description": "Very Positive",
-            "total": 10970,
-            "positive": 9517,
-            "negative": 1453
+            "total": 10974,
+            "positive": 9522,
+            "negative": 1452
         }
     },
     "f9db2921-9f5b-445f-844a-ca03c0763c6b": {
@@ -39085,8 +39085,8 @@ var extrasData =
     "dfab379a-eae1-4735-a281-e82485801baf": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2321,
-            "positive": 2022,
+            "total": 2325,
+            "positive": 2026,
             "negative": 299
         },
         "dlc": {
@@ -39193,8 +39193,8 @@ var extrasData =
     "f41bff5d-ae5a-4338-bc19-a0a42939dcf2": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3630,
-            "positive": 3013,
+            "total": 3633,
+            "positive": 3016,
             "negative": 617
         }
     },
@@ -39357,8 +39357,8 @@ var extrasData =
     "56d0314e-a40a-4024-98d0-e05bb742ee6a": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 5137,
-            "positive": 4893,
+            "total": 5138,
+            "positive": 4894,
             "negative": 244
         }
     },
@@ -39381,8 +39381,8 @@ var extrasData =
     "fb7117dc-1648-43b5-9b91-37b9199edce5": {
         "reviews": {
             "description": "Very Positive",
-            "total": 1775,
-            "positive": 1658,
+            "total": 1776,
+            "positive": 1659,
             "negative": 117
         }
     },
@@ -39483,16 +39483,16 @@ var extrasData =
     "9afdf642-4ea4-4bca-9207-2d1b08b72c22": {
         "reviews": {
             "description": "Very Positive",
-            "total": 386,
-            "positive": 378,
+            "total": 387,
+            "positive": 379,
             "negative": 8
         }
     },
     "2105b7d4-3612-4e55-9fff-765a7c986854": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 1780,
-            "positive": 1721,
+            "total": 1779,
+            "positive": 1720,
             "negative": 59
         }
     },
@@ -39545,9 +39545,9 @@ var extrasData =
     "374d4bf9-c2f8-4032-aa54-5c11194287ab": {
         "reviews": {
             "description": "Very Positive",
-            "total": 185370,
-            "positive": 172902,
-            "negative": 12468
+            "total": 185441,
+            "positive": 172967,
+            "negative": 12474
         }
     },
     "dad688bf-50f4-4294-a58d-b234c64598fd": {
@@ -39561,8 +39561,8 @@ var extrasData =
     "5ad1ad21-86eb-42fb-ab1d-f66f6ea62ab2": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 6577,
-            "positive": 6286,
+            "total": 6575,
+            "positive": 6284,
             "negative": 291
         },
         "dlc": {
@@ -39599,16 +39599,16 @@ var extrasData =
     "db21aec8-327f-45ba-bc59-579775c34092": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2459,
-            "positive": 2222,
+            "total": 2458,
+            "positive": 2221,
             "negative": 237
         }
     },
     "fd5b4a3a-d11f-4a59-9dd7-ddb94fe6e2ef": {
         "reviews": {
             "description": "Very Positive",
-            "total": 2063,
-            "positive": 1785,
+            "total": 2064,
+            "positive": 1786,
             "negative": 278
         }
     },
@@ -39631,8 +39631,8 @@ var extrasData =
     "2ace7fe2-a941-4b50-a0f7-ed56a6f0f6d6": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5453,
-            "positive": 5144,
+            "total": 5454,
+            "positive": 5145,
             "negative": 309
         },
         "dlc": {
@@ -39715,8 +39715,8 @@ var extrasData =
     "5381856b-3256-4ff6-914b-6cfd1b6e3813": {
         "reviews": {
             "description": "Very Positive",
-            "total": 3004,
-            "positive": 2848,
+            "total": 3005,
+            "positive": 2849,
             "negative": 156
         }
     },
@@ -39771,8 +39771,8 @@ var extrasData =
     "6f60a578-2524-4d07-8db6-2f7a85d63f6d": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 3627,
-            "positive": 3482,
+            "total": 3628,
+            "positive": 3483,
             "negative": 145
         }
     },
@@ -39863,8 +39863,8 @@ var extrasData =
     "a4687062-7145-4a6d-859c-f72a53f509c5": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 3308,
-            "positive": 3211,
+            "total": 3327,
+            "positive": 3230,
             "negative": 97
         }
     },
@@ -39925,8 +39925,8 @@ var extrasData =
     "7f4f39bb-7a08-477f-9fc8-ec8c92b7f6e1": {
         "reviews": {
             "description": "Very Positive",
-            "total": 25540,
-            "positive": 23895,
+            "total": 25539,
+            "positive": 23894,
             "negative": 1645
         },
         "dlc": {
@@ -39967,9 +39967,9 @@ var extrasData =
     "023cb554-ee6d-4775-ab78-301c802414f7": {
         "reviews": {
             "description": "Very Positive",
-            "total": 56529,
-            "positive": 52786,
-            "negative": 3743
+            "total": 56533,
+            "positive": 52789,
+            "negative": 3744
         }
     },
     "40efe891-d06d-455a-805a-24aaf1feb3ee": {
@@ -40053,8 +40053,8 @@ var extrasData =
     "516a6e62-65a9-4722-847e-44e14b6b7a8a": {
         "reviews": {
             "description": "Very Positive",
-            "total": 6438,
-            "positive": 5726,
+            "total": 6437,
+            "positive": 5725,
             "negative": 712
         }
     },
@@ -40183,8 +40183,8 @@ var extrasData =
     "9d36a781-72fa-4529-ae78-bc14b5ae2f9b": {
         "reviews": {
             "description": "Very Positive",
-            "total": 69,
-            "positive": 60,
+            "total": 70,
+            "positive": 61,
             "negative": 9
         },
         "dlc": {
@@ -40229,9 +40229,9 @@ var extrasData =
     "d2d4c5e6-01ed-4df3-9fa4-6bd6a29d6c87": {
         "reviews": {
             "description": "Mixed",
-            "total": 63,
+            "total": 62,
             "positive": 40,
-            "negative": 23
+            "negative": 22
         },
         "dlc": {
             "description": "\u4e1c\u65b9\u6709\u9876\u5929\u68a6\u539f\u58f0\u4e13\u8f91",
@@ -40313,17 +40313,17 @@ var extrasData =
     "b8a5558a-2545-458f-947c-230aad511953": {
         "reviews": {
             "description": "Very Positive",
-            "total": 293,
-            "positive": 289,
+            "total": 294,
+            "positive": 290,
             "negative": 4
         }
     },
     "dc7b88d0-c4af-4807-b8bb-b96a5889eaa0": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 6956,
-            "positive": 6828,
-            "negative": 128
+            "total": 6990,
+            "positive": 6860,
+            "negative": 130
         },
         "dlc": {
             "description": "Touhou Koumakyou: New Classic Soundtrack",
@@ -40359,25 +40359,25 @@ var extrasData =
     "287e2162-94a9-4aa6-86a1-c77408bce434": {
         "reviews": {
             "description": "Very Positive",
-            "total": 333,
-            "positive": 325,
+            "total": 332,
+            "positive": 324,
             "negative": 8
         }
     },
     "71fdace3-e962-4725-bef3-c7534943ac1a": {
         "reviews": {
             "description": "Mostly Positive",
-            "total": 22361,
-            "positive": 17468,
-            "negative": 4893
+            "total": 22396,
+            "positive": 17495,
+            "negative": 4901
         }
     },
     "66647036-1771-4f51-a233-ba6abf5aef32": {
         "reviews": {
             "description": "Very Positive",
-            "total": 24546,
-            "positive": 22149,
-            "negative": 2397
+            "total": 24542,
+            "positive": 22146,
+            "negative": 2396
         }
     },
     "2bdc089e-1eec-4825-95c1-52a6ef6e9860": {
@@ -40391,9 +40391,9 @@ var extrasData =
     "bedaf17e-a054-4973-b2f6-71140fec4cbb": {
         "reviews": {
             "description": "Very Positive",
-            "total": 63241,
-            "positive": 59908,
-            "negative": 3333
+            "total": 63246,
+            "positive": 59915,
+            "negative": 3331
         }
     },
     "b35f483f-43f3-4787-afe8-7615c6f52282": {
@@ -40445,16 +40445,16 @@ var extrasData =
     "7e54c9bc-8244-4170-84f5-6b73ffd00f65": {
         "reviews": {
             "description": "Mixed",
-            "total": 141,
+            "total": 140,
             "positive": 89,
-            "negative": 52
+            "negative": 51
         }
     },
     "493bdf6a-3596-4f16-ac67-de8372682370": {
         "reviews": {
             "description": "Very Positive",
-            "total": 4197,
-            "positive": 3939,
+            "total": 4203,
+            "positive": 3945,
             "negative": 258
         }
     },
@@ -40501,9 +40501,9 @@ var extrasData =
     "6d764e44-57b6-46ac-90b2-1bb9de6e3e6e": {
         "reviews": {
             "description": "Overwhelmingly Positive",
-            "total": 77926,
-            "positive": 74351,
-            "negative": 3575
+            "total": 77952,
+            "positive": 74341,
+            "negative": 3611
         }
     },
     "6cadf0ed-5fe6-48bb-a290-afdc6b36774c": {
@@ -40517,9 +40517,9 @@ var extrasData =
     "deee7db2-1d09-4af9-962a-fe70281f4241": {
         "reviews": {
             "description": "Very Positive",
-            "total": 5736,
-            "positive": 5333,
-            "negative": 403
+            "total": 5738,
+            "positive": 5334,
+            "negative": 404
         }
     },
     "c571833c-d196-401c-b7b7-c09f384c8f20": {
@@ -40541,9 +40541,9 @@ var extrasData =
     "6e505741-d18c-41ef-afc2-4135e74cfeab": {
         "reviews": {
             "description": "Very Positive",
-            "total": 11092,
-            "positive": 8899,
-            "negative": 2193
+            "total": 11093,
+            "positive": 8896,
+            "negative": 2197
         },
         "dlc": {
             "description": "Night of Full Moon - Pumpkin Lamp\nNight of Full Moon - Choice of Carpenter\uff08Classic\uff09\nNight of Full Moon - Apothecary's Blessing\uff08Classic\uff09\nNight of Full Moon - Memory Puzzle\nNight of Full Moon - Magic Curtain\uff08Classic\uff09\nNight of Full Moon - The Red Hood Diary\uff08Classic\uff09\nNight of Full Moon - Contract of Soul\uff08Classic\uff09\nNight of Full Moon - Gear of Fate\uff08Classic\uff09\nNight of Full Moon - Piggy Bank\nNight of Full Moon - Long\uff08Mirror\uff09\nNight of Full Moon - Ghost\uff08Mirror\uff09\nNight of Full Moon - Alchemist\uff08Mirror\uff09\nNight of Full Moon - Akolyth\uff08Mirror\uff09\nNight of Full Moon - Queen\uff08Wishing\uff09\nNight of Full Moon - Mechanic (Wishing)\nNight of Full Moon - Echoes of Nature\uff08Classic\uff09\nNight of Full Moon - Witcher\uff08Mirror\uff09\nNight of Full Moon - Wolf\uff08Mirror\uff09\nNight of Full Moon - Witch\uff08Wishing\uff09\nNight of Full Moon - Floriculturist\uff08Wishing\uff09\nNight of Full Moon - Golden Prince\uff08Puppy's Adventure\uff09\nNight of Full Moon - Pan Peter\uff08Puppy's Adventure\uff09\nNight of Full Moon - Snow White Princess\uff08Puppy's Adventure\uff09\nNight of Full Moon - JabberWocky\uff08Treasure battle\uff09\nNight of Full Moon - Steel Man\uff08Treasure battle\uff09\nNight of Full Moon - Floriculturist\uff08Treasure battle\uff09\nNight of Full Moon - Hunter of Destiny\uff08Classic\uff09",
@@ -40579,8 +40579,8 @@ var extrasData =
     "81e9ab49-6e59-47d5-bc8e-036577c25a51": {
         "reviews": {
             "description": "Very Positive",
-            "total": 435,
-            "positive": 417,
+            "total": 434,
+            "positive": 416,
             "negative": 18
         },
         "dlc": {
@@ -40617,16 +40617,16 @@ var extrasData =
     "f51f5319-dff5-4b08-a1d1-65fd8e8e4e82": {
         "reviews": {
             "description": "Very Positive",
-            "total": 333,
-            "positive": 276,
+            "total": 338,
+            "positive": 281,
             "negative": 57
         }
     },
     "6bfea85e-f4d4-4efa-bdae-594172e82acf": {
         "reviews": {
             "description": "Very Positive",
-            "total": 119,
-            "positive": 109,
+            "total": 121,
+            "positive": 111,
             "negative": 10
         },
         "dlc": {
@@ -40663,11 +40663,11 @@ var extrasData =
 }
 var extrasDate =
 {
-    "day": 18,
+    "day": 21,
     "month": 12,
     "year": 2026,
-    "hour": 12,
-    "minute": 11,
+    "hour": 10,
+    "minute": 1,
     "second": 33,
-    "searchTime": 2275.256231546402
+    "searchTime": 2259.037520647049
 }
