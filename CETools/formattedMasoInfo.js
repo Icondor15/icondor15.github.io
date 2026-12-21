@@ -2124,9 +2124,9 @@ var masoData =
         "description": "\u2606 Finally hard",
         "tier": "3",
         "owners": 83,
-        "completions": 23,
-        "playtime": 18.771014492753622,
-        "newestCompletion": "2026-05-05T20:52:06.000Z"
+        "completions": 24,
+        "playtime": 18.759027777777778,
+        "newestCompletion": "2026-12-20T15:17:33.000Z"
     },
     "404540": {
         "description": "\u2733 Next Machine Please",
@@ -3731,10 +3731,10 @@ var masoData =
     "1608640": {
         "description": "\u2606 Wolf in sheep's clothing",
         "tier": "3",
-        "owners": 58,
-        "completions": 13,
-        "playtime": 17.01666666666667,
-        "newestCompletion": "2026-05-09T22:06:55.000Z"
+        "owners": 59,
+        "completions": 14,
+        "playtime": 15.991666666666669,
+        "newestCompletion": "2026-12-16T22:42:31.000Z"
     },
     "2138710": {
         "description": "\u2733 Nothing good ever comes from revenge",
@@ -4504,8 +4504,8 @@ var masoData =
         "description": "\u2733 Silksong",
         "tier": "2",
         "owners": 182,
-        "completions": 1,
-        "playtime": 120.4,
+        "completions": 2,
+        "playtime": 111.30000000000001,
         "newestCompletion": "2026-12-15T12:54:05.000Z"
     },
     "322170": {
