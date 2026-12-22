@@ -2,90 +2,92 @@ var gameOfDay =
 {
     "game": {
         "gameType": 0,
-        "platformId": 1760640,
-        "CEId": "0e874fe7-8e60-49d3-83ba-c284dfa5268d",
-        "name": "Awakened Evil",
-        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1760640/header.jpg?t=1710871109",
+        "platformId": 594810,
+        "CEId": "569e5ba0-0649-4a95-bdd1-9911887039fc",
+        "name": "Color Jumper",
+        "header": "https://cdn.akamai.steamstatic.com/steam/apps/594810/header.jpg?t=1668788773",
         "genre": [
-            "Action"
+            "Platformer"
         ],
         "tier": 2,
-        "points": 30,
+        "points": 35,
         "secondaryPoints": 0,
-        "medianPlaytime": 2020,
-        "createdAt": "2024-12-21T08:39:36.000Z",
+        "medianPlaytime": 1125,
+        "createdAt": "2023-12-22T21:05:25.000Z",
         "updatedAt": "2026-12-17T22:54:44.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 1,
+        "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 5,
+        "playersTotal": 36,
         "priceData": {
             "USD": {
-                "initial": 799,
-                "final": 271,
-                "discountPercent": 66
+                "initial": 99,
+                "final": 99,
+                "discountPercent": 0
             },
             "EUR": {
-                "initial": 779,
-                "final": 264,
-                "discountPercent": 66
+                "initial": 99,
+                "final": 99,
+                "discountPercent": 0
             },
             "GBP": {
-                "initial": 669,
-                "final": 227,
-                "discountPercent": 66
+                "initial": 89,
+                "final": 89,
+                "discountPercent": 0
             },
             "JPY": {
-                "initial": 92000,
-                "final": 31200,
-                "discountPercent": 66
+                "initial": 12000,
+                "final": 12000,
+                "discountPercent": 0
             },
             "AUD": {
-                "initial": 1179,
-                "final": 400,
-                "discountPercent": 66
+                "initial": 150,
+                "final": 150,
+                "discountPercent": 0
             },
             "CAD": {
-                "initial": 1049,
-                "final": 356,
-                "discountPercent": 66
+                "initial": 129,
+                "final": 129,
+                "discountPercent": 0
             }
         },
         "milestones": {
             "primary": 2,
-            "primaryText": "Should've Stayed Asleep [20\u2605]\nBeat the game on Expert without getting a Game Over\n\nPower Nap [10\u2605]\nBeat the game in speedrun mode in under 35 minutes.",
+            "primaryText": "Chroma Champion [20\u2605]\nFind all collectibles. / Earn all medals.\n\nRapid Radiance [15\u2605]\nComplete a speedrun by rotating less than 225,000 degrees. / Complete a speedrun in under 35 minutes",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
             "communityText": "",
-            "achievements": 24
+            "achievements": 30
         },
         "CETags": {
             "genre": [
-                "Action-Platformer"
+                "Puzzle Platformer",
+                "2D Platformer"
             ],
             "info": []
         },
         "gameTags": [
-            "Action",
-            "Adventure",
-            "2D",
-            "Platformer",
             "Indie",
-            "Retro",
-            "Pixel Graphics",
+            "Action",
+            "Puzzle Platformer",
+            "Puzzle",
+            "Fast-Paced",
             "Difficult",
             "Singleplayer",
-            "Side Scroller",
-            "1980s",
-            "Dark Fantasy",
-            "Fantasy",
-            "Old School",
-            "2D Platformer"
+            "Great Soundtrack",
+            "Minimalist",
+            "Colorful",
+            "Abstract",
+            "Music",
+            "Platformer"
         ],
         "languages": {
-            "english": "I"
+            "english": "IAS",
+            "french": "IAS",
+            "german": "IAS",
+            "russian": "IAS"
         }
     }
 }
-var gameOfDayDate = '2026-12-21'
+var gameOfDayDate = '2026-12-22'
