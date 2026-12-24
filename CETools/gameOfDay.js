@@ -1,45 +1,97 @@
 var gameOfDay =
 {
     "game": {
-        "gameType": 3,
-        "platformId": 2830,
-        "CEId": "548e327c-ef47-41cf-b94a-00d873efad1d",
-        "name": "Gran Turismo 3: A-Spec",
-        "header": "https://upload.cedb.me/548e327c-ef47-41cf-b94a-00d873efad1d.jpg",
+        "gameType": 0,
+        "platformId": 1512480,
+        "CEId": "e797cb7a-27c1-49d0-a12b-3fe2d752dbda",
+        "name": "Gunlocked",
+        "header": "https://cdn.akamai.steamstatic.com/steam/apps/1512480/header.jpg?t=1670343118",
         "genre": [
-            "Arcade"
+            "Bullet Hell"
         ],
-        "tier": 2,
-        "points": 30,
+        "tier": 1,
+        "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 0,
-        "createdAt": "2024-12-23T17:18:30.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "medianPlaytime": 992,
+        "createdAt": "2022-12-24T14:54:37.000Z",
+        "updatedAt": "2026-12-23T03:16:11.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 3,
-        "playersStarted": 2,
-        "playersTotal": 10,
-        "gameTags": [],
-        "consoleData": {
-            "name": "PlayStation 2",
-            "family": "Sony",
-            "icon": "https://static.retroachievements.org/assets/images/system/ps2.png"
+        "playersCompleted": 15,
+        "playersStarted": 0,
+        "playersTotal": 73,
+        "priceData": {
+            "USD": {
+                "initial": 499,
+                "final": 149,
+                "discountPercent": 70
+            },
+            "EUR": {
+                "initial": 499,
+                "final": 149,
+                "discountPercent": 70
+            },
+            "GBP": {
+                "initial": 429,
+                "final": 128,
+                "discountPercent": 70
+            },
+            "JPY": {
+                "initial": 58000,
+                "final": 17400,
+                "discountPercent": 70
+            },
+            "AUD": {
+                "initial": 750,
+                "final": 225,
+                "discountPercent": 70
+            },
+            "CAD": {
+                "initial": 649,
+                "final": 194,
+                "discountPercent": 70
+            }
         },
         "milestones": {
-            "primary": 2,
-            "primaryText": "The Licenser [25\u2605]\nEarn the gold medal in all License Tests.\n\nComplex Touristing [5\u2605]\nBeat all Arcade Time Trials.",
+            "primary": 1,
+            "primaryText": "The Lock Don [5\u2605]\nAchieve victory in all 3 zones with a trial score of 30+. Defeat the boss at 25 minutes in Endless mode.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
             "communityText": "",
-            "achievements": 321
+            "achievements": 55
         },
         "CETags": {
             "genre": [
-                "Racing"
+                "Rogue-like",
+                "Vertical Shoot'em'Up"
             ],
             "info": []
+        },
+        "gameTags": [
+            "Shoot 'Em Up",
+            "Bullet Heaven",
+            "Action Roguelike",
+            "Bullet Hell",
+            "Pixel Graphics",
+            "Action",
+            "Arcade",
+            "RPG",
+            "Roguelite",
+            "Shooter",
+            "Singleplayer",
+            "2D",
+            "Top-Down",
+            "Retro",
+            "Aliens",
+            "1980s",
+            "Futuristic",
+            "Sci-fi",
+            "Space",
+            "Combat"
+        ],
+        "languages": {
+            "english": "I"
         }
     }
 }
-var gameOfDayDate = '2026-12-23'
+var gameOfDayDate = '2026-12-24'
