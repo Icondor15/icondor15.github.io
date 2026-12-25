@@ -2,96 +2,93 @@ var gameOfDay =
 {
     "game": {
         "gameType": 0,
-        "platformId": 1512480,
-        "CEId": "e797cb7a-27c1-49d0-a12b-3fe2d752dbda",
-        "name": "Gunlocked",
-        "header": "https://cdn.akamai.steamstatic.com/steam/apps/1512480/header.jpg?t=1670343118",
+        "platformId": 2226160,
+        "CEId": "f726715b-f46d-49f0-a512-83632d26bdbc",
+        "name": "ENTROPOLY",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2226160/header.jpg?t=1733075550",
         "genre": [
-            "Bullet Hell"
+            "Platformer"
         ],
-        "tier": 1,
-        "points": 5,
+        "tier": 3,
+        "points": 55,
         "secondaryPoints": 0,
-        "medianPlaytime": 992,
-        "createdAt": "2022-12-24T14:54:37.000Z",
-        "updatedAt": "2026-12-23T03:16:11.000Z",
+        "medianPlaytime": 2101,
+        "createdAt": "2024-12-25T03:08:15.000Z",
+        "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 15,
-        "playersStarted": 0,
-        "playersTotal": 73,
+        "playersCompleted": 2,
+        "playersStarted": 8,
+        "playersTotal": 55,
         "priceData": {
             "USD": {
-                "initial": 499,
-                "final": 149,
-                "discountPercent": 70
+                "initial": 999,
+                "final": 499,
+                "discountPercent": 50
             },
             "EUR": {
-                "initial": 499,
-                "final": 149,
-                "discountPercent": 70
+                "initial": 975,
+                "final": 487,
+                "discountPercent": 50
             },
             "GBP": {
-                "initial": 429,
-                "final": 128,
-                "discountPercent": 70
+                "initial": 850,
+                "final": 425,
+                "discountPercent": 50
             },
             "JPY": {
-                "initial": 58000,
-                "final": 17400,
-                "discountPercent": 70
+                "initial": 120000,
+                "final": 60000,
+                "discountPercent": 50
             },
             "AUD": {
-                "initial": 750,
-                "final": 225,
-                "discountPercent": 70
+                "initial": 1450,
+                "final": 725,
+                "discountPercent": 50
             },
             "CAD": {
-                "initial": 649,
-                "final": 194,
-                "discountPercent": 70
+                "initial": 1299,
+                "final": 649,
+                "discountPercent": 50
             }
         },
         "milestones": {
-            "primary": 1,
-            "primaryText": "The Lock Don [5\u2605]\nAchieve victory in all 3 zones with a trial score of 30+. Defeat the boss at 25 minutes in Endless mode.",
+            "primary": 3,
+            "primaryText": "Break the Target [40\u2605]\nObtain an S+ rank on every level.\n\nNightmare Vanquisher [10\u2605]\nClear all the NIGHTMARE levels.\n\nElemental Voyager [5\u2605]\nFull clear the base game.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
             "communityText": "",
-            "achievements": 55
+            "achievements": 27
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Vertical Shoot'em'Up"
+                "Action-Platformer",
+                "2D Platformer"
             ],
             "info": []
         },
         "gameTags": [
-            "Shoot 'Em Up",
-            "Bullet Heaven",
-            "Action Roguelike",
-            "Bullet Hell",
+            "Precision Platformer",
             "Pixel Graphics",
-            "Action",
-            "Arcade",
-            "RPG",
-            "Roguelite",
-            "Shooter",
+            "Psychedelic",
+            "Adventure",
+            "Level Editor",
+            "Colorful",
+            "Female Protagonist",
+            "Fantasy",
+            "Collectathon",
+            "Side Scroller",
             "Singleplayer",
+            "Action",
+            "Local Multiplayer",
+            "Controller",
+            "Platformer",
             "2D",
-            "Top-Down",
-            "Retro",
-            "Aliens",
-            "1980s",
-            "Futuristic",
-            "Sci-fi",
-            "Space",
-            "Combat"
+            "2D Platformer"
         ],
         "languages": {
             "english": "I"
         }
     }
 }
-var gameOfDayDate = '2026-12-24'
+var gameOfDayDate = '2026-12-25'
