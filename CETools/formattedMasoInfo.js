@@ -553,7 +553,7 @@ var masoData =
         "tier": "1",
         "owners": 95,
         "completions": 45,
-        "playtime": 11.688148148148144,
+        "playtime": 11.7537037037037,
         "newestCompletion": "2026-09-13T19:12:39.000Z",
         "badges": {
             "count": 1,
@@ -1124,9 +1124,9 @@ var masoData =
         "description": "\u272a Super fast paced hopping madness",
         "tier": "4",
         "owners": 102,
-        "completions": 11,
-        "playtime": 22.975757575757576,
-        "newestCompletion": "2024-10-16T20:51:42.000Z"
+        "completions": 12,
+        "playtime": 22.17638888888889,
+        "newestCompletion": "2026-12-24T06:26:34.000Z"
     },
     "253030": {
         "description": "\u2733 Avoid Sensory Overload\"s little brother",
@@ -1501,7 +1501,7 @@ var masoData =
         "tier": "0",
         "owners": 64,
         "completions": 50,
-        "playtime": 4.437666666666667,
+        "playtime": 4.44,
         "newestCompletion": "2023-09-15T11:42:54.000Z",
         "badges": {
             "count": 1,
@@ -4503,9 +4503,9 @@ var masoData =
     "1030300": {
         "description": "\u2733 Silksong",
         "tier": "2",
-        "owners": 183,
-        "completions": 6,
-        "playtime": 108.73333333333333,
+        "owners": 184,
+        "completions": 7,
+        "playtime": 127.98333333333333,
         "newestCompletion": "2026-12-23T23:38:26.000Z"
     },
     "322170": {
@@ -4604,16 +4604,16 @@ var masoData =
         "description": "\ud83c\udf1f Work together or get \u2665\u2665\u2665\u2665\u2665\u2665 together (Co-op)",
         "tier": "5",
         "owners": 52,
-        "completions": 8,
-        "playtime": 902.5520833333333,
-        "newestCompletion": "2026-08-24T20:12:31.000Z"
+        "completions": 9,
+        "playtime": 819.4722222222222,
+        "newestCompletion": "2026-12-24T19:42:50.000Z"
     },
     "238460": {
         "description": "\ud83c\udf96\ufe0f \u2733 society if cats ruled the world (Co-op)",
         "tier": "0",
         "owners": 149,
         "completions": 37,
-        "playtime": 77.35585585585585,
+        "playtime": 77.5554054054054,
         "newestCompletion": "2026-11-02T19:48:15.000Z",
         "badges": {
             "count": 1,
@@ -4668,9 +4668,9 @@ var masoData =
         "description": "\ud83c\udf96\ufe0f \u272a Don't blink",
         "tier": "0",
         "owners": 11,
-        "completions": 2,
-        "playtime": 7.258333333333333,
-        "newestCompletion": "2026-11-27T10:53:38.000Z",
+        "completions": 0,
+        "playtime": 0,
+        "newestCompletion": null,
         "badges": {
             "count": 1,
             "points": 6
@@ -4811,7 +4811,7 @@ var masoData =
     "1608470": {
         "description": "rip my space bar",
         "tier": "1",
-        "owners": 1,
+        "owners": 2,
         "completions": 1,
         "playtime": 44.71666666666667,
         "newestCompletion": "2026-01-28T06:44:04.000Z"
