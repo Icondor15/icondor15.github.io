@@ -131,7 +131,7 @@ var masoData =
     "809020": {
         "description": "Shmup meets Undertale",
         "tier": "1",
-        "owners": 59,
+        "owners": 60,
         "completions": 31,
         "playtime": 16.13064516129032,
         "newestCompletion": "2026-10-08T07:43:31.000Z"
@@ -139,7 +139,7 @@ var masoData =
     "286100": {
         "description": "You should\"ve played it by now",
         "tier": "1",
-        "owners": 168,
+        "owners": 169,
         "completions": 89,
         "playtime": 8.077528089887636,
         "newestCompletion": "2026-11-14T12:48:44.000Z",
@@ -1335,7 +1335,7 @@ var masoData =
     "200900": {
         "description": "\u272a A hardcore classic.",
         "tier": "4",
-        "owners": 145,
+        "owners": 146,
         "completions": 23,
         "playtime": 68.22101449275365,
         "newestCompletion": "2025-04-28T15:10:06.000Z"
@@ -1365,7 +1365,7 @@ var masoData =
         "tier": "2",
         "owners": 227,
         "completions": 160,
-        "playtime": 20.82156249999998,
+        "playtime": 20.823229166666646,
         "newestCompletion": "2026-07-13T00:08:54.000Z"
     },
     "211260": {
@@ -1773,7 +1773,7 @@ var masoData =
         "tier": "2",
         "owners": 46,
         "completions": 13,
-        "playtime": 23.00769230769231,
+        "playtime": 23.4474358974359,
         "newestCompletion": "2026-12-04T04:29:03.000Z"
     },
     "1056180": {
@@ -2968,9 +2968,9 @@ var masoData =
         "description": "\u2606 ft. DJ Wet Noodle",
         "tier": "3",
         "owners": 36,
-        "completions": 13,
-        "playtime": 28.437179487179485,
-        "newestCompletion": "2025-09-22T01:57:48.000Z",
+        "completions": 14,
+        "playtime": 27.691666666666663,
+        "newestCompletion": "2026-12-26T12:57:26.000Z",
         "badges": {
             "count": 1,
             "points": 7
@@ -3207,7 +3207,7 @@ var masoData =
     "938980": {
         "description": "A snack well hidden in a well",
         "tier": "1",
-        "owners": 51,
+        "owners": 52,
         "completions": 40,
         "playtime": 4.210833333333333,
         "newestCompletion": "2026-03-27T19:19:45.000Z"
@@ -3272,9 +3272,9 @@ var masoData =
         "description": "\u280f\u2807\u2801\u283d TUNIC \u280b\u2815\u2817\u2801\u281b\u2815\u2815\u2819\u281e\u280a\u280d\u2811",
         "tier": "1",
         "owners": 101,
-        "completions": 47,
-        "playtime": 24.496453900709223,
-        "newestCompletion": "2026-09-24T23:27:08.000Z"
+        "completions": 48,
+        "playtime": 24.459375000000005,
+        "newestCompletion": "2026-12-23T23:07:41.000Z"
     },
     "1598210": {
         "description": "Purrfection!",
@@ -3959,7 +3959,7 @@ var masoData =
     "2121980": {
         "description": "\ud83c\udf96\ufe0f \u2606 Don't ask me how I know...",
         "tier": "0",
-        "owners": 48,
+        "owners": 49,
         "completions": 30,
         "playtime": 23.287222222222226,
         "newestCompletion": "2026-09-21T06:07:24.000Z",
@@ -4459,7 +4459,7 @@ var masoData =
     "1164940": {
         "description": "\u2733 You killed Kenny! You Bastards!",
         "tier": "2",
-        "owners": 51,
+        "owners": 52,
         "completions": 8,
         "playtime": 54.36458333333333,
         "newestCompletion": "2026-09-11T14:08:27.000Z",
@@ -4504,8 +4504,8 @@ var masoData =
         "description": "\u2733 Silksong",
         "tier": "2",
         "owners": 184,
-        "completions": 7,
-        "playtime": 127.98333333333333,
+        "completions": 9,
+        "playtime": 123.35000000000001,
         "newestCompletion": "2026-12-23T23:38:26.000Z"
     },
     "322170": {
@@ -4605,7 +4605,7 @@ var masoData =
         "tier": "5",
         "owners": 52,
         "completions": 9,
-        "playtime": 819.4722222222222,
+        "playtime": 819.6055555555556,
         "newestCompletion": "2026-12-24T19:42:50.000Z"
     },
     "238460": {
@@ -4668,9 +4668,9 @@ var masoData =
         "description": "\ud83c\udf96\ufe0f \u272a Don't blink",
         "tier": "0",
         "owners": 11,
-        "completions": 0,
-        "playtime": 0,
-        "newestCompletion": null,
+        "completions": 1,
+        "playtime": 9.466666666666667,
+        "newestCompletion": "2026-12-24T23:35:59.000Z",
         "badges": {
             "count": 1,
             "points": 6
@@ -4771,7 +4771,7 @@ var masoData =
     "612880": {
         "description": "\u272a schei\u00dfe auf mein chungus leben",
         "tier": "4",
-        "owners": 66,
+        "owners": 67,
         "completions": 8,
         "playtime": 65.57708333333333,
         "newestCompletion": "2026-07-04T05:43:47.000Z"
@@ -4811,7 +4811,7 @@ var masoData =
     "1608470": {
         "description": "rip my space bar",
         "tier": "1",
-        "owners": 2,
+        "owners": 3,
         "completions": 1,
         "playtime": 44.71666666666667,
         "newestCompletion": "2026-01-28T06:44:04.000Z"
@@ -4827,10 +4827,10 @@ var masoData =
     "2524850": {
         "description": "Realistic Train Simulator",
         "tier": "1",
-        "owners": 0,
-        "completions": 0,
-        "playtime": 0,
-        "newestCompletion": null
+        "owners": 1,
+        "completions": 1,
+        "playtime": 34.733333333333334,
+        "newestCompletion": "2026-07-19T15:27:41.000Z"
     },
     "1845250": {
         "description": "Little Red Riding Tarnished",
