@@ -1077,7 +1077,7 @@ var masoData =
         "tier": "4",
         "owners": 121,
         "completions": 35,
-        "playtime": 37.877142857142864,
+        "playtime": 37.877619047619056,
         "newestCompletion": "2026-10-23T00:43:17.000Z"
     },
     "616000": {
@@ -2599,7 +2599,7 @@ var masoData =
     "1369630": {
         "description": "Developer intended platforming\u2122",
         "tier": "1",
-        "owners": 59,
+        "owners": 60,
         "completions": 34,
         "playtime": 23.407843137254897,
         "newestCompletion": "2026-09-27T00:04:41.000Z"
@@ -3755,7 +3755,7 @@ var masoData =
     "861540": {
         "description": "When the luck of the draw gets dicey",
         "tier": "1",
-        "owners": 93,
+        "owners": 94,
         "completions": 30,
         "playtime": 70.36444444444444,
         "newestCompletion": "2026-08-24T19:39:19.000Z"
