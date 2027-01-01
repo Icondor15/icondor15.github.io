@@ -207,7 +207,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 76,
         "playersStarted": 0,
-        "playersTotal": 144,
+        "playersTotal": 145,
         "priceData": {
             "USD": {
                 "initial": 599,
@@ -304,9 +304,9 @@ var data =
         "createdAt": "2020-01-28T09:08:44.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 96,
+        "playersCompleted": 97,
         "playersStarted": 0,
-        "playersTotal": 734,
+        "playersTotal": 736,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -886,7 +886,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 68,
+        "playersTotal": 69,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -1281,11 +1281,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 649,
         "createdAt": "2023-05-18T22:08:58.000Z",
-        "updatedAt": "2026-12-27T08:59:38.000Z",
+        "updatedAt": "2026-12-31T06:56:51.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 0,
-        "playersTotal": 160,
+        "playersTotal": 161,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -1542,11 +1542,11 @@ var data =
         "secondaryPoints": 40,
         "medianPlaytime": 6588,
         "createdAt": "2020-01-28T09:40:51.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:39:16.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 464,
-        "playersTotal": 1435,
+        "playersTotal": 1441,
         "priceData": {
             "USD": {
                 "initial": 599,
@@ -1637,7 +1637,7 @@ var data =
             "tchinese": "I",
             "vietnamese": "I"
         },
-        "information": "### To access the April Fool's 2025 levels, type \"firestix\" in the main menu."
+        "information": "### To access the April Fool's 2025 levels, type \"firestix\" in the main menu.\n\nThe mobile version of this game is not allowed for any objectives due to significant differences in the accuracy windows."
     },
     {
         "gameType": 0,
@@ -1653,11 +1653,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1430,
         "createdAt": "2024-03-08T15:10:02.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T17:29:05.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 59,
-        "playersTotal": 172,
+        "playersTotal": 173,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -1837,7 +1837,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 39,
-        "playersTotal": 1064,
+        "playersTotal": 1068,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -2225,7 +2225,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 335,
         "createdAt": "2026-09-14T18:01:36.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:39:31.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -2275,7 +2275,9 @@ var data =
             "genre": [
                 "Rhythm"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Rhythm",
@@ -2424,11 +2426,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1277,
         "createdAt": "2022-04-22T02:25:43.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T16:52:40.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 4,
+        "playersCompleted": 5,
         "playersStarted": 0,
-        "playersTotal": 46,
+        "playersTotal": 47,
         "priceData": {
             "USD": {
                 "initial": 1199,
@@ -2597,7 +2599,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-23T22:30:35.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:44:40.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
@@ -2648,7 +2650,9 @@ var data =
                 "Avoidance",
                 "Score Attack"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Score Attack",
@@ -2705,7 +2709,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 94,
         "playersStarted": 0,
-        "playersTotal": 909,
+        "playersTotal": 911,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -3070,7 +3074,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 0,
-        "playersTotal": 307,
+        "playersTotal": 308,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -3251,7 +3255,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 17,
+        "playersTotal": 18,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -3344,7 +3348,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
-        "playersTotal": 4,
+        "playersTotal": 5,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -3544,9 +3548,9 @@ var data =
         "createdAt": "2020-01-28T09:30:11.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 33,
+        "playersCompleted": 35,
         "playersStarted": 0,
-        "playersTotal": 238,
+        "playersTotal": 240,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -3731,7 +3735,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
-        "playersTotal": 56,
+        "playersTotal": 57,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -3829,8 +3833,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
-        "playersStarted": 13,
-        "playersTotal": 182,
+        "playersStarted": 14,
+        "playersTotal": 185,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -3921,16 +3925,16 @@ var data =
         "genre": [
             "Bullet Hell"
         ],
-        "tier": 1,
-        "points": 5,
+        "tier": 3,
+        "points": 50,
         "secondaryPoints": 0,
         "medianPlaytime": 1906,
         "createdAt": "2024-03-11T14:34:04.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:10:32.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
-        "playersTotal": 41,
+        "playersTotal": 42,
         "priceData": {
             "USD": {
                 "initial": 599,
@@ -3964,8 +3968,8 @@ var data =
             }
         },
         "milestones": {
-            "primary": 2,
-            "primaryText": "Vincible Lunatic [5\u2605]\nComplete Story mode on Lunatic difficulty without continues and clear the extra stage on Lunatic difficulty.\n\nInvincible Lunatic (UNCLEARED) [0\u2605]\nComplete Story mode on Lunatic difficulty without getting hit and without using bombs.",
+            "primary": 3,
+            "primaryText": "Invincible Lunatic [35\u2605]\nComplete Story mode on Lunatic difficulty without getting hit and without using bombs.\n\nInvincible Demon [10\u2605]\nComplete Story mode on Demonic difficulty or higher without getting hit and without using bombs.\n\nVincible Lunatic [5\u2605]\nComplete Story mode on Lunatic difficulty without continues and clear the extra stage on Lunatic difficulty.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
@@ -3990,7 +3994,8 @@ var data =
         ],
         "languages": {
             "english": "IAS"
-        }
+        },
+        "information": "Do not use the \"Retry\" option. If used, it'll prevent the No miss No bomb achievements from unlocking."
     },
     {
         "gameType": 0,
@@ -4004,13 +4009,13 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 1025,
+        "medianPlaytime": 797,
         "createdAt": "2026-12-17T01:46:40.000Z",
-        "updatedAt": "2026-12-26T14:08:22.000Z",
+        "updatedAt": "2026-12-31T19:05:42.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 2,
+        "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 26,
+        "playersTotal": 28,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -4108,7 +4113,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 1,
-        "playersTotal": 325,
+        "playersTotal": 327,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -4400,7 +4405,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 24,
-        "playersTotal": 228,
+        "playersTotal": 229,
         "priceData": {
             "USD": {
                 "initial": 680,
@@ -4494,7 +4499,7 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
-        "playersStarted": 12,
+        "playersStarted": 13,
         "playersTotal": 57,
         "priceData": {
             "USD": {
@@ -4780,7 +4785,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 68,
         "playersStarted": 0,
-        "playersTotal": 204,
+        "playersTotal": 205,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -4873,7 +4878,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 908,
         "createdAt": "2025-01-02T07:10:48.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T16:55:47.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -5336,11 +5341,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2689,
         "createdAt": "2022-05-05T04:29:49.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:44:49.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
-        "playersStarted": 69,
-        "playersTotal": 505,
+        "playersStarted": 71,
+        "playersTotal": 507,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -5386,7 +5391,9 @@ var data =
             "genre": [
                 "Horror"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Horror",
@@ -5408,7 +5415,7 @@ var data =
             "FPS",
             "Gore",
             "Shooter",
-            "VR"
+            "Multiplayer"
         ],
         "languages": {
             "english": "IAS",
@@ -5804,7 +5811,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 64,
         "playersStarted": 0,
-        "playersTotal": 266,
+        "playersTotal": 267,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -5918,7 +5925,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 43,
         "playersStarted": 0,
-        "playersTotal": 345,
+        "playersTotal": 349,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -6208,11 +6215,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 640,
         "createdAt": "2025-07-05T04:09:55.000Z",
-        "updatedAt": "2026-12-24T06:22:19.000Z",
+        "updatedAt": "2027-01-01T02:58:23.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 0,
-        "playersTotal": 109,
+        "playersTotal": 110,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -6313,7 +6320,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 0,
-        "playersTotal": 364,
+        "playersTotal": 365,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -6408,13 +6415,13 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 1009,
+        "medianPlaytime": 861,
         "createdAt": "2025-08-01T06:08:29.000Z",
-        "updatedAt": "2026-12-27T03:01:15.000Z",
+        "updatedAt": "2026-12-29T09:53:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 21,
+        "playersCompleted": 22,
         "playersStarted": 0,
-        "playersTotal": 251,
+        "playersTotal": 252,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -6513,7 +6520,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 5,
-        "playersTotal": 32,
+        "playersTotal": 33,
         "priceData": {
             "USD": {
                 "initial": 399,
@@ -6797,7 +6804,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 210,
+        "playersTotal": 211,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -6895,7 +6902,7 @@ var data =
         "playersOvercompleted": 6,
         "playersCompleted": 0,
         "playersStarted": 0,
-        "playersTotal": 79,
+        "playersTotal": 80,
         "priceData": {
             "USD": {
                 "initial": 1799,
@@ -6983,7 +6990,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 6,
-        "playersTotal": 43,
+        "playersTotal": 44,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -7081,7 +7088,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 0,
-        "playersTotal": 59,
+        "playersTotal": 61,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -7468,7 +7475,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
-        "playersTotal": 17,
+        "playersTotal": 18,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -7840,7 +7847,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 9,
-        "playersTotal": 88,
+        "playersTotal": 90,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -7945,7 +7952,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4815,
         "createdAt": "2020-01-28T10:03:40.000Z",
-        "updatedAt": "2026-12-27T12:55:57.000Z",
+        "updatedAt": "2026-12-31T17:58:54.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 22,
@@ -8147,9 +8154,9 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 282,
         "createdAt": "2020-01-28T09:43:48.000Z",
-        "updatedAt": "2026-12-23T07:02:24.000Z",
+        "updatedAt": "2026-12-29T23:25:42.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 41,
+        "playersCompleted": 42,
         "playersStarted": 0,
         "playersTotal": 92,
         "priceData": {
@@ -8198,7 +8205,9 @@ var data =
                 "Miscellaneous",
                 "Sports"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Puzzle",
@@ -8717,13 +8726,13 @@ var data =
         "tier": 1,
         "points": 15,
         "secondaryPoints": 0,
-        "medianPlaytime": 3453,
+        "medianPlaytime": 3441,
         "createdAt": "2023-09-17T06:06:23.000Z",
-        "updatedAt": "2026-12-27T05:59:45.000Z",
+        "updatedAt": "2026-12-31T21:04:59.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 76,
+        "playersCompleted": 77,
         "playersStarted": 0,
-        "playersTotal": 305,
+        "playersTotal": 307,
         "priceData": {
             "USD": {
                 "initial": 5999,
@@ -9022,8 +9031,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
-        "playersStarted": 17,
-        "playersTotal": 187,
+        "playersStarted": 18,
+        "playersTotal": 188,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -9204,11 +9213,11 @@ var data =
         "tier": 1,
         "points": 15,
         "secondaryPoints": 0,
-        "medianPlaytime": 1392,
+        "medianPlaytime": 1376,
         "createdAt": "2021-08-11T01:07:26.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T23:07:22.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 21,
+        "playersCompleted": 22,
         "playersStarted": 0,
         "playersTotal": 146,
         "priceData": {
@@ -9310,9 +9319,9 @@ var data =
         "createdAt": "2021-05-18T14:48:51.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 7,
+        "playersCompleted": 8,
         "playersStarted": 0,
-        "playersTotal": 200,
+        "playersTotal": 201,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -9638,10 +9647,10 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Third Person Shooter",
-                "Horizontal Shoot'em'Up",
                 "Action-Adventure",
-                "Score Attack"
+                "Score Attack",
+                "Third Person Shooter",
+                "Horizontal Shoot'em'Up"
             ],
             "info": [
                 "Animal Protagonist"
@@ -10673,8 +10682,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
-        "playersStarted": 2,
-        "playersTotal": 177,
+        "playersStarted": 3,
+        "playersTotal": 178,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -11127,7 +11136,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
-        "playersTotal": 129,
+        "playersTotal": 130,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -11311,7 +11320,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 437,
         "createdAt": "2024-02-07T14:18:47.000Z",
-        "updatedAt": "2026-12-23T03:16:11.000Z",
+        "updatedAt": "2026-12-31T06:56:51.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -11416,7 +11425,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 14,
+        "playersTotal": 15,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -11603,13 +11612,13 @@ var data =
         "tier": 1,
         "points": 15,
         "secondaryPoints": 15,
-        "medianPlaytime": 1018,
+        "medianPlaytime": 916,
         "createdAt": "2023-05-18T02:32:44.000Z",
-        "updatedAt": "2026-12-23T03:40:54.000Z",
+        "updatedAt": "2026-12-30T21:44:58.000Z",
         "playersOvercompleted": 1,
-        "playersCompleted": 10,
-        "playersStarted": 17,
-        "playersTotal": 234,
+        "playersCompleted": 11,
+        "playersStarted": 16,
+        "playersTotal": 236,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -11658,7 +11667,8 @@ var data =
             ],
             "info": [
                 "Has Secondary Objectives",
-                "Curated"
+                "Curated",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -11712,11 +11722,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 10427,
         "createdAt": "2022-06-12T10:24:42.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T02:42:40.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
-        "playersStarted": 1,
-        "playersTotal": 306,
+        "playersStarted": 3,
+        "playersTotal": 309,
         "priceData": {
             "USD": {
                 "initial": 1199,
@@ -11760,11 +11770,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Miscellaneous",
-                "Score Attack"
+                "Score Attack",
+                "Miscellaneous"
             ],
             "info": [
                 "Requires Co-op",
+                "Mobile Supported",
                 "Has Community Objectives"
             ]
         },
@@ -11906,11 +11917,11 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 10108,
         "createdAt": "2024-05-16T22:40:35.000Z",
-        "updatedAt": "2026-12-25T03:17:04.000Z",
+        "updatedAt": "2026-12-29T22:37:56.000Z",
         "playersOvercompleted": 30,
-        "playersCompleted": 92,
-        "playersStarted": 103,
-        "playersTotal": 1217,
+        "playersCompleted": 93,
+        "playersStarted": 104,
+        "playersTotal": 1223,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -11959,6 +11970,7 @@ var data =
             ],
             "info": [
                 "Overwhelmingly Positive",
+                "Mobile Supported",
                 "Has Community Objectives",
                 "Has Secondary Objectives"
             ]
@@ -12010,11 +12022,11 @@ var data =
             "Arcade"
         ],
         "tier": 4,
-        "points": 90,
+        "points": 100,
         "secondaryPoints": 0,
         "medianPlaytime": 13383,
         "createdAt": "2026-07-21T22:03:26.000Z",
-        "updatedAt": "2026-12-24T04:14:53.000Z",
+        "updatedAt": "2026-12-31T03:49:32.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 1,
@@ -12053,7 +12065,7 @@ var data =
         },
         "milestones": {
             "primary": 4,
-            "primaryText": "AGL Paragon [30\u2605]\nObtain a platinum rank on the \"Maceno Island\", \"Neon Nights\", and \"Outer Reaches\" campaigns (DLC required).\n\nAGL Master [25\u2605]\nObtain a platinum rank on the \"AGL 2280\", \"Aftermath\", and \"Aster League\" campaigns.\n\nAGL Victor [25\u2605]\nObtain a platinum rank on all \"Anti-Gravity League\" campaigns.\n\nThreading the Needle[10\u2605 (Partial: 5\u2605)]\nObtain a platinum rank on all precision tracks. *Partial points awarded for obtaining a gold medal on all precision tracks.",
+            "primaryText": "AGL Paragon [40\u2605]\nObtain a platinum rank on the \"Maceno Island\", \"Neon Nights\", \"Outer Reaches\" and \"Neurodrome\" campaigns (DLC required).\n\nAGL Master [25\u2605]\nObtain a platinum rank on the \"AGL 2280\", \"Aftermath\", and \"Aster League\" campaigns.\n\nAGL Victor [25\u2605]\nObtain a platinum rank on all \"Anti-Gravity League\" campaigns.\n\nThreading the Needle[10\u2605 (Partial: 5\u2605)]\nObtain a platinum rank on all precision tracks. *Partial points awarded for obtaining a gold medal on all precision tracks.",
             "secondary": 0,
             "secondaryText": "",
             "community": 1,
@@ -12285,7 +12297,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 54,
         "playersStarted": 0,
-        "playersTotal": 345,
+        "playersTotal": 346,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -12479,7 +12491,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 126,
         "playersStarted": 0,
-        "playersTotal": 752,
+        "playersTotal": 753,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -12579,7 +12591,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 19,
-        "playersTotal": 127,
+        "playersTotal": 128,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -12673,11 +12685,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1651,
         "createdAt": "2025-07-05T04:48:53.000Z",
-        "updatedAt": "2026-12-28T06:22:50.000Z",
+        "updatedAt": "2026-12-31T06:56:49.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 133,
         "playersStarted": 0,
-        "playersTotal": 637,
+        "playersTotal": 638,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -12777,7 +12789,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
-        "playersTotal": 602,
+        "playersTotal": 605,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -12877,7 +12889,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
-        "playersTotal": 613,
+        "playersTotal": 615,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -12979,8 +12991,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
-        "playersStarted": 2,
-        "playersTotal": 363,
+        "playersStarted": 3,
+        "playersTotal": 366,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -13285,7 +13297,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 14,
+        "playersTotal": 15,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -13388,7 +13400,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 13,
-        "playersTotal": 1267,
+        "playersTotal": 1270,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -13493,7 +13505,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 553,
+        "playersTotal": 554,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -13592,7 +13604,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
-        "playersTotal": 54,
+        "playersTotal": 55,
         "priceData": {
             "USD": {
                 "initial": 1099,
@@ -13781,7 +13793,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 71,
-        "playersTotal": 380,
+        "playersTotal": 382,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -13847,8 +13859,8 @@ var data =
             "Swordplay",
             "Action",
             "Indie",
-            "Sports",
             "Difficult",
+            "Sports",
             "Futuristic",
             "Casual",
             "PvP",
@@ -13972,13 +13984,13 @@ var data =
         "tier": 1,
         "points": 15,
         "secondaryPoints": 0,
-        "medianPlaytime": 1742,
+        "medianPlaytime": 1727,
         "createdAt": "2020-08-25T17:35:19.000Z",
-        "updatedAt": "2026-12-26T10:06:25.000Z",
+        "updatedAt": "2026-12-28T13:00:52.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 83,
+        "playersCompleted": 85,
         "playersStarted": 0,
-        "playersTotal": 497,
+        "playersTotal": 498,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -14167,7 +14179,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 46,
         "playersStarted": 65,
-        "playersTotal": 239,
+        "playersTotal": 240,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -14263,7 +14275,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
-        "playersTotal": 56,
+        "playersTotal": 57,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -14547,9 +14559,9 @@ var data =
         "createdAt": "2023-05-20T00:18:58.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 13,
+        "playersCompleted": 14,
         "playersStarted": 0,
-        "playersTotal": 79,
+        "playersTotal": 80,
         "priceData": {
             "USD": {
                 "initial": 1199,
@@ -14641,7 +14653,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 57,
+        "playersTotal": 58,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -14738,7 +14750,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
-        "playersTotal": 1041,
+        "playersTotal": 1047,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -14795,8 +14807,8 @@ var data =
             "Singleplayer",
             "Adventure",
             "Atmospheric",
-            "RPG",
             "Fantasy",
+            "RPG",
             "Sci-fi",
             "Gore",
             "Alternate History",
@@ -14841,7 +14853,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 44,
-        "playersTotal": 390,
+        "playersTotal": 392,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -14947,7 +14959,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 8,
-        "playersTotal": 276,
+        "playersTotal": 277,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -15040,7 +15052,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 144,
+        "playersTotal": 145,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -15113,11 +15125,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 771,
         "createdAt": "2021-08-20T21:52:20.000Z",
-        "updatedAt": "2026-12-24T07:50:49.000Z",
+        "updatedAt": "2026-12-31T17:58:53.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
-        "playersTotal": 150,
+        "playersTotal": 151,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -15294,7 +15306,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 54,
         "playersStarted": 0,
-        "playersTotal": 509,
+        "playersTotal": 510,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -15433,8 +15445,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Mini-Games",
-                "Rhythm"
+                "Rhythm",
+                "Mini-Games"
             ],
             "info": []
         },
@@ -16044,13 +16056,13 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 2149,
+        "medianPlaytime": 2153,
         "createdAt": "2020-01-28T08:25:02.000Z",
-        "updatedAt": "2026-12-27T08:59:38.000Z",
+        "updatedAt": "2026-12-30T21:45:07.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 159,
+        "playersCompleted": 160,
         "playersStarted": 0,
-        "playersTotal": 1132,
+        "playersTotal": 1136,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -16094,10 +16106,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Metroidvania",
-                "Souls-like"
+                "Souls-like",
+                "Metroidvania"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Metroidvania",
@@ -16152,7 +16166,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
-        "playersTotal": 42,
+        "playersTotal": 43,
         "priceData": {
             "USD": {
                 "initial": 99,
@@ -16246,8 +16260,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
-        "playersStarted": 26,
-        "playersTotal": 246,
+        "playersStarted": 27,
+        "playersTotal": 249,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -16345,8 +16359,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
-        "playersStarted": 7,
-        "playersTotal": 164,
+        "playersStarted": 9,
+        "playersTotal": 167,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -16444,7 +16458,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 25,
+        "playersTotal": 28,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -16824,13 +16838,13 @@ var data =
         "tier": 3,
         "points": 40,
         "secondaryPoints": 5,
-        "medianPlaytime": 872,
+        "medianPlaytime": 865,
         "createdAt": "2020-01-28T08:31:33.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:02:30.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 36,
+        "playersCompleted": 38,
         "playersStarted": 0,
-        "playersTotal": 289,
+        "playersTotal": 290,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -17119,7 +17133,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 383,
         "createdAt": "2021-12-14T00:31:21.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T00:57:37.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -17169,7 +17183,9 @@ var data =
             "genre": [
                 "Miscellaneous"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Action",
@@ -17382,7 +17398,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 772,
         "createdAt": "2026-01-08T13:48:12.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T06:56:51.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -17485,7 +17501,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 5,
-        "playersTotal": 57,
+        "playersTotal": 58,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -17679,7 +17695,7 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
-        "playersStarted": 2,
+        "playersStarted": 3,
         "playersTotal": 42,
         "priceData": {
             "USD": {
@@ -17878,7 +17894,7 @@ var data =
         "playersOvercompleted": 5,
         "playersCompleted": 9,
         "playersStarted": 47,
-        "playersTotal": 269,
+        "playersTotal": 270,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -17968,13 +17984,13 @@ var data =
         "tier": 3,
         "points": 50,
         "secondaryPoints": 20,
-        "medianPlaytime": 584,
+        "medianPlaytime": 799,
         "createdAt": "2026-12-15T06:07:34.000Z",
-        "updatedAt": "2026-12-26T05:22:38.000Z",
+        "updatedAt": "2026-12-31T01:23:59.000Z",
         "playersOvercompleted": 1,
-        "playersCompleted": 2,
+        "playersCompleted": 3,
         "playersStarted": 3,
-        "playersTotal": 7,
+        "playersTotal": 8,
         "priceData": {
             "USD": {
                 "initial": 899,
@@ -18070,7 +18086,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 6,
-        "playersTotal": 37,
+        "playersTotal": 38,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -18174,7 +18190,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 64,
-        "playersTotal": 294,
+        "playersTotal": 296,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -18251,7 +18267,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 558,
         "createdAt": "2022-02-27T22:53:25.000Z",
-        "updatedAt": "2026-12-22T18:04:21.000Z",
+        "updatedAt": "2026-12-31T17:58:54.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -18302,7 +18318,8 @@ var data =
                 "Puzzle Platformer"
             ],
             "info": [
-                "Animal Protagonist"
+                "Animal Protagonist",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -18530,11 +18547,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 289,
         "createdAt": "2020-01-28T09:42:02.000Z",
-        "updatedAt": "2026-12-27T03:01:14.000Z",
+        "updatedAt": "2026-12-31T19:41:28.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 157,
+        "playersCompleted": 159,
         "playersStarted": 0,
-        "playersTotal": 299,
+        "playersTotal": 302,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -18582,7 +18599,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -18629,7 +18647,7 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
-        "playersStarted": 1,
+        "playersStarted": 2,
         "playersTotal": 15,
         "priceData": {
             "USD": {
@@ -18828,7 +18846,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 532,
         "createdAt": "2022-04-21T01:40:50.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T01:02:49.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 8,
@@ -18876,12 +18894,14 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
                 "Avoidance",
                 "Boss Rush",
+                "2D Platformer",
                 "Autojumper"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Action",
@@ -18923,7 +18943,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 0,
-        "playersTotal": 111,
+        "playersTotal": 112,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -19114,7 +19134,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 96,
         "playersStarted": 0,
-        "playersTotal": 573,
+        "playersTotal": 574,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -19214,7 +19234,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
-        "playersTotal": 85,
+        "playersTotal": 86,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -19536,7 +19556,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 6,
-        "playersTotal": 96,
+        "playersTotal": 97,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -19823,8 +19843,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
-        "playersStarted": 8,
-        "playersTotal": 443,
+        "playersStarted": 10,
+        "playersTotal": 447,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -19923,13 +19943,13 @@ var data =
         "tier": 0,
         "points": 0,
         "secondaryPoints": 60,
-        "medianPlaytime": 7957,
+        "medianPlaytime": 8715,
         "createdAt": "2025-07-05T05:05:09.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T16:34:21.000Z",
         "playersOvercompleted": 7,
         "playersCompleted": 0,
         "playersStarted": 0,
-        "playersTotal": 496,
+        "playersTotal": 497,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -20144,7 +20164,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 9,
+        "playersTotal": 10,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -20398,8 +20418,8 @@ var data =
             "Bullet Heaven",
             "Difficult",
             "2D",
-            "Local Co-Op",
             "Anime",
+            "Local Co-Op",
             "Shooter",
             "Colorful",
             "Singleplayer",
@@ -20427,7 +20447,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3545,
         "createdAt": "2022-09-27T16:59:56.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T01:04:55.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
@@ -20477,7 +20497,9 @@ var data =
             "genre": [
                 "Vertical Shoot'em'Up"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Shoot 'Em Up",
@@ -20689,7 +20711,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 367,
         "createdAt": "2026-07-29T16:09:08.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T01:03:42.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -20741,6 +20763,7 @@ var data =
                 "Autorunner"
             ],
             "info": [
+                "Mobile Supported",
                 "Has Community Objectives"
             ]
         },
@@ -20783,12 +20806,12 @@ var data =
         "tier": 4,
         "points": 90,
         "secondaryPoints": 0,
-        "medianPlaytime": 1846,
+        "medianPlaytime": 1747,
         "createdAt": "2022-03-22T15:13:21.000Z",
-        "updatedAt": "2026-12-27T03:01:14.000Z",
+        "updatedAt": "2026-12-31T19:05:00.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 28,
-        "playersStarted": 21,
+        "playersCompleted": 30,
+        "playersStarted": 20,
         "playersTotal": 136,
         "priceData": {
             "USD": {
@@ -20863,11 +20886,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3662,
         "createdAt": "2025-08-18T23:27:56.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:45:49.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 6,
-        "playersTotal": 32,
+        "playersTotal": 33,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -20915,6 +20938,7 @@ var data =
             ],
             "info": [
                 "Mouse Focused",
+                "Mobile Supported",
                 "Uncleared"
             ]
         },
@@ -20957,11 +20981,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 357,
         "createdAt": "2020-04-14T19:06:42.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T01:03:59.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
-        "playersTotal": 53,
+        "playersTotal": 54,
         "priceData": {
             "USD": {
                 "initial": 99,
@@ -21005,10 +21029,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Puzzle Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Puzzle Platformer"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Indie",
@@ -21043,7 +21069,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
-        "playersTotal": 190,
+        "playersTotal": 192,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -21253,7 +21279,7 @@ var data =
         "playersOvercompleted": 1,
         "playersCompleted": 33,
         "playersStarted": 0,
-        "playersTotal": 131,
+        "playersTotal": 132,
         "priceData": {
             "USD": {
                 "initial": 1199,
@@ -21359,7 +21385,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 26,
-        "playersTotal": 76,
+        "playersTotal": 77,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -21461,7 +21487,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
-        "playersTotal": 200,
+        "playersTotal": 202,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -21552,7 +21578,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
-        "playersTotal": 349,
+        "playersTotal": 351,
         "priceData": {
             "USD": {
                 "initial": 5999,
@@ -21654,7 +21680,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 3,
-        "playersTotal": 83,
+        "playersTotal": 85,
         "priceData": {
             "USD": {
                 "initial": 5999,
@@ -21751,13 +21777,13 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 1607,
+        "medianPlaytime": 1573,
         "createdAt": "2024-08-14T22:07:16.000Z",
-        "updatedAt": "2026-12-28T06:22:50.000Z",
+        "updatedAt": "2026-12-29T11:26:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 82,
+        "playersCompleted": 83,
         "playersStarted": 19,
-        "playersTotal": 236,
+        "playersTotal": 238,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -21851,7 +21877,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 34,
         "playersStarted": 14,
-        "playersTotal": 179,
+        "playersTotal": 180,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -21941,8 +21967,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
-        "playersStarted": 55,
-        "playersTotal": 124,
+        "playersStarted": 57,
+        "playersTotal": 127,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -22039,13 +22065,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 899,
+        "medianPlaytime": 901,
         "createdAt": "2022-04-01T19:02:40.000Z",
-        "updatedAt": "2026-12-28T06:25:28.000Z",
+        "updatedAt": "2026-12-30T07:39:47.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 112,
+        "playersCompleted": 113,
         "playersStarted": 0,
-        "playersTotal": 977,
+        "playersTotal": 984,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -22141,7 +22167,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1843,
         "createdAt": "2021-09-24T06:17:40.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T01:05:07.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -22193,7 +22219,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -22411,7 +22438,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
-        "playersTotal": 43,
+        "playersTotal": 44,
         "priceData": {
             "USD": {
                 "initial": 599,
@@ -22591,8 +22618,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 36,
-        "playersStarted": 215,
-        "playersTotal": 1614,
+        "playersStarted": 217,
+        "playersTotal": 1619,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -23049,7 +23076,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 19,
+        "playersTotal": 20,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -23502,8 +23529,8 @@ var data =
         "updatedAt": "2026-12-26T08:54:11.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
-        "playersStarted": 24,
-        "playersTotal": 416,
+        "playersStarted": 25,
+        "playersTotal": 419,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -23606,7 +23633,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
-        "playersTotal": 45,
+        "playersTotal": 46,
         "priceData": {
             "USD": {
                 "initial": 599,
@@ -23694,13 +23721,13 @@ var data =
         "tier": 5,
         "points": 250,
         "secondaryPoints": 0,
-        "medianPlaytime": 22140,
+        "medianPlaytime": 22262,
         "createdAt": "2020-01-28T06:52:42.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2027-01-01T08:14:31.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 105,
-        "playersStarted": 300,
-        "playersTotal": 2744,
+        "playersCompleted": 106,
+        "playersStarted": 301,
+        "playersTotal": 2753,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -23757,8 +23784,8 @@ var data =
         "gameTags": [
             "Precision Platformer",
             "Difficult",
-            "Pixel Graphics",
             "Great Soundtrack",
+            "Pixel Graphics",
             "Indie",
             "Platformer",
             "2D Platformer",
@@ -24485,13 +24512,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 1792,
+        "medianPlaytime": 1611,
         "createdAt": "2022-08-01T17:42:22.000Z",
-        "updatedAt": "2026-12-27T08:59:37.000Z",
+        "updatedAt": "2026-12-29T11:26:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 12,
+        "playersCompleted": 13,
         "playersStarted": 0,
-        "playersTotal": 312,
+        "playersTotal": 314,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -24741,12 +24768,12 @@ var data =
             "Roguelite",
             "Strategy",
             "Perma Death",
-            "2D",
             "Cute",
+            "2D",
             "Funny",
             "Surreal",
-            "Family Friendly",
             "Colorful",
+            "Family Friendly",
             "Psychedelic",
             "Cartoon",
             "Singleplayer",
@@ -24867,7 +24894,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1452,
         "createdAt": "2020-01-28T09:57:31.000Z",
-        "updatedAt": "2026-12-24T07:50:50.000Z",
+        "updatedAt": "2026-12-28T16:55:45.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -24958,7 +24985,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 546,
         "createdAt": "2024-05-20T03:07:17.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T01:06:46.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -25010,7 +25037,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -25623,11 +25651,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 364,
         "createdAt": "2020-01-28T08:06:31.000Z",
-        "updatedAt": "2026-12-28T02:10:04.000Z",
+        "updatedAt": "2026-12-31T22:14:38.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 406,
+        "playersCompleted": 408,
         "playersStarted": 0,
-        "playersTotal": 866,
+        "playersTotal": 868,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -25719,7 +25747,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
-        "playersTotal": 37,
+        "playersTotal": 38,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -25914,13 +25942,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 3011,
+        "medianPlaytime": 2968,
         "createdAt": "2023-01-09T05:58:04.000Z",
-        "updatedAt": "2026-12-27T03:01:14.000Z",
+        "updatedAt": "2026-12-31T17:08:41.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 108,
+        "playersCompleted": 110,
         "playersStarted": 0,
-        "playersTotal": 537,
+        "playersTotal": 539,
         "priceData": {
             "USD": {
                 "initial": 5999,
@@ -26111,7 +26139,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
-        "playersTotal": 29,
+        "playersTotal": 30,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -26487,7 +26515,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 22,
+        "playersTotal": 23,
         "priceData": {
             "USD": {
                 "initial": 99,
@@ -26559,11 +26587,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7211,
         "createdAt": "2020-01-28T09:58:49.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T17:58:54.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 15,
-        "playersTotal": 418,
+        "playersTotal": 419,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -26657,7 +26685,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
-        "playersTotal": 397,
+        "playersTotal": 398,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -26745,11 +26773,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3235,
         "createdAt": "2024-09-02T19:05:18.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:47:17.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 16,
-        "playersTotal": 282,
+        "playersTotal": 283,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -26795,7 +26823,9 @@ var data =
             "genre": [
                 "Turn-Based"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Creature Collector",
@@ -26854,7 +26884,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 235,
         "createdAt": "2026-08-26T22:47:14.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T01:33:47.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -26893,9 +26923,9 @@ var data =
         },
         "milestones": {
             "primary": 1,
-            "primaryText": "Escape Velocity [5\u2605]\nBeat the game on Rogue-Like mode with any ship on Triple Threat difficulty.",
+            "primaryText": "Escape Velocity [5\u2605]\nBeat the game on Rogue-Like Mode with any ship on Triple Threat difficulty.",
             "secondary": 1,
-            "secondaryText": "Cosmic Commander [0\u2605]\nBeat the game on Rogue-Like mode with every ship on Triple Threat difficulty.",
+            "secondaryText": "Cosmic Commander [0\u2605]\nBeat the game on Rogue-Like Mode with every ship on Triple Threat difficulty.",
             "community": 0,
             "communityText": "",
             "achievements": 18
@@ -27056,8 +27086,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 3,
         "playersCompleted": 6,
-        "playersStarted": 50,
-        "playersTotal": 111,
+        "playersStarted": 51,
+        "playersTotal": 113,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -27522,8 +27552,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
-        "playersStarted": 33,
-        "playersTotal": 200,
+        "playersStarted": 34,
+        "playersTotal": 201,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -27618,11 +27648,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3180,
         "createdAt": "2020-01-28T07:16:35.000Z",
-        "updatedAt": "2026-12-27T16:58:22.000Z",
+        "updatedAt": "2026-12-31T17:58:54.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 46,
-        "playersStarted": 112,
-        "playersTotal": 846,
+        "playersStarted": 113,
+        "playersTotal": 849,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -27719,7 +27749,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3920,
         "createdAt": "2021-01-17T18:56:44.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:47:27.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -27769,7 +27799,9 @@ var data =
             "genre": [
                 "Action-Adventure"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Open World Survival Craft",
@@ -27809,14 +27841,14 @@ var data =
         ],
         "tier": 5,
         "points": 230,
-        "secondaryPoints": 165,
+        "secondaryPoints": 205,
         "medianPlaytime": 2852,
         "createdAt": "2023-03-25T21:16:22.000Z",
-        "updatedAt": "2026-12-26T06:09:55.000Z",
+        "updatedAt": "2026-12-31T19:30:49.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 9,
-        "playersStarted": 11,
-        "playersTotal": 106,
+        "playersStarted": 12,
+        "playersTotal": 107,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -27852,8 +27884,8 @@ var data =
         "milestones": {
             "primary": 4,
             "primaryText": "UNLIMITED Clear [130\u2605]\nClear UNLIMITED mode on ARCADE difficulty (no stage restarts or continues).\n\nBOOST Clear [40\u2605]\nClear BOOST mode on ARCADE difficulty (no stage restarts or continues).\n\nORIGINAL Clear [40\u2605]\nClear ORIGINAL mode on ARCADE difficulty (no stage restarts or continues). \n\nTime Attack Master [20\u2605]\nReach the highest ranking in TIME ATTACK mode on ARCADE difficulty.",
-            "secondary": 5,
-            "secondaryText": "Unlimited Unlimited [115\u2605]\nClear UNLIMITED mode on ARCADE difficulty with all ships (no stage restarts or continues).\n\nUnlimited Limit Boosted [15\u2605]\nClear BOOST mode on ARCADE difficulty with all ships (no stage restarts or continues).\n\nUnlimited Limited [15\u2605]\nClear ORIGINAL mode on ARCADE difficulty with all ships (no stage restarts or continues).\n\nUnlimited Time-Limited [10\u2605]\nReach Master++ rank in TIME ATTACK mode on ARCADE difficulty with all ships.\n\nUnlimited Time-Breaker [10\u2605]\nReach Master++ rank in TIME ATTACK mode on ARRANGE difficulty with all ships.",
+            "secondary": 6,
+            "secondaryText": "Unlimited Unlimited [115\u2605]\nClear UNLIMITED mode on ARCADE difficulty with all ships (no stage restarts or continues).\n\nFulfilled Clover [40\u2605]\nSeparately, clear all stages on UNLIMITED difficulty without dying (practice allowed).\n\nUnlimited Limit Boosted [15\u2605]\nClear BOOST mode on ARCADE difficulty with all ships (no stage restarts or continues).\n\nUnlimited Limited [15\u2605]\nClear ORIGINAL mode on ARCADE difficulty with all ships (no stage restarts or continues).\n\nUnlimited Time-Limited [10\u2605]\nReach Master++ rank in TIME ATTACK mode on ARCADE difficulty with all ships.\n\nUnlimited Time-Breaker [10\u2605]\nReach Master++ rank in TIME ATTACK mode on ARRANGE difficulty with all ships.",
             "community": 2,
             "communityText": "Crimzon Clover World Tour\nComplete everything with all ships.\n\nZedlam\nClear UNLIMITED mode on ARCADE difficulty with any ship without dying.",
             "achievements": 34
@@ -27864,8 +27896,8 @@ var data =
             ],
             "info": [
                 "Curated",
-                "Has Community Objectives",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -27922,7 +27954,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
-        "playersTotal": 23,
+        "playersTotal": 24,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -28016,7 +28048,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 1,
-        "playersTotal": 468,
+        "playersTotal": 470,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -28397,7 +28429,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
-        "playersTotal": 308,
+        "playersTotal": 309,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -28498,7 +28530,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4269,
         "createdAt": "2023-05-12T09:47:22.000Z",
-        "updatedAt": "2026-12-23T03:40:55.000Z",
+        "updatedAt": "2026-12-30T21:47:37.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -28550,6 +28582,7 @@ var data =
                 "Rogue-like"
             ],
             "info": [
+                "Mobile Supported",
                 "Has Community Objectives"
             ]
         },
@@ -28602,9 +28635,9 @@ var data =
         "createdAt": "2024-09-08T18:16:45.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 16,
+        "playersCompleted": 17,
         "playersStarted": 0,
-        "playersTotal": 48,
+        "playersTotal": 49,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -28701,15 +28734,15 @@ var data =
             "Arcade"
         ],
         "tier": 6,
-        "points": 700,
+        "points": 690,
         "secondaryPoints": 230,
         "medianPlaytime": 34243,
         "createdAt": "2020-01-28T10:05:19.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T19:43:10.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 23,
-        "playersStarted": 324,
-        "playersTotal": 1803,
+        "playersStarted": 327,
+        "playersTotal": 1813,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -28744,11 +28777,11 @@ var data =
         },
         "milestones": {
             "primary": 7,
-            "primaryText": "Night of the Dancing Dead [300\u2605]\nComplete an \"All Chars\" run without picking up any items or using any shrines (DLC not required).\n\nDeath Waltz [250\u2605]\nComplete \"All Zones Mode\" with solo Coda (DLC not required).\n\nNecromantic Flash Mob [50\u2605]\nComplete an \"All Chars AMP\" run (AMPLIFIED DLC required).\n\nPolyphonic [20\u2605]\nProve yourself (AMPLIFIED DLC Required).\n\nAve Aria [40\u2605]\nComplete \"All Zones Mode\" with solo Aria without picking up any items or using any shrines (DLC not required).\n\nGrave Party [30\u2605]\nComplete \"All Zones Mode\" with Bolt, Tempo, Monk, and Mary (AMPLIFIED DLC Required).\n\nPrelude in Crypt Major [10\u2605]\nComplete \"All Zones Mode\" with solo Cadence (DLC not required).",
+            "primaryText": "Night of the Dancing Dead [300\u2605]\nComplete an \"All Chars\" run without picking up any items or using any shrines (DLC not required).\n\nDeath Waltz [200\u2605]\nComplete \"All Zones Mode\" with solo Coda (DLC not required).\n\nNecromantic Flash Mob [70\u2605]\nComplete an \"All Chars AMP\" run (AMPLIFIED DLC required).\n\nPolyphonic [40\u2605]\nProve yourself (AMPLIFIED DLC Required).\n\nAve Aria [40\u2605]\nComplete \"All Zones Mode\" with solo Aria without picking up any items or using any shrines (DLC not required).\n\nGrave Party [30\u2605]\nComplete \"All Zones Mode\" with Bolt, Tempo, Monk, and Mary (AMPLIFIED DLC required for Tempo and Mary).\n\nPrelude in Crypt Major [10\u2605]\nComplete \"All Zones Mode\" with solo Cadence (DLC not required).",
             "secondary": 10,
             "secondaryText": "Dream On [0\u2605]\nPlace any time on the \"All Zones Speedrun Codolt Low%\" leaderboard.\n\nBlitzkrieg Bop [0\u2605]\nPlace any time on the \"All Zones Speedrun Codolt\" leaderboard.\n\nCommit to the Beat [0\u2605]\nPlace any time on the \"All Zones Speedrun Coda No Return Low%\" leaderboard.\n\nThe Final Countdown [0\u2605]\nPlace any time on the \"All Zones Speedrun Coda Hard Low%\" leaderboard.\n\nSwan Song [0\u2605]\nPlace any time on the \"All Zones Speedrun Coda Hard\" leaderboard.\n\nCodafied [200\u2605]\nPlace any time on the \"All Zones Speedrun Coda Low%\" leaderboard.\n\nYou Can't Stop the Music [0\u2605]\nPlace any time on the \"All Zones Speedrun All chars SYNC No Return Low%\" leaderboard.\n\nParty Rock Anthem [0\u2605]\nPlace any time on the \"All Zones Speedrun All chars SYNC Hard Low%\" leaderboard.\n\nHow Low Can You Go? [0\u2605]\nPlace any time on the \"All Zones Speedrun All chars SYNC Low%\" leaderboard.\n\nWe Are the Champions [30\u2605]\nPlace any time on the \"All Zones Speedrun Low%\" leaderboard for the following characters: Nocturna, Diamond, Mary, Tempo, Reaper, Klarinetta, Chaunter, Suzu, and Hatsune Miku",
-            "community": 0,
-            "communityText": "",
+            "community": 1,
+            "communityText": "The Price of Fame\nComplete \"All Zones Mode\" with solo Coda without using Phasing Mode or the Ring of Phasing.",
             "achievements": 53
         },
         "CETags": {
@@ -28757,11 +28790,12 @@ var data =
                 "Rhythm"
             ],
             "info": [
-                "Curated",
+                "Overwhelmingly Positive",
                 "Loop Featured",
+                "Curated",
                 "Has Secondary Objectives",
                 "Female Protagonist",
-                "Overwhelmingly Positive"
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -28798,7 +28832,8 @@ var data =
             "russian": "IS",
             "schinese": "IS",
             "tchinese": "IS"
-        }
+        },
+        "information": "\"Death Waltz\" assumes the usage of Phasing Mode OR Ring of Phasing."
     },
     {
         "gameType": 0,
@@ -28996,13 +29031,13 @@ var data =
         "tier": 2,
         "points": 25,
         "secondaryPoints": 0,
-        "medianPlaytime": 2479,
+        "medianPlaytime": 2471,
         "createdAt": "2020-01-28T06:23:50.000Z",
-        "updatedAt": "2026-12-25T02:49:33.000Z",
+        "updatedAt": "2027-01-01T02:58:23.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 135,
+        "playersCompleted": 136,
         "playersStarted": 367,
-        "playersTotal": 1674,
+        "playersTotal": 1681,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -29195,13 +29230,13 @@ var data =
         "tier": 3,
         "points": 50,
         "secondaryPoints": 0,
-        "medianPlaytime": 4678,
+        "medianPlaytime": 4628,
         "createdAt": "2021-12-14T00:29:12.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T18:15:01.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 21,
-        "playersStarted": 17,
-        "playersTotal": 372,
+        "playersCompleted": 23,
+        "playersStarted": 16,
+        "playersTotal": 373,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -29502,7 +29537,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
-        "playersTotal": 403,
+        "playersTotal": 404,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -29588,13 +29623,13 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 545,
+        "medianPlaytime": 546,
         "createdAt": "2020-09-29T09:21:53.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T12:21:06.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 178,
+        "playersCompleted": 180,
         "playersStarted": 0,
-        "playersTotal": 555,
+        "playersTotal": 556,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -29889,7 +29924,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1132,
         "createdAt": "2020-01-28T09:16:38.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:50:12.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -29941,6 +29976,7 @@ var data =
                 "2D Platformer"
             ],
             "info": [
+                "Mobile Supported",
                 "Female Protagonist"
             ]
         },
@@ -30192,7 +30228,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
-        "playersTotal": 87,
+        "playersTotal": 88,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -30288,7 +30324,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 16,
-        "playersTotal": 97,
+        "playersTotal": 98,
         "priceData": {
             "USD": {
                 "initial": 1099,
@@ -30374,7 +30410,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 16,
-        "playersTotal": 192,
+        "playersTotal": 193,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -30457,7 +30493,7 @@ var data =
         "playersOvercompleted": 2,
         "playersCompleted": 15,
         "playersStarted": 6,
-        "playersTotal": 113,
+        "playersTotal": 114,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -30627,11 +30663,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 8622,
         "createdAt": "2023-10-29T17:56:10.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T10:31:45.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 3,
+        "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 79,
+        "playersTotal": 80,
         "priceData": {
             "USD": {
                 "initial": 4999,
@@ -30734,33 +30770,33 @@ var data =
         "priceData": {
             "USD": {
                 "initial": 1999,
-                "final": 199,
-                "discountPercent": 90
+                "final": 1999,
+                "discountPercent": 0
             },
             "EUR": {
                 "initial": 1999,
-                "final": 199,
-                "discountPercent": 90
+                "final": 1999,
+                "discountPercent": 0
             },
             "GBP": {
                 "initial": 1749,
-                "final": 174,
-                "discountPercent": 90
+                "final": 1749,
+                "discountPercent": 0
             },
             "JPY": {
                 "initial": 205000,
-                "final": 20500,
-                "discountPercent": 90
+                "final": 205000,
+                "discountPercent": 0
             },
             "AUD": {
                 "initial": 2895,
-                "final": 289,
-                "discountPercent": 90
+                "final": 2895,
+                "discountPercent": 0
             },
             "CAD": {
                 "initial": 2279,
-                "final": 227,
-                "discountPercent": 90
+                "final": 2279,
+                "discountPercent": 0
             }
         },
         "milestones": {
@@ -30828,11 +30864,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 8062,
         "createdAt": "2023-01-05T08:39:03.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T16:53:12.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
-        "playersStarted": 361,
-        "playersTotal": 826,
+        "playersStarted": 363,
+        "playersTotal": 830,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -30934,9 +30970,9 @@ var data =
         "createdAt": "2020-01-28T06:29:26.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 86,
-        "playersStarted": 565,
-        "playersTotal": 1366,
+        "playersCompleted": 87,
+        "playersStarted": 570,
+        "playersTotal": 1376,
         "priceData": {
             "USD": {
                 "initial": 5999,
@@ -31043,8 +31079,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 87,
-        "playersStarted": 308,
-        "playersTotal": 889,
+        "playersStarted": 311,
+        "playersTotal": 894,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -31330,13 +31366,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 1392,
+        "medianPlaytime": 1629,
         "createdAt": "2025-02-26T08:39:46.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T20:11:23.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 1,
+        "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 242,
+        "playersTotal": 244,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -31438,8 +31474,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
-        "playersStarted": 21,
-        "playersTotal": 390,
+        "playersStarted": 22,
+        "playersTotal": 391,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -31817,7 +31853,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 50,
-        "playersTotal": 240,
+        "playersTotal": 242,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -31910,11 +31946,11 @@ var data =
         "secondaryPoints": 30,
         "medianPlaytime": 10598,
         "createdAt": "2020-01-28T08:42:38.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T23:49:05.000Z",
         "playersOvercompleted": 13,
         "playersCompleted": 14,
         "playersStarted": 25,
-        "playersTotal": 1287,
+        "playersTotal": 1291,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -31962,9 +31998,10 @@ var data =
                 "Rogue-like"
             ],
             "info": [
+                "Loop Featured",
                 "Overwhelmingly Positive",
                 "Has Secondary Objectives",
-                "Loop Featured",
+                "Mobile Supported",
                 "Has Community Objectives"
             ]
         },
@@ -32215,7 +32252,7 @@ var data =
         "playersOvercompleted": 2,
         "playersCompleted": 22,
         "playersStarted": 21,
-        "playersTotal": 358,
+        "playersTotal": 359,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -32309,7 +32346,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 710,
         "createdAt": "2020-01-28T08:08:43.000Z",
-        "updatedAt": "2026-12-26T15:14:53.000Z",
+        "updatedAt": "2026-12-31T17:44:50.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 31,
         "playersStarted": 0,
@@ -32487,7 +32524,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 5,
-        "playersTotal": 151,
+        "playersTotal": 152,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -32590,7 +32627,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 42,
+        "playersTotal": 43,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -32789,7 +32826,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 24,
+        "playersTotal": 25,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -32978,7 +33015,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 150,
         "playersStarted": 0,
-        "playersTotal": 567,
+        "playersTotal": 569,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -33077,11 +33114,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2334,
         "createdAt": "2020-01-28T08:36:31.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T19:55:11.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 7,
+        "playersCompleted": 8,
         "playersStarted": 0,
-        "playersTotal": 339,
+        "playersTotal": 341,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -33271,7 +33308,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
-        "playersTotal": 61,
+        "playersTotal": 62,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -33368,7 +33405,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 20,
-        "playersTotal": 205,
+        "playersTotal": 206,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -33738,14 +33775,14 @@ var data =
         ],
         "tier": 1,
         "points": 15,
-        "secondaryPoints": 0,
+        "secondaryPoints": 5,
         "medianPlaytime": 24031,
         "createdAt": "2022-02-08T16:32:20.000Z",
-        "updatedAt": "2026-12-26T12:34:18.000Z",
-        "playersOvercompleted": 0,
-        "playersCompleted": 166,
+        "updatedAt": "2026-12-31T03:34:47.000Z",
+        "playersOvercompleted": 1,
+        "playersCompleted": 167,
         "playersStarted": 0,
-        "playersTotal": 1419,
+        "playersTotal": 1423,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -33781,10 +33818,10 @@ var data =
         "milestones": {
             "primary": 1,
             "primaryText": "Leave No Dwarf Behind [15\u2605]\nProve yourself.",
-            "secondary": 0,
-            "secondaryText": "",
-            "community": 1,
-            "communityText": "Lone Digger\nComplete a solo Elite Deep Dive without using bosco or dying. No mods allowed.",
+            "secondary": 1,
+            "secondaryText": "Hazard? I Hardly Know Her! [5\u2605]\nSeparately, complete a Hazard 5 run with each difficulty modifier set on II.",
+            "community": 2,
+            "communityText": "I Am Karl Incarnate\nComplete any mission in solo Hazard 5 with all difficulty modifiers on.\n\nLone Digger\nComplete a solo Elite Deep Dive without using bosco or dying. No mods allowed.",
             "achievements": 69
         },
         "CETags": {
@@ -33858,7 +33895,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 13,
-        "playersTotal": 167,
+        "playersTotal": 171,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -34084,7 +34121,7 @@ var data =
         "playersOvercompleted": 10,
         "playersCompleted": 11,
         "playersStarted": 0,
-        "playersTotal": 591,
+        "playersTotal": 593,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -34279,7 +34316,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
-        "playersTotal": 37,
+        "playersTotal": 38,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -34381,7 +34418,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 6,
+        "playersTotal": 7,
         "priceData": {
             "USD": {
                 "initial": 399,
@@ -34841,8 +34878,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
-        "playersStarted": 10,
-        "playersTotal": 43,
+        "playersStarted": 11,
+        "playersTotal": 45,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -34947,7 +34984,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
-        "playersTotal": 26,
+        "playersTotal": 27,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -35148,7 +35185,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 13,
-        "playersTotal": 729,
+        "playersTotal": 730,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -35241,11 +35278,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1160,
         "createdAt": "2022-09-20T04:06:16.000Z",
-        "updatedAt": "2026-12-27T22:19:13.000Z",
+        "updatedAt": "2026-12-30T21:50:21.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 0,
-        "playersTotal": 634,
+        "playersTotal": 639,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -35292,7 +35329,9 @@ var data =
                 "Real-Time Strategy",
                 "Resource Management"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Strategy",
@@ -35619,13 +35658,13 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 3004,
+        "medianPlaytime": 3028,
         "createdAt": "2022-09-18T22:32:00.000Z",
-        "updatedAt": "2026-12-27T08:59:37.000Z",
+        "updatedAt": "2026-12-29T09:53:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 46,
+        "playersCompleted": 47,
         "playersStarted": 0,
-        "playersTotal": 565,
+        "playersTotal": 566,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -35722,7 +35761,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 2,
-        "playersTotal": 462,
+        "playersTotal": 463,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -35915,7 +35954,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 974,
         "createdAt": "2024-12-21T07:29:20.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T16:55:47.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 7,
@@ -36022,7 +36061,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 132,
-        "playersTotal": 967,
+        "playersTotal": 968,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -36207,7 +36246,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 15,
-        "playersTotal": 299,
+        "playersTotal": 301,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -36301,13 +36340,13 @@ var data =
         "tier": 2,
         "points": 35,
         "secondaryPoints": 0,
-        "medianPlaytime": 5921,
+        "medianPlaytime": 7286,
         "createdAt": "2020-06-25T19:35:48.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T01:37:20.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 2,
-        "playersStarted": 15,
-        "playersTotal": 760,
+        "playersCompleted": 3,
+        "playersStarted": 16,
+        "playersTotal": 766,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -36412,7 +36451,7 @@ var data =
         "playersOvercompleted": 1,
         "playersCompleted": 1,
         "playersStarted": 44,
-        "playersTotal": 499,
+        "playersTotal": 501,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -36479,8 +36518,8 @@ var data =
             "Gothic",
             "Gore",
             "Atmospheric",
-            "Story Rich",
             "Fast-Paced",
+            "Story Rich",
             "Adventure",
             "Beat 'em up",
             "Anime"
@@ -36514,7 +36553,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 86,
+        "playersTotal": 87,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -36608,7 +36647,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 290,
+        "playersTotal": 292,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -36718,7 +36757,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2999,
         "createdAt": "2023-01-31T03:54:34.000Z",
-        "updatedAt": "2026-12-27T22:19:13.000Z",
+        "updatedAt": "2026-12-30T21:50:31.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 77,
         "playersStarted": 0,
@@ -36770,7 +36809,9 @@ var data =
                 "Rogue-like",
                 "Turn-Based"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Roguelike Deckbuilder",
@@ -36923,7 +36964,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 0,
-        "playersTotal": 100,
+        "playersTotal": 101,
         "priceData": {
             "USD": {
                 "initial": 399,
@@ -37120,7 +37161,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
-        "playersTotal": 61,
+        "playersTotal": 62,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -37506,9 +37547,9 @@ var data =
         "createdAt": "2025-03-16T08:52:48.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 7,
+        "playersCompleted": 8,
         "playersStarted": 0,
-        "playersTotal": 246,
+        "playersTotal": 247,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -37706,13 +37747,13 @@ var data =
         "tier": 3,
         "points": 40,
         "secondaryPoints": 0,
-        "medianPlaytime": 3667,
+        "medianPlaytime": 3707,
         "createdAt": "2020-01-28T08:11:18.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T09:53:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 80,
+        "playersCompleted": 81,
         "playersStarted": 0,
-        "playersTotal": 891,
+        "playersTotal": 895,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -37811,7 +37852,7 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
-        "playersStarted": 16,
+        "playersStarted": 17,
         "playersTotal": 288,
         "priceData": {
             "USD": {
@@ -38003,7 +38044,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 294,
+        "playersTotal": 297,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -38100,11 +38141,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 13309,
         "createdAt": "2020-03-14T12:55:44.000Z",
-        "updatedAt": "2026-12-24T07:50:50.000Z",
+        "updatedAt": "2026-12-28T16:55:45.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
-        "playersStarted": 26,
-        "playersTotal": 307,
+        "playersStarted": 27,
+        "playersTotal": 308,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -38291,7 +38332,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 1,
-        "playersTotal": 978,
+        "playersTotal": 983,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -38388,13 +38429,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 851,
+        "medianPlaytime": 902,
         "createdAt": "2025-06-30T02:21:42.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T09:53:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 60,
+        "playersCompleted": 61,
         "playersStarted": 0,
-        "playersTotal": 487,
+        "playersTotal": 490,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -38500,7 +38541,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 6,
-        "playersTotal": 1050,
+        "playersTotal": 1054,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -38608,7 +38649,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 106,
+        "playersTotal": 108,
         "priceData": {
             "USD": {
                 "initial": 4999,
@@ -38714,7 +38755,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
-        "playersTotal": 274,
+        "playersTotal": 276,
         "priceData": {
             "USD": {
                 "initial": 1399,
@@ -38906,7 +38947,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
-        "playersTotal": 85,
+        "playersTotal": 86,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -39099,7 +39140,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 45,
+        "playersTotal": 46,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -39195,11 +39236,11 @@ var data =
         "secondaryPoints": 15,
         "medianPlaytime": 639,
         "createdAt": "2020-01-28T09:48:13.000Z",
-        "updatedAt": "2026-12-28T08:40:10.000Z",
+        "updatedAt": "2026-12-31T01:39:44.000Z",
         "playersOvercompleted": 6,
-        "playersCompleted": 217,
+        "playersCompleted": 218,
         "playersStarted": 0,
-        "playersTotal": 1035,
+        "playersTotal": 1038,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -39248,10 +39289,11 @@ var data =
                 "Rogue-like"
             ],
             "info": [
+                "Has Community Objectives",
                 "Curated",
                 "Has Secondary Objectives",
-                "Overwhelmingly Positive",
-                "Has Community Objectives"
+                "Mobile Supported",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -39307,7 +39349,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
-        "playersTotal": 188,
+        "playersTotal": 190,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -39394,12 +39436,12 @@ var data =
         "genre": [
             "Bullet Hell"
         ],
-        "tier": 1,
-        "points": 15,
+        "tier": 2,
+        "points": 25,
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-09-01T15:41:44.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T15:50:41.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
@@ -39438,7 +39480,7 @@ var data =
         },
         "milestones": {
             "primary": 2,
-            "primaryText": "Dragonlord (UNCLEARED) [0\u2605]\nClear both loops of the score attack mode.\n\nAll's Wellbubble[15\u2605 (Partial: 5\u2605)]\nGet to the ending without continuing on difficulty level 5 (Normal).",
+            "primaryText": "Dragonlord (UNCLEARED) [0\u2605]\nClear both loops of the score attack mode.\n\nAll's Wellbubble[25\u2605 (Partial: 5\u2605)]\nGet to the ending without continuing on difficulty level 5 (Normal).",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
@@ -39495,11 +39537,11 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 166,
+        "medianPlaytime": 204,
         "createdAt": "2022-05-23T04:36:28.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:02:40.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 10,
+        "playersCompleted": 11,
         "playersStarted": 0,
         "playersTotal": 55,
         "priceData": {
@@ -39669,13 +39711,13 @@ var data =
         "tier": 0,
         "points": 0,
         "secondaryPoints": 10,
-        "medianPlaytime": 0,
+        "medianPlaytime": 642,
         "createdAt": "2025-08-01T02:41:23.000Z",
-        "updatedAt": "2026-12-24T11:58:53.000Z",
-        "playersOvercompleted": 0,
+        "updatedAt": "2026-12-29T15:47:49.000Z",
+        "playersOvercompleted": 1,
         "playersCompleted": 0,
         "playersStarted": 0,
-        "playersTotal": 47,
+        "playersTotal": 48,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -39711,10 +39753,10 @@ var data =
         "milestones": {
             "primary": 0,
             "primaryText": "",
-            "secondary": 2,
-            "secondaryText": "Drain Ranger [10\u2605]\nBeat Arcade Hard without using continues.\n\nUnfiltered Power [0\u2605]\nBeat Story mode on Ridiculous without continues and without using the upgrade/shop menu in any manner.",
-            "community": 0,
-            "communityText": "",
+            "secondary": 1,
+            "secondaryText": "Drain Ranger [10\u2605]\nBeat Arcade Hard without using continues.",
+            "community": 1,
+            "communityText": "Unfiltered Power\nBeat Story mode on Ridiculous without continues and without using the upgrade/shop menu in any manner.",
             "achievements": 20
         },
         "CETags": {
@@ -39776,7 +39818,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
-        "playersTotal": 130,
+        "playersTotal": 131,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -39972,7 +40014,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
-        "playersTotal": 498,
+        "playersTotal": 499,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -40143,13 +40185,13 @@ var data =
         "tier": 3,
         "points": 40,
         "secondaryPoints": 0,
-        "medianPlaytime": 1272,
+        "medianPlaytime": 1251,
         "createdAt": "2021-05-15T17:51:19.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T22:34:13.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 35,
+        "playersCompleted": 36,
         "playersStarted": 0,
-        "playersTotal": 323,
+        "playersTotal": 324,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -40331,7 +40373,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 475,
         "createdAt": "2020-01-28T08:17:28.000Z",
-        "updatedAt": "2026-12-23T03:40:55.000Z",
+        "updatedAt": "2026-12-31T06:56:50.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
@@ -40624,7 +40666,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 37,
         "playersStarted": 70,
-        "playersTotal": 729,
+        "playersTotal": 733,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -40899,7 +40941,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 49,
         "playersStarted": 0,
-        "playersTotal": 303,
+        "playersTotal": 304,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -40989,10 +41031,10 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1395,
         "createdAt": "2021-06-06T02:53:29.000Z",
-        "updatedAt": "2026-12-27T16:35:04.000Z",
+        "updatedAt": "2026-12-31T17:58:53.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
-        "playersStarted": 18,
+        "playersStarted": 19,
         "playersTotal": 180,
         "priceData": {
             "USD": {
@@ -41039,7 +41081,9 @@ var data =
             "genre": [
                 "Miscellaneous"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Indie",
@@ -41083,7 +41127,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 282,
         "createdAt": "2020-01-28T09:43:25.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:51:00.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 34,
         "playersStarted": 0,
@@ -41131,10 +41175,11 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "2D Platformer"
+                "2D Platformer",
+                "Awkward Movement"
             ],
             "info": [
+                "Mobile Supported",
                 "Has Community Objectives"
             ]
         },
@@ -41178,11 +41223,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1789,
         "createdAt": "2024-01-23T16:52:14.000Z",
-        "updatedAt": "2026-12-23T03:16:10.000Z",
+        "updatedAt": "2026-12-30T02:42:45.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
-        "playersTotal": 32,
+        "playersTotal": 33,
         "priceData": {
             "USD": {
                 "initial": 199,
@@ -41229,7 +41274,9 @@ var data =
                 "Turn-Based",
                 "Rogue-like"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Indie",
@@ -41267,7 +41314,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2788,
         "createdAt": "2026-09-16T10:51:20.000Z",
-        "updatedAt": "2026-12-27T08:59:38.000Z",
+        "updatedAt": "2026-12-29T23:47:42.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -41319,7 +41366,8 @@ var data =
                 "Deck-Builder"
             ],
             "info": [
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -41466,11 +41514,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-12-05T06:36:15.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:51:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 11,
-        "playersTotal": 776,
+        "playersTotal": 778,
         "priceData": {
             "USD": {
                 "initial": 1199,
@@ -41516,7 +41564,9 @@ var data =
             "genre": [
                 "Rogue-like"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Roguelike",
@@ -41560,7 +41610,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4575,
         "createdAt": "2024-01-16T07:47:55.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:51:17.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 5,
@@ -41610,7 +41660,9 @@ var data =
             "genre": [
                 "Rogue-like"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Action Roguelike",
@@ -41742,7 +41794,7 @@ var data =
         "playersOvercompleted": 10,
         "playersCompleted": 22,
         "playersStarted": 30,
-        "playersTotal": 726,
+        "playersTotal": 728,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -41789,10 +41841,10 @@ var data =
                 "2D Platformer"
             ],
             "info": [
+                "Has Community Objectives",
                 "Loop Featured",
                 "Has Secondary Objectives",
-                "Curated",
-                "Has Community Objectives"
+                "Curated"
             ]
         },
         "gameTags": [
@@ -41836,7 +41888,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1462,
         "createdAt": "2020-01-28T09:21:10.000Z",
-        "updatedAt": "2026-12-27T08:59:38.000Z",
+        "updatedAt": "2026-12-31T17:58:54.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 32,
         "playersStarted": 0,
@@ -42017,7 +42069,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 6,
-        "playersTotal": 124,
+        "playersTotal": 125,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -42061,8 +42113,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Action-Platformer"
+                "Action-Platformer",
+                "Rogue-like"
             ],
             "info": [
                 "Has Community Objectives"
@@ -42165,9 +42217,9 @@ var data =
                 "Horizontal Shoot'em'Up"
             ],
             "info": [
+                "Has Secondary Objectives",
                 "Uncleared",
-                "Overwhelmingly Positive",
-                "Has Secondary Objectives"
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -42498,11 +42550,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1407,
         "createdAt": "2022-05-03T22:32:37.000Z",
-        "updatedAt": "2026-12-26T15:14:52.000Z",
+        "updatedAt": "2026-12-31T17:58:52.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 22,
-        "playersTotal": 393,
+        "playersTotal": 394,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -42646,8 +42698,8 @@ var data =
                 "Racing"
             ],
             "info": [
-                "Has Community Objectives",
-                "Curated"
+                "Curated",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -43181,7 +43233,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 9,
-        "playersTotal": 26,
+        "playersTotal": 27,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -43266,11 +43318,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 35238,
         "createdAt": "2020-05-27T15:30:09.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:59:49.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 32,
-        "playersTotal": 121,
+        "playersTotal": 122,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -43314,13 +43366,14 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Sports",
                 "2D Platformer",
-                "Awkward Movement",
-                "Sports"
+                "Awkward Movement"
             ],
             "info": [
+                "Loop Featured",
                 "Has Community Objectives",
-                "Loop Featured"
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -43347,13 +43400,13 @@ var data =
         "tier": 2,
         "points": 25,
         "secondaryPoints": 0,
-        "medianPlaytime": 15162,
+        "medianPlaytime": 15499,
         "createdAt": "2022-03-05T05:42:40.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T18:14:27.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 81,
-        "playersStarted": 537,
-        "playersTotal": 1408,
+        "playersCompleted": 82,
+        "playersStarted": 542,
+        "playersTotal": 1418,
         "priceData": {
             "USD": {
                 "initial": 5999,
@@ -43461,8 +43514,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
-        "playersStarted": 162,
-        "playersTotal": 410,
+        "playersStarted": 165,
+        "playersTotal": 416,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -43676,9 +43729,9 @@ var data =
         "createdAt": "2021-08-08T17:15:51.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 26,
+        "playersCompleted": 28,
         "playersStarted": 2,
-        "playersTotal": 370,
+        "playersTotal": 373,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -43825,8 +43878,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "First Person Shooter"
+                "First Person Shooter",
+                "Rogue-like"
             ],
             "info": []
         },
@@ -44065,7 +44118,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 71,
         "playersStarted": 0,
-        "playersTotal": 174,
+        "playersTotal": 176,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -44373,11 +44426,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1830,
         "createdAt": "2021-08-10T16:22:54.000Z",
-        "updatedAt": "2026-12-24T11:40:36.000Z",
+        "updatedAt": "2026-12-28T16:55:46.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
-        "playersStarted": 207,
-        "playersTotal": 536,
+        "playersStarted": 212,
+        "playersTotal": 540,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -44482,8 +44535,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
-        "playersStarted": 66,
-        "playersTotal": 139,
+        "playersStarted": 68,
+        "playersTotal": 141,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -44585,11 +44638,11 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 7155,
         "createdAt": "2020-04-14T18:46:16.000Z",
-        "updatedAt": "2026-12-26T12:34:18.000Z",
+        "updatedAt": "2026-12-30T21:53:57.000Z",
         "playersOvercompleted": 16,
-        "playersCompleted": 302,
+        "playersCompleted": 303,
         "playersStarted": 0,
-        "playersTotal": 1708,
+        "playersTotal": 1713,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -44633,10 +44686,11 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
-                "Rogue-like"
+                "Rogue-like",
+                "Twin Stick"
             ],
             "info": [
+                "Mobile Supported",
                 "Female Protagonist",
                 "Overwhelmingly Positive",
                 "Curated",
@@ -44742,8 +44796,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Action-Platformer"
+                "Action-Platformer",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -44966,7 +45020,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 32,
         "playersStarted": 0,
-        "playersTotal": 200,
+        "playersTotal": 203,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -45010,8 +45064,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Trapformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Trapformer"
             ],
             "info": []
         },
@@ -45235,7 +45289,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 6,
-        "playersTotal": 93,
+        "playersTotal": 94,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -45282,8 +45336,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Uncleared",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Uncleared"
             ]
         },
         "gameTags": [
@@ -45331,7 +45385,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 60,
+        "playersTotal": 61,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -45422,13 +45476,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 5,
-        "medianPlaytime": 577,
+        "medianPlaytime": 570,
         "createdAt": "2022-11-13T21:34:59.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:54:03.000Z",
         "playersOvercompleted": 3,
-        "playersCompleted": 43,
+        "playersCompleted": 44,
         "playersStarted": 0,
-        "playersTotal": 302,
+        "playersTotal": 304,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -45476,7 +45530,8 @@ var data =
             ],
             "info": [
                 "Has Secondary Objectives",
-                "Curated"
+                "Curated",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -45534,7 +45589,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
-        "playersTotal": 77,
+        "playersTotal": 79,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -45679,12 +45734,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Reflex/Reaction",
-                "Rhythm"
+                "Rhythm",
+                "Reflex/Reaction"
             ],
             "info": [
-                "Loop Featured",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Loop Featured"
             ]
         },
         "gameTags": [
@@ -45746,7 +45801,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
-        "playersTotal": 110,
+        "playersTotal": 111,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -45790,8 +45845,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rhythm",
-                "Reflex/Reaction"
+                "Reflex/Reaction",
+                "Rhythm"
             ],
             "info": []
         },
@@ -45904,8 +45959,8 @@ var data =
             "Roguelite",
             "Singleplayer",
             "Flight",
-            "Shooter",
             "VR",
+            "Shooter",
             "Roguelike",
             "6DOF",
             "Exploration",
@@ -45993,8 +46048,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Adventure",
-                "Horror"
+                "Horror",
+                "Action-Adventure"
             ],
             "info": []
         },
@@ -46145,7 +46200,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 22,
-        "playersTotal": 332,
+        "playersTotal": 333,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -46294,9 +46349,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "3D Platformer",
                 "Miscellaneous",
-                "Marble"
+                "Marble",
+                "3D Platformer"
             ],
             "info": []
         },
@@ -46443,7 +46498,7 @@ var data =
         "secondaryPoints": 300,
         "medianPlaytime": 2426,
         "createdAt": "2025-04-21T06:22:20.000Z",
-        "updatedAt": "2026-12-26T22:36:08.000Z",
+        "updatedAt": "2026-12-29T22:59:16.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -46494,6 +46549,7 @@ var data =
                 "2D Platformer"
             ],
             "info": [
+                "Mobile Supported",
                 "Has Secondary Objectives"
             ]
         },
@@ -46546,7 +46602,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2048,
         "createdAt": "2020-01-28T08:12:57.000Z",
-        "updatedAt": "2026-12-27T03:01:14.000Z",
+        "updatedAt": "2026-12-31T17:58:54.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 50,
         "playersStarted": 16,
@@ -46597,8 +46653,8 @@ var data =
                 "First Person Movement"
             ],
             "info": [
-                "Loop Featured",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Loop Featured"
             ]
         },
         "gameTags": [
@@ -46633,7 +46689,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
-        "playersTotal": 38,
+        "playersTotal": 39,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -46691,8 +46747,8 @@ var data =
             "Simulation",
             "Demons",
             "Interactive Fiction",
-            "First-Person",
             "Multiplayer",
+            "First-Person",
             "3D",
             "Singleplayer",
             "Stealth",
@@ -46846,9 +46902,9 @@ var data =
         "createdAt": "2024-06-21T21:13:09.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 9,
+        "playersCompleted": 10,
         "playersStarted": 0,
-        "playersTotal": 180,
+        "playersTotal": 181,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -47359,9 +47415,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Turn-Based",
                 "Rogue-like",
-                "Deck-Builder",
-                "Turn-Based"
+                "Deck-Builder"
             ],
             "info": [
                 "Has Community Objectives"
@@ -47415,9 +47471,9 @@ var data =
         "createdAt": "2023-08-08T04:25:13.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 23,
+        "playersCompleted": 24,
         "playersStarted": 0,
-        "playersTotal": 231,
+        "playersTotal": 235,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -47519,7 +47575,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 38,
         "playersStarted": 0,
-        "playersTotal": 242,
+        "playersTotal": 243,
         "priceData": {
             "USD": {
                 "initial": 187,
@@ -47741,8 +47797,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Reflex/Reaction",
-                "Mini-Games"
+                "Mini-Games",
+                "Reflex/Reaction"
             ],
             "info": []
         },
@@ -47949,7 +48005,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 0,
-        "playersTotal": 289,
+        "playersTotal": 293,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -47993,8 +48049,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Horror",
-                "Multitasking"
+                "Multitasking",
+                "Horror"
             ],
             "info": [
                 "Has Community Objectives"
@@ -48044,7 +48100,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 0,
-        "playersTotal": 312,
+        "playersTotal": 314,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -48088,8 +48144,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Multitasking",
-                "Horror"
+                "Horror",
+                "Multitasking"
             ],
             "info": []
         },
@@ -48137,7 +48193,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
-        "playersTotal": 309,
+        "playersTotal": 312,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -48232,7 +48288,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 14,
+        "playersTotal": 15,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -48276,8 +48332,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Twin Stick"
+                "Twin Stick",
+                "Rogue-like"
             ],
             "info": []
         },
@@ -48359,9 +48415,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
                 "2D Platformer",
-                "Score Attack"
+                "Score Attack",
+                "Action-Platformer"
             ],
             "info": []
         },
@@ -48414,6 +48470,110 @@ var data =
             "thai": "I",
             "turkish": "I",
             "ukrainian": "I"
+        }
+    },
+    {
+        "gameType": 0,
+        "platformId": 2427450,
+        "CEId": "9253555f-ec31-463a-a9df-97f7c6265fbc",
+        "name": "Flick Shot Rogues",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2427450/f603e9f0913f85cfdbe61abc2f1e037b95fd4b75/header.jpg?t=1780311406",
+        "genre": [
+            "Strategy"
+        ],
+        "tier": 1,
+        "points": 5,
+        "secondaryPoints": 0,
+        "medianPlaytime": 428,
+        "createdAt": "2026-12-31T00:48:48.000Z",
+        "updatedAt": "2026-12-31T15:23:10.000Z",
+        "playersOvercompleted": 0,
+        "playersCompleted": 1,
+        "playersStarted": 0,
+        "playersTotal": 1,
+        "priceData": {
+            "USD": {
+                "initial": 1499,
+                "final": 599,
+                "discountPercent": 60
+            },
+            "EUR": {
+                "initial": 1479,
+                "final": 591,
+                "discountPercent": 60
+            },
+            "GBP": {
+                "initial": 1279,
+                "final": 511,
+                "discountPercent": 60
+            },
+            "JPY": {
+                "initial": 170000,
+                "final": 68000,
+                "discountPercent": 60
+            },
+            "AUD": {
+                "initial": 2195,
+                "final": 878,
+                "discountPercent": 60
+            },
+            "CAD": {
+                "initial": 1949,
+                "final": 779,
+                "discountPercent": 60
+            }
+        },
+        "milestones": {
+            "primary": 1,
+            "primaryText": "Clean Sweep [5\u2605]\nReach Doom Level 9.",
+            "secondary": 1,
+            "secondaryText": "Island Kingpin [0\u2605]\nClear Doom Level 20.",
+            "community": 0,
+            "communityText": "",
+            "achievements": 66
+        },
+        "CETags": {
+            "genre": [
+                "Rogue-like",
+                "Turn-Based"
+            ],
+            "info": [
+                "Has Secondary Objectives"
+            ]
+        },
+        "gameTags": [
+            "Indie",
+            "Roguelite",
+            "Turn-Based Strategy",
+            "Physics",
+            "Strategy",
+            "Turn-Based Tactics",
+            "Board Game",
+            "Turn-Based Combat",
+            "Roguelike Deckbuilder",
+            "Difficult",
+            "Roguelike",
+            "Colorful",
+            "Tabletop",
+            "Singleplayer",
+            "Billiards",
+            "Replay Value",
+            "Dungeon Crawler",
+            "Pinball",
+            "Hand-drawn",
+            "Traditional Roguelike"
+        ],
+        "languages": {
+            "english": "IS",
+            "french": "IS",
+            "german": "IS",
+            "italian": "IS",
+            "japanese": "IS",
+            "spanish": "IS",
+            "brazilian": "IS",
+            "koreana": "IS",
+            "russian": "IS",
+            "schinese": "IS"
         }
     },
     {
@@ -48521,7 +48681,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 296,
         "createdAt": "2020-12-28T16:03:27.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:54:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 57,
         "playersStarted": 0,
@@ -48569,12 +48729,13 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Arcade Puzzler",
-                "Score Attack"
+                "Score Attack",
+                "Arcade Puzzler"
             ],
             "info": [
                 "Female Protagonist",
-                "Curated"
+                "Curated",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -48992,7 +49153,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-12-29T18:57:51.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T23:28:41.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
@@ -49031,9 +49192,9 @@ var data =
         },
         "milestones": {
             "primary": 2,
-            "primaryText": "Red Dreams (UNCLEARED) [0\u2605]\nClear the game without continues on Hard difficulty.\n\nRed Wings [15\u2605]\nClear the game without continues. / Defeat Blue Crow the 2nd.",
-            "secondary": 0,
-            "secondaryText": "",
+            "primaryText": "Red Dreams (UNCLEARED) [0\u2605]\nClear the game without continues (up to the TLB) on Hard difficulty.\n\nRed Wings [15\u2605]\nClear the game without continues. / Defeat Blue Crow the 2nd.",
+            "secondary": 1,
+            "secondaryText": "In the Middle of the Dream [0\u2605]\nClear the game without continues (including TLB) on Hard difficulty.",
             "community": 0,
             "communityText": "",
             "achievements": 16
@@ -49043,6 +49204,7 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
+                "Has Secondary Objectives",
                 "Uncleared"
             ]
         },
@@ -49081,7 +49243,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 56,
         "playersStarted": 0,
-        "playersTotal": 158,
+        "playersTotal": 159,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -49312,8 +49474,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Traditional Fighter",
-                "Rogue-like"
+                "Rogue-like",
+                "Traditional Fighter"
             ],
             "info": []
         },
@@ -49439,11 +49601,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 687,
         "createdAt": "2020-04-14T20:21:24.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:54:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 0,
-        "playersTotal": 197,
+        "playersTotal": 198,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -49491,7 +49653,8 @@ var data =
                 "Score Attack"
             ],
             "info": [
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -49738,7 +49901,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 0,
-        "playersTotal": 294,
+        "playersTotal": 295,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -50215,7 +50378,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 17,
-        "playersTotal": 539,
+        "playersTotal": 543,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -50318,11 +50481,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 484,
         "createdAt": "2025-07-14T04:57:34.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T11:26:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 27,
+        "playersCompleted": 28,
         "playersStarted": 0,
-        "playersTotal": 47,
+        "playersTotal": 48,
         "priceData": {
             "USD": {
                 "initial": 899,
@@ -50426,8 +50589,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 8,
         "playersCompleted": 15,
-        "playersStarted": 63,
-        "playersTotal": 980,
+        "playersStarted": 65,
+        "playersTotal": 984,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -50475,11 +50638,11 @@ var data =
                 "Real-Time Strategy"
             ],
             "info": [
-                "Overwhelmingly Positive",
-                "Has Community Objectives",
                 "Has Secondary Objectives",
                 "Curated",
-                "Loop Featured"
+                "Loop Featured",
+                "Overwhelmingly Positive",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -50624,11 +50787,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2160,
         "createdAt": "2020-01-28T08:35:10.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T10:32:21.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
-        "playersStarted": 96,
-        "playersTotal": 766,
+        "playersStarted": 97,
+        "playersTotal": 768,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -50672,9 +50835,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Hack & Slash",
                 "Boss Rush",
-                "Twin Stick"
+                "Twin Stick",
+                "Hack & Slash"
             ],
             "info": [
                 "Curated",
@@ -50779,8 +50942,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Boss Rush",
-                "Hack & Slash"
+                "Hack & Slash",
+                "Boss Rush"
             ],
             "info": []
         },
@@ -50824,11 +50987,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1495,
         "createdAt": "2022-01-01T20:04:43.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:54:20.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 15,
+        "playersCompleted": 17,
         "playersStarted": 0,
-        "playersTotal": 442,
+        "playersTotal": 444,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -50876,7 +51039,9 @@ var data =
                 "Action-Platformer",
                 "Run & Gun"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Local Co-Op",
@@ -51072,9 +51237,9 @@ var data =
                 "Horizontal Shoot'em'Up"
             ],
             "info": [
+                "Has Community Objectives",
                 "Has Secondary Objectives",
-                "Uncleared",
-                "Has Community Objectives"
+                "Uncleared"
             ]
         },
         "gameTags": [
@@ -51398,7 +51563,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
-        "playersTotal": 33,
+        "playersTotal": 34,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -51637,10 +51802,10 @@ var data =
                 "Action-Platformer"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Curated",
                 "Has Community Objectives",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Has Secondary Objectives",
+                "Curated"
             ]
         },
         "gameTags": [
@@ -51688,7 +51853,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
-        "playersTotal": 16,
+        "playersTotal": 17,
         "priceData": {
             "USD": {
                 "initial": 1899,
@@ -51791,7 +51956,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 71,
-        "playersTotal": 550,
+        "playersTotal": 552,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -51935,8 +52100,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Action-Platformer"
+                "Action-Platformer",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -52146,7 +52311,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 1,
-        "playersTotal": 24,
+        "playersTotal": 25,
         "priceData": {
             "USD": {
                 "initial": 399,
@@ -52236,13 +52401,13 @@ var data =
         "tier": 5,
         "points": 275,
         "secondaryPoints": 5,
-        "medianPlaytime": 101836,
+        "medianPlaytime": 100105,
         "createdAt": "2020-04-09T12:05:39.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
-        "playersOvercompleted": 46,
-        "playersCompleted": 73,
-        "playersStarted": 533,
-        "playersTotal": 2321,
+        "updatedAt": "2026-12-31T01:21:12.000Z",
+        "playersOvercompleted": 47,
+        "playersCompleted": 74,
+        "playersStarted": 536,
+        "playersTotal": 2331,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -52290,8 +52455,9 @@ var data =
                 "Rhythm"
             ],
             "info": [
-                "Has Secondary Objectives",
                 "Loop Featured",
+                "Has Secondary Objectives",
+                "Mobile Supported",
                 "Has Community Objectives"
             ]
         },
@@ -52339,8 +52505,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
-        "playersStarted": 12,
-        "playersTotal": 172,
+        "playersStarted": 13,
+        "playersTotal": 173,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -52646,7 +52812,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 14,
-        "playersTotal": 113,
+        "playersTotal": 115,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -52742,7 +52908,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 287,
         "createdAt": "2022-08-05T23:24:12.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:56:26.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -52790,10 +52956,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Grappler",
-                "2D Platformer"
+                "2D Platformer",
+                "Grappler"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Action-Adventure",
@@ -52939,11 +53107,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1256,
         "createdAt": "2020-01-28T09:50:39.000Z",
-        "updatedAt": "2026-12-25T05:55:25.000Z",
+        "updatedAt": "2026-12-31T01:45:27.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 815,
+        "playersCompleted": 818,
         "playersStarted": 0,
-        "playersTotal": 1798,
+        "playersTotal": 1806,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -52991,10 +53159,11 @@ var data =
                 "Foddian"
             ],
             "info": [
-                "Curated",
+                "Mobile Supported",
                 "Loop Featured",
                 "Has Community Objectives",
-                "Mouse Focused"
+                "Mouse Focused",
+                "Curated"
             ]
         },
         "gameTags": [
@@ -53090,8 +53259,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Metroidvania",
-                "Action-Adventure"
+                "Action-Adventure",
+                "Metroidvania"
             ],
             "info": []
         },
@@ -53146,7 +53315,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 35,
+        "playersTotal": 36,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -53254,13 +53423,13 @@ var data =
         "tier": 2,
         "points": 30,
         "secondaryPoints": 0,
-        "medianPlaytime": 1472,
+        "medianPlaytime": 1583,
         "createdAt": "2021-08-10T17:42:05.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T18:18:28.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 15,
-        "playersStarted": 71,
-        "playersTotal": 639,
+        "playersCompleted": 16,
+        "playersStarted": 72,
+        "playersTotal": 644,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -53362,13 +53531,13 @@ var data =
         "tier": 2,
         "points": 20,
         "secondaryPoints": 0,
-        "medianPlaytime": 1349,
+        "medianPlaytime": 1383,
         "createdAt": "2024-03-26T02:25:37.000Z",
-        "updatedAt": "2026-12-23T18:41:03.000Z",
+        "updatedAt": "2026-12-28T18:17:07.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 9,
-        "playersStarted": 21,
-        "playersTotal": 303,
+        "playersCompleted": 10,
+        "playersStarted": 22,
+        "playersTotal": 306,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -53472,7 +53641,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
-        "playersTotal": 119,
+        "playersTotal": 120,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -53809,8 +53978,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Female Protagonist",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -53999,8 +54168,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Action-Platformer"
+                "Action-Platformer",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -54226,11 +54395,11 @@ var data =
         "secondaryPoints": 20,
         "medianPlaytime": 2091,
         "createdAt": "2023-08-07T16:34:34.000Z",
-        "updatedAt": "2026-12-27T16:08:40.000Z",
+        "updatedAt": "2026-12-31T21:49:08.000Z",
         "playersOvercompleted": 14,
         "playersCompleted": 76,
-        "playersStarted": 48,
-        "playersTotal": 225,
+        "playersStarted": 49,
+        "playersTotal": 226,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -54277,8 +54446,8 @@ var data =
                 "Puzzle"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Mouse Focused"
+                "Mouse Focused",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -54497,7 +54666,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 2,
-        "playersTotal": 419,
+        "playersTotal": 420,
         "priceData": {
             "USD": {
                 "initial": 4999,
@@ -54862,9 +55031,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
                 "Boss Rush",
-                "Twin Stick"
+                "Twin Stick",
+                "Rogue-like"
             ],
             "info": []
         },
@@ -54921,7 +55090,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
-        "playersTotal": 599,
+        "playersTotal": 601,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -55024,7 +55193,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 134,
+        "playersTotal": 135,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -55127,7 +55296,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
-        "playersTotal": 346,
+        "playersTotal": 347,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -55230,11 +55399,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 331,
         "createdAt": "2020-01-28T09:40:26.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:56:46.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 45,
-        "playersTotal": 216,
+        "playersTotal": 217,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -55278,11 +55447,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "Foddian"
+                "Foddian",
+                "Awkward Movement"
             ],
             "info": [
-                "Mouse Focused"
+                "Mouse Focused",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -55339,7 +55509,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 51,
         "playersStarted": 0,
-        "playersTotal": 402,
+        "playersTotal": 403,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -55670,8 +55840,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Horizontal Shoot'em'Up",
-                "Action-Adventure"
+                "Action-Adventure",
+                "Horizontal Shoot'em'Up"
             ],
             "info": [
                 "Uncleared"
@@ -55718,13 +55888,13 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 6990,
+        "medianPlaytime": 7044,
         "createdAt": "2023-05-29T20:57:35.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T09:53:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 63,
+        "playersCompleted": 64,
         "playersStarted": 7,
-        "playersTotal": 627,
+        "playersTotal": 630,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -55816,11 +55986,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 754,
         "createdAt": "2024-11-25T18:42:00.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:39:31.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 6,
+        "playersCompleted": 7,
         "playersStarted": 0,
-        "playersTotal": 54,
+        "playersTotal": 56,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -55867,7 +56037,8 @@ var data =
                 "Horror"
             ],
             "info": [
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -55911,11 +56082,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 103,
         "createdAt": "2024-11-25T18:44:34.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:59:05.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 23,
+        "playersTotal": 24,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -55962,7 +56133,8 @@ var data =
                 "Horror"
             ],
             "info": [
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -56003,11 +56175,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4,
         "createdAt": "2024-11-25T18:43:37.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:59:11.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
-        "playersTotal": 27,
+        "playersTotal": 28,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -56054,7 +56226,8 @@ var data =
                 "Horror"
             ],
             "info": [
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -56143,8 +56316,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "3D Platformer",
-                "Grappler"
+                "Grappler",
+                "3D Platformer"
             ],
             "info": []
         },
@@ -56176,7 +56349,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 42,
         "playersStarted": 0,
-        "playersTotal": 225,
+        "playersTotal": 226,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -56579,7 +56752,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 12,
+        "playersTotal": 13,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -56674,7 +56847,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 651,
+        "playersTotal": 654,
         "priceData": {
             "USD": {
                 "initial": 1699,
@@ -56776,7 +56949,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
-        "playersTotal": 105,
+        "playersTotal": 106,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -57040,11 +57213,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 18299,
         "createdAt": "2024-09-08T20:55:14.000Z",
-        "updatedAt": "2026-12-26T12:58:03.000Z",
+        "updatedAt": "2026-12-29T11:26:56.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 194,
+        "playersTotal": 195,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -57240,7 +57413,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 31,
+        "playersTotal": 32,
         "priceData": {
             "USD": {
                 "initial": 399,
@@ -57523,7 +57696,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 6425,
         "createdAt": "2024-03-11T15:50:36.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:57:04.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 3,
@@ -57574,6 +57747,7 @@ var data =
                 "Puzzle"
             ],
             "info": [
+                "Mobile Supported",
                 "Has Community Objectives"
             ]
         },
@@ -57632,9 +57806,9 @@ var data =
         "createdAt": "2025-08-31T05:51:15.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 7,
+        "playersCompleted": 8,
         "playersStarted": 2,
-        "playersTotal": 186,
+        "playersTotal": 188,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -57821,7 +57995,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 26,
-        "playersTotal": 392,
+        "playersTotal": 393,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -57926,11 +58100,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1268,
         "createdAt": "2020-01-28T08:20:36.000Z",
-        "updatedAt": "2026-12-26T12:34:18.000Z",
+        "updatedAt": "2026-12-31T06:56:50.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 52,
+        "playersCompleted": 53,
         "playersStarted": 8,
-        "playersTotal": 334,
+        "playersTotal": 336,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -58027,11 +58201,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1097,
         "createdAt": "2022-09-28T21:59:03.000Z",
-        "updatedAt": "2026-12-27T12:55:56.000Z",
+        "updatedAt": "2026-12-31T06:56:49.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 94,
+        "playersCompleted": 95,
         "playersStarted": 0,
-        "playersTotal": 806,
+        "playersTotal": 808,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -58232,7 +58406,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 5,
-        "playersTotal": 301,
+        "playersTotal": 302,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -58501,8 +58675,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Has Community Objectives",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -58750,7 +58924,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 254,
         "createdAt": "2022-09-29T05:14:01.000Z",
-        "updatedAt": "2026-12-27T08:59:38.000Z",
+        "updatedAt": "2026-12-31T06:56:51.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -58854,7 +59028,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 13,
-        "playersTotal": 428,
+        "playersTotal": 431,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -58898,8 +59072,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Shooter",
-                "Rogue-like"
+                "Rogue-like",
+                "First Person Shooter"
             ],
             "info": [
                 "Animal Protagonist"
@@ -59153,7 +59327,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 11,
-        "playersTotal": 38,
+        "playersTotal": 39,
         "priceData": {
             "USD": {
                 "initial": 1799,
@@ -59374,8 +59548,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Juggler"
+                "Juggler",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -59499,11 +59673,11 @@ var data =
         "secondaryPoints": 20,
         "medianPlaytime": 6093,
         "createdAt": "2020-06-09T19:39:47.000Z",
-        "updatedAt": "2026-12-27T15:40:04.000Z",
+        "updatedAt": "2026-12-31T17:47:01.000Z",
         "playersOvercompleted": 2,
         "playersCompleted": 116,
-        "playersStarted": 277,
-        "playersTotal": 1622,
+        "playersStarted": 278,
+        "playersTotal": 1629,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -59577,8 +59751,8 @@ var data =
             "Hand-drawn",
             "Action RPG",
             "Atmospheric",
-            "LGBTQ+",
-            "Perma Death"
+            "Perma Death",
+            "LGBTQ+"
         ],
         "languages": {
             "english": "IAS",
@@ -59612,7 +59786,7 @@ var data =
         "playersOvercompleted": 10,
         "playersCompleted": 25,
         "playersStarted": 48,
-        "playersTotal": 287,
+        "playersTotal": 290,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -59724,7 +59898,7 @@ var data =
         "playersOvercompleted": 4,
         "playersCompleted": 4,
         "playersStarted": 8,
-        "playersTotal": 301,
+        "playersTotal": 303,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -59823,7 +59997,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 37,
-        "playersTotal": 913,
+        "playersTotal": 915,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -59972,9 +60146,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Deck-Builder",
                 "Rogue-like",
-                "Turn-Based",
-                "Deck-Builder"
+                "Turn-Based"
             ],
             "info": []
         },
@@ -60033,7 +60207,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 9,
-        "playersTotal": 136,
+        "playersTotal": 138,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -60186,8 +60360,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Awkward Movement"
+                "Awkward Movement",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -60323,7 +60497,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 35,
+        "playersTotal": 40,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -60367,9 +60541,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
                 "Miscellaneous",
-                "Awkward Movement"
+                "Awkward Movement",
+                "2D Platformer"
             ],
             "info": [
                 "Overwhelmingly Positive"
@@ -60415,11 +60589,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2279,
         "createdAt": "2022-05-02T19:32:31.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T17:04:07.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 12,
+        "playersCompleted": 13,
         "playersStarted": 0,
-        "playersTotal": 348,
+        "playersTotal": 349,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -60496,6 +60670,104 @@ var data =
     },
     {
         "gameType": 0,
+        "platformId": 746580,
+        "CEId": "30091d8b-11cd-48ad-8aa6-042e2a1d9462",
+        "name": "HARDCORE MECHA",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/746580/header.jpg?t=1661221178",
+        "genre": [
+            "Action"
+        ],
+        "tier": 1,
+        "points": 15,
+        "secondaryPoints": 0,
+        "medianPlaytime": 0,
+        "createdAt": "2026-12-29T20:57:36.000Z",
+        "updatedAt": "2026-12-29T21:02:06.000Z",
+        "playersOvercompleted": 0,
+        "playersCompleted": 0,
+        "playersStarted": 0,
+        "playersTotal": 1,
+        "priceData": {
+            "USD": {
+                "initial": 1999,
+                "final": 599,
+                "discountPercent": 70
+            },
+            "EUR": {
+                "initial": 1679,
+                "final": 503,
+                "discountPercent": 70
+            },
+            "GBP": {
+                "initial": 1549,
+                "final": 464,
+                "discountPercent": 70
+            },
+            "JPY": {
+                "initial": 205000,
+                "final": 61500,
+                "discountPercent": 70
+            },
+            "AUD": {
+                "initial": 2895,
+                "final": 868,
+                "discountPercent": 70
+            },
+            "CAD": {
+                "initial": 2279,
+                "final": 683,
+                "discountPercent": 70
+            }
+        },
+        "milestones": {
+            "primary": 2,
+            "primaryText": "A.C.E. [10\u2605]\nComplete all single-player levels with an S rating.\n\nCombat Specialist [5\u2605]\nProve yourself.",
+            "secondary": 0,
+            "secondaryText": "",
+            "community": 0,
+            "communityText": "",
+            "achievements": 36
+        },
+        "CETags": {
+            "genre": [
+                "Action-Platformer"
+            ],
+            "info": []
+        },
+        "gameTags": [
+            "Action",
+            "Indie",
+            "Mechs",
+            "Anime",
+            "Sci-fi",
+            "2D",
+            "Shooter",
+            "Platformer",
+            "Singleplayer",
+            "Multiplayer",
+            "Military",
+            "Story Rich",
+            "Fighting",
+            "4 Player Local",
+            "Online Co-Op",
+            "Local Multiplayer",
+            "Cinematic",
+            "Local Co-Op",
+            "PvP",
+            "Great Soundtrack"
+        ],
+        "languages": {
+            "english": "IS",
+            "french": "IS",
+            "japanese": "IAS",
+            "koreana": "IS",
+            "russian": "IS",
+            "schinese": "IAS",
+            "tchinese": "IAS"
+        }
+    },
+    {
+        "gameType": 0,
         "platformId": 1839050,
         "CEId": "08f50585-7253-4ab6-9d89-4e432201799e",
         "name": "HatMania",
@@ -60556,8 +60828,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Multitasking",
-                "Miscellaneous"
+                "Miscellaneous",
+                "Multitasking"
             ],
             "info": []
         },
@@ -60598,7 +60870,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
-        "playersTotal": 263,
+        "playersTotal": 264,
         "priceData": {
             "USD": {
                 "initial": 599,
@@ -60761,7 +61033,7 @@ var data =
             "Replay Value",
             "Difficult",
             "Hardware",
-            "Hentai"
+            "Sexual Content"
         ],
         "languages": {
             "english": "IS",
@@ -60794,7 +61066,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
-        "playersTotal": 210,
+        "playersTotal": 211,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -60890,11 +61162,11 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 195,
+        "medianPlaytime": 194,
         "createdAt": "2024-06-30T16:14:35.000Z",
-        "updatedAt": "2026-12-24T11:58:53.000Z",
+        "updatedAt": "2026-12-29T19:34:51.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 27,
+        "playersCompleted": 28,
         "playersStarted": 0,
         "playersTotal": 102,
         "priceData": {
@@ -60944,8 +61216,8 @@ var data =
                 "Horizontal Shoot'em'Up"
             ],
             "info": [
-                "Female Protagonist",
-                "Curated"
+                "Curated",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -61280,11 +61552,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-06-29T01:36:21.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:57:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 5,
-        "playersTotal": 59,
+        "playersTotal": 60,
         "priceData": {
             "USD": {
                 "initial": 399,
@@ -61332,6 +61604,7 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
+                "Mobile Supported",
                 "Uncleared"
             ]
         },
@@ -61598,7 +61871,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 2,
+        "playersTotal": 3,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -61793,7 +62066,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
-        "playersTotal": 181,
+        "playersTotal": 183,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -61890,7 +62163,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 8,
-        "playersTotal": 34,
+        "playersTotal": 35,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -62019,8 +62292,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Boomer Shooter",
-                "First Person Shooter"
+                "First Person Shooter",
+                "Boomer Shooter"
             ],
             "info": []
         },
@@ -62350,8 +62623,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
-        "playersStarted": 19,
-        "playersTotal": 472,
+        "playersStarted": 20,
+        "playersTotal": 475,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -62399,8 +62672,8 @@ var data =
                 "Rhythm"
             ],
             "info": [
-                "Loop Featured",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Loop Featured"
             ]
         },
         "gameTags": [
@@ -62591,8 +62864,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Score Attack",
-                "First Person Shooter"
+                "First Person Shooter",
+                "Score Attack"
             ],
             "info": []
         },
@@ -62744,7 +63017,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 211,
+        "playersTotal": 220,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -62843,11 +63116,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2111,
         "createdAt": "2026-05-27T07:22:13.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:57:18.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
-        "playersTotal": 171,
+        "playersTotal": 176,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -62895,6 +63168,7 @@ var data =
                 "Third Person Shooter"
             ],
             "info": [
+                "Mobile Supported",
                 "Has Community Objectives"
             ]
         },
@@ -62943,13 +63217,13 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 1074,
+        "medianPlaytime": 1042,
         "createdAt": "2022-04-11T00:32:51.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T15:25:47.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 20,
+        "playersCompleted": 22,
         "playersStarted": 0,
-        "playersTotal": 256,
+        "playersTotal": 258,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -63254,8 +63528,8 @@ var data =
         "updatedAt": "2026-12-24T05:37:14.000Z",
         "playersOvercompleted": 28,
         "playersCompleted": 53,
-        "playersStarted": 1068,
-        "playersTotal": 2623,
+        "playersStarted": 1073,
+        "playersTotal": 2634,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -63306,12 +63580,12 @@ var data =
                 "Metroidvania"
             ],
             "info": [
+                "Animal Protagonist",
                 "Has Community Objectives",
                 "Overwhelmingly Positive",
                 "Has Secondary Objectives",
                 "Curated",
-                "Loop Featured",
-                "Animal Protagonist"
+                "Loop Featured"
             ]
         },
         "gameTags": [
@@ -63365,11 +63639,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4978,
         "createdAt": "2025-09-20T10:01:16.000Z",
-        "updatedAt": "2026-12-28T01:16:51.000Z",
+        "updatedAt": "2026-12-31T22:39:20.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 363,
+        "playersCompleted": 366,
         "playersStarted": 0,
-        "playersTotal": 987,
+        "playersTotal": 996,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -63413,8 +63687,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Metroidvania",
                 "Action-Adventure",
+                "Metroidvania",
                 "Souls-like"
             ],
             "info": [
@@ -63839,13 +64113,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 833,
+        "medianPlaytime": 838,
         "createdAt": "2020-06-09T17:51:02.000Z",
-        "updatedAt": "2026-12-28T06:22:50.000Z",
+        "updatedAt": "2026-12-29T11:26:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 393,
+        "playersCompleted": 394,
         "playersStarted": 0,
-        "playersTotal": 1494,
+        "playersTotal": 1498,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -63946,8 +64220,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
-        "playersStarted": 160,
-        "playersTotal": 1183,
+        "playersStarted": 161,
+        "playersTotal": 1188,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -64041,7 +64315,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
-        "playersTotal": 318,
+        "playersTotal": 319,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -64442,7 +64716,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1670,
         "createdAt": "2021-08-10T22:20:51.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:57:23.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -64492,7 +64766,9 @@ var data =
             "genre": [
                 "Run & Gun"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Side Scroller",
@@ -64620,11 +64896,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 14768,
         "createdAt": "2022-09-28T19:44:24.000Z",
-        "updatedAt": "2026-12-24T15:39:44.000Z",
+        "updatedAt": "2026-12-31T17:58:55.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 79,
-        "playersTotal": 467,
+        "playersTotal": 469,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -64717,11 +64993,11 @@ var data =
         "secondaryPoints": 20,
         "medianPlaytime": 2048,
         "createdAt": "2020-01-28T08:36:09.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T23:48:55.000Z",
         "playersOvercompleted": 3,
-        "playersCompleted": 51,
+        "playersCompleted": 53,
         "playersStarted": 19,
-        "playersTotal": 736,
+        "playersTotal": 739,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -64769,6 +65045,7 @@ var data =
                 "Action-Adventure"
             ],
             "info": [
+                "Mobile Supported",
                 "Has Secondary Objectives"
             ]
         },
@@ -65008,7 +65285,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 47,
-        "playersTotal": 268,
+        "playersTotal": 269,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -65055,10 +65332,10 @@ var data =
                 "Traditional Rogue-like"
             ],
             "info": [
+                "Overwhelmingly Positive",
                 "Has Secondary Objectives",
                 "Curated",
-                "Has Community Objectives",
-                "Overwhelmingly Positive"
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -65373,9 +65650,9 @@ var data =
         "createdAt": "2020-01-28T09:58:21.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 22,
+        "playersCompleted": 24,
         "playersStarted": 0,
-        "playersTotal": 440,
+        "playersTotal": 443,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -65475,8 +65752,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
-        "playersStarted": 13,
-        "playersTotal": 374,
+        "playersStarted": 14,
+        "playersTotal": 376,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -65581,7 +65858,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 18,
-        "playersTotal": 86,
+        "playersTotal": 87,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -65866,7 +66143,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1613,
         "createdAt": "2020-01-28T09:32:27.000Z",
-        "updatedAt": "2026-12-24T07:50:50.000Z",
+        "updatedAt": "2026-12-31T17:58:54.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 37,
         "playersStarted": 7,
@@ -65919,8 +66196,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Animal Protagonist",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Animal Protagonist"
             ]
         },
         "gameTags": [
@@ -66206,8 +66483,8 @@ var data =
                 "Metroidvania"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -66544,9 +66821,9 @@ var data =
         "createdAt": "2020-06-21T09:13:08.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 20,
+        "playersCompleted": 22,
         "playersStarted": 11,
-        "playersTotal": 413,
+        "playersTotal": 418,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -66830,7 +67107,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
-        "playersTotal": 290,
+        "playersTotal": 291,
         "priceData": {
             "USD": {
                 "initial": 1995,
@@ -66978,9 +67255,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Boomer Shooter",
                 "Rogue-like",
-                "First Person Shooter",
-                "Boomer Shooter"
+                "First Person Shooter"
             ],
             "info": []
         },
@@ -67123,7 +67400,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
-        "playersTotal": 31,
+        "playersTotal": 32,
         "priceData": {
             "USD": {
                 "initial": 99,
@@ -67167,8 +67444,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Autorunner"
+                "Autorunner",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -67216,7 +67493,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
-        "playersTotal": 225,
+        "playersTotal": 226,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -67504,7 +67781,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 162,
+        "playersTotal": 164,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -67732,8 +68009,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Metroidvania"
+                "Metroidvania",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -67776,7 +68053,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 57,
+        "playersTotal": 58,
         "priceData": {
             "USD": {
                 "initial": 599,
@@ -67862,13 +68139,13 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 2982,
+        "medianPlaytime": 2944,
         "createdAt": "2025-08-23T21:11:34.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T18:53:58.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 101,
+        "playersCompleted": 102,
         "playersStarted": 0,
-        "playersTotal": 715,
+        "playersTotal": 721,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -67974,9 +68251,9 @@ var data =
         "createdAt": "2021-05-15T18:06:36.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 27,
+        "playersCompleted": 28,
         "playersStarted": 0,
-        "playersTotal": 143,
+        "playersTotal": 144,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -68162,11 +68439,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 961,
         "createdAt": "2021-09-09T00:44:53.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T16:39:24.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 32,
+        "playersCompleted": 34,
         "playersStarted": 0,
-        "playersTotal": 724,
+        "playersTotal": 726,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -68461,7 +68738,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 825,
         "createdAt": "2021-10-19T02:14:10.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:57:28.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 9,
@@ -68512,7 +68789,9 @@ var data =
                 "2D Platformer",
                 "Miscellaneous"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Indie",
@@ -68635,7 +68914,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
-        "playersTotal": 13,
+        "playersTotal": 16,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -68725,7 +69004,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
-        "playersTotal": 9,
+        "playersTotal": 10,
         "priceData": {
             "USD": {
                 "initial": 1399,
@@ -68796,13 +69075,13 @@ var data =
         "tier": 2,
         "points": 20,
         "secondaryPoints": 0,
-        "medianPlaytime": 1221,
+        "medianPlaytime": 1234,
         "createdAt": "2024-04-13T17:11:04.000Z",
-        "updatedAt": "2026-12-23T03:40:55.000Z",
+        "updatedAt": "2026-12-29T11:26:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 20,
+        "playersCompleted": 21,
         "playersStarted": 0,
-        "playersTotal": 232,
+        "playersTotal": 233,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -68901,7 +69180,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 282,
         "createdAt": "2023-12-01T12:43:41.000Z",
-        "updatedAt": "2026-12-27T06:11:26.000Z",
+        "updatedAt": "2026-12-30T16:49:10.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 29,
         "playersStarted": 0,
@@ -68952,8 +69231,8 @@ var data =
                 "Horror"
             ],
             "info": [
-                "Curated",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Curated"
             ]
         },
         "gameTags": [
@@ -68999,7 +69278,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 0,
-        "playersTotal": 111,
+        "playersTotal": 112,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -69096,7 +69375,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 685,
         "createdAt": "2024-01-23T14:18:47.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T06:56:49.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 29,
         "playersStarted": 0,
@@ -69146,7 +69425,9 @@ var data =
             "genre": [
                 "Action-Adventure"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Adventure",
@@ -69570,7 +69851,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2023-05-30T00:52:36.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:57:39.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 7,
@@ -69621,9 +69902,10 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Requires Co-op",
                 "Overwhelmingly Positive",
-                "Has Community Objectives"
+                "Mobile Supported",
+                "Has Community Objectives",
+                "Requires Co-op"
             ]
         },
         "gameTags": [
@@ -69909,8 +70191,8 @@ var data =
                 "First Person Movement"
             ],
             "info": [
-                "Female Protagonist",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -70159,9 +70441,9 @@ var data =
         "createdAt": "2020-01-28T08:39:16.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 33,
+        "playersCompleted": 35,
         "playersStarted": 0,
-        "playersTotal": 662,
+        "playersTotal": 664,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -70342,11 +70624,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1359,
         "createdAt": "2025-02-26T08:41:21.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:57:44.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
-        "playersTotal": 42,
+        "playersTotal": 43,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -70392,7 +70674,9 @@ var data =
             "genre": [
                 "Rogue-like"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Action",
@@ -70438,11 +70722,11 @@ var data =
         "secondaryPoints": 100,
         "medianPlaytime": 9632,
         "createdAt": "2020-01-28T09:35:52.000Z",
-        "updatedAt": "2026-12-27T16:23:38.000Z",
+        "updatedAt": "2026-12-30T21:57:50.000Z",
         "playersOvercompleted": 4,
         "playersCompleted": 72,
-        "playersStarted": 443,
-        "playersTotal": 1107,
+        "playersStarted": 446,
+        "playersTotal": 1117,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -70491,8 +70775,9 @@ var data =
             ],
             "info": [
                 "Has Community Objectives",
-                "Loop Featured",
-                "Has Secondary Objectives"
+                "Mobile Supported",
+                "Has Secondary Objectives",
+                "Loop Featured"
             ]
         },
         "gameTags": [
@@ -70545,11 +70830,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 424,
         "createdAt": "2020-01-28T09:52:06.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:57:55.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
-        "playersTotal": 99,
+        "playersTotal": 101,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -70596,7 +70881,9 @@ var data =
                 "Miscellaneous",
                 "Avoid'em'Up"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Difficult",
@@ -70921,6 +71208,102 @@ var data =
     },
     {
         "gameType": 0,
+        "platformId": 3126530,
+        "CEId": "47623b91-23ee-4c64-a433-fc8fed531054",
+        "name": "Jupiter Hell Classic",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3126530/9bf4e29e5b39ad30b03fbea1fa3d9b136f2e6052/header_alt_assets_11.jpg?t=1796991178",
+        "genre": [
+            "Strategy"
+        ],
+        "tier": 2,
+        "points": 20,
+        "secondaryPoints": 0,
+        "medianPlaytime": 0,
+        "createdAt": "2026-12-29T18:26:48.000Z",
+        "updatedAt": "2026-12-29T20:31:05.000Z",
+        "playersOvercompleted": 0,
+        "playersCompleted": 0,
+        "playersStarted": 1,
+        "playersTotal": 1,
+        "priceData": {
+            "USD": {
+                "initial": 1499,
+                "final": 1199,
+                "discountPercent": 20
+            },
+            "EUR": {
+                "initial": 1479,
+                "final": 1183,
+                "discountPercent": 20
+            },
+            "GBP": {
+                "initial": 1279,
+                "final": 1023,
+                "discountPercent": 20
+            },
+            "JPY": {
+                "initial": 170000,
+                "final": 136000,
+                "discountPercent": 20
+            },
+            "AUD": {
+                "initial": 2195,
+                "final": 1756,
+                "discountPercent": 20
+            },
+            "CAD": {
+                "initial": 1949,
+                "final": 1559,
+                "discountPercent": 20
+            }
+        },
+        "milestones": {
+            "primary": 11,
+            "primaryText": "Angel of Cruelty (UNCLEARED) [0\u2605]\nObtain all Diamond Badges related to the Angel of Humanity Challenge.\n\nMalebolge (UNCLEARED) [0\u2605]\nObtain all Diamond Badges related to Angel Challenges with a rating of Ultra.\n\nDis Union (UNCLEARED) [0\u2605]\nObtain all Diamond Badges related to Angel Challenges with a rating of Very Hard.\n\nSlough of Despair (UNCLEARED) [0\u2605]\nObtain all Diamond Badges related to Angel Challenges with a rating of Medium and Hard.\n\nKnee-Deep in Limbo (UNCLEARED) [0\u2605]\nObtain all Diamond Badges related to Angel Challenges with a rating of Easy.\n\nJack of All Traits (UNCLEARED) [0\u2605]\nObtain all Diamond Badges related to Master Traits.\n\nLesser Angel (UNCLEARED) [0\u2605]\nBeat all Angel Challenges on Nightmare! difficulty.\n\nNightmare Fuel (UNCLEARED) [0\u2605]\nBeat a standard run on Nightmare! difficulty.\n\nThirst for Suffering [5\u2605]\nBeat a standard run on Ultraviolence difficulty.\n\nCrossing Acheron [10\u2605]\nBeat a standard run on Hard difficulty.\n\nBack for Blood [5\u2605]\nBeat a standard run on Medium difficulty.",
+            "secondary": 2,
+            "secondaryText": "Seraphim [0\u2605]\nBeat all Archangel Challenges on Nightmare! difficulty.\n\nTwinned Angel [0\u2605]\nBeat every combination of Angel Challenges on Dual-Angel Mode on Nightmare! difficulty.",
+            "community": 0,
+            "communityText": "",
+            "achievements": 40
+        },
+        "CETags": {
+            "genre": [
+                "Traditional Rogue-like"
+            ],
+            "info": [
+                "Uncleared",
+                "Has Secondary Objectives"
+            ]
+        },
+        "gameTags": [
+            "Traditional Roguelike",
+            "Roguelike",
+            "Turn-Based Tactics",
+            "Grid-Based Movement",
+            "Procedural Generation",
+            "Perma Death",
+            "Sci-fi",
+            "Horror",
+            "Turn-Based Combat",
+            "Strategy",
+            "2D",
+            "Dungeon Crawler",
+            "RPG",
+            "Top-Down",
+            "Demons",
+            "Singleplayer",
+            "Pixel Graphics",
+            "Strategy RPG",
+            "Moddable",
+            "Early Access"
+        ],
+        "languages": {
+            "english": "IAS"
+        },
+        "information": "Videos MUST show that you did not use a seed.\n\nThe current SOs aren't fully confirmed to be SOs for now, they could be promoted to POs eventually."
+    },
+    {
+        "gameType": 0,
         "platformId": 338190,
         "CEId": "f2c8d635-8d24-4ce8-a38e-69283b8fba7c",
         "name": "Just Get Through",
@@ -70933,7 +71316,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1379,
         "createdAt": "2020-04-14T11:46:02.000Z",
-        "updatedAt": "2026-12-23T03:16:09.000Z",
+        "updatedAt": "2026-12-31T17:58:53.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -71075,8 +71458,8 @@ var data =
                 "Avoid'em'Up"
             ],
             "info": [
-                "Overwhelmingly Positive",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -71132,7 +71515,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 659,
         "createdAt": "2022-09-24T06:12:11.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T06:56:50.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -71282,8 +71665,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Puzzle Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Puzzle Platformer"
             ],
             "info": []
         },
@@ -71322,7 +71705,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 10,
-        "playersTotal": 93,
+        "playersTotal": 94,
         "priceData": {
             "USD": {
                 "initial": 399,
@@ -71683,7 +72066,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
-        "playersTotal": 439,
+        "playersTotal": 441,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -71727,10 +72110,10 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Adventure",
-                "Awkward Movement",
                 "Score Attack",
-                "Marble"
+                "Marble",
+                "Action-Adventure",
+                "Awkward Movement"
             ],
             "info": []
         },
@@ -71886,11 +72269,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 820,
         "createdAt": "2023-05-15T03:57:51.000Z",
-        "updatedAt": "2026-12-25T11:36:06.000Z",
+        "updatedAt": "2026-12-30T21:59:18.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 148,
         "playersStarted": 0,
-        "playersTotal": 832,
+        "playersTotal": 833,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -71937,8 +72320,9 @@ var data =
                 "Multitasking"
             ],
             "info": [
+                "Has Community Objectives",
                 "Overwhelmingly Positive",
-                "Has Community Objectives"
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -72057,8 +72441,8 @@ var data =
                 "Action-Adventure"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -72112,7 +72496,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1185,
         "createdAt": "2020-01-28T09:19:49.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:59:23.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 38,
         "playersStarted": 0,
@@ -72162,7 +72546,9 @@ var data =
             "genre": [
                 "Action-Platformer"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Side Scroller",
@@ -72217,7 +72603,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
-        "playersTotal": 139,
+        "playersTotal": 140,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -72261,8 +72647,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Miscellaneous",
-                "Puzzle Platformer"
+                "Puzzle Platformer",
+                "Miscellaneous"
             ],
             "info": [
                 "Animal Protagonist"
@@ -72566,8 +72952,8 @@ var data =
                 "Twin Stick"
             ],
             "info": [
-                "Overwhelmingly Positive",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -72697,11 +73083,11 @@ var data =
         "secondaryPoints": 30,
         "medianPlaytime": 185,
         "createdAt": "2023-06-26T16:02:47.000Z",
-        "updatedAt": "2026-12-27T16:27:44.000Z",
+        "updatedAt": "2026-12-31T22:16:31.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 43,
         "playersStarted": 0,
-        "playersTotal": 106,
+        "playersTotal": 108,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -72749,9 +73135,9 @@ var data =
                 "Arena Shooter"
             ],
             "info": [
-                "Animal Protagonist",
                 "Overwhelmingly Positive",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Animal Protagonist"
             ]
         },
         "gameTags": [
@@ -73154,14 +73540,14 @@ var data =
             "Action"
         ],
         "tier": 1,
-        "points": 5,
+        "points": 15,
         "secondaryPoints": 0,
-        "medianPlaytime": 9151,
+        "medianPlaytime": 12785,
         "createdAt": "2024-07-12T05:16:21.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T22:38:39.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 12,
-        "playersStarted": 0,
+        "playersCompleted": 3,
+        "playersStarted": 9,
         "playersTotal": 216,
         "priceData": {
             "USD": {
@@ -73196,8 +73582,8 @@ var data =
             }
         },
         "milestones": {
-            "primary": 1,
-            "primaryText": "Sanctuary/Passion [5\u2605]\nDefeat all Organization XIII Replica Data & Lingering Will on Critical Mode.",
+            "primary": 2,
+            "primaryText": "Lingering Hatred [10\u2605]\nDefeat the Mysterious Figure as Terra on Critical Mode.\n\nSanctuary/Passion [5\u2605]\nDefeat all Organization XIII Replica Data & Lingering Will on Critical Mode.",
             "secondary": 0,
             "secondaryText": "",
             "community": 6,
@@ -73258,7 +73644,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-09-02T07:40:31.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T16:40:34.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
@@ -73297,7 +73683,7 @@ var data =
         },
         "milestones": {
             "primary": 3,
-            "primaryText": "Risk-Breaker (UNCLEARED) [0\u2605]\nReach the highest PRO Code Merit Rank on Critical Mode.\n\nRisk-Taker (UNCLEARED) [0\u2605]\nReach the highest PRO Code Merit Rank.\n\nFacing Your Fears [10\u2605]\nEliminate all Thirteen Darknesses and defeat Yozora on Critical Mode.",
+            "primaryText": "Risk-Breaker (UNVALUED) [0\u2605]\nReach the highest PRO Code Merit Rank on Critical Mode.\n\nRisk-Taker (UNVALUED) [0\u2605]\nReach the highest PRO Code Merit Rank.\n\nFacing Your Fears [10\u2605]\nEliminate all Thirteen Darknesses and defeat Yozora on Critical Mode.",
             "secondary": 0,
             "secondaryText": "",
             "community": 5,
@@ -73455,7 +73841,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
-        "playersTotal": 48,
+        "playersTotal": 49,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -73550,7 +73936,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 29,
+        "playersTotal": 30,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -73834,7 +74220,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2821,
         "createdAt": "2024-09-06T04:19:59.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:59:28.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -73885,7 +74271,9 @@ var data =
                 "Puzzle Platformer",
                 "2D Platformer"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Puzzle",
@@ -74014,7 +74402,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 39,
-        "playersTotal": 419,
+        "playersTotal": 423,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -74300,7 +74688,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
-        "playersTotal": 453,
+        "playersTotal": 455,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -74344,10 +74732,10 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Trapformer",
                 "Action-Platformer",
                 "Metroidvania",
-                "2D Platformer",
-                "Trapformer"
+                "2D Platformer"
             ],
             "info": []
         },
@@ -74394,7 +74782,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 9120,
         "createdAt": "2020-01-28T09:26:38.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T10:18:16.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 0,
@@ -74442,12 +74830,14 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Action-Platformer",
                 "Metroidvania",
                 "Trapformer",
-                "Action-Platformer",
                 "2D Platformer"
             ],
-            "info": []
+            "info": [
+                "Female Protagonist"
+            ]
         },
         "gameTags": [
             "Action-Adventure",
@@ -74685,7 +75075,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 54,
-        "playersTotal": 212,
+        "playersTotal": 213,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -74786,7 +75176,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
-        "playersTotal": 230,
+        "playersTotal": 231,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -74888,7 +75278,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
-        "playersTotal": 832,
+        "playersTotal": 836,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -74932,9 +75322,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Arena Shooter",
                 "First Person Shooter",
-                "Horror",
-                "Arena Shooter"
+                "Horror"
             ],
             "info": [
                 "Overwhelmingly Positive",
@@ -75013,7 +75403,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 22,
-        "playersTotal": 1581,
+        "playersTotal": 1593,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -75057,9 +75447,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Arena Shooter",
                 "First Person Shooter",
-                "Horror",
-                "Arena Shooter"
+                "Horror"
             ],
             "info": [
                 "Overwhelmingly Positive",
@@ -75223,15 +75613,15 @@ var data =
             "Bullet Hell"
         ],
         "tier": 3,
-        "points": 50,
+        "points": 60,
         "secondaryPoints": 0,
-        "medianPlaytime": 299,
+        "medianPlaytime": 243,
         "createdAt": "2023-09-16T21:22:04.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T02:05:55.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 3,
-        "playersStarted": 2,
-        "playersTotal": 16,
+        "playersCompleted": 1,
+        "playersStarted": 5,
+        "playersTotal": 15,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -75265,8 +75655,8 @@ var data =
             }
         },
         "milestones": {
-            "primary": 2,
-            "primaryText": "Unreal Dance Engine [35\u2605]\nBeat both Extra Stages on Absurdly Extra without using continues.\n\nMugenri Defender [15\u2605]\nBeat both Extra Stages on Extra or higher without using continues.",
+            "primary": 3,
+            "primaryText": "Unreal Dance Engine [35\u2605]\nBeat both Extra Stages on Absurdly Extra without using continues.\n\nDevil Hijack! [10\u2605]\nBeat the ??? stage.\n\nMugenri Defender [15\u2605]\nBeat both Extra Stages on Extra or higher without using continues.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
@@ -75408,11 +75798,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 778,
         "createdAt": "2022-02-17T04:42:31.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T21:59:37.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 9,
+        "playersCompleted": 11,
         "playersStarted": 0,
-        "playersTotal": 56,
+        "playersTotal": 58,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -75459,7 +75849,9 @@ var data =
                 "2D Platformer",
                 "Puzzle Platformer"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Adventure",
@@ -75559,8 +75951,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Beat'em'Up",
-                "Reflex/Reaction"
+                "Reflex/Reaction",
+                "Beat'em'Up"
             ],
             "info": [
                 "Overwhelmingly Positive"
@@ -75604,9 +75996,9 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 687,
+        "medianPlaytime": 664,
         "createdAt": "2022-03-30T22:16:28.000Z",
-        "updatedAt": "2026-12-26T04:41:55.000Z",
+        "updatedAt": "2026-12-28T14:50:10.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 112,
         "playersStarted": 0,
@@ -75654,8 +76046,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Beat'em'Up",
-                "Reflex/Reaction"
+                "Reflex/Reaction",
+                "Beat'em'Up"
             ],
             "info": [
                 "Overwhelmingly Positive"
@@ -76111,8 +76503,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
-        "playersStarted": 129,
-        "playersTotal": 270,
+        "playersStarted": 131,
+        "playersTotal": 273,
         "priceData": {
             "USD": {
                 "initial": 5999,
@@ -76156,8 +76548,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Souls-like",
-                "Action-Adventure"
+                "Action-Adventure",
+                "Souls-like"
             ],
             "info": []
         },
@@ -76730,7 +77122,7 @@ var data =
         "playersOvercompleted": 4,
         "playersCompleted": 8,
         "playersStarted": 15,
-        "playersTotal": 87,
+        "playersTotal": 89,
         "priceData": {
             "USD": {
                 "initial": 1399,
@@ -76777,10 +77169,10 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Has Secondary Objectives",
                 "Female Protagonist",
                 "Curated",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -76825,13 +77217,13 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 593,
+        "medianPlaytime": 589,
         "createdAt": "2020-04-14T12:54:37.000Z",
-        "updatedAt": "2026-12-26T12:34:17.000Z",
+        "updatedAt": "2026-12-31T02:47:51.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 239,
+        "playersCompleted": 241,
         "playersStarted": 0,
-        "playersTotal": 1241,
+        "playersTotal": 1245,
         "priceData": {
             "USD": {
                 "initial": 1249,
@@ -76875,11 +77267,13 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Puzzle Platformer",
                 "Horror",
+                "Puzzle Platformer",
                 "2D Platformer"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Puzzle Platformer",
@@ -76982,8 +77376,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Vertical Shoot'em'Up",
-                "Rogue-like"
+                "Rogue-like",
+                "Vertical Shoot'em'Up"
             ],
             "info": []
         },
@@ -77109,13 +77503,13 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 880,
+        "medianPlaytime": 867,
         "createdAt": "2022-04-01T19:48:44.000Z",
-        "updatedAt": "2026-12-28T06:22:51.000Z",
+        "updatedAt": "2027-01-01T02:42:15.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 113,
+        "playersCompleted": 116,
         "playersStarted": 0,
-        "playersTotal": 1791,
+        "playersTotal": 1798,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -77163,6 +77557,7 @@ var data =
                 "2D Platformer"
             ],
             "info": [
+                "Mobile Supported",
                 "Female Protagonist"
             ]
         },
@@ -77222,7 +77617,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 2,
-        "playersTotal": 142,
+        "playersTotal": 143,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -77323,7 +77718,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 16,
-        "playersTotal": 192,
+        "playersTotal": 195,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -77429,8 +77824,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
-        "playersStarted": 30,
-        "playersTotal": 205,
+        "playersStarted": 31,
+        "playersTotal": 206,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -77474,10 +77869,10 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Adventure",
-                "Action-Platformer",
                 "Metroidvania",
-                "Boss Rush"
+                "Boss Rush",
+                "Action-Adventure",
+                "Action-Platformer"
             ],
             "info": [
                 "Uncleared"
@@ -77523,11 +77918,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3064,
         "createdAt": "2022-03-12T02:03:27.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T17:28:04.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 2,
-        "playersStarted": 7,
-        "playersTotal": 145,
+        "playersCompleted": 3,
+        "playersStarted": 8,
+        "playersTotal": 147,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -77628,9 +78023,9 @@ var data =
         "createdAt": "2023-11-10T06:33:29.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 6,
+        "playersCompleted": 7,
         "playersStarted": 3,
-        "playersTotal": 124,
+        "playersTotal": 125,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -77924,7 +78319,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 243,
         "createdAt": "2024-01-08T13:13:31.000Z",
-        "updatedAt": "2026-12-28T08:40:10.000Z",
+        "updatedAt": "2026-12-31T17:44:50.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 55,
         "playersStarted": 0,
@@ -78394,11 +78789,11 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 351,
         "createdAt": "2021-08-08T18:26:21.000Z",
-        "updatedAt": "2026-12-26T08:54:11.000Z",
+        "updatedAt": "2026-12-31T06:56:51.000Z",
         "playersOvercompleted": 8,
         "playersCompleted": 34,
         "playersStarted": 0,
-        "playersTotal": 92,
+        "playersTotal": 94,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -78510,7 +78905,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
-        "playersTotal": 190,
+        "playersTotal": 194,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -78613,7 +79008,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
-        "playersTotal": 81,
+        "playersTotal": 82,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -78709,7 +79104,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 301,
         "createdAt": "2020-01-28T09:14:01.000Z",
-        "updatedAt": "2026-12-27T12:55:56.000Z",
+        "updatedAt": "2026-12-31T16:39:24.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 172,
         "playersStarted": 0,
@@ -78806,7 +79201,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 55,
         "playersStarted": 30,
-        "playersTotal": 261,
+        "playersTotal": 263,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -78996,11 +79391,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 507,
         "createdAt": "2020-01-28T08:08:05.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T08:19:37.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 179,
+        "playersCompleted": 182,
         "playersStarted": 0,
-        "playersTotal": 555,
+        "playersTotal": 556,
         "priceData": {
             "USD": {
                 "initial": 599,
@@ -79189,9 +79584,9 @@ var data =
         "createdAt": "2020-01-28T08:07:04.000Z",
         "updatedAt": "2026-12-25T20:34:05.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 93,
+        "playersCompleted": 95,
         "playersStarted": 0,
-        "playersTotal": 245,
+        "playersTotal": 246,
         "priceData": {
             "USD": {
                 "initial": 599,
@@ -79285,7 +79680,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 27,
-        "playersTotal": 81,
+        "playersTotal": 82,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -79332,8 +79727,8 @@ var data =
                 "First Person Shooter"
             ],
             "info": [
-                "Has Community Objectives",
-                "Curated"
+                "Curated",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -79383,7 +79778,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1486,
         "createdAt": "2022-07-01T20:52:18.000Z",
-        "updatedAt": "2026-12-26T15:14:52.000Z",
+        "updatedAt": "2026-12-31T17:58:53.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 0,
@@ -79473,9 +79868,9 @@ var data =
         "tier": 4,
         "points": 120,
         "secondaryPoints": 0,
-        "medianPlaytime": 2282,
+        "medianPlaytime": 2209,
         "createdAt": "2026-02-01T09:54:43.000Z",
-        "updatedAt": "2026-12-27T12:53:15.000Z",
+        "updatedAt": "2026-12-28T16:55:47.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 1,
@@ -79776,9 +80171,9 @@ var data =
         "createdAt": "2025-09-04T19:27:09.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 0,
+        "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 23,
+        "playersTotal": 25,
         "priceData": {
             "USD": {
                 "initial": 399,
@@ -79864,7 +80259,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 12,
-        "playersTotal": 97,
+        "playersTotal": 98,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -79969,7 +80364,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 12,
+        "playersTotal": 13,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -80048,7 +80443,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
-        "playersTotal": 84,
+        "playersTotal": 85,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -80149,7 +80544,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 341,
         "createdAt": "2024-04-13T21:44:14.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T16:55:47.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -80545,7 +80940,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 29,
-        "playersTotal": 343,
+        "playersTotal": 344,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -80603,17 +80998,17 @@ var data =
             "Cute",
             "Shoot 'Em Up",
             "Fighting",
-            "Multiplayer",
             "Anime",
             "Female Protagonist",
+            "Multiplayer",
             "2D",
             "Local Multiplayer",
             "2D Fighter",
             "PvP",
             "Fantasy",
+            "Difficult",
             "Colorful",
             "Arcade",
-            "Difficult",
             "Fast-Paced",
             "2.5D",
             "Short"
@@ -80644,7 +81039,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 13,
-        "playersTotal": 74,
+        "playersTotal": 75,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -81047,7 +81442,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 9,
+        "playersTotal": 10,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -81238,7 +81633,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
-        "playersTotal": 58,
+        "playersTotal": 59,
         "priceData": {
             "USD": {
                 "initial": 199,
@@ -81323,13 +81718,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 644,
+        "medianPlaytime": 628,
         "createdAt": "2022-11-24T00:25:06.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T18:27:05.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 10,
+        "playersCompleted": 11,
         "playersStarted": 0,
-        "playersTotal": 122,
+        "playersTotal": 123,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -81620,7 +82015,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 42,
         "playersStarted": 0,
-        "playersTotal": 377,
+        "playersTotal": 379,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -81721,7 +82116,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 0,
-        "playersTotal": 295,
+        "playersTotal": 297,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -81823,7 +82218,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 43,
         "playersStarted": 0,
-        "playersTotal": 617,
+        "playersTotal": 619,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -81921,11 +82316,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5114,
         "createdAt": "2023-10-19T06:22:43.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T17:58:54.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 3,
-        "playersTotal": 304,
+        "playersTotal": 305,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -82024,7 +82419,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
-        "playersTotal": 58,
+        "playersTotal": 59,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -82121,7 +82516,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 14,
-        "playersTotal": 204,
+        "playersTotal": 205,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -82169,8 +82564,8 @@ var data =
                 "Run & Gun"
             ],
             "info": [
-                "Uncleared",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Uncleared"
             ]
         },
         "gameTags": [
@@ -82224,7 +82619,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 47,
         "playersStarted": 0,
-        "playersTotal": 253,
+        "playersTotal": 254,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -82326,7 +82721,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 13,
+        "playersTotal": 14,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -82417,7 +82812,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 49,
-        "playersTotal": 767,
+        "playersTotal": 769,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -82897,7 +83292,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 844,
         "createdAt": "2023-04-12T21:54:22.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T16:55:45.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -83101,7 +83496,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2254,
         "createdAt": "2022-10-14T20:09:10.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T23:44:59.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 5,
@@ -83153,7 +83548,8 @@ var data =
                 "Deck-Builder"
             ],
             "info": [
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -83204,7 +83600,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 703,
         "createdAt": "2022-09-26T07:57:31.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T17:58:54.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
@@ -83403,7 +83799,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 1,
-        "playersTotal": 164,
+        "playersTotal": 165,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -83495,11 +83891,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 4330,
         "createdAt": "2024-09-10T18:47:32.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T10:36:27.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
-        "playersTotal": 131,
+        "playersTotal": 132,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -83778,11 +84174,11 @@ var data =
         "tier": 2,
         "points": 20,
         "secondaryPoints": 0,
-        "medianPlaytime": 1915,
+        "medianPlaytime": 1096,
         "createdAt": "2025-11-20T08:25:21.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:24:55.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 3,
+        "playersCompleted": 4,
         "playersStarted": 2,
         "playersTotal": 38,
         "priceData": {
@@ -83875,13 +84271,13 @@ var data =
         "tier": 2,
         "points": 30,
         "secondaryPoints": 0,
-        "medianPlaytime": 1551,
+        "medianPlaytime": 1450,
         "createdAt": "2024-04-28T22:30:11.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T20:12:48.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 11,
+        "playersCompleted": 12,
         "playersStarted": 0,
-        "playersTotal": 80,
+        "playersTotal": 81,
         "priceData": {
             "USD": {
                 "initial": 399,
@@ -84267,7 +84663,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 4,
-        "playersTotal": 52,
+        "playersTotal": 53,
         "priceData": {
             "USD": {
                 "initial": 99,
@@ -84437,11 +84833,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2009,
         "createdAt": "2022-07-26T06:08:08.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T16:29:42.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
-        "playersTotal": 515,
+        "playersTotal": 516,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -84490,7 +84886,8 @@ var data =
             "info": [
                 "Mouse Focused",
                 "Curated",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -84557,11 +84954,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2180,
         "createdAt": "2022-07-26T06:14:01.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:02:50.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
-        "playersTotal": 266,
+        "playersTotal": 267,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -84609,6 +85006,7 @@ var data =
             ],
             "info": [
                 "Mouse Focused",
+                "Mobile Supported",
                 "Overwhelmingly Positive"
             ]
         },
@@ -84755,9 +85153,9 @@ var data =
         "createdAt": "2026-09-27T16:37:50.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 14,
+        "playersCompleted": 15,
         "playersStarted": 0,
-        "playersTotal": 32,
+        "playersTotal": 33,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -84945,7 +85343,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 3,
-        "playersTotal": 14,
+        "playersTotal": 15,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -85028,7 +85426,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1125,
         "createdAt": "2022-04-15T00:33:52.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T16:55:46.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -85120,11 +85518,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 690,
         "createdAt": "2020-01-28T09:09:09.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:02:55.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 65,
         "playersStarted": 0,
-        "playersTotal": 386,
+        "playersTotal": 387,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -85172,7 +85570,9 @@ var data =
                 "Puzzle Platformer",
                 "2D Platformer"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Indie",
@@ -85401,7 +85801,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 0,
-        "playersTotal": 109,
+        "playersTotal": 110,
         "priceData": {
             "USD": {
                 "initial": 1699,
@@ -85504,7 +85904,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 97,
         "playersStarted": 0,
-        "playersTotal": 636,
+        "playersTotal": 638,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -85608,8 +86008,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
-        "playersStarted": 142,
-        "playersTotal": 370,
+        "playersStarted": 146,
+        "playersTotal": 373,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -85653,8 +86053,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Adventure",
-                "Boss Rush"
+                "Boss Rush",
+                "Action-Adventure"
             ],
             "info": []
         },
@@ -85715,8 +86115,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
-        "playersStarted": 314,
-        "playersTotal": 682,
+        "playersStarted": 320,
+        "playersTotal": 688,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -85763,8 +86163,8 @@ var data =
                 "Action-Adventure"
             ],
             "info": [
-                "Uncleared",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Uncleared"
             ]
         },
         "gameTags": [
@@ -85787,7 +86187,7 @@ var data =
             "Hack and Slash",
             "JRPG",
             "MMORPG",
-            "Dating Sim"
+            "Souls-like"
         ],
         "languages": {
             "english": "IAS",
@@ -85819,12 +86219,12 @@ var data =
         "tier": 4,
         "points": 80,
         "secondaryPoints": 0,
-        "medianPlaytime": 6910,
+        "medianPlaytime": 6384,
         "createdAt": "2022-08-03T22:01:02.000Z",
-        "updatedAt": "2026-12-23T03:40:55.000Z",
+        "updatedAt": "2026-12-31T01:39:44.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 17,
-        "playersStarted": 5,
+        "playersCompleted": 19,
+        "playersStarted": 4,
         "playersTotal": 432,
         "priceData": {
             "USD": {
@@ -85873,7 +86273,8 @@ var data =
                 "Deck-Builder"
             ],
             "info": [
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -86025,13 +86426,13 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 638,
+        "medianPlaytime": 623,
         "createdAt": "2025-07-05T07:47:41.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T09:53:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 17,
+        "playersCompleted": 18,
         "playersStarted": 0,
-        "playersTotal": 137,
+        "playersTotal": 138,
         "priceData": {
             "USD": {
                 "initial": 1799,
@@ -86123,7 +86524,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
-        "playersTotal": 28,
+        "playersTotal": 29,
         "priceData": {
             "USD": {
                 "initial": 599,
@@ -86215,7 +86616,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 2,
-        "playersTotal": 32,
+        "playersTotal": 33,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -86346,8 +86747,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Adventure",
-                "Souls-like"
+                "Souls-like",
+                "Action-Adventure"
             ],
             "info": []
         },
@@ -86512,8 +86913,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
-        "playersStarted": 2,
-        "playersTotal": 88,
+        "playersStarted": 3,
+        "playersTotal": 89,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -86602,7 +87003,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
-        "playersTotal": 268,
+        "playersTotal": 269,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -86784,9 +87185,9 @@ var data =
         "createdAt": "2023-10-24T23:11:24.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 9,
+        "playersCompleted": 10,
         "playersStarted": 2,
-        "playersTotal": 84,
+        "playersTotal": 86,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -87027,8 +87428,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
-                "Requires Co-op"
+                "Requires Co-op",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -87071,7 +87472,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 5,
-        "playersTotal": 146,
+        "playersTotal": 147,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -87164,11 +87565,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 592,
         "createdAt": "2020-03-16T02:24:39.000Z",
-        "updatedAt": "2026-12-24T05:42:43.000Z",
+        "updatedAt": "2026-12-28T16:55:46.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 3,
-        "playersTotal": 64,
+        "playersTotal": 65,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -87250,11 +87651,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7938,
         "createdAt": "2021-10-25T15:11:46.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:03:04.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 45,
-        "playersTotal": 1702,
+        "playersTotal": 1706,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -87301,6 +87702,7 @@ var data =
                 "Rhythm"
             ],
             "info": [
+                "Mobile Supported",
                 "Loop Featured"
             ]
         },
@@ -87352,8 +87754,8 @@ var data =
         "updatedAt": "2026-12-26T06:38:56.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
-        "playersStarted": 53,
-        "playersTotal": 319,
+        "playersStarted": 54,
+        "playersTotal": 320,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -87400,10 +87802,10 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Overwhelmingly Positive",
                 "Female Protagonist",
                 "Loop Featured",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -87492,8 +87894,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
                 "Puzzle Platformer",
+                "Awkward Movement",
                 "2D Platformer"
             ],
             "info": [
@@ -87617,11 +88019,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 764,
         "createdAt": "2022-09-26T19:55:59.000Z",
-        "updatedAt": "2026-12-24T05:42:43.000Z",
+        "updatedAt": "2027-01-01T02:58:23.000Z",
         "playersOvercompleted": 8,
         "playersCompleted": 21,
         "playersStarted": 61,
-        "playersTotal": 440,
+        "playersTotal": 442,
         "priceData": {
             "USD": {
                 "initial": 399,
@@ -87810,7 +88212,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
-        "playersTotal": 38,
+        "playersTotal": 39,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -87979,9 +88381,9 @@ var data =
         "createdAt": "2020-01-28T08:19:37.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 22,
+        "playersCompleted": 23,
         "playersStarted": 27,
-        "playersTotal": 471,
+        "playersTotal": 472,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -88128,8 +88530,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Twin Stick"
+                "Twin Stick",
+                "Rogue-like"
             ],
             "info": [
                 "Female Protagonist"
@@ -88183,11 +88585,11 @@ var data =
         "tier": 1,
         "points": 15,
         "secondaryPoints": 0,
-        "medianPlaytime": 1997,
+        "medianPlaytime": 2002,
         "createdAt": "2025-12-14T06:46:31.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T18:11:57.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 10,
+        "playersCompleted": 11,
         "playersStarted": 0,
         "playersTotal": 27,
         "priceData": {
@@ -88263,7 +88665,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 75068,
         "createdAt": "2020-01-28T09:37:10.000Z",
-        "updatedAt": "2026-12-26T19:43:51.000Z",
+        "updatedAt": "2026-12-28T16:55:44.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 59,
@@ -88314,10 +88716,10 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Loop Featured",
-                "Has Community Objectives",
                 "Curated",
-                "Requires Co-op"
+                "Requires Co-op",
+                "Loop Featured",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -88483,7 +88885,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
-        "playersTotal": 58,
+        "playersTotal": 60,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -88527,13 +88929,13 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Boss Rush",
-                "Hack & Slash"
+                "Hack & Slash",
+                "Boss Rush"
             ],
             "info": [
-                "Overwhelmingly Positive",
+                "Has Community Objectives",
                 "Female Protagonist",
-                "Has Community Objectives"
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -88633,8 +89035,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "2D Platformer"
+                "2D Platformer",
+                "Awkward Movement"
             ],
             "info": []
         },
@@ -88723,8 +89125,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "2D Platformer"
+                "2D Platformer",
+                "Awkward Movement"
             ],
             "info": []
         },
@@ -88801,8 +89203,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Score Attack",
-                "Twin Stick"
+                "Twin Stick",
+                "Score Attack"
             ],
             "info": []
         },
@@ -88939,9 +89341,9 @@ var data =
         "createdAt": "2021-09-01T21:56:43.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 10,
+        "playersCompleted": 11,
         "playersStarted": 0,
-        "playersTotal": 430,
+        "playersTotal": 431,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -89041,7 +89443,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
-        "playersTotal": 2,
+        "playersTotal": 3,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -89143,8 +89545,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 120,
-        "playersStarted": 151,
-        "playersTotal": 762,
+        "playersStarted": 152,
+        "playersTotal": 766,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -89188,8 +89590,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Shooter",
-                "First Person Movement"
+                "First Person Movement",
+                "First Person Shooter"
             ],
             "info": [
                 "Has Community Objectives",
@@ -89443,7 +89845,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 35,
-        "playersTotal": 246,
+        "playersTotal": 248,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -89547,8 +89949,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
-        "playersStarted": 12,
-        "playersTotal": 362,
+        "playersStarted": 13,
+        "playersTotal": 363,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -89652,7 +90054,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
-        "playersTotal": 5,
+        "playersTotal": 6,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -89755,7 +90157,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 569,
         "createdAt": "2020-06-09T18:57:02.000Z",
-        "updatedAt": "2026-12-26T12:34:17.000Z",
+        "updatedAt": "2026-12-30T22:03:10.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 45,
         "playersStarted": 0,
@@ -89805,7 +90207,9 @@ var data =
             "genre": [
                 "2D Platformer"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Indie",
@@ -90034,11 +90438,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1978,
         "createdAt": "2024-12-17T05:00:16.000Z",
-        "updatedAt": "2026-12-27T08:28:13.000Z",
+        "updatedAt": "2026-12-30T14:20:22.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 91,
         "playersStarted": 0,
-        "playersTotal": 611,
+        "playersTotal": 614,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -90082,9 +90486,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
                 "Metroidvania",
-                "Souls-like"
+                "Souls-like",
+                "Action-Platformer"
             ],
             "info": [
                 "Has Community Objectives"
@@ -90638,7 +91042,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 38,
-        "playersTotal": 404,
+        "playersTotal": 405,
         "priceData": {
             "USD": {
                 "initial": 4999,
@@ -90934,7 +91338,7 @@ var data =
         "playersOvercompleted": 1,
         "playersCompleted": 4,
         "playersStarted": 32,
-        "playersTotal": 159,
+        "playersTotal": 160,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -90982,10 +91386,10 @@ var data =
                 "Rhythm"
             ],
             "info": [
-                "Has Secondary Objectives",
                 "Loop Featured",
                 "Has Community Objectives",
-                "Curated"
+                "Curated",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -91033,8 +91437,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 37,
-        "playersStarted": 309,
-        "playersTotal": 1292,
+        "playersStarted": 313,
+        "playersTotal": 1297,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -91232,7 +91636,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 1,
-        "playersTotal": 12,
+        "playersTotal": 13,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -91711,7 +92115,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
-        "playersTotal": 88,
+        "playersTotal": 91,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -91795,8 +92199,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 3,
         "playersCompleted": 30,
-        "playersStarted": 139,
-        "playersTotal": 868,
+        "playersStarted": 140,
+        "playersTotal": 869,
         "priceData": {
             "USD": {
                 "initial": 1199,
@@ -91840,8 +92244,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Twin Stick"
+                "Twin Stick",
+                "Rogue-like"
             ],
             "info": [
                 "Overwhelmingly Positive",
@@ -91952,9 +92356,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Foddian",
                 "Awkward Movement",
-                "2D Platformer",
-                "Foddian"
+                "2D Platformer"
             ],
             "info": []
         },
@@ -91999,7 +92403,7 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
-        "playersStarted": 2,
+        "playersStarted": 3,
         "playersTotal": 82,
         "priceData": {
             "USD": {
@@ -92277,11 +92681,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 17972,
         "createdAt": "2023-11-18T19:06:50.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:03:16.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
-        "playersTotal": 61,
+        "playersTotal": 62,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -92328,8 +92732,9 @@ var data =
                 "Autorunner"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Mobile Supported",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -92570,11 +92975,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1676,
         "createdAt": "2022-04-01T19:55:00.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:03:22.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
-        "playersTotal": 281,
+        "playersTotal": 282,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -92620,7 +93025,9 @@ var data =
             "genre": [
                 "2D Platformer"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Puzzle Platformer",
@@ -93354,7 +93761,7 @@ var data =
         "playersOvercompleted": 2,
         "playersCompleted": 5,
         "playersStarted": 45,
-        "playersTotal": 274,
+        "playersTotal": 275,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -93536,9 +93943,9 @@ var data =
         "createdAt": "2022-02-28T23:50:45.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 13,
+        "playersCompleted": 14,
         "playersStarted": 0,
-        "playersTotal": 281,
+        "playersTotal": 282,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -93835,7 +94242,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 33,
         "playersStarted": 0,
-        "playersTotal": 187,
+        "playersTotal": 189,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -94320,7 +94727,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 37,
         "playersStarted": 0,
-        "playersTotal": 672,
+        "playersTotal": 673,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -94415,7 +94822,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
-        "playersTotal": 450,
+        "playersTotal": 452,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -94598,7 +95005,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 302,
         "createdAt": "2024-10-14T23:47:49.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:03:28.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -94646,10 +95053,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Score Attack",
-                "Reflex/Reaction"
+                "Reflex/Reaction",
+                "Score Attack"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Rhythm",
@@ -94695,7 +95104,7 @@ var data =
         "playersOvercompleted": 1,
         "playersCompleted": 41,
         "playersStarted": 0,
-        "playersTotal": 725,
+        "playersTotal": 727,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -94739,9 +95148,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Action-Adventure",
                 "Deck-Builder",
-                "Rogue-like",
-                "Action-Adventure"
+                "Rogue-like"
             ],
             "info": [
                 "Female Protagonist",
@@ -94980,6 +95389,112 @@ var data =
     },
     {
         "gameType": 0,
+        "platformId": 2638890,
+        "CEId": "c6cb996c-c45a-46b0-aaae-3d068593e3bc",
+        "name": "Onimusha: Way of the Sword",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1797296491",
+        "genre": [
+            "Action"
+        ],
+        "tier": 1,
+        "points": 15,
+        "secondaryPoints": 0,
+        "medianPlaytime": 3428,
+        "createdAt": "2026-12-29T11:23:48.000Z",
+        "updatedAt": "2026-12-29T17:11:21.000Z",
+        "playersOvercompleted": 0,
+        "playersCompleted": 2,
+        "playersStarted": 0,
+        "playersTotal": 3,
+        "priceData": {
+            "USD": {
+                "initial": 6999,
+                "final": 5599,
+                "discountPercent": 20
+            },
+            "EUR": {
+                "initial": 6999,
+                "final": 5599,
+                "discountPercent": 20
+            },
+            "GBP": {
+                "initial": 5999,
+                "final": 4799,
+                "discountPercent": 20
+            },
+            "JPY": {
+                "initial": 899000,
+                "final": 719200,
+                "discountPercent": 20
+            },
+            "AUD": {
+                "initial": 10795,
+                "final": 8636,
+                "discountPercent": 20
+            },
+            "CAD": {
+                "initial": 9499,
+                "final": 7599,
+                "discountPercent": 20
+            }
+        },
+        "milestones": {
+            "primary": 1,
+            "primaryText": "The Oni in R\u014dnin [15\u2605]\nComplete the game on Carnage difficulty. / Beat all Boss Rematch opponents on Carnage difficulty.",
+            "secondary": 0,
+            "secondaryText": "",
+            "community": 0,
+            "communityText": "",
+            "achievements": 52
+        },
+        "CETags": {
+            "genre": [
+                "Souls-like",
+                "Action-Adventure"
+            ],
+            "info": []
+        },
+        "gameTags": [
+            "Action",
+            "Singleplayer",
+            "Swordplay",
+            "Souls-like",
+            "Action-Adventure",
+            "Samurai",
+            "Action RPG",
+            "Hack and Slash",
+            "Dark Fantasy",
+            "Spectacle fighter",
+            "Gore",
+            "Violent",
+            "Adventure",
+            "RPG",
+            "Horror",
+            "Open World",
+            "3D",
+            "Mystery",
+            "Realistic",
+            "Survival Horror"
+        ],
+        "languages": {
+            "english": "IAS",
+            "french": "IAS",
+            "german": "IAS",
+            "italian": "IAS",
+            "japanese": "IAS",
+            "spanish": "IAS",
+            "arabic": "IS",
+            "brazilian": "IAS",
+            "koreana": "IS",
+            "latam": "IS",
+            "polish": "IS",
+            "russian": "IAS",
+            "schinese": "IAS",
+            "tchinese": "IS"
+        }
+    },
+    {
+        "gameType": 0,
         "platformId": 367570,
         "CEId": "c0d6be9e-5ba0-4cd8-b35c-ab9bbdd6baa9",
         "name": "oO",
@@ -94990,9 +95505,9 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 200,
+        "medianPlaytime": 197,
         "createdAt": "2020-01-28T09:39:29.000Z",
-        "updatedAt": "2026-12-26T19:43:51.000Z",
+        "updatedAt": "2026-12-31T16:39:24.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 126,
         "playersStarted": 0,
@@ -95190,13 +95705,13 @@ var data =
         "tier": 5,
         "points": 220,
         "secondaryPoints": 420,
-        "medianPlaytime": 5546,
+        "medianPlaytime": 5482,
         "createdAt": "2021-06-28T08:58:16.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T19:14:33.000Z",
         "playersOvercompleted": 2,
-        "playersCompleted": 46,
+        "playersCompleted": 47,
         "playersStarted": 22,
-        "playersTotal": 402,
+        "playersTotal": 404,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -95243,9 +95758,9 @@ var data =
                 "Reflex/Reaction"
             ],
             "info": [
+                "Has Community Objectives",
                 "Has Secondary Objectives",
-                "Loop Featured",
-                "Has Community Objectives"
+                "Loop Featured"
             ]
         },
         "gameTags": [
@@ -95478,7 +95993,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 131,
         "playersStarted": 0,
-        "playersTotal": 1363,
+        "playersTotal": 1365,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -95526,9 +96041,9 @@ var data =
                 "Metroidvania"
             ],
             "info": [
-                "Has Community Objectives",
                 "Overwhelmingly Positive",
-                "Curated"
+                "Curated",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -95581,8 +96096,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
-        "playersStarted": 159,
-        "playersTotal": 999,
+        "playersStarted": 160,
+        "playersTotal": 1001,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -95693,13 +96208,13 @@ var data =
         "tier": 2,
         "points": 30,
         "secondaryPoints": 0,
-        "medianPlaytime": 1222,
+        "medianPlaytime": 977,
         "createdAt": "2023-06-10T01:11:35.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T16:39:24.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
-        "playersTotal": 235,
+        "playersTotal": 237,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -95837,8 +96352,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
-                "Rogue-like"
+                "Rogue-like",
+                "Twin Stick"
             ],
             "info": [
                 "Female Protagonist"
@@ -95880,11 +96395,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1021,
         "createdAt": "2022-10-24T01:16:40.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T06:56:50.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
-        "playersTotal": 128,
+        "playersTotal": 129,
         "priceData": {
             "USD": {
                 "initial": 1799,
@@ -95928,9 +96443,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Metroidvania",
                 "Action-Platformer",
-                "Boss Rush",
-                "Metroidvania"
+                "Boss Rush"
             ],
             "info": []
         },
@@ -95982,11 +96497,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1156,
         "createdAt": "2022-04-10T16:59:58.000Z",
-        "updatedAt": "2026-12-28T06:22:51.000Z",
+        "updatedAt": "2026-12-31T17:58:53.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 87,
         "playersStarted": 1,
-        "playersTotal": 1032,
+        "playersTotal": 1036,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -96088,7 +96603,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 0,
-        "playersTotal": 571,
+        "playersTotal": 574,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -96255,13 +96770,13 @@ var data =
         "tier": 2,
         "points": 20,
         "secondaryPoints": 0,
-        "medianPlaytime": 447,
+        "medianPlaytime": 429,
         "createdAt": "2025-07-05T05:37:36.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T17:41:34.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 12,
+        "playersCompleted": 13,
         "playersStarted": 61,
-        "playersTotal": 322,
+        "playersTotal": 323,
         "priceData": {
             "USD": {
                 "initial": 1699,
@@ -96362,7 +96877,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 58,
-        "playersTotal": 784,
+        "playersTotal": 785,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -96412,8 +96927,8 @@ var data =
         },
         "gameTags": [
             "Multiplayer",
-            "Local Co-Op",
             "Online Co-Op",
+            "Local Co-Op",
             "Co-op",
             "Cooking",
             "Casual",
@@ -96460,13 +96975,13 @@ var data =
         "tier": 1,
         "points": 15,
         "secondaryPoints": 0,
-        "medianPlaytime": 402,
+        "medianPlaytime": 442,
         "createdAt": "2024-10-05T02:00:34.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T11:26:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 4,
+        "playersCompleted": 5,
         "playersStarted": 0,
-        "playersTotal": 16,
+        "playersTotal": 17,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -96660,7 +97175,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 14,
+        "playersTotal": 15,
         "priceData": {
             "USD": {
                 "initial": 1199,
@@ -96801,8 +97316,8 @@ var data =
                 "Rhythm"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -96860,7 +97375,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
-        "playersTotal": 316,
+        "playersTotal": 317,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -96899,8 +97414,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Twin Stick"
+                "Twin Stick",
+                "Rogue-like"
             ],
             "info": []
         },
@@ -96992,8 +97507,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Adventure",
-                "Action-Platformer"
+                "Action-Platformer",
+                "Action-Adventure"
             ],
             "info": [
                 "Female Protagonist"
@@ -97039,13 +97554,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 226,
+        "medianPlaytime": 223,
         "createdAt": "2024-10-14T00:52:24.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T21:49:08.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 12,
+        "playersCompleted": 13,
         "playersStarted": 0,
-        "playersTotal": 17,
+        "playersTotal": 18,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -97142,7 +97657,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 17,
-        "playersTotal": 640,
+        "playersTotal": 641,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -97345,7 +97860,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
-        "playersTotal": 38,
+        "playersTotal": 39,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -98097,9 +98612,9 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1909,
         "createdAt": "2024-01-18T13:59:06.000Z",
-        "updatedAt": "2026-12-24T11:58:53.000Z",
+        "updatedAt": "2026-12-30T16:35:01.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 6,
+        "playersCompleted": 7,
         "playersStarted": 0,
         "playersTotal": 307,
         "priceData": {
@@ -98204,7 +98719,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 68,
+        "playersTotal": 69,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -98299,7 +98814,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
-        "playersTotal": 41,
+        "playersTotal": 42,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -98346,8 +98861,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Curated",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Curated"
             ]
         },
         "gameTags": [
@@ -98400,11 +98915,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2573,
         "createdAt": "2022-06-14T18:09:46.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:03:33.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 30,
-        "playersTotal": 289,
+        "playersTotal": 290,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -98448,12 +98963,14 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Turn-Based",
                 "Deck-Builder",
-                "Puzzle"
+                "Puzzle",
+                "Turn-Based",
+                "Rogue-like"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Roguelike",
@@ -98516,8 +99033,8 @@ var data =
         "updatedAt": "2026-12-28T06:22:50.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 66,
-        "playersStarted": 38,
-        "playersTotal": 1874,
+        "playersStarted": 39,
+        "playersTotal": 1885,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -98624,7 +99141,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 74,
         "playersStarted": 8,
-        "playersTotal": 670,
+        "playersTotal": 671,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -98716,11 +99233,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-06-04T18:12:16.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:03:38.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
-        "playersTotal": 33,
+        "playersTotal": 34,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -98764,12 +99281,13 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Miscellaneous",
-                "Reflex/Reaction"
+                "Reflex/Reaction",
+                "Miscellaneous"
             ],
             "info": [
+                "Mouse Focused",
                 "Uncleared",
-                "Mouse Focused"
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -98816,8 +99334,8 @@ var data =
         "updatedAt": "2026-12-24T06:18:23.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 59,
-        "playersStarted": 189,
-        "playersTotal": 1160,
+        "playersStarted": 191,
+        "playersTotal": 1169,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -98925,7 +99443,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 93,
-        "playersTotal": 269,
+        "playersTotal": 270,
         "priceData": {
             "USD": {
                 "initial": 1899,
@@ -98969,8 +99487,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Movement",
-                "Sports"
+                "Sports",
+                "First Person Movement"
             ],
             "info": [
                 "Overwhelmingly Positive",
@@ -99023,7 +99541,7 @@ var data =
         "playersOvercompleted": 8,
         "playersCompleted": 33,
         "playersStarted": 15,
-        "playersTotal": 706,
+        "playersTotal": 708,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -99123,7 +99641,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 2,
-        "playersTotal": 462,
+        "playersTotal": 464,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -99308,7 +99826,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 438,
         "createdAt": "2022-11-10T03:31:31.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:03:53.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -99359,7 +99877,9 @@ var data =
                 "Puzzle",
                 "Multitasking"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Casual",
@@ -99397,7 +99917,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 3,
-        "playersTotal": 10,
+        "playersTotal": 11,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -99441,8 +99961,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Boss Rush",
-                "Action-Adventure"
+                "Action-Adventure",
+                "Boss Rush"
             ],
             "info": [
                 "Has Community Objectives"
@@ -99602,7 +100122,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 305,
+        "playersTotal": 306,
         "priceData": {
             "USD": {
                 "initial": 5999,
@@ -99793,7 +100313,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 13,
-        "playersTotal": 163,
+        "playersTotal": 164,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -99840,10 +100360,10 @@ var data =
                 "Arcade Puzzler"
             ],
             "info": [
-                "Curated",
-                "Loop Featured",
                 "Has Community Objectives",
-                "Mouse Focused"
+                "Loop Featured",
+                "Mouse Focused",
+                "Curated"
             ]
         },
         "gameTags": [
@@ -99886,7 +100406,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1619,
         "createdAt": "2021-09-24T06:10:21.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:04:11.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
@@ -99936,7 +100456,9 @@ var data =
             "genre": [
                 "Action-Platformer"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Memes",
@@ -100190,7 +100712,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 0,
-        "playersTotal": 216,
+        "playersTotal": 217,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -100234,12 +100756,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Twin Stick"
+                "Twin Stick",
+                "Rogue-like"
             ],
             "info": [
-                "Female Protagonist",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -100282,7 +100804,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2006,
         "createdAt": "2022-05-04T03:30:57.000Z",
-        "updatedAt": "2026-12-27T08:59:38.000Z",
+        "updatedAt": "2026-12-31T06:56:50.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 141,
         "playersStarted": 0,
@@ -100393,7 +100915,7 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
-        "playersStarted": 4,
+        "playersStarted": 5,
         "playersTotal": 10,
         "priceData": {
             "USD": {
@@ -100441,8 +100963,8 @@ var data =
                 "Avoid'em'Up"
             ],
             "info": [
-                "Uncleared",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Uncleared"
             ]
         },
         "gameTags": [
@@ -100528,8 +101050,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Foddian",
-                "Awkward Movement"
+                "Awkward Movement",
+                "Foddian"
             ],
             "info": [
                 "Uncleared"
@@ -100952,7 +101474,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 52,
         "playersStarted": 162,
-        "playersTotal": 751,
+        "playersTotal": 752,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -100999,10 +101521,10 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Loop Featured",
-                "Overwhelmingly Positive",
                 "Curated",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Loop Featured",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -101105,8 +101627,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Action-Platformer"
+                "Action-Platformer",
+                "2D Platformer"
             ],
             "info": [
                 "Has Community Objectives"
@@ -101168,7 +101690,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 31,
-        "playersTotal": 320,
+        "playersTotal": 321,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -101315,8 +101837,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Puzzle Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Puzzle Platformer"
             ],
             "info": []
         },
@@ -101412,8 +101934,8 @@ var data =
                 "Horizontal Shoot'em'Up"
             ],
             "info": [
-                "Overwhelmingly Positive",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -101667,7 +102189,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 13,
+        "playersTotal": 14,
         "priceData": {
             "USD": {
                 "initial": 399,
@@ -101815,8 +102337,8 @@ var data =
                 "3D Platformer"
             ],
             "info": [
-                "Loop Featured",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Loop Featured"
             ]
         },
         "gameTags": [
@@ -101955,7 +102477,7 @@ var data =
         "playersOvercompleted": 3,
         "playersCompleted": 121,
         "playersStarted": 309,
-        "playersTotal": 992,
+        "playersTotal": 995,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -101999,16 +102521,16 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Foddian",
-                "Autojumper",
                 "2D Platformer",
-                "Awkward Movement"
+                "Awkward Movement",
+                "Foddian",
+                "Autojumper"
             ],
             "info": [
-                "Has Community Objectives",
-                "Curated",
                 "Loop Featured",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Has Community Objectives",
+                "Curated"
             ]
         },
         "gameTags": [
@@ -102153,7 +102675,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
-        "playersTotal": 49,
+        "playersTotal": 53,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -102242,13 +102764,13 @@ var data =
         "tier": 1,
         "points": 15,
         "secondaryPoints": 0,
-        "medianPlaytime": 930,
+        "medianPlaytime": 806,
         "createdAt": "2026-02-12T18:09:39.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T20:13:26.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 4,
+        "playersCompleted": 5,
         "playersStarted": 15,
-        "playersTotal": 186,
+        "playersTotal": 189,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -102395,8 +102917,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Movement",
-                "First Person Shooter"
+                "First Person Shooter",
+                "First Person Movement"
             ],
             "info": [
                 "Uncleared"
@@ -102454,7 +102976,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 113,
+        "playersTotal": 116,
         "priceData": {
             "USD": {
                 "initial": 399,
@@ -102553,7 +103075,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 6,
-        "playersTotal": 70,
+        "playersTotal": 71,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -102727,13 +103249,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 785,
+        "medianPlaytime": 783,
         "createdAt": "2023-01-24T00:09:56.000Z",
-        "updatedAt": "2026-12-28T06:22:50.000Z",
+        "updatedAt": "2026-12-31T16:39:24.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 666,
+        "playersCompleted": 669,
         "playersStarted": 0,
-        "playersTotal": 2680,
+        "playersTotal": 2690,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -102777,13 +103299,13 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Puzzle Platformer",
                 "Puzzle",
-                "3D Platformer"
+                "3D Platformer",
+                "Puzzle Platformer"
             ],
             "info": [
-                "Overwhelmingly Positive",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -102852,11 +103374,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 110,
         "createdAt": "2026-04-09T15:35:13.000Z",
-        "updatedAt": "2026-12-27T16:27:44.000Z",
+        "updatedAt": "2026-12-31T22:32:14.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 119,
+        "playersCompleted": 120,
         "playersStarted": 0,
-        "playersTotal": 229,
+        "playersTotal": 232,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -102900,9 +103422,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
                 "Boomer Shooter",
-                "First Person Shooter"
+                "First Person Shooter",
+                "Rogue-like"
             ],
             "info": [
                 "Overwhelmingly Positive"
@@ -102962,7 +103484,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 45,
-        "playersTotal": 884,
+        "playersTotal": 885,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -103061,9 +103583,9 @@ var data =
         "createdAt": "2021-08-10T21:52:00.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 14,
+        "playersCompleted": 15,
         "playersStarted": 0,
-        "playersTotal": 353,
+        "playersTotal": 355,
         "priceData": {
             "USD": {
                 "initial": 899,
@@ -103156,7 +103678,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
-        "playersTotal": 67,
+        "playersTotal": 68,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -103200,8 +103722,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Shooter",
-                "Boomer Shooter"
+                "Boomer Shooter",
+                "First Person Shooter"
             ],
             "info": []
         },
@@ -103361,7 +103883,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 101,
+        "playersTotal": 102,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -103405,8 +103927,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Action-Platformer"
+                "Action-Platformer",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -103653,7 +104175,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 64,
+        "playersTotal": 65,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -103735,11 +104257,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 147,
         "createdAt": "2020-01-28T09:37:52.000Z",
-        "updatedAt": "2026-12-26T10:06:26.000Z",
+        "updatedAt": "2026-12-31T16:39:24.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 260,
+        "playersCompleted": 261,
         "playersStarted": 0,
-        "playersTotal": 428,
+        "playersTotal": 429,
         "priceData": {
             "USD": {
                 "initial": 99,
@@ -103972,8 +104494,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Boomer Shooter",
-                "First Person Shooter"
+                "First Person Shooter",
+                "Boomer Shooter"
             ],
             "info": []
         },
@@ -104028,7 +104550,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 19,
+        "playersTotal": 20,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -104201,7 +104723,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 2,
-        "playersTotal": 66,
+        "playersTotal": 67,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -104306,7 +104828,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
-        "playersTotal": 286,
+        "playersTotal": 287,
         "priceData": {
             "USD": {
                 "initial": 599,
@@ -104350,8 +104872,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "3D Platformer",
-                "Metroidvania"
+                "Metroidvania",
+                "3D Platformer"
             ],
             "info": [
                 "Overwhelmingly Positive"
@@ -104564,7 +105086,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 16,
+        "playersTotal": 17,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -104608,8 +105130,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Traditional Fighter",
-                "Beat'em'Up"
+                "Beat'em'Up",
+                "Traditional Fighter"
             ],
             "info": []
         },
@@ -104751,11 +105273,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 679,
         "createdAt": "2021-11-01T01:01:33.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:04:17.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 85,
         "playersStarted": 0,
-        "playersTotal": 268,
+        "playersTotal": 269,
         "priceData": {
             "USD": {
                 "initial": 599,
@@ -104802,9 +105324,10 @@ var data =
                 "Mini-Games"
             ],
             "info": [
+                "Female Protagonist",
+                "Mobile Supported",
                 "Overwhelmingly Positive",
-                "Curated",
-                "Female Protagonist"
+                "Curated"
             ]
         },
         "gameTags": [
@@ -105130,7 +105653,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 387,
         "createdAt": "2022-11-17T23:27:35.000Z",
-        "updatedAt": "2026-12-28T08:40:10.000Z",
+        "updatedAt": "2026-12-31T17:58:54.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 73,
         "playersStarted": 0,
@@ -105237,7 +105760,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1613,
         "createdAt": "2023-01-28T01:48:11.000Z",
-        "updatedAt": "2026-12-22T09:39:00.000Z",
+        "updatedAt": "2026-12-29T07:41:47.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 48,
         "playersStarted": 0,
@@ -105340,7 +105863,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1280,
         "createdAt": "2023-01-28T01:47:51.000Z",
-        "updatedAt": "2026-12-24T07:50:50.000Z",
+        "updatedAt": "2027-01-01T02:58:23.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 38,
         "playersStarted": 0,
@@ -105440,7 +105963,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 1,
-        "playersTotal": 28,
+        "playersTotal": 29,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -105620,7 +106143,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 1,
-        "playersTotal": 109,
+        "playersTotal": 110,
         "priceData": {
             "USD": {
                 "initial": 899,
@@ -105718,7 +106241,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 19,
-        "playersTotal": 206,
+        "playersTotal": 207,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -105811,7 +106334,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 68,
+        "playersTotal": 69,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -106279,8 +106802,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
-        "playersStarted": 167,
-        "playersTotal": 484,
+        "playersStarted": 168,
+        "playersTotal": 487,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -106324,14 +106847,14 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Horizontal Shoot'em'Up",
-                "Rogue-like"
+                "Rogue-like",
+                "Horizontal Shoot'em'Up"
             ],
             "info": [
-                "Overwhelmingly Positive",
-                "Requires Co-op",
                 "Has Community Objectives",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Overwhelmingly Positive",
+                "Requires Co-op"
             ]
         },
         "gameTags": [
@@ -106378,11 +106901,11 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 449,
+        "medianPlaytime": 462,
         "createdAt": "2024-07-21T04:18:32.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T16:39:24.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 9,
+        "playersCompleted": 10,
         "playersStarted": 0,
         "playersTotal": 64,
         "priceData": {
@@ -106462,7 +106985,7 @@ var data =
         "playersOvercompleted": 1,
         "playersCompleted": 56,
         "playersStarted": 73,
-        "playersTotal": 723,
+        "playersTotal": 725,
         "priceData": {
             "USD": {
                 "initial": 1799,
@@ -106506,16 +107029,16 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Boss Rush",
                 "Avoidance",
+                "Boss Rush",
                 "Metroidvania"
             ],
             "info": [
-                "Has Community Objectives",
-                "Female Protagonist",
                 "Overwhelmingly Positive",
                 "Has Secondary Objectives",
-                "Loop Featured"
+                "Loop Featured",
+                "Female Protagonist",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -106566,7 +107089,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1072,
         "createdAt": "2020-01-28T09:56:01.000Z",
-        "updatedAt": "2026-12-27T04:48:59.000Z",
+        "updatedAt": "2026-12-31T03:40:42.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 22,
         "playersStarted": 0,
@@ -106662,7 +107185,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 15,
-        "playersTotal": 77,
+        "playersTotal": 78,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -106751,7 +107274,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 9,
-        "playersTotal": 107,
+        "playersTotal": 108,
         "priceData": {
             "USD": {
                 "initial": 899,
@@ -107107,7 +107630,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
-        "playersTotal": 163,
+        "playersTotal": 164,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -107292,7 +107815,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 208,
         "createdAt": "2023-04-27T17:53:37.000Z",
-        "updatedAt": "2026-12-23T09:59:48.000Z",
+        "updatedAt": "2026-12-28T16:55:46.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
@@ -107376,8 +107899,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
-        "playersStarted": 178,
-        "playersTotal": 1141,
+        "playersStarted": 179,
+        "playersTotal": 1144,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -107446,8 +107969,8 @@ var data =
             "Metroidvania",
             "Cute",
             "Survival Horror",
-            "Singleplayer",
             "Physics",
+            "Singleplayer",
             "Simulation",
             "Action",
             "Souls-like"
@@ -107564,7 +108087,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 623,
         "createdAt": "2025-01-28T21:51:55.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T16:55:47.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -107660,7 +108183,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 136,
         "createdAt": "2022-03-30T20:35:09.000Z",
-        "updatedAt": "2026-12-26T19:43:52.000Z",
+        "updatedAt": "2026-12-31T06:56:51.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
@@ -107860,7 +108383,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 35,
-        "playersTotal": 176,
+        "playersTotal": 177,
         "priceData": {
             "USD": {
                 "initial": 1199,
@@ -108058,7 +108581,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 12,
-        "playersTotal": 199,
+        "playersTotal": 200,
         "priceData": {
             "USD": {
                 "initial": 4999,
@@ -108208,14 +108731,14 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Real-Time Strategy",
-                "Resource Management"
+                "Resource Management",
+                "Real-Time Strategy"
             ],
             "info": [
-                "Has Secondary Objectives",
                 "Uncleared",
                 "Has Community Objectives",
-                "Requires Co-op"
+                "Requires Co-op",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -108275,7 +108798,7 @@ var data =
         "playersOvercompleted": 2,
         "playersCompleted": 14,
         "playersStarted": 3,
-        "playersTotal": 61,
+        "playersTotal": 62,
         "priceData": {
             "USD": {
                 "initial": 1099,
@@ -108319,8 +108842,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Boss Rush",
-                "Vertical Shoot'em'Up"
+                "Vertical Shoot'em'Up",
+                "Boss Rush"
             ],
             "info": [
                 "Female Protagonist",
@@ -108374,8 +108897,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
-        "playersStarted": 4,
-        "playersTotal": 60,
+        "playersStarted": 5,
+        "playersTotal": 61,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -108733,7 +109256,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 49,
         "playersStarted": 0,
-        "playersTotal": 482,
+        "playersTotal": 483,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -108941,7 +109464,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 48,
         "playersStarted": 0,
-        "playersTotal": 607,
+        "playersTotal": 612,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -108985,8 +109508,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Horror",
-                "Third Person Shooter"
+                "Third Person Shooter",
+                "Horror"
             ],
             "info": [
                 "Female Protagonist"
@@ -109043,7 +109566,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
-        "playersTotal": 120,
+        "playersTotal": 123,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -109087,8 +109610,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Horror",
-                "Third Person Shooter"
+                "Third Person Shooter",
+                "Horror"
             ],
             "info": []
         },
@@ -109139,11 +109662,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2983,
         "createdAt": "2023-05-18T03:01:07.000Z",
-        "updatedAt": "2026-12-27T05:59:46.000Z",
+        "updatedAt": "2026-12-31T17:42:08.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
-        "playersStarted": 117,
-        "playersTotal": 696,
+        "playersStarted": 118,
+        "playersTotal": 701,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -109253,7 +109776,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 124,
         "playersStarted": 0,
-        "playersTotal": 609,
+        "playersTotal": 612,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -109363,7 +109886,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 48,
-        "playersTotal": 388,
+        "playersTotal": 391,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -109467,11 +109990,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3011,
         "createdAt": "2022-03-03T10:29:45.000Z",
-        "updatedAt": "2026-12-26T04:41:55.000Z",
+        "updatedAt": "2026-12-31T17:58:53.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 129,
-        "playersTotal": 687,
+        "playersTotal": 690,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -109568,7 +110091,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 4,
-        "playersTotal": 470,
+        "playersTotal": 474,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -109673,7 +110196,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 74,
-        "playersTotal": 638,
+        "playersTotal": 641,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -109778,11 +110301,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2926,
         "createdAt": "2023-03-08T23:10:29.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T17:42:39.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 18,
+        "playersCompleted": 19,
         "playersStarted": 0,
-        "playersTotal": 82,
+        "playersTotal": 83,
         "priceData": {
             "USD": {
                 "initial": 5999,
@@ -109979,9 +110502,9 @@ var data =
         "tier": 4,
         "points": 95,
         "secondaryPoints": 0,
-        "medianPlaytime": 6967,
+        "medianPlaytime": 7364,
         "createdAt": "2024-09-29T19:12:53.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T09:26:32.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 21,
@@ -110226,9 +110749,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
                 "Metroidvania",
-                "2D Platformer"
+                "2D Platformer",
+                "Action-Platformer"
             ],
             "info": [
                 "Has Community Objectives"
@@ -110359,7 +110882,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 29,
-        "playersTotal": 532,
+        "playersTotal": 533,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -110459,7 +110982,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 840,
         "createdAt": "2022-04-23T16:24:01.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:04:22.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 16,
@@ -110509,7 +111032,9 @@ var data =
             "genre": [
                 "Rhythm"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Indie",
@@ -110546,9 +111071,9 @@ var data =
         "createdAt": "2024-07-24T23:43:33.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 6,
+        "playersCompleted": 7,
         "playersStarted": 0,
-        "playersTotal": 30,
+        "playersTotal": 31,
         "priceData": {
             "USD": {
                 "initial": 99,
@@ -110623,7 +111148,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 32,
         "playersStarted": 0,
-        "playersTotal": 183,
+        "playersTotal": 184,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -110910,7 +111435,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 19,
-        "playersTotal": 335,
+        "playersTotal": 341,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -111247,8 +111772,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Turn-Based",
-                "Rogue-like"
+                "Rogue-like",
+                "Turn-Based"
             ],
             "info": [
                 "Has Community Objectives"
@@ -111352,8 +111877,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Action-Platformer"
+                "Action-Platformer",
+                "Rogue-like"
             ],
             "info": [
                 "Has Community Objectives"
@@ -111486,13 +112011,13 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 10,
-        "medianPlaytime": 4764,
+        "medianPlaytime": 4749,
         "createdAt": "2022-04-06T21:49:05.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T09:53:56.000Z",
         "playersOvercompleted": 1,
-        "playersCompleted": 55,
+        "playersCompleted": 56,
         "playersStarted": 26,
-        "playersTotal": 666,
+        "playersTotal": 669,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -111540,8 +112065,8 @@ var data =
                 "Third Person Shooter"
             ],
             "info": [
-                "Female Protagonist",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -111646,8 +112171,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Action-Platformer"
+                "Action-Platformer",
+                "Rogue-like"
             ],
             "info": [
                 "Has Community Objectives"
@@ -111705,8 +112230,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 38,
-        "playersStarted": 247,
-        "playersTotal": 1078,
+        "playersStarted": 249,
+        "playersTotal": 1084,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -111801,8 +112326,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
-        "playersStarted": 373,
-        "playersTotal": 1934,
+        "playersStarted": 374,
+        "playersTotal": 1942,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -111909,7 +112434,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 38,
-        "playersTotal": 538,
+        "playersTotal": 542,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -112092,7 +112617,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 168,
         "playersStarted": 0,
-        "playersTotal": 295,
+        "playersTotal": 297,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -112277,13 +112802,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 35320,
+        "medianPlaytime": 16683,
         "createdAt": "2026-12-27T04:43:42.000Z",
-        "updatedAt": "2026-12-28T00:43:10.000Z",
+        "updatedAt": "2026-12-31T16:03:27.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 8,
+        "playersCompleted": 10,
         "playersStarted": 0,
-        "playersTotal": 14,
+        "playersTotal": 24,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -112564,7 +113089,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 551,
         "createdAt": "2023-02-20T22:15:49.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:04:28.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -112614,7 +113139,9 @@ var data =
             "genre": [
                 "Puzzle"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Roguelike",
@@ -112945,7 +113472,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2437,
         "createdAt": "2023-11-23T18:17:19.000Z",
-        "updatedAt": "2026-12-28T00:14:13.000Z",
+        "updatedAt": "2026-12-29T00:06:41.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 53,
         "playersStarted": 0,
@@ -113057,11 +113584,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 594,
         "createdAt": "2022-05-01T19:41:51.000Z",
-        "updatedAt": "2026-12-26T08:52:23.000Z",
+        "updatedAt": "2026-12-29T11:26:55.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 43,
         "playersStarted": 0,
-        "playersTotal": 264,
+        "playersTotal": 266,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -113151,13 +113678,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 582,
+        "medianPlaytime": 629,
         "createdAt": "2026-07-04T07:25:27.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T02:47:51.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
-        "playersTotal": 70,
+        "playersTotal": 74,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -113254,7 +113781,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
-        "playersTotal": 72,
+        "playersTotal": 73,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -113552,7 +114079,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 29,
+        "playersTotal": 30,
         "priceData": {
             "USD": {
                 "initial": 899,
@@ -113752,7 +114279,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 122,
         "playersStarted": 43,
-        "playersTotal": 743,
+        "playersTotal": 746,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -113851,7 +114378,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 54,
-        "playersTotal": 316,
+        "playersTotal": 317,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -113909,8 +114436,8 @@ var data =
             "Adventure",
             "RPG",
             "Difficult",
-            "Singleplayer",
             "Roguelike",
+            "Singleplayer",
             "2D",
             "Side Scroller",
             "Procedural Generation",
@@ -113919,7 +114446,7 @@ var data =
             "Action Roguelike",
             "Great Soundtrack",
             "Replay Value",
-            "LGBTQ+"
+            "Pixel Graphics"
         ],
         "languages": {
             "english": "IS",
@@ -114056,9 +114583,9 @@ var data =
         "createdAt": "2022-09-02T01:44:43.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 8,
+        "playersCompleted": 9,
         "playersStarted": 17,
-        "playersTotal": 287,
+        "playersTotal": 288,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -114160,7 +114687,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
-        "playersTotal": 130,
+        "playersTotal": 131,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -114303,8 +114830,8 @@ var data =
                 "Boss Rush"
             ],
             "info": [
-                "Has Community Objectives",
-                "Animal Protagonist"
+                "Animal Protagonist",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -114850,7 +115377,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 42,
+        "playersTotal": 43,
         "priceData": {
             "USD": {
                 "initial": 199,
@@ -115137,7 +115664,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 0,
-        "playersTotal": 369,
+        "playersTotal": 374,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -115287,8 +115814,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Autorunner"
+                "Autorunner",
+                "2D Platformer"
             ],
             "info": [
                 "Has Community Objectives"
@@ -115425,7 +115952,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 36,
-        "playersTotal": 178,
+        "playersTotal": 181,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -115810,7 +116337,7 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
-        "playersStarted": 20,
+        "playersStarted": 21,
         "playersTotal": 144,
         "priceData": {
             "USD": {
@@ -115856,8 +116383,8 @@ var data =
         "CETags": {
             "genre": [
                 "Metroidvania",
-                "Action-Platformer",
                 "Grappler",
+                "Action-Platformer",
                 "2D Platformer"
             ],
             "info": [
@@ -116138,8 +116665,8 @@ var data =
                 "Horror"
             ],
             "info": [
-                "Female Protagonist",
-                "Uncleared"
+                "Uncleared",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -116259,7 +116786,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 73,
         "playersStarted": 0,
-        "playersTotal": 429,
+        "playersTotal": 430,
         "priceData": {
             "USD": {
                 "initial": 1799,
@@ -116457,11 +116984,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1381,
         "createdAt": "2023-11-26T21:43:36.000Z",
-        "updatedAt": "2026-12-24T05:42:43.000Z",
+        "updatedAt": "2026-12-31T22:32:14.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 43,
         "playersStarted": 50,
-        "playersTotal": 353,
+        "playersTotal": 355,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -116505,8 +117032,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Grappler"
+                "Grappler",
+                "2D Platformer"
             ],
             "info": [
                 "Overwhelmingly Positive"
@@ -116610,9 +117137,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Score Attack",
                 "Arcade Puzzler",
-                "Miscellaneous"
+                "Miscellaneous",
+                "Score Attack"
             ],
             "info": []
         },
@@ -117130,7 +117657,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 9,
-        "playersTotal": 69,
+        "playersTotal": 70,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -117270,9 +117797,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Awkward Movement",
                 "Grappler",
-                "2D Platformer",
-                "Awkward Movement"
+                "2D Platformer"
             ],
             "info": [
                 "Female Protagonist"
@@ -117319,8 +117846,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
-        "playersStarted": 45,
-        "playersTotal": 195,
+        "playersStarted": 46,
+        "playersTotal": 196,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -117364,13 +117891,13 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Score Attack",
                 "Autorunner",
-                "Rhythm"
+                "Rhythm",
+                "Score Attack"
             ],
             "info": [
-                "Female Protagonist",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -117698,9 +118225,9 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Animal Protagonist",
                 "Has Community Objectives",
-                "Curated"
+                "Curated",
+                "Animal Protagonist"
             ]
         },
         "gameTags": [
@@ -117743,11 +118270,11 @@ var data =
         "secondaryPoints": 60,
         "medianPlaytime": 2002,
         "createdAt": "2021-05-15T17:14:17.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:12:10.000Z",
         "playersOvercompleted": 3,
         "playersCompleted": 10,
         "playersStarted": 0,
-        "playersTotal": 518,
+        "playersTotal": 519,
         "priceData": {
             "USD": {
                 "initial": 1699,
@@ -117795,9 +118322,10 @@ var data =
                 "Rogue-like"
             ],
             "info": [
-                "Has Secondary Objectives",
                 "Female Protagonist",
-                "Has Community Objectives"
+                "Has Secondary Objectives",
+                "Has Community Objectives",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -117978,8 +118506,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Multitasking",
-                "Horror"
+                "Horror",
+                "Multitasking"
             ],
             "info": [
                 "Uncleared"
@@ -118218,8 +118746,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 36,
-        "playersStarted": 327,
-        "playersTotal": 1011,
+        "playersStarted": 329,
+        "playersTotal": 1015,
         "priceData": {
             "USD": {
                 "initial": 5999,
@@ -118321,11 +118849,11 @@ var data =
         ],
         "tier": 5,
         "points": 320,
-        "secondaryPoints": 0,
+        "secondaryPoints": 100,
         "medianPlaytime": 6418,
         "createdAt": "2026-07-10T11:16:10.000Z",
-        "updatedAt": "2026-12-25T08:54:26.000Z",
-        "playersOvercompleted": 0,
+        "updatedAt": "2026-12-31T18:06:29.000Z",
+        "playersOvercompleted": 1,
         "playersCompleted": 4,
         "playersStarted": 9,
         "playersTotal": 38,
@@ -118365,7 +118893,7 @@ var data =
             "primary": 7,
             "primaryText": "Evolutionary Legend [150\u2605]\nComplete Arcade Mode with any ship on Revolution difficulty.\n\nDefied [60\u2605]\nComplete the campaign with the Defier on Revolution difficulty.\n\nRedeemed [35\u2605]\nComplete the campaign with the Redeemer on Revolution difficulty.\n\nWarded [30\u2605]\nComplete the campaign with the Sentinel on Revolution difficulty.\n\nAlternate Perfection [25\u2605]\nScore 20 million or higher in a single game. / Complete all Challenge Mode medals.\n\nChallenger [10\u2605]\nObtain an A rank (or higher) on all challenge modes. / Complete the Classic and Surge Sequences.\n\nCampaign Expert [10\u2605]\nComplete the campaign with each ship on Challenge difficulty (or higher).",
             "secondary": 1,
-            "secondaryText": "Transcendent [0\u2605]\nComplete Arcade Mode with each ship on Revolution difficulty.",
+            "secondaryText": "Transcendent [100\u2605]\nComplete Arcade Mode with each ship on Revolution difficulty.",
             "community": 0,
             "communityText": "",
             "achievements": 41
@@ -118433,7 +118961,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 20,
+        "playersTotal": 22,
         "priceData": {
             "USD": {
                 "initial": 1799,
@@ -118714,11 +119242,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3269,
         "createdAt": "2023-05-19T21:14:45.000Z",
-        "updatedAt": "2026-12-23T18:41:02.000Z",
+        "updatedAt": "2026-12-31T17:58:52.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 22,
-        "playersTotal": 459,
+        "playersTotal": 460,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -118818,7 +119346,7 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
-        "playersStarted": 1,
+        "playersStarted": 2,
         "playersTotal": 144,
         "priceData": {
             "USD": {
@@ -118918,13 +119446,13 @@ var data =
         "tier": 1,
         "points": 15,
         "secondaryPoints": 0,
-        "medianPlaytime": 2050,
+        "medianPlaytime": 2043,
         "createdAt": "2020-08-28T17:19:37.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T17:58:52.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 54,
-        "playersStarted": 12,
-        "playersTotal": 498,
+        "playersCompleted": 55,
+        "playersStarted": 11,
+        "playersTotal": 499,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -119209,7 +119737,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 218,
         "createdAt": "2024-04-11T00:56:10.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:12:16.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
@@ -119259,7 +119787,9 @@ var data =
             "genre": [
                 "2D Platformer"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Difficult",
@@ -119363,9 +119893,9 @@ var data =
                 "First Person Movement"
             ],
             "info": [
+                "Has Secondary Objectives",
                 "Curated",
-                "Has Community Objectives",
-                "Has Secondary Objectives"
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -119501,7 +120031,7 @@ var data =
         "secondaryPoints": 30,
         "medianPlaytime": 7092,
         "createdAt": "2024-04-23T14:25:01.000Z",
-        "updatedAt": "2026-12-24T05:42:43.000Z",
+        "updatedAt": "2026-12-28T16:55:47.000Z",
         "playersOvercompleted": 4,
         "playersCompleted": 13,
         "playersStarted": 5,
@@ -119552,8 +120082,8 @@ var data =
                 "Horror"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -119695,13 +120225,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 2885,
+        "medianPlaytime": 2882,
         "createdAt": "2022-04-02T23:22:11.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T06:56:50.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 55,
+        "playersCompleted": 56,
         "playersStarted": 0,
-        "playersTotal": 543,
+        "playersTotal": 546,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -119954,9 +120484,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Score Attack",
                 "Hack & Slash",
-                "First Person Movement",
-                "Score Attack"
+                "First Person Movement"
             ],
             "info": []
         },
@@ -120000,7 +120530,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1119,
         "createdAt": "2022-04-28T06:13:16.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T10:18:22.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 33,
         "playersStarted": 0,
@@ -120051,7 +120581,9 @@ var data =
                 "Action-Platformer",
                 "Metroidvania"
             ],
-            "info": []
+            "info": [
+                "Female Protagonist"
+            ]
         },
         "gameTags": [
             "Platformer",
@@ -120182,7 +120714,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3174,
         "createdAt": "2023-11-10T06:23:02.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T23:54:11.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -120233,6 +120765,7 @@ var data =
                 "Traditional Rogue-like"
             ],
             "info": [
+                "Mobile Supported",
                 "Overwhelmingly Positive"
             ]
         },
@@ -120375,11 +120908,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 389,
         "createdAt": "2024-05-26T01:53:58.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:13:00.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
-        "playersTotal": 73,
+        "playersTotal": 74,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -120423,10 +120956,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Turn-Based",
-                "Deck-Builder"
+                "Deck-Builder",
+                "Turn-Based"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Card Game",
@@ -120844,7 +121379,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 13331,
         "createdAt": "2025-02-04T23:54:14.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:13:14.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 4,
@@ -120895,8 +121430,9 @@ var data =
                 "Traditional Rogue-like"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Mobile Supported",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -120940,7 +121476,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 16410,
         "createdAt": "2023-04-12T14:35:52.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:13:08.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 7,
@@ -120991,6 +121527,7 @@ var data =
                 "Traditional Rogue-like"
             ],
             "info": [
+                "Mobile Supported",
                 "Curated",
                 "Has Secondary Objectives",
                 "Has Community Objectives"
@@ -121117,7 +121654,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 4,
+        "playersTotal": 5,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -121407,7 +121944,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3735,
         "createdAt": "2022-10-23T21:12:14.000Z",
-        "updatedAt": "2026-12-27T22:19:13.000Z",
+        "updatedAt": "2026-12-30T22:13:23.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -121458,7 +121995,9 @@ var data =
                 "Rogue-like",
                 "Turn-Based"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Chess",
@@ -121565,9 +122104,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "2D Platformer",
                 "Awkward Movement",
-                "Foddian",
-                "2D Platformer"
+                "Foddian"
             ],
             "info": []
         },
@@ -121601,11 +122140,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7021,
         "createdAt": "2020-01-28T09:27:23.000Z",
-        "updatedAt": "2026-12-26T15:14:53.000Z",
+        "updatedAt": "2026-12-30T23:07:21.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 29,
         "playersStarted": 36,
-        "playersTotal": 622,
+        "playersTotal": 624,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -121790,13 +122329,13 @@ var data =
         "tier": 4,
         "points": 160,
         "secondaryPoints": 10,
-        "medianPlaytime": 10586,
+        "medianPlaytime": 11282,
         "createdAt": "2023-04-17T12:15:08.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T15:45:11.000Z",
         "playersOvercompleted": 2,
-        "playersCompleted": 3,
-        "playersStarted": 58,
-        "playersTotal": 407,
+        "playersCompleted": 4,
+        "playersStarted": 57,
+        "playersTotal": 411,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -122146,9 +122685,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Mini-Games",
                 "Multitasking",
-                "Score Attack"
+                "Score Attack",
+                "Mini-Games"
             ],
             "info": [
                 "Mouse Focused"
@@ -122300,10 +122839,10 @@ var data =
         "medianPlaytime": 930,
         "createdAt": "2026-12-26T07:26:17.000Z",
         "updatedAt": "2026-12-26T13:26:22.000Z",
-        "playersOvercompleted": 0,
+        "playersOvercompleted": 1,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 5,
+        "playersTotal": 6,
         "priceData": {
             "USD": {
                 "initial": 1399,
@@ -122664,11 +123203,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 5240,
         "createdAt": "2021-05-14T14:39:37.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:13:31.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
-        "playersTotal": 391,
+        "playersTotal": 396,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -122714,7 +123253,9 @@ var data =
             "genre": [
                 "Rogue-like"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Indie",
@@ -122862,7 +123403,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
-        "playersTotal": 619,
+        "playersTotal": 621,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -123310,7 +123851,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 58,
+        "playersTotal": 59,
         "priceData": {
             "USD": {
                 "initial": 99,
@@ -123445,8 +123986,8 @@ var data =
                 "Racing"
             ],
             "info": [
-                "Has Community Objectives",
-                "Uncleared"
+                "Uncleared",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -123606,11 +124147,11 @@ var data =
         "secondaryPoints": 50,
         "medianPlaytime": 11104,
         "createdAt": "2022-07-28T00:07:42.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
-        "playersOvercompleted": 23,
+        "updatedAt": "2026-12-30T02:42:35.000Z",
+        "playersOvercompleted": 24,
         "playersCompleted": 83,
         "playersStarted": 284,
-        "playersTotal": 1718,
+        "playersTotal": 1723,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -123654,14 +124195,15 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Deck-Builder",
-                "Rogue-like"
+                "Rogue-like",
+                "Deck-Builder"
             ],
             "info": [
+                "Overwhelmingly Positive",
+                "Mobile Supported",
                 "Has Secondary Objectives",
-                "Curated",
                 "Loop Featured",
-                "Overwhelmingly Positive"
+                "Curated"
             ]
         },
         "gameTags": [
@@ -123873,8 +124415,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -123925,33 +124467,33 @@ var data =
         "priceData": {
             "USD": {
                 "initial": 299,
-                "final": 299,
-                "discountPercent": 0
+                "final": 149,
+                "discountPercent": 50
             },
             "EUR": {
                 "initial": 299,
-                "final": 299,
-                "discountPercent": 0
+                "final": 149,
+                "discountPercent": 50
             },
             "GBP": {
                 "initial": 249,
-                "final": 249,
-                "discountPercent": 0
+                "final": 124,
+                "discountPercent": 50
             },
             "JPY": {
                 "initial": 35000,
-                "final": 35000,
-                "discountPercent": 0
+                "final": 17500,
+                "discountPercent": 50
             },
             "AUD": {
                 "initial": 450,
-                "final": 450,
-                "discountPercent": 0
+                "final": 225,
+                "discountPercent": 50
             },
             "CAD": {
                 "initial": 389,
-                "final": 389,
-                "discountPercent": 0
+                "final": 194,
+                "discountPercent": 50
             }
         },
         "milestones": {
@@ -123965,9 +124507,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "2D Platformer",
                 "Miscellaneous",
-                "Awkward Movement",
-                "2D Platformer"
+                "Awkward Movement"
             ],
             "info": []
         },
@@ -124174,7 +124716,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 400,
         "createdAt": "2025-04-14T03:29:01.000Z",
-        "updatedAt": "2026-12-26T19:43:52.000Z",
+        "updatedAt": "2026-12-29T17:29:05.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
@@ -124314,8 +124856,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "3D Platformer"
+                "3D Platformer",
+                "Awkward Movement"
             ],
             "info": [
                 "Animal Protagonist"
@@ -124643,7 +125185,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
-        "playersTotal": 63,
+        "playersTotal": 64,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -125116,7 +125658,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2751,
         "createdAt": "2022-04-14T16:40:15.000Z",
-        "updatedAt": "2026-12-27T03:01:14.000Z",
+        "updatedAt": "2026-12-28T16:55:44.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 37,
         "playersStarted": 8,
@@ -125211,7 +125753,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 55,
         "playersStarted": 0,
-        "playersTotal": 725,
+        "playersTotal": 727,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -125308,7 +125850,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 61,
         "playersStarted": 0,
-        "playersTotal": 641,
+        "playersTotal": 642,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -125472,10 +126014,10 @@ var data =
             "Action-Adventure",
             "Family Friendly",
             "Funny",
-            "War",
             "Psychological Horror",
+            "War",
             "Cartoony",
-            "Casual"
+            "Walking Simulator"
         ],
         "languages": {
             "english": "IAS",
@@ -125606,11 +126148,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1174,
         "createdAt": "2023-01-21T15:00:34.000Z",
-        "updatedAt": "2026-12-26T08:54:11.000Z",
+        "updatedAt": "2026-12-28T16:55:46.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 67,
         "playersStarted": 0,
-        "playersTotal": 610,
+        "playersTotal": 612,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -125711,7 +126253,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 35,
         "playersStarted": 0,
-        "playersTotal": 247,
+        "playersTotal": 248,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -125799,7 +126341,7 @@ var data =
         "playersOvercompleted": 1,
         "playersCompleted": 4,
         "playersStarted": 5,
-        "playersTotal": 77,
+        "playersTotal": 79,
         "priceData": {
             "USD": {
                 "initial": 4999,
@@ -125847,9 +126389,9 @@ var data =
                 "2D Platformer"
             ],
             "info": [
+                "Has Secondary Objectives",
                 "Animal Protagonist",
-                "Overwhelmingly Positive",
-                "Has Secondary Objectives"
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -125909,7 +126451,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
-        "playersTotal": 121,
+        "playersTotal": 122,
         "priceData": {
             "USD": {
                 "initial": 899,
@@ -126200,7 +126742,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 122,
+        "playersTotal": 123,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -126736,8 +127278,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Vertical Shoot'em'Up",
-                "Score Attack"
+                "Score Attack",
+                "Vertical Shoot'em'Up"
             ],
             "info": []
         },
@@ -127470,7 +128012,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
-        "playersTotal": 21,
+        "playersTotal": 22,
         "priceData": {
             "USD": {
                 "initial": 599,
@@ -127514,8 +128056,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Juggler",
-                "2D Platformer"
+                "2D Platformer",
+                "Juggler"
             ],
             "info": []
         },
@@ -127682,7 +128224,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 84,
         "playersStarted": 0,
-        "playersTotal": 828,
+        "playersTotal": 832,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -127785,14 +128327,14 @@ var data =
             "First-Person"
         ],
         "tier": 3,
-        "points": 65,
+        "points": 50,
         "secondaryPoints": 0,
-        "medianPlaytime": 0,
+        "medianPlaytime": 2198,
         "createdAt": "2026-04-18T22:47:22.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T16:18:19.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 0,
-        "playersStarted": 2,
+        "playersCompleted": 2,
+        "playersStarted": 0,
         "playersTotal": 9,
         "priceData": {
             "USD": {
@@ -127827,8 +128369,8 @@ var data =
             }
         },
         "milestones": {
-            "primary": 4,
-            "primaryText": "SPEEDSHOT Legend [35\u2605]\nAchieve Legendary times on all layers levels except \"070 - Action\" in hardcore mode.\n\nSPEEDSHOT Completionist [20\u2605]\nAchieve Legendary times on all bonus levels in hardcore mode.\n\nSPEEDSHOT Elitist [10\u2605]\nAchieve Elite time on \"070 - Action\" in hardcore mode.\n\nSPEEDSHOT Perfectionist (UNCLEARED) [0\u2605]\nAchieve Legendary time on \"070 - Action\" in hardcore mode.",
+            "primary": 2,
+            "primaryText": "SPEEDSHOT Legend [30\u2605]\nAchieve Legendary times on all layers levels in hardcore mode.\n\nSPEEDSHOT Completionist [20\u2605]\nAchieve Legendary times on all bonus levels in hardcore mode.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
@@ -127837,8 +128379,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Movement",
-                "First Person Shooter"
+                "First Person Shooter",
+                "First Person Movement"
             ],
             "info": [
                 "Uncleared"
@@ -127938,8 +128480,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Movement",
-                "First Person Shooter"
+                "First Person Shooter",
+                "First Person Movement"
             ],
             "info": []
         },
@@ -127981,13 +128523,13 @@ var data =
         "tier": 3,
         "points": 40,
         "secondaryPoints": 0,
-        "medianPlaytime": 4168,
+        "medianPlaytime": 4197,
         "createdAt": "2020-01-28T09:27:01.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T09:53:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 122,
+        "playersCompleted": 123,
         "playersStarted": 0,
-        "playersTotal": 891,
+        "playersTotal": 892,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -128084,8 +128626,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 4,
         "playersCompleted": 41,
-        "playersStarted": 195,
-        "playersTotal": 677,
+        "playersStarted": 197,
+        "playersTotal": 680,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -128400,7 +128942,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1652,
         "createdAt": "2025-07-30T22:24:36.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:13:38.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -128451,7 +128993,9 @@ var data =
                 "Grappler",
                 "2D Platformer"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Casual",
@@ -128507,7 +129051,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 156,
         "createdAt": "2022-05-25T01:02:40.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:13:43.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 40,
         "playersStarted": 0,
@@ -128555,10 +129099,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Score Attack",
-                "Awkward Movement"
+                "Awkward Movement",
+                "Score Attack"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Arcade",
@@ -128780,11 +129326,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1126,
         "createdAt": "2021-09-29T02:35:49.000Z",
-        "updatedAt": "2026-12-26T15:14:54.000Z",
+        "updatedAt": "2026-12-30T22:13:52.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
-        "playersTotal": 142,
+        "playersTotal": 143,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -128831,7 +129377,8 @@ var data =
                 "Awkward Movement"
             ],
             "info": [
-                "Mouse Focused"
+                "Mouse Focused",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -128871,8 +129418,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 34,
-        "playersStarted": 0,
-        "playersTotal": 457,
+        "playersStarted": 1,
+        "playersTotal": 458,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -129054,7 +129601,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 249,
         "createdAt": "2021-01-17T21:06:49.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T16:55:45.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
@@ -129148,7 +129695,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 6,
-        "playersTotal": 118,
+        "playersTotal": 120,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -129248,7 +129795,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2771,
         "createdAt": "2025-11-04T18:50:36.000Z",
-        "updatedAt": "2026-12-27T04:48:59.000Z",
+        "updatedAt": "2027-01-01T03:46:58.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
@@ -129588,7 +130135,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 240,
         "createdAt": "2020-01-28T08:29:17.000Z",
-        "updatedAt": "2026-12-26T19:43:52.000Z",
+        "updatedAt": "2026-12-31T06:56:50.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 32,
         "playersStarted": 0,
@@ -130026,8 +130573,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Action-Platformer"
             ],
             "info": []
         },
@@ -130071,11 +130618,11 @@ var data =
         "secondaryPoints": 50,
         "medianPlaytime": 10031,
         "createdAt": "2020-01-28T08:57:40.000Z",
-        "updatedAt": "2026-12-24T04:14:53.000Z",
+        "updatedAt": "2026-12-28T14:50:10.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 12,
         "playersStarted": 37,
-        "playersTotal": 347,
+        "playersTotal": 348,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -130267,11 +130814,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 13136,
         "createdAt": "2023-06-12T20:20:15.000Z",
-        "updatedAt": "2026-12-28T08:40:10.000Z",
+        "updatedAt": "2026-12-30T22:14:02.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 196,
         "playersStarted": 0,
-        "playersTotal": 1916,
+        "playersTotal": 1924,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -130319,7 +130866,8 @@ var data =
             ],
             "info": [
                 "Has Community Objectives",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -130565,7 +131113,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
-        "playersTotal": 15,
+        "playersTotal": 16,
         "priceData": {
             "USD": {
                 "initial": 599,
@@ -130818,7 +131366,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 52,
         "playersStarted": 0,
-        "playersTotal": 794,
+        "playersTotal": 796,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -130915,11 +131463,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2291,
         "createdAt": "2022-12-12T05:49:51.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:14:07.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
-        "playersTotal": 380,
+        "playersTotal": 381,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -130966,6 +131514,7 @@ var data =
                 "Turn-Based"
             ],
             "info": [
+                "Mobile Supported",
                 "Curated"
             ]
         },
@@ -131209,7 +131758,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
-        "playersTotal": 116,
+        "playersTotal": 117,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -131313,7 +131862,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 1,
-        "playersTotal": 88,
+        "playersTotal": 89,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -131357,8 +131906,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Movement",
-                "Foddian"
+                "Foddian",
+                "First Person Movement"
             ],
             "info": [
                 "Curated"
@@ -131696,7 +132245,7 @@ var data =
         "playersOvercompleted": 1,
         "playersCompleted": 30,
         "playersStarted": 0,
-        "playersTotal": 360,
+        "playersTotal": 361,
         "priceData": {
             "USD": {
                 "initial": 4999,
@@ -131744,8 +132293,8 @@ var data =
                 "Third Person Shooter"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -132068,12 +132617,12 @@ var data =
         "tier": 4,
         "points": 105,
         "secondaryPoints": 0,
-        "medianPlaytime": 1066,
+        "medianPlaytime": 0,
         "createdAt": "2022-09-03T03:39:46.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T16:40:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 5,
-        "playersStarted": 1,
+        "playersCompleted": 0,
+        "playersStarted": 6,
         "playersTotal": 48,
         "priceData": {
             "USD": {
@@ -132108,8 +132657,8 @@ var data =
             }
         },
         "milestones": {
-            "primary": 3,
-            "primaryText": "Literally 1945 [80\u2605]\nClear both loops of the game.\n\nHeavy Weapon [15\u2605]\nClear the game on the maximum difficulty level without using continues.\n\nSupreme Squad [10\u2605]\nClear the game on easy or higher with all gold medals on all characters.",
+            "primary": 4,
+            "primaryText": "Best Pilot in the World (UNCLEARED) [0\u2605]\nClear both loops of the score attack mode.\n\nLiterally 1945 [80\u2605]\nClear both loops of the game (any mode).\n\nHeavy Weapon [15\u2605]\nClear the game on the maximum difficulty level without using continues.\n\nSupreme Squad [10\u2605]\nClear the game on easy or higher with all gold medals on all characters.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
@@ -132120,7 +132669,9 @@ var data =
             "genre": [
                 "Vertical Shoot'em'Up"
             ],
-            "info": []
+            "info": [
+                "Uncleared"
+            ]
         },
         "gameTags": [
             "Action",
@@ -132319,8 +132870,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Awkward Movement"
+                "Awkward Movement",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -132831,7 +133382,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 12,
-        "playersTotal": 400,
+        "playersTotal": 401,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -132878,8 +133429,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -133595,7 +134146,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
-        "playersTotal": 167,
+        "playersTotal": 168,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -133887,11 +134438,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 420,
         "createdAt": "2021-11-15T20:34:39.000Z",
-        "updatedAt": "2026-12-24T07:50:50.000Z",
+        "updatedAt": "2026-12-29T09:26:31.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 55,
         "playersStarted": 0,
-        "playersTotal": 188,
+        "playersTotal": 189,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -133935,12 +134486,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Autorunner",
-                "2D Platformer"
+                "2D Platformer",
+                "Autorunner"
             ],
             "info": [
-                "Animal Protagonist",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Animal Protagonist"
             ]
         },
         "gameTags": [
@@ -134032,9 +134583,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Multitasking",
                 "Rhythm",
-                "VSRG"
+                "VSRG",
+                "Multitasking"
             ],
             "info": []
         },
@@ -134293,7 +134844,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 17,
+        "playersTotal": 18,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -134703,8 +135254,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Racing",
-                "Awkward Movement"
+                "Awkward Movement",
+                "Racing"
             ],
             "info": []
         },
@@ -134838,13 +135389,13 @@ var data =
         "tier": 2,
         "points": 20,
         "secondaryPoints": 10,
-        "medianPlaytime": 742,
+        "medianPlaytime": 741,
         "createdAt": "2020-01-28T08:23:01.000Z",
-        "updatedAt": "2026-12-28T07:33:44.000Z",
-        "playersOvercompleted": 75,
-        "playersCompleted": 589,
+        "updatedAt": "2026-12-30T22:14:16.000Z",
+        "playersOvercompleted": 76,
+        "playersCompleted": 591,
         "playersStarted": 0,
-        "playersTotal": 1463,
+        "playersTotal": 1469,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -134891,10 +135442,11 @@ var data =
                 "Reflex/Reaction"
             ],
             "info": [
+                "Overwhelmingly Positive",
+                "Mobile Supported",
                 "Has Community Objectives",
                 "Has Secondary Objectives",
-                "Curated",
-                "Overwhelmingly Positive"
+                "Curated"
             ]
         },
         "gameTags": [
@@ -134941,7 +135493,7 @@ var data =
         "playersOvercompleted": 4,
         "playersCompleted": 23,
         "playersStarted": 3,
-        "playersTotal": 112,
+        "playersTotal": 113,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -135181,8 +135733,8 @@ var data =
                 "Action-Platformer"
             ],
             "info": [
-                "Overwhelmingly Positive",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -135230,7 +135782,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 48,
+        "playersTotal": 49,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -135621,7 +136173,7 @@ var data =
         "playersOvercompleted": 1,
         "playersCompleted": 12,
         "playersStarted": 1,
-        "playersTotal": 69,
+        "playersTotal": 70,
         "priceData": {
             "USD": {
                 "initial": 199,
@@ -135814,13 +136366,13 @@ var data =
         "tier": 4,
         "points": 80,
         "secondaryPoints": 0,
-        "medianPlaytime": 5506,
+        "medianPlaytime": 5609,
         "createdAt": "2020-01-28T06:33:36.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T17:58:52.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 94,
-        "playersStarted": 344,
-        "playersTotal": 2046,
+        "playersCompleted": 95,
+        "playersStarted": 346,
+        "playersTotal": 2055,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -135867,8 +136419,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
-                "Loop Featured"
+                "Loop Featured",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -135916,7 +136468,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 9,
-        "playersTotal": 74,
+        "playersTotal": 75,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -136027,7 +136579,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 17,
-        "playersTotal": 505,
+        "playersTotal": 508,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -136074,8 +136626,8 @@ var data =
                 "Autorunner"
             ],
             "info": [
-                "Curated",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Curated"
             ]
         },
         "gameTags": [
@@ -136227,7 +136779,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 1,
-        "playersTotal": 207,
+        "playersTotal": 210,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -136710,8 +137262,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Puzzle Platformer"
+                "Puzzle Platformer",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -137031,7 +137583,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
-        "playersTotal": 22,
+        "playersTotal": 23,
         "priceData": {
             "USD": {
                 "initial": 1099,
@@ -137661,11 +138213,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1125,
         "createdAt": "2020-01-28T08:09:44.000Z",
-        "updatedAt": "2026-12-24T19:25:18.000Z",
+        "updatedAt": "2026-12-31T02:47:51.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 221,
+        "playersCompleted": 223,
         "playersStarted": 39,
-        "playersTotal": 980,
+        "playersTotal": 982,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -137712,8 +138264,8 @@ var data =
                 "First Person Shooter"
             ],
             "info": [
-                "Loop Featured",
-                "Curated"
+                "Curated",
+                "Loop Featured"
             ]
         },
         "gameTags": [
@@ -137874,11 +138426,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 988,
         "createdAt": "2024-02-29T21:42:46.000Z",
-        "updatedAt": "2026-12-26T04:41:55.000Z",
+        "updatedAt": "2026-12-31T17:44:50.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
-        "playersStarted": 117,
-        "playersTotal": 563,
+        "playersStarted": 119,
+        "playersTotal": 565,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -137982,7 +138534,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 640,
         "createdAt": "2022-01-10T20:57:46.000Z",
-        "updatedAt": "2026-12-27T23:45:20.000Z",
+        "updatedAt": "2026-12-31T17:58:54.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 148,
         "playersStarted": 0,
@@ -138032,7 +138584,9 @@ var data =
             "genre": [
                 "Puzzle"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Puzzle",
@@ -138362,7 +138916,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
-        "playersTotal": 16,
+        "playersTotal": 18,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -138640,7 +139194,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 5,
-        "playersTotal": 39,
+        "playersTotal": 40,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -138731,7 +139285,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1671,
         "createdAt": "2025-07-27T05:39:59.000Z",
-        "updatedAt": "2026-12-27T22:19:13.000Z",
+        "updatedAt": "2026-12-31T06:56:50.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 40,
         "playersStarted": 0,
@@ -138833,7 +139387,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 2,
-        "playersTotal": 72,
+        "playersTotal": 73,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -138939,7 +139493,7 @@ var data =
         "playersOvercompleted": 2,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 343,
+        "playersTotal": 344,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -139150,7 +139704,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 52,
+        "playersTotal": 56,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -139210,8 +139764,8 @@ var data =
             "First-Person",
             "Adventure",
             "Retro",
-            "1990's",
             "Singleplayer",
+            "1990's",
             "Atmospheric",
             "Great Soundtrack",
             "Story Rich",
@@ -139423,7 +139977,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 15,
-        "playersTotal": 106,
+        "playersTotal": 107,
         "priceData": {
             "USD": {
                 "initial": 4999,
@@ -139710,7 +140264,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 24,
-        "playersTotal": 305,
+        "playersTotal": 307,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -140092,11 +140646,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 711,
         "createdAt": "2024-01-12T12:39:36.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:14:50.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 30,
         "playersStarted": 0,
-        "playersTotal": 66,
+        "playersTotal": 67,
         "priceData": {
             "USD": {
                 "initial": 599,
@@ -140142,7 +140696,9 @@ var data =
             "genre": [
                 "Score Attack"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Casual",
@@ -140567,7 +141123,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
-        "playersTotal": 92,
+        "playersTotal": 93,
         "priceData": {
             "USD": {
                 "initial": 199,
@@ -140611,8 +141167,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Score Attack",
-                "Vertical Shoot'em'Up"
+                "Vertical Shoot'em'Up",
+                "Score Attack"
             ],
             "info": []
         },
@@ -140668,11 +141224,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2066,
         "createdAt": "2023-04-09T20:06:32.000Z",
-        "updatedAt": "2026-12-25T22:38:41.000Z",
+        "updatedAt": "2026-12-30T16:17:47.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 5,
-        "playersTotal": 107,
+        "playersTotal": 108,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -141056,7 +141612,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
-        "playersTotal": 48,
+        "playersTotal": 49,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -141299,9 +141855,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Traditional Rogue-like",
                 "Stealth",
-                "Score Attack",
-                "Traditional Rogue-like"
+                "Score Attack"
             ],
             "info": [
                 "Uncleared"
@@ -141366,7 +141922,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 21,
-        "playersTotal": 75,
+        "playersTotal": 77,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -141531,8 +142087,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 25,
-        "playersStarted": 132,
-        "playersTotal": 434,
+        "playersStarted": 134,
+        "playersTotal": 435,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -141842,11 +142398,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 797,
         "createdAt": "2021-12-27T00:34:41.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T19:43:04.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
-        "playersTotal": 99,
+        "playersTotal": 102,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -142023,7 +142579,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2533,
         "createdAt": "2022-08-01T19:59:15.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:14:55.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 15,
         "playersStarted": 0,
@@ -142073,7 +142629,9 @@ var data =
             "genre": [
                 "Turn-Based"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Tactical RPG",
@@ -142130,7 +142688,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 87,
-        "playersTotal": 559,
+        "playersTotal": 560,
         "priceData": {
             "USD": {
                 "initial": 399,
@@ -142317,7 +142875,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 189,
         "playersStarted": 51,
-        "playersTotal": 1143,
+        "playersTotal": 1148,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -142361,8 +142919,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
-                "Rogue-like"
+                "Rogue-like",
+                "Twin Stick"
             ],
             "info": [
                 "Has Community Objectives"
@@ -142408,13 +142966,13 @@ var data =
         "tier": 3,
         "points": 50,
         "secondaryPoints": 0,
-        "medianPlaytime": 46051,
+        "medianPlaytime": 43776,
         "createdAt": "2026-11-08T01:54:21.000Z",
-        "updatedAt": "2026-12-24T10:44:25.000Z",
+        "updatedAt": "2026-12-31T02:41:25.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 18,
+        "playersCompleted": 21,
         "playersStarted": 32,
-        "playersTotal": 456,
+        "playersTotal": 480,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -142462,6 +143020,7 @@ var data =
                 "Twin Stick"
             ],
             "info": [
+                "Mobile Supported",
                 "Overwhelmingly Positive",
                 "Has Community Objectives"
             ]
@@ -142704,7 +143263,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 5,
-        "playersTotal": 31,
+        "playersTotal": 32,
         "priceData": {
             "USD": {
                 "initial": 399,
@@ -143406,8 +143965,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 39,
-        "playersStarted": 177,
-        "playersTotal": 960,
+        "playersStarted": 178,
+        "playersTotal": 963,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -143597,7 +144156,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 34,
         "playersStarted": 3,
-        "playersTotal": 314,
+        "playersTotal": 316,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -143698,7 +144257,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 23,
         "playersStarted": 0,
-        "playersTotal": 225,
+        "playersTotal": 226,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -143846,8 +144405,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Deck-Builder"
+                "Deck-Builder",
+                "Rogue-like"
             ],
             "info": []
         },
@@ -143896,7 +144455,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 19,
-        "playersTotal": 65,
+        "playersTotal": 67,
         "priceData": {
             "USD": {
                 "initial": 5999,
@@ -144295,7 +144854,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
-        "playersTotal": 8,
+        "playersTotal": 9,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -145034,7 +145593,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 148,
         "playersStarted": 0,
-        "playersTotal": 633,
+        "playersTotal": 635,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -145318,11 +145877,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 343,
         "createdAt": "2023-03-30T00:23:56.000Z",
-        "updatedAt": "2026-12-27T08:59:38.000Z",
+        "updatedAt": "2026-12-29T11:26:56.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
-        "playersTotal": 85,
+        "playersTotal": 87,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -145604,7 +146163,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 3,
+        "playersTotal": 4,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -145866,7 +146425,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
-        "playersTotal": 14,
+        "playersTotal": 15,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -145910,8 +146469,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Deck-Builder"
+                "Deck-Builder",
+                "Rogue-like"
             ],
             "info": []
         },
@@ -146053,7 +146612,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 0,
-        "playersTotal": 374,
+        "playersTotal": 376,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -146149,13 +146708,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 1933,
+        "medianPlaytime": 1727,
         "createdAt": "2023-01-09T05:37:27.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T09:53:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 23,
+        "playersCompleted": 24,
         "playersStarted": 0,
-        "playersTotal": 298,
+        "playersTotal": 300,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -146354,7 +146913,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
-        "playersTotal": 55,
+        "playersTotal": 56,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -146442,11 +147001,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1854,
         "createdAt": "2022-04-30T05:58:04.000Z",
-        "updatedAt": "2026-12-26T10:06:25.000Z",
+        "updatedAt": "2026-12-30T22:15:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 307,
         "playersStarted": 0,
-        "playersTotal": 1085,
+        "playersTotal": 1087,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -146492,7 +147051,9 @@ var data =
             "genre": [
                 "Puzzle"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Puzzle",
@@ -146649,7 +147210,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 35,
         "playersStarted": 5,
-        "playersTotal": 93,
+        "playersTotal": 94,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -146823,13 +147384,13 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 2676,
+        "medianPlaytime": 2572,
         "createdAt": "2020-04-14T11:36:16.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T09:53:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 24,
+        "playersCompleted": 25,
         "playersStarted": 0,
-        "playersTotal": 428,
+        "playersTotal": 430,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -146929,7 +147490,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 49,
         "playersStarted": 0,
-        "playersTotal": 348,
+        "playersTotal": 349,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -147031,10 +147592,10 @@ var data =
         "secondaryPoints": 10,
         "medianPlaytime": 13593,
         "createdAt": "2024-02-07T03:40:16.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:37:34.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
-        "playersStarted": 84,
+        "playersStarted": 85,
         "playersTotal": 160,
         "priceData": {
             "USD": {
@@ -147082,6 +147643,7 @@ var data =
                 "Puzzle"
             ],
             "info": [
+                "Mobile Supported",
                 "Has Community Objectives",
                 "Has Secondary Objectives",
                 "Curated"
@@ -147230,8 +147792,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
-        "playersStarted": 54,
-        "playersTotal": 369,
+        "playersStarted": 56,
+        "playersTotal": 372,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -147386,8 +147948,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Boss Rush",
-                "Hack & Slash"
+                "Hack & Slash",
+                "Boss Rush"
             ],
             "info": []
         },
@@ -147516,7 +148078,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 852,
         "createdAt": "2023-01-05T09:09:55.000Z",
-        "updatedAt": "2026-12-27T03:01:15.000Z",
+        "updatedAt": "2026-12-30T04:47:54.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 56,
         "playersStarted": 0,
@@ -147703,13 +148265,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 417,
+        "medianPlaytime": 419,
         "createdAt": "2022-10-11T22:03:44.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T11:26:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 12,
+        "playersCompleted": 13,
         "playersStarted": 0,
-        "playersTotal": 48,
+        "playersTotal": 49,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -147845,8 +148407,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Grappler",
-                "Foddian"
+                "Foddian",
+                "Grappler"
             ],
             "info": [
                 "Animal Protagonist",
@@ -147915,7 +148477,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
-        "playersTotal": 363,
+        "playersTotal": 366,
         "priceData": {
             "USD": {
                 "initial": 99,
@@ -148002,7 +148564,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
-        "playersTotal": 60,
+        "playersTotal": 61,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -148081,11 +148643,11 @@ var data =
         "tier": 1,
         "points": 15,
         "secondaryPoints": 0,
-        "medianPlaytime": 0,
+        "medianPlaytime": 804,
         "createdAt": "2026-12-26T06:22:00.000Z",
-        "updatedAt": "2026-12-26T16:30:11.000Z",
+        "updatedAt": "2026-12-28T15:50:26.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 0,
+        "playersCompleted": 1,
         "playersStarted": 0,
         "playersTotal": 1,
         "priceData": {
@@ -148226,8 +148788,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Action-Platformer"
             ],
             "info": []
         },
@@ -148310,8 +148872,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Adventure",
-                "Action-Platformer"
+                "Action-Platformer",
+                "Action-Adventure"
             ],
             "info": [
                 "Has Community Objectives"
@@ -148450,7 +149012,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 84,
         "playersStarted": 14,
-        "playersTotal": 1313,
+        "playersTotal": 1318,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -148593,8 +149155,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Miscellaneous",
-                "Score Attack"
+                "Score Attack",
+                "Miscellaneous"
             ],
             "info": [
                 "Mouse Focused",
@@ -149000,7 +149562,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 23,
+        "playersTotal": 24,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -149095,7 +149657,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
-        "playersTotal": 179,
+        "playersTotal": 180,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -149194,11 +149756,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1597,
         "createdAt": "2020-01-28T10:02:21.000Z",
-        "updatedAt": "2026-12-23T09:59:48.000Z",
+        "updatedAt": "2026-12-31T17:58:54.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 12,
-        "playersTotal": 235,
+        "playersTotal": 236,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -149242,12 +149804,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Arena Shooter",
-                "Twin Stick"
+                "Twin Stick",
+                "Arena Shooter"
             ],
             "info": [
-                "Female Protagonist",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -149306,7 +149868,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
-        "playersTotal": 58,
+        "playersTotal": 59,
         "priceData": {
             "USD": {
                 "initial": 1199,
@@ -149400,7 +149962,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 27,
         "playersStarted": 0,
-        "playersTotal": 87,
+        "playersTotal": 88,
         "priceData": {
             "USD": {
                 "initial": 1099,
@@ -149566,11 +150128,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 684,
         "createdAt": "2022-12-08T01:16:46.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T00:23:15.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 16,
-        "playersTotal": 118,
+        "playersTotal": 120,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -149605,7 +150167,7 @@ var data =
         },
         "milestones": {
             "primary": 3,
-            "primaryText": "Nuclear Hazard [40\u2605]\nBeat the game on Lunatic without continues.\n\nBlaze Venturer [10\u2605]\nBeat the game on Normal or higher without continues.\n\nUnconscious Rock [10\u2605]\nBeat the Extra mode.",
+            "primaryText": "Nuclear Hazard [40\u2605]\nBeat the game on Lunatic without continues.\n\nUnconscious Rock [10\u2605]\nBeat the Extra mode.\n\nBlaze Venturer [10\u2605]\nBeat the game on Normal or higher without continues.",
             "secondary": 0,
             "secondaryText": "",
             "community": 2,
@@ -149660,8 +150222,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
-        "playersStarted": 12,
-        "playersTotal": 142,
+        "playersStarted": 13,
+        "playersTotal": 143,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -149750,14 +150312,14 @@ var data =
             "Bullet Hell"
         ],
         "tier": 3,
-        "points": 45,
+        "points": 40,
         "secondaryPoints": 0,
         "medianPlaytime": 731,
         "createdAt": "2022-08-19T01:38:09.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
-        "playersOvercompleted": 0,
+        "updatedAt": "2026-12-29T00:25:46.000Z",
+        "playersOvercompleted": 1,
         "playersCompleted": 26,
-        "playersStarted": 21,
+        "playersStarted": 22,
         "playersTotal": 189,
         "priceData": {
             "USD": {
@@ -149793,9 +150355,9 @@ var data =
         },
         "milestones": {
             "primary": 3,
-            "primaryText": "Faith Battlefield [30\u2605]\nBeat the game on Lunatic without continues.\n\nHippity Hoppity [10\u2605]\nClear the Extra mode.\n\nThe Wind Blows High [5\u2605]\nBeat the game on Normal or higher without continues.",
-            "secondary": 0,
-            "secondaryText": "",
+            "primaryText": "Faith Battlefield [25\u2605]\nBeat the game on Lunatic without continues.\n\nHippity Hoppity [10\u2605]\nClear the Extra mode.\n\nThe Wind Blows High [5\u2605]\nBeat the game on Normal or higher without continues.",
+            "secondary": 2,
+            "secondaryText": "Scout the Opponent [0\u2605]\nBeat the game on Lunatic without continues with all 6 shottypes.\n\nMiracle Maker [0\u2605]\nCapture all Hard, Lunatic and Extra spells.",
             "community": 3,
             "communityText": "Froglike Ancestry\nClear the Extra mode without dying and without bombing.\n\nGensokyo Sage\nDo Lunatic 1CCs of all available mainline games on Steam from the Touhou franchise. See verification requirements for complete list.\n\nYour Best Believer is Yourself\nBeat the game on Lunatic without dying and without bombing.",
             "achievements": 0
@@ -149805,9 +150367,10 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Overwhelmingly Positive",
+                "Has Secondary Objectives",
                 "Female Protagonist",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -150036,11 +150599,11 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 159,
+        "medianPlaytime": 277,
         "createdAt": "2024-01-18T05:59:07.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T20:04:12.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 7,
+        "playersCompleted": 8,
         "playersStarted": 4,
         "playersTotal": 55,
         "priceData": {
@@ -150178,9 +150741,9 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
+                "Has Community Objectives",
                 "Overwhelmingly Positive",
-                "Female Protagonist",
-                "Has Community Objectives"
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -150867,9 +151430,9 @@ var data =
         "createdAt": "2023-11-20T03:51:47.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 13,
+        "playersCompleted": 14,
         "playersStarted": 12,
-        "playersTotal": 89,
+        "playersTotal": 91,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -150952,7 +151515,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1034,
         "createdAt": "2022-12-17T23:53:59.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T00:24:00.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 16,
@@ -151091,9 +151654,9 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
+                "Overwhelmingly Positive",
                 "Female Protagonist",
-                "Has Community Objectives",
-                "Overwhelmingly Positive"
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -151140,7 +151703,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
-        "playersTotal": 28,
+        "playersTotal": 29,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -151241,7 +151804,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 14,
-        "playersTotal": 223,
+        "playersTotal": 224,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -151285,8 +151848,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Mini-Games",
-                "Marble"
+                "Marble",
+                "Mini-Games"
             ],
             "info": []
         },
@@ -151425,7 +151988,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 575,
         "createdAt": "2021-09-24T06:03:20.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T16:55:45.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 2,
@@ -151468,8 +152031,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Reflex/Reaction",
-                "Score Attack"
+                "Score Attack",
+                "Reflex/Reaction"
             ],
             "info": []
         },
@@ -151503,7 +152066,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 10,
-        "playersTotal": 120,
+        "playersTotal": 121,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -151604,8 +152167,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
-        "playersStarted": 26,
-        "playersTotal": 103,
+        "playersStarted": 27,
+        "playersTotal": 106,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -151706,7 +152269,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 6,
-        "playersTotal": 118,
+        "playersTotal": 120,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -151813,7 +152376,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 5,
-        "playersTotal": 58,
+        "playersTotal": 60,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -151913,7 +152476,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 8,
-        "playersTotal": 226,
+        "playersTotal": 228,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -151960,8 +152523,8 @@ var data =
                 "Racing"
             ],
             "info": [
-                "Has Community Objectives",
-                "Curated"
+                "Curated",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -152027,7 +152590,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 7,
-        "playersTotal": 115,
+        "playersTotal": 117,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -152301,7 +152864,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 711,
         "createdAt": "2024-11-17T10:48:22.000Z",
-        "updatedAt": "2026-12-23T05:52:43.000Z",
+        "updatedAt": "2026-12-29T21:08:44.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -152340,7 +152903,7 @@ var data =
         },
         "milestones": {
             "primary": 1,
-            "primaryText": "Unstoppable [5\u2605]\nComplete the game in Ronin Mode.",
+            "primaryText": "Unconquerable [5\u2605]\nComplete the game in Ronin Mode.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
@@ -152408,7 +152971,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 11,
-        "playersTotal": 247,
+        "playersTotal": 249,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -152735,9 +153298,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "2D Platformer",
                 "Sports",
-                "Racing",
-                "2D Platformer"
+                "Racing"
             ],
             "info": [
                 "Has Secondary Objectives",
@@ -152788,12 +153351,12 @@ var data =
         "tier": 5,
         "points": 200,
         "secondaryPoints": 300,
-        "medianPlaytime": 13084,
+        "medianPlaytime": 12120,
         "createdAt": "2022-02-05T23:47:27.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:28:33.000Z",
         "playersOvercompleted": 2,
-        "playersCompleted": 27,
-        "playersStarted": 26,
+        "playersCompleted": 28,
+        "playersStarted": 25,
         "playersTotal": 284,
         "priceData": {
             "USD": {
@@ -152843,9 +153406,9 @@ var data =
                 "2D Platformer"
             ],
             "info": [
+                "Has Community Objectives",
                 "Has Secondary Objectives",
-                "Loop Featured",
-                "Has Community Objectives"
+                "Loop Featured"
             ]
         },
         "gameTags": [
@@ -153041,9 +153604,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "2D Platformer",
                 "Racing",
-                "Sports",
-                "2D Platformer"
+                "Sports"
             ],
             "info": []
         },
@@ -153087,8 +153650,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 9,
-        "playersStarted": 56,
-        "playersTotal": 392,
+        "playersStarted": 57,
+        "playersTotal": 393,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -153137,9 +153700,9 @@ var data =
                 "Racing"
             ],
             "info": [
+                "Has Community Objectives",
                 "Has Secondary Objectives",
-                "Curated",
-                "Has Community Objectives"
+                "Curated"
             ]
         },
         "gameTags": [
@@ -153233,8 +153796,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Score Attack",
-                "Arcade Puzzler"
+                "Arcade Puzzler",
+                "Score Attack"
             ],
             "info": [
                 "Has Community Objectives"
@@ -153303,7 +153866,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 56,
+        "playersTotal": 57,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -153347,10 +153910,10 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Boss Rush",
                 "Rogue-like",
                 "Hack & Slash",
-                "Metroidvania",
-                "Boss Rush"
+                "Metroidvania"
             ],
             "info": [
                 "Has Community Objectives",
@@ -153409,7 +153972,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 49,
         "playersStarted": 0,
-        "playersTotal": 391,
+        "playersTotal": 392,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -153612,7 +154175,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
-        "playersTotal": 6,
+        "playersTotal": 8,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -153774,13 +154337,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 1325,
+        "medianPlaytime": 1328,
         "createdAt": "2023-04-14T03:13:47.000Z",
-        "updatedAt": "2026-12-23T23:17:58.000Z",
+        "updatedAt": "2027-01-01T08:52:40.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 214,
         "playersStarted": 0,
-        "playersTotal": 473,
+        "playersTotal": 474,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -154184,11 +154747,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 643,
         "createdAt": "2023-09-13T22:47:23.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:15:14.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
-        "playersTotal": 48,
+        "playersTotal": 50,
         "priceData": {
             "USD": {
                 "initial": 599,
@@ -154236,7 +154799,8 @@ var data =
             ],
             "info": [
                 "Has Community Objectives",
-                "Curated"
+                "Curated",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -154367,7 +154931,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 74,
+        "playersTotal": 75,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -154464,11 +155028,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1612,
         "createdAt": "2020-06-09T18:59:47.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T17:58:53.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
-        "playersStarted": 19,
-        "playersTotal": 203,
+        "playersStarted": 20,
+        "playersTotal": 204,
         "priceData": {
             "USD": {
                 "initial": 2599,
@@ -154730,11 +155294,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 882,
         "createdAt": "2022-06-01T09:51:24.000Z",
-        "updatedAt": "2026-12-23T12:56:30.000Z",
+        "updatedAt": "2026-12-30T16:17:47.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
-        "playersTotal": 131,
+        "playersTotal": 132,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -154778,9 +155342,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Action-Platformer",
                 "Run & Gun",
-                "Avoidance",
-                "Action-Platformer"
+                "Avoidance"
             ],
             "info": []
         },
@@ -154824,11 +155388,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 12565,
         "createdAt": "2024-12-17T08:51:03.000Z",
-        "updatedAt": "2026-12-27T12:59:12.000Z",
+        "updatedAt": "2026-12-30T22:39:32.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 4,
-        "playersTotal": 264,
+        "playersTotal": 265,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -155039,7 +155603,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 57,
+        "playersTotal": 58,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -155136,7 +155700,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
-        "playersTotal": 316,
+        "playersTotal": 318,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -155183,8 +155747,8 @@ var data =
                 "Traditional Fighter"
             ],
             "info": [
-                "Has Community Objectives",
-                "Uncleared"
+                "Uncleared",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -155329,7 +155893,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1084,
         "createdAt": "2020-03-20T09:48:34.000Z",
-        "updatedAt": "2026-12-23T03:16:09.000Z",
+        "updatedAt": "2026-12-28T16:55:45.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
@@ -155471,9 +156035,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Grappler",
                 "2D Platformer",
-                "Awkward Movement",
-                "Grappler"
+                "Awkward Movement"
             ],
             "info": [
                 "Female Protagonist"
@@ -155507,7 +156071,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1682,
         "createdAt": "2020-01-28T09:31:02.000Z",
-        "updatedAt": "2026-12-23T03:16:09.000Z",
+        "updatedAt": "2026-12-28T16:55:45.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 1,
@@ -155599,7 +156163,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
-        "playersTotal": 68,
+        "playersTotal": 71,
         "priceData": {
             "USD": {
                 "initial": 2799,
@@ -155698,7 +156262,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
-        "playersTotal": 27,
+        "playersTotal": 29,
         "priceData": {
             "USD": {
                 "initial": 2499,
@@ -155796,7 +156360,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
-        "playersTotal": 32,
+        "playersTotal": 33,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -155999,13 +156563,13 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 327,
+        "medianPlaytime": 325,
         "createdAt": "2026-04-12T18:48:22.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T01:47:44.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 8,
+        "playersCompleted": 9,
         "playersStarted": 0,
-        "playersTotal": 12,
+        "playersTotal": 13,
         "priceData": {
             "USD": {
                 "initial": 799,
@@ -156101,7 +156665,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 0,
-        "playersTotal": 704,
+        "playersTotal": 707,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -156208,7 +156772,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 25,
         "playersStarted": 0,
-        "playersTotal": 228,
+        "playersTotal": 230,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -156305,7 +156869,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
-        "playersTotal": 302,
+        "playersTotal": 303,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -156349,8 +156913,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Puzzle Platformer"
+                "Puzzle Platformer",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -156447,9 +157011,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Adventure",
+                "Metroidvania",
                 "Souls-like",
-                "Metroidvania"
+                "Action-Adventure"
             ],
             "info": []
         },
@@ -156500,7 +157064,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 403,
         "createdAt": "2022-04-19T20:15:55.000Z",
-        "updatedAt": "2026-12-27T08:59:38.000Z",
+        "updatedAt": "2026-12-31T17:58:54.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 104,
         "playersStarted": 0,
@@ -156887,7 +157451,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 0,
-        "playersTotal": 61,
+        "playersTotal": 62,
         "priceData": {
             "USD": {
                 "initial": 699,
@@ -156975,7 +157539,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
-        "playersTotal": 60,
+        "playersTotal": 61,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -157521,9 +158085,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Metroidvania",
                 "2D Platformer",
-                "Awkward Movement",
-                "Metroidvania"
+                "Awkward Movement"
             ],
             "info": []
         },
@@ -157565,13 +158129,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 1788,
+        "medianPlaytime": 1820,
         "createdAt": "2022-05-01T19:45:15.000Z",
-        "updatedAt": "2026-12-28T06:22:51.000Z",
+        "updatedAt": "2026-12-29T09:53:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 27,
+        "playersCompleted": 28,
         "playersStarted": 0,
-        "playersTotal": 287,
+        "playersTotal": 290,
         "priceData": {
             "USD": {
                 "initial": 3999,
@@ -157765,11 +158329,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 8912,
         "createdAt": "2022-10-05T00:26:03.000Z",
-        "updatedAt": "2026-12-27T08:52:05.000Z",
+        "updatedAt": "2026-12-28T16:55:46.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 5,
-        "playersTotal": 122,
+        "playersTotal": 123,
         "priceData": {
             "USD": {
                 "initial": 1799,
@@ -157813,8 +158377,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Deck-Builder"
+                "Deck-Builder",
+                "Rogue-like"
             ],
             "info": [
                 "Has Community Objectives"
@@ -157959,11 +158523,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 204,
         "createdAt": "2020-06-09T19:45:51.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:15:19.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 70,
         "playersStarted": 0,
-        "playersTotal": 203,
+        "playersTotal": 204,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -158011,7 +158575,8 @@ var data =
                 "Rhythm"
             ],
             "info": [
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -158558,11 +159123,11 @@ var data =
         "secondaryPoints": 5,
         "medianPlaytime": 2210,
         "createdAt": "2024-04-13T21:08:55.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:15:24.000Z",
         "playersOvercompleted": 3,
         "playersCompleted": 6,
         "playersStarted": 12,
-        "playersTotal": 100,
+        "playersTotal": 102,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -158610,7 +159175,8 @@ var data =
             ],
             "info": [
                 "Female Protagonist",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Mobile Supported"
             ]
         },
         "gameTags": [
@@ -158666,7 +159232,7 @@ var data =
         "playersOvercompleted": 1,
         "playersCompleted": 3,
         "playersStarted": 5,
-        "playersTotal": 66,
+        "playersTotal": 68,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -158765,7 +159331,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 40,
         "playersStarted": 9,
-        "playersTotal": 170,
+        "playersTotal": 171,
         "priceData": {
             "USD": {
                 "initial": 299,
@@ -159063,7 +159629,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
-        "playersTotal": 26,
+        "playersTotal": 28,
         "priceData": {
             "USD": {
                 "initial": 899,
@@ -159107,9 +159673,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Twin Stick",
                 "Boss Rush",
-                "Avoid'em'Up",
-                "Twin Stick"
+                "Avoid'em'Up"
             ],
             "info": [
                 "Uncleared",
@@ -159216,10 +159782,10 @@ var data =
                 "Rogue-like"
             ],
             "info": [
+                "Loop Featured",
                 "Has Community Objectives",
                 "Overwhelmingly Positive",
-                "Curated",
-                "Loop Featured"
+                "Curated"
             ]
         },
         "gameTags": [
@@ -159357,7 +159923,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 1,
-        "playersTotal": 12,
+        "playersTotal": 13,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -159493,8 +160059,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Autorunner",
-                "2D Platformer"
+                "2D Platformer",
+                "Autorunner"
             ],
             "info": []
         },
@@ -159621,13 +160187,13 @@ var data =
         "tier": 4,
         "points": 100,
         "secondaryPoints": 5,
-        "medianPlaytime": 2944,
+        "medianPlaytime": 2899,
         "createdAt": "2020-01-28T09:32:50.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:15:29.000Z",
         "playersOvercompleted": 6,
-        "playersCompleted": 75,
+        "playersCompleted": 76,
         "playersStarted": 122,
-        "playersTotal": 1517,
+        "playersTotal": 1521,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -159674,8 +160240,9 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Secondary Objectives",
                 "Loop Featured",
+                "Has Secondary Objectives",
+                "Mobile Supported",
                 "Overwhelmingly Positive",
                 "Has Community Objectives"
             ]
@@ -159897,8 +160464,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Arena Shooter",
-                "Miscellaneous"
+                "Miscellaneous",
+                "Arena Shooter"
             ],
             "info": []
         },
@@ -159990,8 +160557,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Hack & Slash",
-                "Third Person Shooter"
+                "Third Person Shooter",
+                "Hack & Slash"
             ],
             "info": []
         },
@@ -160199,8 +160766,8 @@ var data =
             "First-Person",
             "Zombies",
             "Crafting",
-            "Shooter",
             "Dark",
+            "Shooter",
             "Action",
             "RPG"
         ],
@@ -160237,7 +160804,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 2,
-        "playersTotal": 142,
+        "playersTotal": 143,
         "priceData": {
             "USD": {
                 "initial": 5999,
@@ -160346,7 +160913,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 1,
-        "playersTotal": 1267,
+        "playersTotal": 1270,
         "priceData": {
             "USD": {
                 "initial": 2999,
@@ -160629,11 +161196,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 710,
         "createdAt": "2020-01-28T09:17:06.000Z",
-        "updatedAt": "2026-12-26T19:43:52.000Z",
+        "updatedAt": "2026-12-31T17:58:54.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 20,
         "playersStarted": 0,
-        "playersTotal": 109,
+        "playersTotal": 110,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -160836,8 +161403,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
-                "Score Attack"
+                "Score Attack",
+                "Twin Stick"
             ],
             "info": []
         },
@@ -160880,7 +161447,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1539,
         "createdAt": "2023-12-22T20:58:50.000Z",
-        "updatedAt": "2026-12-27T15:33:52.000Z",
+        "updatedAt": "2026-12-31T05:36:23.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
@@ -160928,10 +161495,10 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Marble",
                 "Miscellaneous",
                 "Awkward Movement",
-                "Action-Adventure"
+                "Action-Adventure",
+                "Marble"
             ],
             "info": [
                 "Overwhelmingly Positive"
@@ -161031,8 +161598,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
-                "Arena Shooter"
+                "Arena Shooter",
+                "Twin Stick"
             ],
             "info": [
                 "Has Secondary Objectives"
@@ -161096,7 +161663,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
-        "playersTotal": 87,
+        "playersTotal": 88,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -161140,8 +161707,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Horror",
-                "Multitasking"
+                "Multitasking",
+                "Horror"
             ],
             "info": []
         },
@@ -161325,8 +161892,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Horror",
-                "Multitasking"
+                "Multitasking",
+                "Horror"
             ],
             "info": [
                 "Uncleared"
@@ -161504,9 +162071,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
                 "Rogue-like",
-                "Score Attack"
+                "Score Attack",
+                "Twin Stick"
             ],
             "info": []
         },
@@ -161544,11 +162111,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 856,
         "createdAt": "2024-10-18T03:01:39.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:15:34.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
-        "playersTotal": 51,
+        "playersTotal": 52,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -161594,7 +162161,9 @@ var data =
             "genre": [
                 "Racing"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Funny",
@@ -161701,8 +162270,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "2D Platformer"
+                "2D Platformer",
+                "Awkward Movement"
             ],
             "info": []
         },
@@ -161846,16 +162415,16 @@ var data =
         "genre": [
             "Arcade"
         ],
-        "tier": 2,
-        "points": 25,
+        "tier": 4,
+        "points": 95,
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-12-17T02:13:26.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T16:40:44.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
-        "playersTotal": 13,
+        "playersTotal": 16,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -161890,7 +162459,7 @@ var data =
         },
         "milestones": {
             "primary": 3,
-            "primaryText": "Surgical Circuitry (UNCLEARED) [0\u2605]\nComplete Overclocked Expert with 0 fails.\n\nCrashes to Ashes [15\u2605]\nComplete all level sets (except for Overclocked Expert) with 0 fails.\n\nloop(loop()) [10\u2605]\nComplete all levels and unlock all color palettes.",
+            "primaryText": "Surgical Circuitry [70\u2605]\nComplete Overclocked Expert with 0 fails.\n\nCrashes to Ashes [15\u2605]\nComplete all level sets (except for Overclocked Expert) with 0 fails.\n\nloop(loop()) [10\u2605]\nComplete all levels and unlock all color palettes.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
@@ -161902,7 +162471,6 @@ var data =
                 "Miscellaneous"
             ],
             "info": [
-                "Uncleared",
                 "Mouse Focused"
             ]
         },
@@ -162137,7 +162705,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2057,
         "createdAt": "2024-05-26T01:38:07.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T01:39:44.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 19,
@@ -162185,11 +162753,13 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
+                "Turn-Based",
                 "Deck-Builder",
-                "Turn-Based"
+                "Rogue-like"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Card Battler",
@@ -162240,7 +162810,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 7,
         "playersStarted": 36,
-        "playersTotal": 255,
+        "playersTotal": 256,
         "priceData": {
             "USD": {
                 "initial": 1099,
@@ -162287,9 +162857,9 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Animal Protagonist",
                 "Has Community Objectives",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Animal Protagonist"
             ]
         },
         "gameTags": [
@@ -162360,7 +162930,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 59,
+        "playersTotal": 60,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -162447,6 +163017,115 @@ var data =
     },
     {
         "gameType": 0,
+        "platformId": 1660960,
+        "CEId": "c8e23bd3-2845-4e76-8b81-0be890311858",
+        "name": "Windswept",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1660960/52f67d364d08f5989ea3ec8cb823b7493bf0c474/header.jpg?t=1779271690",
+        "genre": [
+            "Platformer"
+        ],
+        "tier": 3,
+        "points": 45,
+        "secondaryPoints": 0,
+        "medianPlaytime": 0,
+        "createdAt": "2026-12-30T20:55:24.000Z",
+        "updatedAt": "2026-12-30T21:18:47.000Z",
+        "playersOvercompleted": 0,
+        "playersCompleted": 0,
+        "playersStarted": 2,
+        "playersTotal": 6,
+        "priceData": {
+            "USD": {
+                "initial": 1999,
+                "final": 1399,
+                "discountPercent": 30
+            },
+            "EUR": {
+                "initial": 1950,
+                "final": 1365,
+                "discountPercent": 30
+            },
+            "GBP": {
+                "initial": 1675,
+                "final": 1172,
+                "discountPercent": 30
+            },
+            "JPY": {
+                "initial": 200000,
+                "final": 140000,
+                "discountPercent": 30
+            },
+            "AUD": {
+                "initial": 2950,
+                "final": 2065,
+                "discountPercent": 30
+            },
+            "CAD": {
+                "initial": 2599,
+                "final": 1819,
+                "discountPercent": 30
+            }
+        },
+        "milestones": {
+            "primary": 3,
+            "primaryText": "Friends 'Till the End [15\u2605]\nComplete Hero Mode.\n\nCoin Enthusiast [15\u2605]\nCollect all coins and clear every minigame. / Obtain the Pacifist and Coinless flags on every stage.\n\nSail Away [15\u2605]\nProve yourself.",
+            "secondary": 0,
+            "secondaryText": "",
+            "community": 0,
+            "communityText": "",
+            "achievements": 35
+        },
+        "CETags": {
+            "genre": [
+                "2D Platformer"
+            ],
+            "info": [
+                "Animal Protagonist"
+            ]
+        },
+        "gameTags": [
+            "2D Platformer",
+            "Platformer",
+            "Difficult",
+            "Precision Platformer",
+            "Adventure",
+            "Pixel Graphics",
+            "Indie",
+            "Cute",
+            "Action",
+            "Co-op",
+            "Retro",
+            "2D",
+            "Singleplayer",
+            "Fast-Paced",
+            "Local Co-Op",
+            "Colorful",
+            "Collectathon",
+            "Local Multiplayer",
+            "Action-Adventure",
+            "Exploration"
+        ],
+        "languages": {
+            "english": "I",
+            "french": "I",
+            "german": "I",
+            "italian": "I",
+            "japanese": "I",
+            "spanish": "I",
+            "arabic": "I",
+            "basque": "I",
+            "brazilian": "I",
+            "koreana": "I",
+            "latam": "I",
+            "russian": "I",
+            "schinese": "I",
+            "tchinese": "I",
+            "turkish": "I",
+            "ukrainian": "I"
+        }
+    },
+    {
+        "gameType": 0,
         "platformId": 318530,
         "CEId": "67cf79d8-601c-452e-9bdb-8df7044b75fd",
         "name": "Wings of Vi",
@@ -162463,7 +163142,7 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 13,
-        "playersStarted": 35,
+        "playersStarted": 36,
         "playersTotal": 385,
         "priceData": {
             "USD": {
@@ -162560,7 +163239,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 2,
-        "playersTotal": 40,
+        "playersTotal": 41,
         "priceData": {
             "USD": {
                 "initial": 199,
@@ -162735,11 +163414,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1073,
         "createdAt": "2022-04-15T13:47:54.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:15:45.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 4,
-        "playersTotal": 95,
+        "playersTotal": 96,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -162786,6 +163465,7 @@ var data =
                 "Action-Adventure"
             ],
             "info": [
+                "Mobile Supported",
                 "Female Protagonist"
             ]
         },
@@ -162933,7 +163613,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 0,
-        "playersTotal": 45,
+        "playersTotal": 46,
         "priceData": {
             "USD": {
                 "initial": 1099,
@@ -163125,7 +163805,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2386,
         "createdAt": "2025-06-21T09:28:43.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T17:29:05.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -163173,8 +163853,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Adventure",
-                "Souls-like"
+                "Souls-like",
+                "Action-Adventure"
             ],
             "info": []
         },
@@ -163229,11 +163909,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3284,
         "createdAt": "2020-01-28T08:12:21.000Z",
-        "updatedAt": "2026-12-27T05:59:46.000Z",
+        "updatedAt": "2026-12-31T16:39:57.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 40,
+        "playersCompleted": 41,
         "playersStarted": 4,
-        "playersTotal": 458,
+        "playersTotal": 465,
         "priceData": {
             "USD": {
                 "initial": 5999,
@@ -163328,16 +164008,16 @@ var data =
         "genre": [
             "First-Person"
         ],
-        "tier": 1,
-        "points": 10,
+        "tier": 2,
+        "points": 25,
         "secondaryPoints": 0,
-        "medianPlaytime": 0,
+        "medianPlaytime": 290,
         "createdAt": "2026-06-12T16:47:10.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T18:12:30.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 0,
+        "playersCompleted": 1,
         "playersStarted": 4,
-        "playersTotal": 119,
+        "playersTotal": 124,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -163372,7 +164052,7 @@ var data =
         },
         "milestones": {
             "primary": 2,
-            "primaryText": "Young Blood (UNCLEARED) [0\u2605]\nComplete the game on Mein Leben! difficulty.\n\n\u00dcber Soldier [10\u2605]\nObtain the \u00dcbergold medal on all challenges.",
+            "primaryText": "Young Blood [15\u2605]\nComplete the game on Mein Leben! difficulty.\n\n\u00dcber Soldier [10\u2605]\nObtain the \u00dcbergold medal on all challenges.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
@@ -163584,8 +164264,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Action-Platformer"
             ],
             "info": []
         },
@@ -163871,10 +164551,10 @@ var data =
         },
         "CETags": {
             "genre": [
+                "3D Platformer",
                 "Foddian",
                 "Grappler",
-                "Awkward Movement",
-                "3D Platformer"
+                "Awkward Movement"
             ],
             "info": [
                 "Animal Protagonist"
@@ -164094,12 +164774,12 @@ var data =
         "tier": 1,
         "points": 15,
         "secondaryPoints": 0,
-        "medianPlaytime": 479,
+        "medianPlaytime": 423,
         "createdAt": "2022-04-25T20:01:09.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T22:50:00.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 6,
-        "playersStarted": 8,
+        "playersCompleted": 7,
+        "playersStarted": 7,
         "playersTotal": 44,
         "priceData": {
             "USD": {
@@ -164144,8 +164824,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Avoidance",
-                "Boss Rush"
+                "Boss Rush",
+                "Avoidance"
             ],
             "info": []
         },
@@ -164221,8 +164901,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Autorunner"
+                "Autorunner",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -164260,11 +164940,11 @@ var data =
         "tier": 2,
         "points": 20,
         "secondaryPoints": 0,
-        "medianPlaytime": 1073,
+        "medianPlaytime": 1044,
         "createdAt": "2020-01-28T08:35:42.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T08:11:02.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 29,
+        "playersCompleted": 30,
         "playersStarted": 0,
         "playersTotal": 385,
         "priceData": {
@@ -164456,7 +165136,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
-        "playersTotal": 26,
+        "playersTotal": 27,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -164548,7 +165228,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
-        "playersTotal": 588,
+        "playersTotal": 590,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -164647,11 +165327,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 13966,
         "createdAt": "2022-07-25T16:16:32.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T22:15:51.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 11,
-        "playersTotal": 657,
+        "playersTotal": 659,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -164697,7 +165377,9 @@ var data =
             "genre": [
                 "Turn-Based"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Strategy",
@@ -164949,7 +165631,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 7,
+        "playersTotal": 8,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -165085,8 +165767,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Deck-Builder",
-                "Rogue-like"
+                "Rogue-like",
+                "Deck-Builder"
             ],
             "info": [
                 "Female Protagonist"
@@ -165131,7 +165813,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 3,
-        "playersTotal": 59,
+        "playersTotal": 60,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -165230,13 +165912,13 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 681,
+        "medianPlaytime": 674,
         "createdAt": "2025-05-22T03:05:50.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T15:19:59.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 4,
-        "playersStarted": 30,
-        "playersTotal": 139,
+        "playersCompleted": 5,
+        "playersStarted": 29,
+        "playersTotal": 140,
         "priceData": {
             "USD": {
                 "initial": 1699,
@@ -165384,8 +166066,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Avoid'em'Up",
-                "Rhythm"
+                "Rhythm",
+                "Avoid'em'Up"
             ],
             "info": [
                 "Overwhelmingly Positive",
@@ -165427,11 +166109,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1354,
         "createdAt": "2020-01-28T09:10:38.000Z",
-        "updatedAt": "2026-12-27T05:17:05.000Z",
+        "updatedAt": "2026-12-29T05:23:06.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 28,
         "playersStarted": 52,
-        "playersTotal": 490,
+        "playersTotal": 491,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -165699,7 +166381,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 0,
-        "playersTotal": 305,
+        "playersTotal": 306,
         "priceData": {
             "USD": {
                 "initial": 1999,
@@ -165947,9 +166629,9 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
+                "Has Community Objectives",
                 "Has Secondary Objectives",
-                "Female Protagonist",
-                "Has Community Objectives"
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -166046,8 +166728,8 @@ var data =
             "Top-Down",
             "Dungeon Crawler",
             "Singleplayer",
-            "Hack and Slash",
             "2D",
+            "Hack and Slash",
             "Retro",
             "Pixel Graphics",
             "Old School",
@@ -166071,7 +166753,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 932,
         "createdAt": "2020-06-25T20:11:20.000Z",
-        "updatedAt": "2026-12-27T20:44:21.000Z",
+        "updatedAt": "2026-12-31T06:56:49.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 35,
         "playersStarted": 0,
@@ -166147,7 +166829,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 7910,
         "createdAt": "2020-01-28T08:42:11.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T10:18:08.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
@@ -166198,7 +166880,9 @@ var data =
                 "Action-Adventure",
                 "Boss Rush"
             ],
-            "info": []
+            "info": [
+                "Female Protagonist"
+            ]
         },
         "gameTags": [
             "RPG",
@@ -166241,7 +166925,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1416,
         "createdAt": "2022-04-22T19:11:21.000Z",
-        "updatedAt": "2026-12-27T20:44:22.000Z",
+        "updatedAt": "2026-12-31T06:56:49.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -166671,15 +167355,15 @@ var data =
         "genre": [
             "Arcade"
         ],
-        "tier": 1,
-        "points": 15,
+        "tier": 3,
+        "points": 70,
         "secondaryPoints": 0,
         "medianPlaytime": 224,
         "createdAt": "2026-05-15T18:38:31.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T01:30:29.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 1,
-        "playersStarted": 7,
+        "playersCompleted": 2,
+        "playersStarted": 6,
         "playersTotal": 70,
         "priceData": {
             "USD": {
@@ -166715,7 +167399,7 @@ var data =
         },
         "milestones": {
             "primary": 2,
-            "primaryText": "Supreme Goddess Yunyun (UNVALUED) [0\u2605]\nObtain an S rank on all DLC tracks on Degenerate difficulty.\n\nRim de Lacent [15\u2605]\nObtain an S rank on all base game tracks on Degenerate difficulty.",
+            "primaryText": "Supreme Goddess Yunyun [55\u2605]\nObtain an S rank on all DLC tracks on Degenerate difficulty.\n\nRim de Lacent [15\u2605]\nObtain an S rank on all base game tracks on Degenerate difficulty.",
             "secondary": 0,
             "secondaryText": "",
             "community": 0,
@@ -166726,9 +167410,7 @@ var data =
             "genre": [
                 "VSRG"
             ],
-            "info": [
-                "Uncleared"
-            ]
+            "info": []
         },
         "gameTags": [
             "Rhythm",
@@ -166769,7 +167451,7 @@ var data =
             "thai": "IS",
             "turkish": "IS"
         },
-        "information": "Timing windows are significantly more lenient when played on 30FPS; valued accordingly."
+        "information": "Timing windows are significantly more lenient when played on 30FPS; valued accordingly.\n\nDLC tracks valued on December 2026."
     },
     {
         "gameType": 0,
@@ -166785,7 +167467,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1186,
         "createdAt": "2023-07-08T22:22:25.000Z",
-        "updatedAt": "2026-12-23T03:16:09.000Z",
+        "updatedAt": "2026-12-30T15:59:59.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -166833,8 +167515,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Stealth",
-                "Horror"
+                "Horror",
+                "Stealth"
             ],
             "info": []
         },
@@ -166892,7 +167574,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 409,
         "createdAt": "2026-05-30T22:58:03.000Z",
-        "updatedAt": "2026-12-23T09:50:17.000Z",
+        "updatedAt": "2026-12-29T17:29:05.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
@@ -166940,8 +167622,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Foddian"
+                "Foddian",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -167131,9 +167813,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Miscellaneous",
                 "Awkward Movement",
-                "2D Platformer",
-                "Miscellaneous"
+                "2D Platformer"
             ],
             "info": [
                 "Mouse Focused"
@@ -167496,8 +168178,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
-        "playersStarted": 91,
-        "playersTotal": 219,
+        "playersStarted": 92,
+        "playersTotal": 220,
         "priceData": {
             "USD": {
                 "initial": 1199,
@@ -167544,12 +168226,12 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Requires Co-op",
-                "Uncleared",
                 "Has Secondary Objectives",
                 "Overwhelmingly Positive",
                 "Curated",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Requires Co-op",
+                "Uncleared"
             ]
         },
         "gameTags": [
@@ -167593,7 +168275,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 34,
         "playersStarted": 0,
-        "playersTotal": 305,
+        "playersTotal": 306,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -167637,8 +168319,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Shooter",
-                "Rogue-like"
+                "Rogue-like",
+                "First Person Shooter"
             ],
             "info": []
         },
@@ -167739,13 +168421,13 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Reflex/Reaction",
-                "Miscellaneous"
+                "Miscellaneous",
+                "Reflex/Reaction"
             ],
             "info": [
-                "Animal Protagonist",
                 "Has Secondary Objectives",
-                "Mouse Focused"
+                "Mouse Focused",
+                "Animal Protagonist"
             ]
         },
         "gameTags": [
@@ -167792,7 +168474,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 11,
+        "playersTotal": 12,
         "priceData": {
             "USD": {
                 "initial": 99,
@@ -167865,7 +168547,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 0,
-        "playersTotal": 90,
+        "playersTotal": 92,
         "priceData": {
             "USD": {
                 "initial": 1499,
@@ -167967,7 +168649,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-12T05:08:23.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:59:22.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -168018,7 +168700,9 @@ var data =
                 "Deck-Builder",
                 "Turn-Based"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "gameTags": [
             "Roguelike Deckbuilder",
@@ -168068,13 +168752,13 @@ var data =
         "tier": 1,
         "points": 15,
         "secondaryPoints": 0,
-        "medianPlaytime": 240,
+        "medianPlaytime": 366,
         "createdAt": "2026-10-28T21:00:20.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T20:09:54.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 3,
+        "playersCompleted": 5,
         "playersStarted": 0,
-        "playersTotal": 79,
+        "playersTotal": 83,
         "priceData": {
             "USD": {
                 "initial": 499,
@@ -168220,13 +168904,13 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Arcade Puzzler",
                 "Score Attack",
-                "Tower Defense"
+                "Tower Defense",
+                "Arcade Puzzler"
             ],
             "info": [
-                "Animal Protagonist",
-                "Mouse Focused"
+                "Mouse Focused",
+                "Animal Protagonist"
             ]
         },
         "gameTags": [
@@ -168451,7 +169135,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 1,
-        "playersTotal": 46,
+        "playersTotal": 47,
         "priceData": {
             "USD": {
                 "initial": 999,
@@ -168531,7 +169215,7 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
-        "playersStarted": 5,
+        "playersStarted": 6,
         "playersTotal": 46,
         "priceData": {
             "USD": {
@@ -168883,7 +169567,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 18,
+        "playersTotal": 19,
         "priceData": {
             "USD": {
                 "initial": 990,
@@ -169061,7 +169745,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 24,
         "playersStarted": 0,
-        "playersTotal": 194,
+        "playersTotal": 195,
         "priceData": {
             "USD": {
                 "initial": 899,
@@ -169154,7 +169838,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 26,
         "playersStarted": 0,
-        "playersTotal": 207,
+        "playersTotal": 208,
         "priceData": {
             "USD": {
                 "initial": 1299,
@@ -169602,18 +170286,18 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2022-11-30T16:47:27.000Z",
-        "updatedAt": "2026-12-22T03:46:38.000Z",
+        "updatedAt": "2026-12-30T01:31:27.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
-        "playersTotal": 338,
+        "playersTotal": 341,
         "milestones": {
             "primary": 0,
             "primaryText": "",
             "secondary": 0,
             "secondaryText": "",
             "community": 134,
-            "communityText": "Intro Quest\nBe a member of the Steam group and have your Steam and RetroAchievement profiles linked to CE.\n\n\"I'll add it to the backlog.\"\nOwn 365 or more site-listed games.\n\nAdventurer\nEarn 250 points across at least 10 games in the Action-Adventure genre.\n\nAiming Low, Shooting High\nEarn 250 points across at least 10 games in the Vertical Shoot 'Em Up genre.\n\nAppraised for Days\nObtain \"P\" Rank.\n\nArena Champion\nEarn 250 points across at least 10 games in the Arena Shooter genre.\n\nAvatar of Ambition\nObtain any objective in 25 separate T5 games or 50 separate T4 or higher games.\n\nBehind the Scenes (Retiring -> Award)\nGive feedback in an official poll or feedback form.\n\nBrawler\nEarn 250 points across at least 10 games in the Beat 'Em Up genre.\n\nChase the Rainbow\nObtain a role of every color (see verification requirements for specific required colors).\n\nDarkest Soul\nEarn 250 points across at least 10 games in the Souls-like genre.\n\nDeep Thinker\nEarn 250 points across at least 10 games in the Puzzle genre.\n\nEnvironmentally Aware\nEarn 250 points across at least 10 games in the Puzzle Platformer genre.\n\nFearless\nEarn 250 points across at least 10 games in the Horror genre.\n\nFinal Boss\nEarn 250 points across at least 10 games in the Boss Rush genre.\n\nHack Slinging Slasher\nEarn 250 points across at least 10 games in the Hack & Slash genre.\n\nHappy Anniversary\nBe a continuous member of the Discord server for over a year.\n\nHeart of the Cards\nEarn 250 points across at least 10 games in the Deck-Builder genre.\n\nInsert Tired Old Meme Here\nSend over 9000 total messages in the Discord server.\n\nJuggle Act\nEarn 250 points across at least 10 games in the Multitasking genre.\n\nJumpman\nEarn 250 points across at least 10 games in the 2D Platformer genre.\n\nKusogod\nEarn 250 points across at least 10 games in the Awkward Movement genre.\n\nMetroidvaniac\nEarn 250 points across at least 10 games in the Metroidvania genre.\n\nMini-Gamer\nEarn 250 points across at least 10 games in the Mini-Games genre.\n\nMountain Climber\nEarn 250 points across at least 10 games in the Foddian genre.\n\nOlympian\nEarn 250 points across at least 10 games in the Sports genre.\n\nOverwhelmingly Dedicated\nObtain 3,000 or more points in a single category.\n\nPerpetual Motion Machine\nEarn 250 points across at least 10 games in the Autorunner genre.\n\nPersistent Reincarnator\nEarn 250 points across at least 10 games in the Rogue-like genre.\n\nPolyglot\nEarn 250 points across at least 10 games in the Miscellaneous genre.\n\nProven Yourself\nObtain 15 separate objectives whose requirements are to \"Prove yourself\".\n\nQuick Thinker\nEarn 250 points across at least 10 games in the Arcade Puzzler genre.\n\nRun 'n Gunner\nEarn 250 points across at least 10 games in the Run & Gun genre.\n\nScore Attacker\nEarn 250 points across at least 10 games in the Score Attack genre.\n\nSharpshooter\nEarn 250 points across at least 10 games in the First Person Shooter genre.\n\nSideways Shooter\nEarn 250 points across at least 10 games in the Horizontal Shoot 'Em Up genre.\n\nSpatial Navigator\nEarn 250 points across at least 10 games in the 3D Platformer genre.\n\nSticking Around\nEarn 250 points across at least 10 games in the Twin Stick genre.\n\nStomper\nEarn 250 points across at least 10 games in the Action-Platformer genre.\n\nSupporter (Retiring -> Award)\nHave one of the Patreon Supporter roles or the Nitro Booster role.\n\nSwinger\nEarn 250 points across at least 10 games in the Grappler genre.\n\nSymphony Master\nEarn 250 points across at least 10 games in the Rhythm genre.\n\nTable Turner\nEarn 250 points across at least 10 games in the Turn-Based genre.\n\nTop Gear\nEarn 250 points across at least 10 games in the Racing genre.\n\nTraceur\nEarn 250 points across at least 10 games in the First Person Movement genre.\n\nTrivia Master\nObtain 1000 or more points from the CE Objective Quiz bot.\n\nUltra Instinct\nEarn 250 points across at least 10 games in the Reflex/Reaction genre.\n\nVeteran\nBe a member of the discord for over 3 years.\n\nWell Rounded\nEarn 250 points across at least 10 games in the Marble genre.\n\nAs God Intended (Retiring -> Award)\nObtain 5 or more community objectives with \"Made of\" in their title.\n\nChallenge Lexicographer\nComplete all primary objectives in a site-listed Tier 4 (or higher) game that you recommended for addition.\n\nChallenge Sequence\nComplete all primary objectives in a game worth 5 points, do the same for each increment of 5 up to and including 100.\n\nFlash of Nostalgia\nComplete all primary objectives in 10 different site listed games that were originally a flash game, or derived from one.\n\nFollow the Masses\nComplete all primary objectives in 10 different games on CE that have been completed by 100 or more people.\n\nFor the Love of the Game\nComplete all primary and secondary objectives in a T3 or lower game with a median completion time of greater than 100 hours.\n\nFree Advertising\nComplete at least one primary objective in a game from each background video loop on the front page of CE.\n\nGame Journalist\nComplete all primary objectives in 15 different site-listed games that you recommended for addition.\n\nGirl Boss\nComplete all primary objectives in 15 different site listed games where the main character is a human or anthropomorphic female.\n\nImmersive Difficulty\nComplete all primary objectives in 5 separate site listed games that can only be completed in VR.\n\nLiving in the Past (Retiring)\nComplete all primary objectives in 15 separate site listed Retro games or Steam games that were originally released before Steam (2003). Remasters count.\n\nNumber One Fan\nObtain a \"Franchise Community Objective\" by completing all primary objectives for a single franchise.\n\nObjectively Cracked\nComplete 100 or more objectives worth 10 or more points.\n\nPoint-and-Click Proficiency\nComplete all primary objectives in 10 different site listed games with the \"Mouse Focused\" informational tag.\n\nPushing the Limit\nObtain 400 points or more from a single game. \n\nPuzzle Grandmaster\nComplete 10 separate objectives from the \"Puzzle Games\" list.\n\nReading Rainbow\nComplete all primary objectives for games whose name start with each letter of the English alphabet (A-Z).\n\nSO Cool\nEarn enough Secondary Objectives to overflow to a second line on your profile (15 total).\n\nSuper Super Super Super Super Super Super Super Super Super Super Super Super Super Super Star\nObtain all primary objectives in 15 separate site listed games with \"super\" in their name.\n\nSweet 16\nUsing any combination of filters, complete at least 1 PO in each of the 16 games shown on the games list. See requirements for specific details.\n\nTag Team\nObtain 5 Primary Objectives on the site, across at least 3 games, in which completion requires or strongly implies the assistance of another player.\n\nThat Belongs In A Museum!\nBe placed on the Hall of Fame.\n\nThe 1%\nComplete all primary objectives for a game that has a CE completion rate of less than or equal to 1.0%.\n\nThis Pain is Free\nComplete all primary objectives in 10 separate site listed games that cost no money on Steam.\n\nWhy Not Both?\nObtain at least 1 Primary Objective from 5 games of DIFFERENT category combinations.\n\nWord From the Wise\nComplete all primary objectives in one game featured on the steam curator for each of the 6 categories on CE.\n\nZookeeper\nComplete all primary objectives in 15 different site listed games where the main character is a non-human animal.\n\nAny Time, Any Season\nClaim a bounty from 4 separate seasons.\n\nBeat a Dead Horse\nClaim a Bounty that has already been claimed by someone else during the window in which it's retiring. \n\nBig Game Hunter\nClaim a bounty worth 10 or more points (before multipliers).\n\nGold Rush (Retiring)\nClaim a bounty that has been claimed by at least four other people. \n\nKilling Blow\nClaim a bounty for having cleared an UNCLEARED objective. \n\nLoyal Customer\nPurchase one item from each category in the mercantile. \n\nOld Western\nClaim an official \"Retro\" bounty.\n\nOne Man Army\nClaim 5 separate \"potentials\" bounties from the same category in a single season.\n\nOpportunity Calls\nClaim a bounty worth MORE than 30 points (with AT LEAST ONE multiplier).\n\nQuickdraw Specialist\nClaim a \"potentials\" bounty within a week after its value increased.\n\nScourge of the Wild\nObtain all other Bounty related site achievements.\n\nSeasoned Hunter\nEarn any amount of bounty points for two seasons in a row.\n\nSide Quest\nClaim a bounty posted by another member or a Low Clear bounty that has been boosted by another member.\n\nSix Shooter\nIn a single bounty season, claim a \"potentials\" bounty from all six categories.\n\nStar of Extinction \nIn a single bounty season either; claim 10 bounties of any kind from the same category or 20 bounties of any kind across all categories.\n\nTake the Shot\nClaim a \"Low Clear\" bounty.\n\nVeteran of the Hunt\nObtain 250 or more Bounty Points.\n\nWanted Poster\nPost your own bounty in the Bounty Hub, or spend 10 or more points on a Low Clear multiplier.\n\nHigh Roller\nObtain five different random roll achievements.\n\nMarathonist\nAsk Folkius to attempt this achievement; complete all 12 rolls of the 2023 Roll Event.\n\nThe Buckets of Fortune\nClear one of the game buckets of the July 2023 co-op event, either solo or with your team if you participated in the event.\n\nWhat A Long Strange Trip It's Been\nObtain all other \"Random Roll\" related achievements. \n\nDestiny Alignment\nYou and another player of the same rank ask the CE bot to roll a random game the other person has completed. Both players must go on to complete all primary objectives in each game.\n\nGame Theory (Retiring)\nYou and another player agree to a \"duel\". Once agreed, each player will secretly DM Folkius a category in which a T1 game will be randomly rolled for the other person. The first person to complete their game wins this achievement.\n\nHit the Jackpot\nObtain the special reward from the CE bot when attempting a new Casino solo roll.\n\nSoul Mates\nYou and another person must agree on a tier, then ask the CE bot to roll a random game for that tier. Both players must then go on to complete all primary objectives in that game within a time limit relative to that tier.\n\nTeamwork Makes the Dream Work\nYou and another player ask the CE bot to roll 4 random T3 games. Then between the two of you, have all primary objectives complete within a month.\n\nWinner Takes All (Retiring)\nYou and another player choose a category and tier, then ask the CE bot to roll random game with those conditions. The first person to obtain all primary objectives in that game earns this achievement.\n\nOne Hell of a Day\nAsk the CE bot to roll a random T1 game, and then complete all primary objectives for it within 24 hours.\n\nOne Hell of a Week\nRequires \"One Hell of a Day\": Ask the CE bot to roll a random T1 game for each category, and within a week have all primary objectives for each completed.\n\nOne Hell of a Month\nRequires \"One Hell of a Week\": Ask the CE bot to roll 5 T1 games from EACH of 5 different categories, then complete all primary objectives for 3 of 5 from each category within a month.\n\nTwo Week T2 Streak\nAsk the CE bot to roll a random T2 game, then complete all primary objectives for it within a week. Then repeat this process for a different category.\n\nTwo \"Two Week T2 Streak\" Streak\nRequires \"Two Week T2 Streak\": Ask the CE bot to roll a random T2 game, then complete all primary objectives for it within a week. Then repeat this process 3 more times for different categories.\n\nNever Lucky\nAsk the CE bot to roll a random T3 for you on the site, and then finish all primary objectives for it.\n\nTriple Threat\nRequires \"Never Lucky\": Pick a category, then ask the CE bot to roll 3 random T3 games in that category. Then complete all primary objectives for each within a month.\n\nLet Fate Decide\nAsk the CE bot to roll a random T4 game in a category of your choosing, and then complete all primary objectives for it.\n\nFourward Thinking\nRequires \"Let Fate Decide\": Ask the CE bot to attempt this achievement. See proof submission for full details of rules and requirements.\n\nRussian Roulette\nRequires \"Let Fate Decide\": Pick a T5 from all 6 categories, ask Folkius to roll one of them randomly, then complete all primary objectives in that game. \n\nApex Instinct\nObtain a CR of 1000 or more in First Person games.\n\nImmortal Wanderer\nObtain a CR of 1000 or more in Platformer games.\n\nOmniscient \nObtain a CR of 1000 or more in Strategy games.\n\nSavant of Diversity\nObtain a CR of 1000 or more in Arcade games.\n\nTrue Last Boss\nObtain a CR of 1000 or more in Bullet Hell games.\n\nWeapon of Mass Destruction\nObtain a CR of 1000 or more in Action games.\n\nOver Rated\nObtain a CR of 1500 or more in a single category. (See below for exceptions)\n\nOff the Charts\nObtain an overall CR of 5000 or more.\n\nA Trip Down Memory Lane\nComplete all primary objectives in at least one game from each platform.\n\nAmbitemporal\nComplete all primary objectives in at least one game from each family of consoles and platforms.\n\nJourney Across the Pixelated Multiverse\nComplete all primary objectives in at least one game from each console and platform. \n\nOld School Difficulty\nComplete all primary objectives in a T4 or higher Retro game. \n\nGenerational Challenger\nComplete all Primary Objectives in one game from each of the \"Other\" family of consoles.\n\nHit Every Target\nComplete all Primary Objectives in 10 separate games from the Atari family of consoles.\n\nNow You're Playing With Power\nComplete all Primary Objectives in one game from each of the Nintendo family of consoles.\n\nPlay Has No Limits\nComplete all Primary Objectives in 10 different games from the PlayStation family of consoles.\n\nTo Be This Good Takes AGES\nComplete all Primary Objectives in 10 separate games from the SEGA family of consoles.\n\nVideo Game Player of the Century\nComplete all Primary Objectives in 10 different games from Arcade cabinets.\n\nSteam Roller\nComplete all Primary Objectives in 100 separate games on Steam.\n\nTime Traveller\nComplete all Primary Objectives in 50 different \"Retro\" games.",
+            "communityText": "Intro Quest\nBe a member of the Steam group and have your Steam and RetroAchievement profiles linked to CE.\n\n\"I'll add it to the backlog.\"\nOwn 365 or more site-listed games.\n\nAdventurer\nEarn 250 points across at least 10 games in the Action-Adventure genre.\n\nAiming Low, Shooting High\nEarn 250 points across at least 10 games in the Vertical Shoot 'Em Up genre.\n\nAppraised for Days\nObtain \"P\" Rank.\n\nArena Champion\nEarn 250 points across at least 10 games in the Arena Shooter genre.\n\nAvatar of Ambition\nObtain any objective in 25 separate T5 games or 50 separate T4 or higher games.\n\nBehind the Scenes (Retiring -> Award)\nGive feedback in an official poll or feedback form.\n\nBrawler\nEarn 250 points across at least 10 games in the Beat 'Em Up genre.\n\nChase the Rainbow\nObtain a role of every color (see verification requirements for specific required colors).\n\nDarkest Soul\nEarn 250 points across at least 10 games in the Souls-like genre.\n\nDeep Thinker\nEarn 250 points across at least 10 games in the Puzzle genre.\n\nEnvironmentally Aware\nEarn 250 points across at least 10 games in the Puzzle Platformer genre.\n\nFearless\nEarn 250 points across at least 10 games in the Horror genre.\n\nFinal Boss\nEarn 250 points across at least 10 games in the Boss Rush genre.\n\nHack Slinging Slasher\nEarn 250 points across at least 10 games in the Hack & Slash genre.\n\nHappy Anniversary\nBe a continuous member of the Discord server for over a year.\n\nHeart of the Cards\nEarn 250 points across at least 10 games in the Deck-Builder genre.\n\nInsert Tired Old Meme Here\nSend over 9000 total messages in the Discord server.\n\nJuggle Act\nEarn 250 points across at least 10 games in the Multitasking genre.\n\nJumpman\nEarn 250 points across at least 10 games in the 2D Platformer genre.\n\nKusogod\nEarn 250 points across at least 10 games in the Awkward Movement genre.\n\nMetroidvaniac\nEarn 250 points across at least 10 games in the Metroidvania genre.\n\nMini-Gamer\nEarn 250 points across at least 10 games in the Mini-Games genre.\n\nMountain Climber\nEarn 250 points across at least 10 games in the Foddian genre.\n\nOlympian\nEarn 250 points across at least 10 games in the Sports genre.\n\nOverwhelmingly Dedicated\nObtain 3,000 or more points in a single category.\n\nPerpetual Motion Machine\nEarn 250 points across at least 10 games in the Autorunner genre.\n\nPersistent Reincarnator\nEarn 250 points across at least 10 games in the Rogue-like genre.\n\nPolyglot\nEarn 250 points across at least 10 games in the Miscellaneous genre.\n\nProven Yourself\nObtain 15 separate objectives whose requirements are to \"Prove yourself\".\n\nQuick Thinker\nEarn 250 points across at least 10 games in the Arcade Puzzler genre.\n\nRun 'n Gunner\nEarn 250 points across at least 10 games in the Run & Gun genre.\n\nScore Attacker\nEarn 250 points across at least 10 games in the Score Attack genre.\n\nSharpshooter\nEarn 250 points across at least 10 games in the First Person Shooter genre.\n\nSideways Shooter\nEarn 250 points across at least 10 games in the Horizontal Shoot 'Em Up genre.\n\nSpatial Navigator\nEarn 250 points across at least 10 games in the 3D Platformer genre.\n\nSticking Around\nEarn 250 points across at least 10 games in the Twin Stick genre.\n\nStomper\nEarn 250 points across at least 10 games in the Action-Platformer genre.\n\nSupporter (Retiring -> Award)\nHave one of the Patreon Supporter roles or the Nitro Booster role.\n\nSwinger\nEarn 250 points across at least 10 games in the Grappler genre.\n\nSymphony Master\nEarn 250 points across at least 10 games in the Rhythm genre.\n\nTable Turner\nEarn 250 points across at least 10 games in the Turn-Based genre.\n\nTop Gear\nEarn 250 points across at least 10 games in the Racing genre.\n\nTraceur\nEarn 250 points across at least 10 games in the First Person Movement genre.\n\nTrivia Master\nObtain 1000 or more points from the CE Objective Quiz bot.\n\nUltra Instinct\nEarn 250 points across at least 10 games in the Reflex/Reaction genre.\n\nVeteran\nBe a member of the discord for over 3 years.\n\nWell Rounded\nEarn 250 points across at least 10 games in the Marble genre.\n\nAs God Intended (Retiring -> Award)\nObtain 5 or more community objectives with \"Made of\" in their title.\n\nChallenge Lexicographer\nComplete all primary objectives in a site-listed Tier 4 (or higher) game that you recommended for addition.\n\nChallenge Sequence\nComplete all primary objectives in a game worth 5 points, do the same for each increment of 5 up to and including 100.\n\nFlash of Nostalgia\nComplete all primary objectives in 10 different site listed games that were originally a flash game, or derived from one.\n\nFollow the Masses\nComplete all primary objectives in 10 different games on CE that have been completed by 100 or more people.\n\nFor the Love of the Game\nComplete all primary and secondary objectives in a T3 or lower game with a median completion time of greater than 100 hours.\n\nFree Advertising\nComplete at least one primary objective in a game from each background video loop on the front page of CE.\n\nGame Journalist\nComplete all primary objectives in 15 different site-listed games that you recommended for addition.\n\nGirl Boss\nComplete all primary objectives in 15 different site listed games where the main character is a human or anthropomorphic female.\n\nImmersive Difficulty\nComplete all primary objectives in 5 separate site listed games that can only be completed in VR.\n\nLiving in the Past (Retiring)\nComplete all primary objectives in 15 separate site listed Retro games or Steam games that were originally released before Steam (2003). Remasters count.\n\nNumber One Fan\nObtain a \"Franchise Community Objective\" by completing all primary objectives for a single franchise.\n\nObjectively Cracked\nComplete 100 or more objectives worth 10 or more points.\n\nPoint-and-Click Proficiency\nComplete all primary objectives in 15 different site listed games with the \"Mouse Focused\" informational tag.\n\nPushing the Limit\nObtain 400 points or more from a single game. \n\nPuzzle Grandmaster\nComplete 10 separate objectives from the \"Puzzle Games\" list.\n\nReading Rainbow\nComplete all primary objectives for games whose name start with each letter of the English alphabet (A-Z).\n\nSO Cool\nEarn enough Secondary Objectives to overflow to a second line on your profile (15 total).\n\nSuper Super Super Super Super Super Super Super Super Super Super Super Super Super Super Star\nObtain all primary objectives in 15 separate site listed games with \"super\" in their name.\n\nSweet 16\nUsing any combination of filters, complete at least 1 PO in each of the 16 games shown on the games list. See requirements for specific details.\n\nTag Team\nObtain 5 Primary Objectives on the site, across at least 3 games, in which completion requires or strongly implies the assistance of another player.\n\nThat Belongs In A Museum!\nBe placed on the Hall of Fame.\n\nThe 1%\nComplete all primary objectives for a game that has a CE completion rate of less than or equal to 1.0%.\n\nThis Pain is Free\nComplete all primary objectives in 10 separate site listed games that cost no money on Steam.\n\nWhy Not Both?\nObtain at least 1 Primary Objective from 5 games of DIFFERENT category combinations.\n\nWord From the Wise\nComplete all primary objectives in one game featured on the steam curator for each of the 6 categories on CE.\n\nZookeeper\nComplete all primary objectives in 15 different site listed games where the main character is a non-human animal.\n\nAny Time, Any Season\nClaim a bounty from 4 separate seasons.\n\nBeat a Dead Horse\nClaim a Bounty that has already been claimed by someone else during the window in which it's retiring. \n\nBig Game Hunter\nClaim a bounty worth 10 or more points (before multipliers).\n\nGold Rush (Retiring)\nClaim a bounty that has been claimed by at least four other people. \n\nKilling Blow\nClaim a bounty for having cleared an UNCLEARED objective. \n\nLoyal Customer\nPurchase one item from each category in the mercantile. \n\nOld Western\nClaim an official \"Retro\" bounty.\n\nOne Man Army\nClaim 5 separate \"potentials\" bounties from the same category in a single season.\n\nOpportunity Calls\nClaim a bounty worth MORE than 30 points (with AT LEAST ONE multiplier).\n\nQuickdraw Specialist\nClaim a \"potentials\" bounty within a week after its value increased.\n\nScourge of the Wild\nObtain all other Bounty related site achievements.\n\nSeasoned Hunter\nEarn any amount of bounty points for two seasons in a row.\n\nSide Quest\nClaim a bounty posted by another member or a Low Clear bounty that has been boosted by another member.\n\nSix Shooter\nIn a single bounty season, claim a \"potentials\" bounty from all six categories.\n\nStar of Extinction \nIn a single bounty season either; claim 10 bounties of any kind from the same category or 20 bounties of any kind across all categories.\n\nTake the Shot\nClaim a \"Low Clear\" bounty.\n\nVeteran of the Hunt\nObtain 250 or more Bounty Points.\n\nWanted Poster\nPost your own bounty in the Bounty Hub, or spend 10 or more points on a Low Clear multiplier.\n\nHigh Roller\nObtain five different random roll achievements.\n\nMarathonist\nAsk Folkius to attempt this achievement; complete all 12 rolls of the 2023 Roll Event.\n\nThe Buckets of Fortune\nClear one of the game buckets of the July 2023 co-op event, either solo or with your team if you participated in the event.\n\nWhat A Long Strange Trip It's Been\nObtain all other \"Random Roll\" related achievements. \n\nDestiny Alignment\nYou and another player of the same rank ask the CE bot to roll a random game the other person has completed. Both players must go on to complete all primary objectives in each game.\n\nGame Theory (Retiring)\nYou and another player agree to a \"duel\". Once agreed, each player will secretly DM Folkius a category in which a T1 game will be randomly rolled for the other person. The first person to complete their game wins this achievement.\n\nHit the Jackpot\nObtain the special reward from the CE bot when attempting a new Casino solo roll.\n\nSoul Mates\nYou and another person must agree on a tier, then ask the CE bot to roll a random game for that tier. Both players must then go on to complete all primary objectives in that game within a time limit relative to that tier.\n\nTeamwork Makes the Dream Work\nYou and another player ask the CE bot to roll 4 random T3 games. Then between the two of you, have all primary objectives complete within a month.\n\nWinner Takes All (Retiring)\nYou and another player choose a category and tier, then ask the CE bot to roll random game with those conditions. The first person to obtain all primary objectives in that game earns this achievement.\n\nOne Hell of a Day\nAsk the CE bot to roll a random T1 game, and then complete all primary objectives for it within 24 hours.\n\nOne Hell of a Week\nRequires \"One Hell of a Day\": Ask the CE bot to roll a random T1 game for each category, and within a week have all primary objectives for each completed.\n\nOne Hell of a Month\nRequires \"One Hell of a Week\": Ask the CE bot to roll 5 T1 games from EACH of 5 different categories, then complete all primary objectives for 3 of 5 from each category within a month.\n\nTwo Week T2 Streak\nAsk the CE bot to roll a random T2 game, then complete all primary objectives for it within a week. Then repeat this process for a different category.\n\nTwo \"Two Week T2 Streak\" Streak\nRequires \"Two Week T2 Streak\": Ask the CE bot to roll a random T2 game, then complete all primary objectives for it within a week. Then repeat this process 3 more times for different categories.\n\nNever Lucky\nAsk the CE bot to roll a random T3 for you on the site, and then finish all primary objectives for it.\n\nTriple Threat\nRequires \"Never Lucky\": Pick a category, then ask the CE bot to roll 3 random T3 games in that category. Then complete all primary objectives for each within a month.\n\nLet Fate Decide\nAsk the CE bot to roll a random T4 game in a category of your choosing, and then complete all primary objectives for it.\n\nFourward Thinking\nRequires \"Let Fate Decide\": Ask the CE bot to attempt this achievement. See proof submission for full details of rules and requirements.\n\nRussian Roulette\nRequires \"Let Fate Decide\": Pick a T5 from all 6 categories, ask Folkius to roll one of them randomly, then complete all primary objectives in that game. \n\nApex Instinct\nObtain a CR of 1000 or more in First Person games.\n\nImmortal Wanderer\nObtain a CR of 1000 or more in Platformer games.\n\nOmniscient \nObtain a CR of 1000 or more in Strategy games.\n\nSavant of Diversity\nObtain a CR of 1000 or more in Arcade games.\n\nTrue Last Boss\nObtain a CR of 1000 or more in Bullet Hell games.\n\nWeapon of Mass Destruction\nObtain a CR of 1000 or more in Action games.\n\nOver Rated\nObtain a CR of 1500 or more in a single category. (See below for exceptions)\n\nOff the Charts\nObtain an overall CR of 5000 or more.\n\nA Trip Down Memory Lane\nComplete all primary objectives in at least one game from each platform.\n\nAmbitemporal\nComplete all primary objectives in at least one game from each family of consoles and platforms.\n\nJourney Across the Pixelated Multiverse\nComplete all primary objectives in at least one game from each console and platform. \n\nOld School Difficulty\nComplete all primary objectives in a T4 or higher Retro game. \n\nGenerational Challenger\nComplete all Primary Objectives in one game from each of the \"Other\" family of consoles.\n\nHit Every Target\nComplete all Primary Objectives in 10 separate games from the Atari family of consoles.\n\nNow You're Playing With Power\nComplete all Primary Objectives in one game from each of the Nintendo family of consoles.\n\nPlay Has No Limits\nComplete all Primary Objectives in 10 different games from the PlayStation family of consoles.\n\nTo Be This Good Takes AGES\nComplete all Primary Objectives in 10 separate games from the SEGA family of consoles.\n\nVideo Game Player of the Century\nComplete all Primary Objectives in 10 different games from Arcade cabinets.\n\nSteam Roller\nComplete all Primary Objectives in 100 separate games on Steam.\n\nTime Traveller\nComplete all Primary Objectives in 50 different \"Retro\" games.",
             "achievements": 0
         },
         "CETags": {
@@ -169649,7 +170333,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 0,
-        "playersTotal": 293,
+        "playersTotal": 296,
         "milestones": {
             "primary": 0,
             "primaryText": "",
@@ -169708,7 +170392,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 21,
+        "playersTotal": 22,
         "milestones": {
             "primary": 1,
             "primaryText": "clown town 1443 [10\u2605]\nClear all 104 levels.",
@@ -169720,9 +170404,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Awkward Movement",
                 "Sports",
-                "2D Platformer",
-                "Awkward Movement"
+                "2D Platformer"
             ],
             "info": [
                 "Free"
@@ -169768,7 +170452,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 641,
         "createdAt": "2024-01-08T15:24:53.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T16:17:47.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -169784,12 +170468,12 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Mini-Games",
                 "Miscellaneous",
                 "Score Attack",
                 "Arcade Puzzler",
                 "Horror",
-                "Autorunner",
-                "Mini-Games"
+                "Autorunner"
             ],
             "info": [
                 "Free"
@@ -169839,7 +170523,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 14,
+        "playersTotal": 15,
         "milestones": {
             "primary": 1,
             "primaryText": "the cube can jump btw [5\u2605]\nBeat the game. / Complete Level 50 in one attempt.",
@@ -169900,9 +170584,9 @@ var data =
         "createdAt": "2022-08-26T18:49:31.000Z",
         "updatedAt": "2026-12-23T03:40:55.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 38,
+        "playersCompleted": 39,
         "playersStarted": 0,
-        "playersTotal": 197,
+        "playersTotal": 199,
         "milestones": {
             "primary": 1,
             "primaryText": "Extraterrestrial Exterminator [10\u2605]\nFinish the game in under 10 minutes. / Place first in \"The Bonewald\" leaderboard.",
@@ -169965,7 +170649,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 13,
-        "playersTotal": 226,
+        "playersTotal": 227,
         "milestones": {
             "primary": 2,
             "primaryText": "All Day Ultimate [55\u2605]\nSurpass the Diamond score in all base game levels on Ultimate.\n\nUltimate Memories [10\u2605]\nSurpass the Diamond score in all \"Memories\" expansion levels on Ultimate.",
@@ -169977,8 +170661,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Shooter",
-                "Score Attack"
+                "Score Attack",
+                "First Person Shooter"
             ],
             "info": [
                 "Free",
@@ -170022,7 +170706,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 8719,
         "createdAt": "2023-02-01T12:59:00.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T23:27:29.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 6,
@@ -170041,8 +170725,9 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
-                "Free"
+                "Mobile Supported",
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -170084,8 +170769,7 @@ var data =
             "thai": "IAS",
             "turkish": "IAS",
             "vietnamese": "IAS"
-        },
-        "information": "Point value will be re-evaluated with a second clear."
+        }
     },
     {
         "gameType": 1,
@@ -170101,7 +170785,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 3679,
         "createdAt": "2023-09-07T08:59:09.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T23:28:53.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 4,
@@ -170122,9 +170806,10 @@ var data =
                 "Turn-Based"
             ],
             "info": [
-                "Free",
+                "Mobile Supported",
                 "Has Community Objectives",
-                "Curated"
+                "Curated",
+                "Free"
             ]
         },
         "gameTags": [
@@ -170147,7 +170832,7 @@ var data =
         "languages": {
             "english": "I"
         },
-        "information": "[Curated on Steam](https://store.steampowered.com/app/459680/Auro_A_MonsterBumping_Adventure/?curator_clanid=36185934)\n\nNote: Collision Course may or may not be buffed due to the new 3.11 update."
+        "information": "Available on itch.io: https://keithburgungames.itch.io/auro\n\nLatest version is 3.11."
     },
     {
         "gameType": 1,
@@ -170163,9 +170848,9 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 191,
         "createdAt": "2024-12-22T16:57:10.000Z",
-        "updatedAt": "2026-12-26T02:48:35.000Z",
+        "updatedAt": "2026-12-31T11:00:19.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 225,
+        "playersCompleted": 226,
         "playersStarted": 0,
         "playersTotal": 440,
         "milestones": {
@@ -170179,14 +170864,14 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Multitasking",
                 "Avoid'em'Up",
-                "Resource Management",
-                "Multitasking"
+                "Resource Management"
             ],
             "info": [
-                "Female Protagonist",
                 "Free",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -170229,11 +170914,11 @@ var data =
         "secondaryPoints": 80,
         "medianPlaytime": 1261,
         "createdAt": "2023-01-23T21:28:56.000Z",
-        "updatedAt": "2026-12-23T09:59:48.000Z",
+        "updatedAt": "2026-12-29T08:11:02.000Z",
         "playersOvercompleted": 3,
         "playersCompleted": 42,
         "playersStarted": 0,
-        "playersTotal": 409,
+        "playersTotal": 410,
         "milestones": {
             "primary": 1,
             "primaryText": "Learning is Fun! [30\u2605]\nBeat Story Mode in under 6 minutes. / Get 20 notebooks in Endless Mode. / Beat NULL Mode.",
@@ -170245,8 +170930,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Stealth",
-                "Horror"
+                "Horror",
+                "Stealth"
             ],
             "info": [
                 "Has Community Objectives",
@@ -170299,7 +170984,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 8,
+        "playersTotal": 9,
         "milestones": {
             "primary": 1,
             "primaryText": "Professional Ball Handler [5\u2605]\nComplete all main campaign and DLC levels on Impossible difficulty.",
@@ -170349,7 +171034,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
-        "playersTotal": 99,
+        "playersTotal": 100,
         "milestones": {
             "primary": 1,
             "primaryText": "Homecoming [5\u2605]\nFinish all levels.",
@@ -170395,11 +171080,11 @@ var data =
         "secondaryPoints": 15,
         "medianPlaytime": 179,
         "createdAt": "2022-12-28T23:42:41.000Z",
-        "updatedAt": "2026-12-27T16:08:40.000Z",
+        "updatedAt": "2026-12-29T11:26:56.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 31,
         "playersStarted": 0,
-        "playersTotal": 165,
+        "playersTotal": 166,
         "milestones": {
             "primary": 1,
             "primaryText": "Rug Pull [5\u2605]\nBeat all bosses on Struggle difficulty.",
@@ -170415,9 +171100,9 @@ var data =
                 "Boss Rush"
             ],
             "info": [
-                "Has Community Objectives",
                 "Has Secondary Objectives",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -170462,7 +171147,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 2,
-        "playersTotal": 24,
+        "playersTotal": 26,
         "milestones": {
             "primary": 3,
             "primaryText": "Otherworld Enjoyer [20\u2605]\nObtain master medal on Otherworld.\n\nUnderworld Enthusiast [25\u2605]\nObtain master medal on Brimstone.\n\nOverworld Fan [15\u2605]\nObtain master medals on Metropolis, Palace and Paradise.",
@@ -170705,7 +171390,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 57,
-        "playersTotal": 757,
+        "playersTotal": 759,
         "milestones": {
             "primary": 2,
             "primaryText": "Pillager [5\u2605]\nComplete all 4 Atomgrad Raids on Veteran difficulty and obtain all 3 Classified Rewards.\n\nGhost [5\u2605]\nFinish all campaign missions on Veteran or Realism difficulty.",
@@ -170780,7 +171465,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 18,
         "playersStarted": 0,
-        "playersTotal": 155,
+        "playersTotal": 156,
         "milestones": {
             "primary": 1,
             "primaryText": "Cheesed [20\u2605]\nDefeat each boss on Hard Mode without getting hit.",
@@ -170840,7 +171525,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 14,
-        "playersTotal": 162,
+        "playersTotal": 163,
         "milestones": {
             "primary": 3,
             "primaryText": "Cloudberry King [100\u2605]\nBeat the normal version of level 320.\n\nApex Masochism [275\u2605]\nBeat the normal version of level 319.\n\nBerry Cloudy with No Chance of Victory [25\u2605]\nReach level 319.",
@@ -170855,9 +171540,9 @@ var data =
                 "2D Platformer"
             ],
             "info": [
+                "Delisted",
                 "Loop Featured",
-                "Has Secondary Objectives",
-                "Delisted"
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -171014,11 +171699,11 @@ var data =
         "secondaryPoints": 25,
         "medianPlaytime": 8262,
         "createdAt": "2020-03-14T13:25:13.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T23:01:51.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 5,
-        "playersTotal": 240,
+        "playersTotal": 241,
         "milestones": {
             "primary": 4,
             "primaryText": "Unlimited Clear [130\u2605]\nClear UNLIMITED mode on ARCADE difficulty (no stage restarts or continues).\n\nBoost Clear [40\u2605]\nClear BOOST mode on ARCADE difficulty (no stage restarts or continues).\n\nOriginal Clear [40\u2605]\nClear ORIGINAL mode on ARCADE difficulty (no stage restarts or continues).\n\nTime Attack Master [20\u2605]\nReach the highest ranking in TIME ATTACK mode on ARCADE difficulty.",
@@ -171063,7 +171748,7 @@ var data =
             "schinese": "I",
             "tchinese": "I"
         },
-        "information": "# GAME DISCONTINUED\n\nObjectives are not awarded automatically anymore. Play World EXplosion instead.\n\nIf you earned objectives on this game and do it again in World EXplosion, they will be removed from here. If you really need to play this version, contact Folkius to award objectives manually.\n\nIf you get stutters, restart your device."
+        "information": "# THIS GAME IS DEPRECATED.\n\nObjectives are not updated anymore.\nObjectives are not awarded automatically anymore.\nThe game will be removed in the near future.\n\nHowever you'll still be able to play this. It will just count towards progress on World EXplosion, request a manual addition if required.\nAll current progress on objectives will be migrated.\n\nIf you get stutters, restart your device."
     },
     {
         "gameType": 1,
@@ -171261,8 +171946,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Grappler",
-                "2D Platformer"
+                "2D Platformer",
+                "Grappler"
             ],
             "info": [
                 "Free"
@@ -171311,7 +171996,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 888,
         "createdAt": "2023-04-08T08:40:52.000Z",
-        "updatedAt": "2026-12-23T03:40:55.000Z",
+        "updatedAt": "2026-12-29T11:26:56.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
@@ -171373,7 +172058,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
-        "playersTotal": 16,
+        "playersTotal": 19,
         "milestones": {
             "primary": 1,
             "primaryText": "Mathemaniac [15\u2605]\nProve yourself.",
@@ -171440,7 +172125,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 196,
         "playersStarted": 0,
-        "playersTotal": 821,
+        "playersTotal": 823,
         "milestones": {
             "primary": 1,
             "primaryText": "Sword in the Hole [10\u2605]\nComplete the game in under 3 minutes and 30 seconds.",
@@ -171452,12 +172137,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "2D Platformer"
+                "2D Platformer",
+                "Awkward Movement"
             ],
             "info": [
-                "Has Community Objectives",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -171553,7 +172238,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 255,
         "createdAt": "2023-01-09T22:11:56.000Z",
-        "updatedAt": "2026-12-27T20:44:22.000Z",
+        "updatedAt": "2026-12-31T17:58:55.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 37,
         "playersStarted": 0,
@@ -171674,11 +172359,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-07-27T16:08:52.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T23:49:29.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
-        "playersTotal": 38,
+        "playersTotal": 41,
         "milestones": {
             "primary": 17,
             "primaryText": "The Last Crusade (UNCLEARED) [0\u2605]\nClear the \"Grand\" campaign on Hard with all gold stars.\n\nThe Shadow of the East (UNCLEARED) [0\u2605]\nClear the \"Rising Sun\" campaign on Hard with all gold stars.\n\nFruit by the Loot [20\u2605]\nClear the \"Plunder\" campaign on Hard with all gold stars.\n\nGaining Favors [50\u2605]\nClear the \"Allies\" campaign on Hard with all gold stars.\n\nHorses Everywhere [30\u2605]\nClear the \"Menagerie\" campaign on Hard with all gold stars.\n\nThe Dawn of Inventions (UNCLEARED) [0\u2605]\nClear the \"Renaissance\" campaign on Hard with all gold stars.\n\nDarkness Falls (UNCLEARED) [0\u2605]\nClear the \"Nocturne\" campaign on Hard with all gold stars.\n\nVictorious Emperor [50\u2605]\nClear the \"Empires\" campaign on Hard with all gold stars.\n\nAgainst the Odds (UNCLEARED) [0\u2605]\nClear the \"Adventures\" campaign on Hard with all gold stars.\n\nJobs for Everyone (UNCLEARED) [0\u2605]\nClear the \"Guilds\" campaign on Hard with all gold stars.\n\nRuins and Hardships (UNCLEARED) [0\u2605]\nClear the \"Dark Ages\" campaign on Hard with all gold stars.\n\nNew Borders (UNCLEARED) [0\u2605]\nClear the \"Hinterlands\" campaign on Hard with all gold stars.\n\nHarvest Season [30\u2605]\nClear the \"Cornucopia\" campaign on Hard with all gold stars.\n\nFor Great Wealth (UNVALUED) [0\u2605]\nClear the \"Prosperity\" campaign on Hard with all gold stars.\n\nPotioncraft (UNCLEARED) [0\u2605]\nClear the \"Alchemy\" campaign on Hard with all gold stars.\n\nDistant Shores (UNCLEARED) [0\u2605]\nClear the \"Seaside\" campaign on Hard with all gold stars.\n\nCourt Schemes (UNCLEARED) [0\u2605]\nClear the \"Intrigue\" campaign on Hard with all gold stars.",
@@ -171693,8 +172378,9 @@ var data =
                 "Deck-Builder"
             ],
             "info": [
-                "Uncleared",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Mobile Supported",
+                "Uncleared"
             ]
         },
         "gameTags": [
@@ -171813,9 +172499,9 @@ var data =
                 "Awkward Movement"
             ],
             "info": [
-                "Delisted",
                 "Curated",
-                "Free"
+                "Free",
+                "Delisted"
             ]
         },
         "gameTags": [
@@ -171940,8 +172626,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Reflex/Reaction",
-                "Mini-Games"
+                "Mini-Games",
+                "Reflex/Reaction"
             ],
             "info": [
                 "Free"
@@ -172105,10 +172791,10 @@ var data =
                 "Avoid'em'Up"
             ],
             "info": [
-                "Female Protagonist",
-                "Free",
                 "Has Community Objectives",
-                "Mouse Focused"
+                "Mouse Focused",
+                "Female Protagonist",
+                "Free"
             ]
         },
         "gameTags": [
@@ -172160,8 +172846,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "3D Platformer",
-                "Foddian"
+                "Foddian",
+                "3D Platformer"
             ],
             "info": [
                 "Free"
@@ -172212,7 +172898,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
-        "playersTotal": 158,
+        "playersTotal": 159,
         "milestones": {
             "primary": 1,
             "primaryText": "Speedlunking Out of It [25\u2605]\nEscape the Expert Map Cave in under 30 minutes.",
@@ -172265,8 +172951,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 7,
-        "playersStarted": 8,
-        "playersTotal": 167,
+        "playersStarted": 9,
+        "playersTotal": 169,
         "milestones": {
             "primary": 3,
             "primaryText": "eXceeded [70\u2605]\nGet a 1CC on EXCEED difficulty, including the extra stage.\n\nThe Undead Lord [10\u2605]\nGet a 1CC on Normal difficulty or higher, including the extra stage.\n\nSurviving the Tournament [5\u2605]\nGet a 1CC on Normal difficulty or higher.",
@@ -172281,9 +172967,9 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
+                "Has Community Objectives",
                 "Delisted",
-                "Female Protagonist",
-                "Has Community Objectives"
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -172375,7 +173061,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 189,
         "createdAt": "2022-03-02T03:53:16.000Z",
-        "updatedAt": "2026-12-27T16:08:40.000Z",
+        "updatedAt": "2026-12-31T17:58:53.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 136,
         "playersStarted": 0,
@@ -172529,7 +173215,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 11,
-        "playersTotal": 165,
+        "playersTotal": 166,
         "milestones": {
             "primary": 2,
             "primaryText": "Space-Time Anomaly [15\u2605]\nComplete the Zeta Pack.\n\nGravitron [15\u2605]\nComplete all other official level packs.",
@@ -172544,8 +173230,8 @@ var data =
                 "Awkward Movement"
             ],
             "info": [
-                "Has Community Objectives",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -172769,7 +173455,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 32,
         "playersStarted": 0,
-        "playersTotal": 93,
+        "playersTotal": 94,
         "milestones": {
             "primary": 1,
             "primaryText": "Bless You [20\u2605]\nAchieve 100% in-game completion.",
@@ -172838,7 +173524,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1540,
         "createdAt": "2022-06-27T02:28:05.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T16:17:46.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 10,
@@ -172854,8 +173540,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Vertical Shoot'em'Up",
-                "Resource Management"
+                "Resource Management",
+                "Vertical Shoot'em'Up"
             ],
             "info": [
                 "Delisted"
@@ -172911,14 +173597,14 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Avoidance"
+                "Avoidance",
+                "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
-                "Has Secondary Objectives",
                 "Free",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Has Community Objectives",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -173041,8 +173727,8 @@ var data =
                 "Score Attack"
             ],
             "info": [
-                "Has Community Objectives",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -173085,7 +173771,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 9,
-        "playersTotal": 338,
+        "playersTotal": 339,
         "milestones": {
             "primary": 2,
             "primaryText": "None Winged Angel [30\u2605]\nBeat the game on Hell mode with ???.\n\nTempest of the Seasons [5\u2605]\nBeat the game on Hell mode. (Continues allowed)",
@@ -173153,9 +173839,9 @@ var data =
         "createdAt": "2025-06-09T23:27:55.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 5,
+        "playersCompleted": 6,
         "playersStarted": 0,
-        "playersTotal": 146,
+        "playersTotal": 147,
         "milestones": {
             "primary": 1,
             "primaryText": "The Boogeyman [5\u2605]\nEarn the Baba Yaga name in all levels.",
@@ -173167,10 +173853,10 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Turn-Based",
                 "Rogue-like",
                 "Resource Management",
-                "Real-Time Strategy",
-                "Turn-Based"
+                "Real-Time Strategy"
             ],
             "info": [
                 "Delisted"
@@ -173392,7 +174078,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 22,
-        "playersTotal": 249,
+        "playersTotal": 250,
         "milestones": {
             "primary": 2,
             "primaryText": "No Touching Allowed [10\u2605]\nComplete a damageless run on every stage on one file without using the Berserk outfit.\n\nMonster Girl Quest [10\u2605]\nProve yourself.",
@@ -173404,13 +174090,13 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "Beat'em'Up"
+                "Beat'em'Up",
+                "Action-Platformer"
             ],
             "info": [
-                "Overwhelmingly Positive",
                 "Free",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Overwhelmingly Positive"
             ]
         },
         "gameTags": [
@@ -173469,10 +174155,10 @@ var data =
                 "First Person Movement"
             ],
             "info": [
-                "Free",
-                "Curated",
                 "Loop Featured",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Free",
+                "Curated"
             ]
         },
         "gameTags": [
@@ -173566,7 +174252,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 1,
-        "playersTotal": 152,
+        "playersTotal": 153,
         "milestones": {
             "primary": 2,
             "primaryText": "Suffer [10\u2605]\nBeat the game in Impossible mode.\n\nGrowth [5\u2605]\nProve yourself.",
@@ -173578,8 +174264,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Grappler",
-                "2D Platformer"
+                "2D Platformer",
+                "Grappler"
             ],
             "info": [
                 "Free"
@@ -173689,13 +174375,13 @@ var data =
         "tier": 1,
         "points": 15,
         "secondaryPoints": 0,
-        "medianPlaytime": 344,
+        "medianPlaytime": 357,
         "createdAt": "2020-05-25T21:21:33.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T19:25:06.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 129,
+        "playersCompleted": 130,
         "playersStarted": 0,
-        "playersTotal": 677,
+        "playersTotal": 678,
         "milestones": {
             "primary": 1,
             "primaryText": "Micro Nightmare [15\u2605]\nClear all levels, including \"Chipset v2\".",
@@ -173710,9 +174396,9 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
                 "Overwhelmingly Positive",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -173770,9 +174456,9 @@ var data =
                 "Boss Rush"
             ],
             "info": [
-                "Has Secondary Objectives",
                 "Has Community Objectives",
-                "Mouse Focused"
+                "Mouse Focused",
+                "Has Secondary Objectives"
             ]
         },
         "gameTags": [
@@ -173809,7 +174495,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 101,
+        "playersTotal": 102,
         "milestones": {
             "primary": 1,
             "primaryText": "Master of the Cave [50\u2605]\nComplete all Challenges.",
@@ -173874,7 +174560,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 11,
         "playersStarted": 26,
-        "playersTotal": 1038,
+        "playersTotal": 1043,
         "milestones": {
             "primary": 2,
             "primaryText": "What the Actual Muck? [10\u2605]\nSeparately, beat the game with all players using only a rock as their weapon and tool, and without picking up any power-ups (any difficulty). / Beat the game alone without taking damage on at least Normal difficulty. \n\nSwift Escape [5\u2605]\nBeat the game in less than 10 days on Gamer difficulty. / Beat the game in less than 8 days (any difficulty). ",
@@ -173890,8 +174576,8 @@ var data =
                 "Action-Adventure"
             ],
             "info": [
-                "Has Community Objectives",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -173990,11 +174676,11 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 201,
+        "medianPlaytime": 198,
         "createdAt": "2024-07-12T16:38:56.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T17:44:50.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 47,
+        "playersCompleted": 48,
         "playersStarted": 0,
         "playersTotal": 298,
         "milestones": {
@@ -174063,7 +174749,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 95,
         "playersStarted": 0,
-        "playersTotal": 334,
+        "playersTotal": 337,
         "milestones": {
             "primary": 1,
             "primaryText": "Rootin' Tootin' Rockets [5\u2605]\nGet all the Neon Medals.",
@@ -174126,7 +174812,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 19,
         "playersStarted": 0,
-        "playersTotal": 514,
+        "playersTotal": 515,
         "milestones": {
             "primary": 1,
             "primaryText": "Dreamweaver [5\u2605]\nClear all stages with A rank.",
@@ -174193,7 +174879,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
-        "playersTotal": 17,
+        "playersTotal": 18,
         "milestones": {
             "primary": 3,
             "primaryText": "Niva Give Up (UNCLEARED) [0\u2605]\nBeat the game with 0 deaths.\n\nMoonwalker [10\u2605]\nBeat the game in under 500 deaths. / Beat the game in under 2 hours.\n\nData Collection [20\u2605]\nBeat the game. / Obtain all collectibles.",
@@ -174269,8 +174955,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Shooter",
-                "First Person Movement"
+                "First Person Movement",
+                "First Person Shooter"
             ],
             "info": [
                 "Free"
@@ -174390,7 +175076,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 40,
         "playersStarted": 0,
-        "playersTotal": 244,
+        "playersTotal": 245,
         "milestones": {
             "primary": 1,
             "primaryText": "Glass Cannon Vigilante [15\u2605]\nBadge every challenge. / Complete all Episodes without dying. / Complete the game in under 60 minutes. / Complete the game with less than 100 deaths.",
@@ -174402,8 +175088,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Action-Platformer"
+                "Action-Platformer",
+                "2D Platformer"
             ],
             "info": [
                 "Has Community Objectives",
@@ -174490,7 +175176,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 99,
         "playersStarted": 0,
-        "playersTotal": 435,
+        "playersTotal": 437,
         "milestones": {
             "primary": 1,
             "primaryText": "Peggle Novice [5\u2605]\nClear all of the pegs in every level. / Complete all challenges.",
@@ -174593,11 +175279,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 2463,
         "createdAt": "2020-01-28T09:33:15.000Z",
-        "updatedAt": "2026-12-26T19:43:52.000Z",
+        "updatedAt": "2026-12-31T17:58:54.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 46,
         "playersStarted": 10,
-        "playersTotal": 389,
+        "playersTotal": 390,
         "milestones": {
             "primary": 3,
             "primaryText": "Phantom Immortality [50\u2605]\nBeat each world without dying.\n\nPhantom Speed [20\u2605]\nObtain an S rank on every normal and secret level.\n\nPhantom Completion [10\u2605]\nBeat the game and the bonus world.",
@@ -174612,8 +175298,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -174659,9 +175345,9 @@ var data =
                 "Twin Stick"
             ],
             "info": [
+                "Free",
                 "Animal Protagonist",
-                "Has Community Objectives",
-                "Free"
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -174714,8 +175400,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Action-Platformer"
+                "Action-Platformer",
+                "2D Platformer"
             ],
             "info": [
                 "Female Protagonist",
@@ -174830,13 +175516,13 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "Autorunner"
+                "Autorunner",
+                "Awkward Movement"
             ],
             "info": [
-                "Free",
                 "Mouse Focused",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Free"
             ]
         },
         "gameTags": [
@@ -175082,11 +175768,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 1281,
         "createdAt": "2021-10-25T22:02:40.000Z",
-        "updatedAt": "2026-12-27T04:48:59.000Z",
+        "updatedAt": "2026-12-28T19:34:53.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 16,
         "playersStarted": 0,
-        "playersTotal": 694,
+        "playersTotal": 695,
         "milestones": {
             "primary": 1,
             "primaryText": "End of Nightmare [80\u2605]\nBeat the game in an unseeded Keter difficulty run in single player without using the console or mods. Quit to menu is banned in the non-Steam version.",
@@ -175101,9 +175787,9 @@ var data =
                 "Horror"
             ],
             "info": [
-                "Has Community Objectives",
                 "Overwhelmingly Positive",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -175160,7 +175846,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 731,
         "createdAt": "2022-08-06T16:08:40.000Z",
-        "updatedAt": "2026-12-23T03:40:55.000Z",
+        "updatedAt": "2026-12-30T16:17:47.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 4,
@@ -175343,7 +176029,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 17,
         "playersStarted": 67,
-        "playersTotal": 564,
+        "playersTotal": 565,
         "milestones": {
             "primary": 2,
             "primaryText": "Birthday Blaster [5\u2605]\nGet all S ranks on the challenge missions.\n\nWhen Generations Collide [5\u2605]\nProve yourself.",
@@ -175355,8 +176041,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "3D Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "3D Platformer"
             ],
             "info": [
                 "Animal Protagonist"
@@ -175404,11 +176090,11 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 154,
+        "medianPlaytime": 157,
         "createdAt": "2020-01-28T09:39:02.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-31T17:58:54.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 69,
+        "playersCompleted": 70,
         "playersStarted": 0,
         "playersTotal": 257,
         "milestones": {
@@ -175453,13 +176139,13 @@ var data =
         "tier": 1,
         "points": 10,
         "secondaryPoints": 0,
-        "medianPlaytime": 1163,
+        "medianPlaytime": 1165,
         "createdAt": "2022-04-03T20:55:33.000Z",
-        "updatedAt": "2026-12-24T07:50:48.000Z",
+        "updatedAt": "2026-12-29T09:53:56.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 124,
+        "playersCompleted": 125,
         "playersStarted": 0,
-        "playersTotal": 713,
+        "playersTotal": 714,
         "milestones": {
             "primary": 1,
             "primaryText": "Army of One [10\u2605]\nComplete the game on FUBAR difficulty.",
@@ -175711,7 +176397,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 10,
+        "playersTotal": 13,
         "milestones": {
             "primary": 1,
             "primaryText": "Straphe [10\u2605]\nObtain a platinum medal on all levels.",
@@ -175723,8 +176409,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Shooter",
-                "First Person Movement"
+                "First Person Movement",
+                "First Person Shooter"
             ],
             "info": [
                 "Free"
@@ -175847,8 +176533,8 @@ var data =
                 "3D Platformer"
             ],
             "info": [
-                "Female Protagonist",
-                "Delisted"
+                "Delisted",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -175908,9 +176594,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
                 "Arena Shooter",
-                "Score Attack"
+                "Score Attack",
+                "Action-Platformer"
             ],
             "info": [
                 "Free"
@@ -175956,13 +176642,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 160,
+        "medianPlaytime": 174,
         "createdAt": "2024-04-10T16:16:13.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-30T03:28:01.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 18,
+        "playersCompleted": 19,
         "playersStarted": 0,
-        "playersTotal": 121,
+        "playersTotal": 123,
         "milestones": {
             "primary": 1,
             "primaryText": "Debugger [5\u2605]\nProve yourself.",
@@ -176186,7 +176872,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 5,
         "playersStarted": 1,
-        "playersTotal": 190,
+        "playersTotal": 191,
         "milestones": {
             "primary": 3,
             "primaryText": "The Light Comes From The North [80\u2605]\nComplete all Brutal trials.\n\nBeyond The Dark Star [25\u2605]\nProve yourself.\n\nRoad to Pohjola [15\u2605]\nClear all Brutal story chapters.",
@@ -176361,7 +177047,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 12,
         "playersStarted": 0,
-        "playersTotal": 144,
+        "playersTotal": 145,
         "milestones": {
             "primary": 1,
             "primaryText": "Precision Plunge [20\u2605]\nComplete all levels.",
@@ -176373,8 +177059,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Movement",
-                "Autorunner"
+                "Autorunner",
+                "First Person Movement"
             ],
             "info": [
                 "Free"
@@ -176471,11 +177157,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 27,
         "createdAt": "2026-09-16T04:32:40.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T16:14:49.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 19,
+        "playersCompleted": 20,
         "playersStarted": 0,
-        "playersTotal": 120,
+        "playersTotal": 122,
         "milestones": {
             "primary": 1,
             "primaryText": "Genesis For the Dead Princess [5\u2605]\nBeat the game on Lunatic difficulty without using continues.",
@@ -176490,8 +177176,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Female Protagonist",
-                "Casino Excluded"
+                "Casino Excluded",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -176527,13 +177213,13 @@ var data =
         "tier": 3,
         "points": 50,
         "secondaryPoints": 10,
-        "medianPlaytime": 714,
+        "medianPlaytime": 642,
         "createdAt": "2026-05-25T06:24:24.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T16:15:00.000Z",
         "playersOvercompleted": 4,
-        "playersCompleted": 33,
-        "playersStarted": 29,
-        "playersTotal": 137,
+        "playersCompleted": 34,
+        "playersStarted": 28,
+        "playersTotal": 139,
         "milestones": {
             "primary": 3,
             "primaryText": "Scarlet Devil Vanquisher [30\u2605]\nBeat the game on Lunatic difficulty without using continues.\n\nAnd Then There Were None [10\u2605]\nBeat the Extra + Extra Phantom stage.\n\nScarlet Mist Disappeared [10\u2605]\nBeat the game on Normal difficulty or higher without using continues.",
@@ -176548,10 +177234,10 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Female Protagonist",
                 "Has Community Objectives",
-                "Overwhelmingly Positive"
+                "Overwhelmingly Positive",
+                "Has Secondary Objectives",
+                "Female Protagonist"
             ]
         },
         "gameTags": [
@@ -176625,8 +177311,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Has Community Objectives",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -176667,7 +177353,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 30,
-        "playersTotal": 668,
+        "playersTotal": 671,
         "milestones": {
             "primary": 11,
             "primaryText": "Trackmania: Race with your Friends (UNCLEARED) [0\u2605]\nObtain the author medal for tracks 18-25 in the \"Platform Discovery\" campaign.\n\nDRVR (UNCLEARED) [0\u2605]\nObtain the gold medal for tracks 18-25 in the \"Platform Discovery\" campaign.\n\nFour Wheel Guy [40\u2605]\nObtain the author medal on tracks 1-17, and finish tracks 18-25 in the \"Platform Discovery\" campaign (Ubisoft Nadeo).\n\nUrbs Digitalis (UNCLEARED) [0\u2605]\nObtain all possible author medals in the \"NEOCUPRA\" and \"Streamers Campaign\" tracks (Cupra, Ubisoft Nadeo).\n\nAphelion (UNCLEARED) [0\u2605]\nObtain all 200 author medals in the seasonal campaigns for 2025 and 2026.\n\nSolstice [130\u2605]\nObtain all 200 author medals in the seasonal campaigns for 2023 and 2024.\n\nEquinox [90\u2605]\nObtain all 250 author medals in the seasonal campaigns for 2020, 2021, and 2022.\n\nHardflip [0\u2605]\nObtain all 25 author medals in the \"Stunt Discovery\" campaign.\n\n N. ormal Trilogy [70\u2605]\nObtain all 65 author medals in the \"Snow Discovery\", \"Rally Discovery\", and \"Desert Discovery\" campaigns (Ubisoft Nadeo).\n\nUbisoft Cinematic Universe [15\u2605]\nObtain all 15 author medals in the \"Hungry Shark\", \"AC: Mirage\", and \"Laserhawk\" campaigns (Ubisoft Club).\n\nTraining V2 [5\u2605]\nObtain the author medal for the first 20 \"Weekly Shorts\".",
@@ -176741,13 +177427,13 @@ var data =
         "tier": 3,
         "points": 40,
         "secondaryPoints": 0,
-        "medianPlaytime": 1816,
+        "medianPlaytime": 1826,
         "createdAt": "2023-02-20T00:40:11.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T16:12:30.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 26,
+        "playersCompleted": 27,
         "playersStarted": 13,
-        "playersTotal": 711,
+        "playersTotal": 712,
         "milestones": {
             "primary": 2,
             "primaryText": "The Definition of Insanity [15\u2605]\nObtain all E track Author Medals.\n\nStadium Stan [25\u2605]\nObtain the Author Medal on all A through D tracks.",
@@ -176762,8 +177448,8 @@ var data =
                 "Racing"
             ],
             "info": [
-                "Free",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Free"
             ]
         },
         "gameTags": [
@@ -176821,7 +177507,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 155,
         "createdAt": "2024-08-05T02:50:19.000Z",
-        "updatedAt": "2026-12-23T09:59:49.000Z",
+        "updatedAt": "2026-12-31T17:44:50.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 21,
         "playersStarted": 0,
@@ -176840,8 +177526,8 @@ var data =
                 "Miscellaneous"
             ],
             "info": [
-                "Mouse Focused",
-                "Free"
+                "Free",
+                "Mouse Focused"
             ]
         },
         "gameTags": [
@@ -176911,7 +177597,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 44,
         "playersStarted": 24,
-        "playersTotal": 949,
+        "playersTotal": 953,
         "milestones": {
             "primary": 3,
             "primaryText": "Try Your Best to Hold Onto Sanity [55\u2605]\nComplete 50/20 mode.\n\nWe Open Real Soon [5\u2605]\nComplete a run scoring at least 9000 points. (Complete 45/20 mode)\n\nJoin the Animatronic Family [10\u2605]\nBeat all challenges.",
@@ -176923,8 +177609,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Multitasking",
-                "Horror"
+                "Horror",
+                "Multitasking"
             ],
             "info": [
                 "Free",
@@ -176976,7 +177662,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 40,
         "playersStarted": 0,
-        "playersTotal": 79,
+        "playersTotal": 80,
         "milestones": {
             "primary": 1,
             "primaryText": "Forest Nymph [15\u2605]\nProve yourself.",
@@ -177194,8 +177880,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rhythm",
-                "VSRG"
+                "VSRG",
+                "Rhythm"
             ],
             "info": [
                 "Has Secondary Objectives",
@@ -177208,13 +177894,13 @@ var data =
             "LGBTQ+",
             "Surreal",
             "Cute",
-            "Score Attack",
             "Female Protagonist",
+            "Score Attack",
             "Anime",
             "Adventure",
             "2D",
-            "Pixel Graphics",
             "Colorful",
+            "Pixel Graphics",
             "Hand-drawn",
             "Story Rich",
             "Choose Your Own Adventure",
@@ -177308,7 +177994,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 3,
-        "playersTotal": 37,
+        "playersTotal": 39,
         "milestones": {
             "primary": 2,
             "primaryText": "Crimson Sweet [5\u2605]\nScore 5000 points in a single game.\n\nCarolina Cross (UNCLEARED) [0\u2605]\nScore 10000 points in a single game.",
@@ -177396,8 +178082,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Puzzle Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Puzzle Platformer"
             ],
             "info": [
                 "Free"
@@ -177505,7 +178191,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 66,
         "playersStarted": 0,
-        "playersTotal": 181,
+        "playersTotal": 182,
         "milestones": {
             "primary": 1,
             "primaryText": "YUBI YUBI [5\u2605]\nDefeat Darkside Korone on Hard Mode.",
@@ -177517,9 +178203,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Twin Stick",
                 "Score Attack",
-                "Arena Shooter"
+                "Arena Shooter",
+                "Twin Stick"
             ],
             "info": [
                 "Free",
@@ -177565,13 +178251,13 @@ var data =
         "tier": 1,
         "points": 15,
         "secondaryPoints": 0,
-        "medianPlaytime": 11225,
+        "medianPlaytime": 10664,
         "createdAt": "2025-02-09T12:20:45.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-28T15:47:36.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 24,
+        "playersCompleted": 25,
         "playersStarted": 0,
-        "playersTotal": 587,
+        "playersTotal": 589,
         "milestones": {
             "primary": 1,
             "primaryText": "His Name is Yakuza [15\u2605]\nComplete the main story on Legend difficulty. / Complete all Climax Battles. / Achieve the goal of the following arcade minigames: Space Harrier, Out Run, Fantasy Zone, Super Hang-On.",
@@ -177651,8 +178337,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -177692,7 +178378,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 30,
         "playersStarted": 183,
-        "playersTotal": 728,
+        "playersTotal": 729,
         "milestones": {
             "primary": 2,
             "primaryText": "You Have to Be the Gamer [10\u2605]\nBeat the Extra Spicy campaign in YOLO Mode.\n\nYou Have to Wear the Sunglasses [5\u2605]\nBeat the game in YOLO Mode.",
@@ -177708,8 +178394,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Free",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Free"
             ]
         },
         "gameTags": [
@@ -177750,11 +178436,11 @@ var data =
         "tier": 2,
         "points": 20,
         "secondaryPoints": 130,
-        "medianPlaytime": 584,
+        "medianPlaytime": 577,
         "createdAt": "2021-12-01T04:39:42.000Z",
-        "updatedAt": "2026-12-27T15:09:37.000Z",
+        "updatedAt": "2026-12-30T12:27:40.000Z",
         "playersOvercompleted": 2,
-        "playersCompleted": 28,
+        "playersCompleted": 29,
         "playersStarted": 0,
         "playersTotal": 233,
         "milestones": {
@@ -177771,9 +178457,9 @@ var data =
                 "Horror"
             ],
             "info": [
+                "Has Secondary Objectives",
                 "Free",
-                "Has Community Objectives",
-                "Has Secondary Objectives"
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -177835,8 +178521,8 @@ var data =
                 "Twin Stick"
             ],
             "info": [
-                "Delisted",
-                "Uncleared"
+                "Uncleared",
+                "Delisted"
             ]
         },
         "gameTags": [
@@ -177868,7 +178554,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 4,
-        "playersTotal": 135,
+        "playersTotal": 136,
         "milestones": {
             "primary": 3,
             "primaryText": "Dignitary of the Night Fall (UNCLEARED) [0\u2605]\nComplete Hard VII with all characters.\n\nLunar Eclipse (UNVALUED) [0\u2605]\nClear difficulty 10 without losing HP.\n\nScion of the Black Forest [10\u2605]\nSeparately; Clear Hard VII and Complete Nightmare with 3 moves.",
@@ -177880,13 +178566,13 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Deck-Builder",
                 "Rogue-like",
-                "Turn-Based",
-                "Deck-Builder"
+                "Turn-Based"
             ],
             "info": [
-                "Free",
-                "Uncleared"
+                "Uncleared",
+                "Free"
             ]
         },
         "gameTags": [
@@ -177930,8 +178616,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
-        "playersStarted": 17,
-        "playersTotal": 171,
+        "playersStarted": 18,
+        "playersTotal": 172,
         "milestones": {
             "primary": 8,
             "primaryText": "The Power of Wheat (UNCLEARED) [0\u2605]\nBeat the game on Ura without dying and bombing, while capturing all spells.\n\nUntapped Reap Aura (UNCLEARED) [0\u2605]\nBeat the game on Ura without using continues and bombs.\n\nFantastic Reap (UNCLEARED) [0\u2605]\nBeat the game on Lunatic or Higher without dying and bombing, while capturing all spells.\n\nRiddle Me This [80\u2605]\nBeat the Lunatic Extra mode without dying and bombing, while capturing all spells.\n\nUndefined Rad Ability [50\u2605]\nBeat the game on Ura without using continues.\n\nOverharvested [40\u2605]\nCapture all Overdrive spellcards.\n\nBountiful Day [20\u2605]\nBeat the game on Lunatic or higher without using continues. / Beat the Lunatic Extra mode.\n\nSilent Night [5\u2605]\n Beat the game on Normal or higher without using continues. / Beat the Extra mode or higher.",
@@ -177946,8 +178632,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Uncleared",
-                "Free"
+                "Free",
+                "Uncleared"
             ]
         },
         "gameTags": [
@@ -178003,8 +178689,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Free",
-                "Uncleared"
+                "Uncleared",
+                "Free"
             ]
         },
         "gameTags": [
@@ -178063,8 +178749,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Free",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Free"
             ]
         },
         "gameTags": [
@@ -178428,12 +179114,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Awkward Movement",
-                "2D Platformer"
+                "2D Platformer",
+                "Awkward Movement"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Has Secondary Objectives"
             ]
         }
     },
@@ -178562,8 +179248,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Action-Platformer"
+                "Action-Platformer",
+                "2D Platformer"
             ],
             "info": [
                 "Uncleared"
@@ -178609,8 +179295,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Action-Platformer"
+                "Action-Platformer",
+                "2D Platformer"
             ],
             "info": []
         },
@@ -178700,8 +179386,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Animal Protagonist"
+                "Animal Protagonist",
+                "Has Secondary Objectives"
             ]
         }
     },
@@ -179143,8 +179829,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Miscellaneous",
-                "Action-Platformer"
+                "Action-Platformer",
+                "Miscellaneous"
             ],
             "info": [
                 "Has Secondary Objectives"
@@ -179797,8 +180483,8 @@ var data =
                 "Action-Platformer"
             ],
             "info": [
-                "Uncleared",
-                "Female Protagonist"
+                "Female Protagonist",
+                "Uncleared"
             ]
         }
     },
@@ -179843,8 +180529,8 @@ var data =
                 "Horizontal Shoot'em'Up"
             ],
             "info": [
-                "Has Community Objectives",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Has Community Objectives"
             ]
         }
     },
@@ -179929,8 +180615,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Boomer Shooter",
-                "First Person Shooter"
+                "First Person Shooter",
+                "Boomer Shooter"
             ],
             "info": []
         }
@@ -180774,8 +181460,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Score Attack",
-                "Miscellaneous"
+                "Miscellaneous",
+                "Score Attack"
             ],
             "info": [
                 "Animal Protagonist"
@@ -181434,8 +182120,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rhythm",
-                "VSRG"
+                "VSRG",
+                "Rhythm"
             ],
             "info": [
                 "Has Community Objectives"
@@ -181526,8 +182212,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "VSRG",
-                "Rhythm"
+                "Rhythm",
+                "VSRG"
             ],
             "info": [
                 "Uncleared"
@@ -181660,8 +182346,8 @@ var data =
                 "Action-Platformer"
             ],
             "info": [
-                "Animal Protagonist",
-                "Uncleared"
+                "Uncleared",
+                "Animal Protagonist"
             ]
         },
         "information": "Game is valued with farming lives in mind."
@@ -181924,8 +182610,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Boss Rush",
-                "Vertical Shoot'em'Up"
+                "Vertical Shoot'em'Up",
+                "Boss Rush"
             ],
             "info": []
         }
@@ -182151,8 +182837,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Boss Rush",
-                "Action-Platformer"
+                "Action-Platformer",
+                "Boss Rush"
             ],
             "info": []
         }
@@ -182171,7 +182857,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-01-19T09:00:45.000Z",
-        "updatedAt": "2026-12-21T23:22:09.000Z",
+        "updatedAt": "2026-12-31T10:16:53.000Z",
         "playersOvercompleted": 1,
         "playersCompleted": 2,
         "playersStarted": 3,
@@ -182199,9 +182885,8 @@ var data =
                 "Puzzle Platformer"
             ],
             "info": [
-                "Uncleared",
-                "Has Secondary Objectives",
-                "Mouse Focused"
+                "Mouse Focused",
+                "Has Secondary Objectives"
             ]
         }
     },
@@ -182221,7 +182906,7 @@ var data =
         "createdAt": "2026-01-15T09:42:59.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 4,
+        "playersCompleted": 5,
         "playersStarted": 0,
         "playersTotal": 23,
         "gameTags": [
@@ -182413,9 +183098,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Autorunner",
                 "Marble",
                 "2D Platformer",
+                "Autorunner",
                 "Mini-Games"
             ],
             "info": [
@@ -182938,7 +183623,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
-        "playersTotal": 1,
+        "playersTotal": 3,
         "gameTags": [],
         "consoleData": {
             "name": "Nintendo 3DS",
@@ -182982,7 +183667,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 6,
+        "playersTotal": 7,
         "gameTags": [],
         "consoleData": {
             "name": "Nintendo 3DS",
@@ -183838,7 +184523,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 13,
         "playersStarted": 0,
-        "playersTotal": 37,
+        "playersTotal": 38,
         "gameTags": [
             "2D Platforming"
         ],
@@ -184033,8 +184718,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "Grappler"
+                "Grappler",
+                "Action-Platformer"
             ],
             "info": []
         }
@@ -184661,7 +185346,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 9,
         "playersStarted": 0,
-        "playersTotal": 44,
+        "playersTotal": 45,
         "gameTags": [
             "Turn-Based RPG"
         ],
@@ -184982,8 +185667,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Beat'em'Up",
-                "Sports"
+                "Sports",
+                "Beat'em'Up"
             ],
             "info": [
                 "Has Community Objectives"
@@ -185335,8 +186020,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Mini-Games",
-                "Rhythm"
+                "Rhythm",
+                "Mini-Games"
             ],
             "info": []
         },
@@ -185466,8 +186151,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Action-Platformer",
-                "Run & Gun"
+                "Run & Gun",
+                "Action-Platformer"
             ],
             "info": []
         }
@@ -185510,9 +186195,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Boss Rush",
                 "Run & Gun",
-                "Action-Platformer",
-                "Boss Rush"
+                "Action-Platformer"
             ],
             "info": []
         }
@@ -185602,8 +186287,8 @@ var data =
                 "Action-Platformer"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Has Secondary Objectives"
             ]
         }
     },
@@ -185908,8 +186593,8 @@ var data =
                 "Action-Adventure"
             ],
             "info": [
-                "Uncleared",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Uncleared"
             ]
         }
     },
@@ -186895,9 +187580,9 @@ var data =
         "createdAt": "2024-07-30T12:59:04.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 32,
-        "playersStarted": 8,
-        "playersTotal": 71,
+        "playersCompleted": 34,
+        "playersStarted": 7,
+        "playersTotal": 72,
         "gameTags": [],
         "consoleData": {
             "name": "NES/Famicom",
@@ -186915,8 +187600,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Arcade Puzzler",
-                "Score Attack"
+                "Score Attack",
+                "Arcade Puzzler"
             ],
             "info": []
         }
@@ -187001,9 +187686,9 @@ var data =
                 "Arcade Puzzler"
             ],
             "info": [
-                "Has Community Objectives",
                 "Uncleared",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Has Community Objectives"
             ]
         },
         "information": "Everything should be done in the PLUS version of the game, indicated by the PLUS text in the bottom right corner of the screen. \n\nPOs have been grouped by mode, with the mode ordering based on the peak challenge in each. The order is not meant to suggest that \"Death Defier\" (GM in Death mode) is expected to be easier than Stacking Student (Level 500 in Master mode).\n\nTo enable Item mode: While selecting Master, hold B and C, then press Start while \"READY\" is still on-screen. If the code was correctly entered, the \"NEXT\" text will pulsate when the game starts.\nTo enable the Big Block cheat, input {\u2190 Left 4\u00d7, \u2193 Down, C, B, A}."
@@ -187839,8 +188524,8 @@ var data =
         "CETags": {
             "genre": [
                 "Sports",
-                "Racing",
-                "Score Attack"
+                "Score Attack",
+                "Racing"
             ],
             "info": []
         }
@@ -187977,11 +188662,56 @@ var data =
                 "Horizontal Shoot'em'Up"
             ],
             "info": [
-                "Uncleared",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Uncleared"
             ]
         },
         "information": "See the different ending screens here: [https://www.vgmuseum.com/end/genesis/b/wwor.htm](https://www.vgmuseum.com/end/genesis/b/wwor.htm)\n\nUnique ending for second loop on Hyper Difficulty."
+    },
+    {
+        "gameType": 3,
+        "platformId": 3224,
+        "CEId": "8ed8c7d3-27ee-4e8b-9a86-31657d43fdf0",
+        "name": "Wipeout Pure",
+        "header": "https://upload.cedb.me/wipeout_pure_header.jpg",
+        "genre": [
+            "Arcade"
+        ],
+        "tier": 1,
+        "points": 10,
+        "secondaryPoints": 0,
+        "medianPlaytime": 0,
+        "createdAt": "2026-12-31T00:25:12.000Z",
+        "updatedAt": "2026-12-31T00:41:57.000Z",
+        "playersOvercompleted": 0,
+        "playersCompleted": 1,
+        "playersStarted": 0,
+        "playersTotal": 1,
+        "gameTags": [
+            "Arcade Racing"
+        ],
+        "consoleData": {
+            "name": "PlayStation Portable",
+            "family": "Sony",
+            "icon": "https://static.retroachievements.org/assets/images/system/psp.png"
+        },
+        "milestones": {
+            "primary": 1,
+            "primaryText": "Hungry for Speed [10\u2605]\nGet all 144 gold medals.",
+            "secondary": 0,
+            "secondaryText": "",
+            "community": 1,
+            "communityText": "Pure Phantom\nReach double the gold medal target on all Zone tracks.",
+            "achievements": 237
+        },
+        "CETags": {
+            "genre": [
+                "Racing"
+            ],
+            "info": [
+                "Has Community Objectives"
+            ]
+        }
     },
     {
         "gameType": 3,
@@ -188039,13 +188769,13 @@ var data =
         "tier": 1,
         "points": 5,
         "secondaryPoints": 0,
-        "medianPlaytime": 898,
+        "medianPlaytime": 1193,
         "createdAt": "2026-07-10T11:36:18.000Z",
-        "updatedAt": "2026-12-21T16:51:00.000Z",
+        "updatedAt": "2026-12-28T17:59:37.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 27,
+        "playersCompleted": 28,
         "playersStarted": 0,
-        "playersTotal": 90,
+        "playersTotal": 91,
         "milestones": {
             "primary": 1,
             "primaryText": "Sunshine and Rainbows [5\u2605]\nBeat the \"Freddy in Space\" mini-game with zero cupcakes. / Beat the \"Chica's Magic Rainbow\" mini-game in under 3 minutes.",
@@ -188118,12 +188848,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "First Person Shooter",
-                "Arena Shooter"
+                "Arena Shooter",
+                "First Person Shooter"
             ],
             "info": [
-                "Has Community Objectives",
-                "Requires Co-op"
+                "Requires Co-op",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
@@ -188159,6 +188889,43 @@ var data =
     },
     {
         "gameType": 5,
+        "CEId": "61eb6c0f-c01a-4388-9f39-7462fb566c62",
+        "name": "2XKO",
+        "header": "https://upload.cedb.me/Fk23CvFe_.png",
+        "genre": [
+            "Action"
+        ],
+        "tier": 3,
+        "points": 50,
+        "secondaryPoints": 0,
+        "medianPlaytime": 0,
+        "createdAt": "2026-12-30T21:50:00.000Z",
+        "updatedAt": "2026-12-30T22:50:31.000Z",
+        "playersOvercompleted": 0,
+        "playersCompleted": 0,
+        "playersStarted": 1,
+        "playersTotal": 1,
+        "milestones": {
+            "primary": 3,
+            "primaryText": "Runeterra Climber (UNCLEARED) [0\u2605]\nComplete \"The Climb\" on Pro difficulty.\n\nMoon Splitter [45\u2605]\nComplete all Expert combos in Combo Trial Mode.\n\nJack of All Trades [5\u2605]\nComplete all Beginner, Intermediate and Advanced combos in Combo Trial Mode.",
+            "secondary": 0,
+            "secondaryText": "",
+            "community": 0,
+            "communityText": "",
+            "achievements": 0
+        },
+        "CETags": {
+            "genre": [
+                "Traditional Fighter"
+            ],
+            "info": [
+                "Uncleared"
+            ]
+        },
+        "information": "https://2xko.riotgames.com/en-us/pc-download/"
+    },
+    {
+        "gameType": 5,
         "CEId": "e8c65a28-69ff-46bf-8c4f-53122b837a7f",
         "name": "Aero Chimera",
         "header": "https://upload.cedb.me/AeroC_header.png",
@@ -188189,9 +188956,9 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Has Secondary Objectives",
                 "Free",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Has Secondary Objectives"
             ]
         },
         "information": "Available on https://errant-pixel-software.itch.io/aero-chimera.\n\nWarning: replays desync if using focused bombs. It's recommended to record videos of live runs."
@@ -188225,14 +188992,14 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
                 "Avoidance",
-                "Metroidvania"
+                "Metroidvania",
+                "2D Platformer"
             ],
             "info": [
-                "Animal Protagonist",
                 "Has Community Objectives",
-                "Free"
+                "Free",
+                "Animal Protagonist"
             ]
         },
         "information": "Available on https://www.maddymakesgames.com/."
@@ -188250,7 +189017,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-20T20:05:07.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:36:41.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 7,
@@ -188270,8 +189037,9 @@ var data =
                 "VSRG"
             ],
             "info": [
+                "Uncleared",
                 "Has Secondary Objectives",
-                "Uncleared"
+                "Mobile Supported"
             ]
         },
         "information": "### NOTE: Objectives are NOT retroactive. Each completed objective must be proven individually.\n\nFor any objectives that require all songs of a particular difficulty, only songs up to version 7.0.0 are required. Refer to the [Arcaea Wiki](https://arcaea.miraheze.org/wiki/Chart_list) or the in-game version sorting for song version information. This version cutoff may be subject to change at significant release milestones."
@@ -188289,7 +189057,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-12-25T11:06:27.000Z",
-        "updatedAt": "2026-12-25T11:28:03.000Z",
+        "updatedAt": "2026-12-29T22:36:47.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -188309,7 +189077,8 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Free"
+                "Free",
+                "Mobile Supported"
             ]
         },
         "information": "The game can be downloaded for free from Apple App Store: https://apps.apple.com/us/app/bloo-kid-with-ads/id452701293"
@@ -188329,9 +189098,9 @@ var data =
         "createdAt": "2026-04-20T20:06:17.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 8,
+        "playersCompleted": 10,
         "playersStarted": 3,
-        "playersTotal": 24,
+        "playersTotal": 26,
         "milestones": {
             "primary": 2,
             "primaryText": "Hunter of Old [5\u2605]\nDefeat all bosses in the Old Hunters DLC.\n\nYharnam Sunrise [10\u2605]\nComplete the Great Pthumeru Ihyll Chalice and Defeat all non-missable bosses.",
@@ -188514,7 +189283,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-06-18T18:28:48.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:36:53.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -188534,6 +189303,7 @@ var data =
             ],
             "info": [
                 "Has Community Objectives",
+                "Mobile Supported",
                 "Free"
             ]
         },
@@ -188552,7 +189322,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-06-18T19:16:42.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:36:59.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 6,
         "playersStarted": 2,
@@ -188572,6 +189342,7 @@ var data =
             ],
             "info": [
                 "Has Community Objectives",
+                "Mobile Supported",
                 "Free"
             ]
         },
@@ -188736,11 +189507,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-01T16:50:44.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:37:05.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
-        "playersStarted": 2,
-        "playersTotal": 13,
+        "playersStarted": 3,
+        "playersTotal": 14,
         "milestones": {
             "primary": 2,
             "primaryText": "Sister of War [5\u2605]\nBeat the game on Expert Mode.\n\nWelcome to War [5\u2605]\nBeat the game on Normal Mode.",
@@ -188752,11 +189523,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Turn-Based"
+                "Turn-Based",
+                "Rogue-like"
             ],
             "info": [
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Mobile Supported"
             ]
         },
         "information": "Available on:\n\u2022 Apple App Store: https://apps.apple.com/us/app/enyo/id1118353232\n\u2022 Google Play Store: https://play.google.com/store/apps/details?id=com.tinytouchtales.enyo&hl=en_US"
@@ -188774,7 +189546,7 @@ var data =
         "secondaryPoints": 35,
         "medianPlaytime": 0,
         "createdAt": "2026-05-28T17:54:07.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:37:11.000Z",
         "playersOvercompleted": 10,
         "playersCompleted": 14,
         "playersStarted": 3,
@@ -188790,12 +189562,13 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Rhythm",
-                "VSRG"
+                "VSRG",
+                "Rhythm"
             ],
             "info": [
+                "Free",
                 "Has Secondary Objectives",
-                "Free"
+                "Mobile Supported"
             ]
         },
         "information": "Available on https://ninja-muffin24.itch.io/funkin.\n\n### There are currently **two playable characters** in the game (Boyfriend and Pico), with each one having unique tracks."
@@ -188978,9 +189751,9 @@ var data =
                 "Twin Stick"
             ],
             "info": [
+                "Female Protagonist",
                 "Has Community Objectives",
-                "Uncleared",
-                "Female Protagonist"
+                "Uncleared"
             ]
         },
         "information": "Available on https://www.remargames.se/pitch.php"
@@ -189017,9 +189790,9 @@ var data =
                 "2D Platformer"
             ],
             "info": [
+                "Has Secondary Objectives",
                 "Has Community Objectives",
-                "Free",
-                "Has Secondary Objectives"
+                "Free"
             ]
         },
         "information": "Available on https://delicious-fruit.com/ratings/game_details.php?id=22994."
@@ -189037,7 +189810,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-06-28T12:28:45.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:35:02.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -189055,7 +189828,9 @@ var data =
             "genre": [
                 "Score Attack"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "information": "Available on https://apps.apple.com/us/app/impossible-road/id608707318."
     },
@@ -189076,7 +189851,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 8,
         "playersStarted": 0,
-        "playersTotal": 17,
+        "playersTotal": 18,
         "milestones": {
             "primary": 1,
             "primaryText": "Ogmobile [15\u2605]\nAchieve 100% completion.",
@@ -189163,9 +189938,9 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Trapformer",
                 "Action-Platformer",
-                "2D Platformer"
+                "2D Platformer",
+                "Trapformer"
             ],
             "info": [
                 "Free"
@@ -189191,7 +189966,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 10,
         "playersStarted": 0,
-        "playersTotal": 16,
+        "playersTotal": 17,
         "milestones": {
             "primary": 1,
             "primaryText": "Triple Delight [15\u2605]\nAchieve all platinum medals in Dedede Drum Dash. / Clear all abilities in Kirby Fighters on Very Hard. / Complete The True Arena.",
@@ -189263,7 +190038,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-06-28T19:22:19.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:35:08.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -189281,7 +190056,9 @@ var data =
             "genre": [
                 "Miscellaneous"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "information": "Available on https://apps.apple.com/us/app/labyrinth-2/id307758884."
     },
@@ -189302,7 +190079,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 12,
-        "playersTotal": 31,
+        "playersTotal": 32,
         "milestones": {
             "primary": 6,
             "primaryText": "Final Destination [185\u2605]\nBeat Bitcrush 5 with No High Lures enabled.\n\nA Lure Too High [75\u2605]\nBeat Bitcrush 4 (or higher) with No High Lures enabled.\n\nNight Watch [20\u2605]\nBeat all presets with all requirements.\n\nMore Than You Can Chew [70\u2605]\nBeat Bitcrush 5.\n\nBitrate [20\u2605]\nBeat Bitcrush 4 or higher.\n\nA Bit Challenging [10\u2605]\nBeat every preset from \"FNAF 1\" up to \"The Bit\" with any amount of requirements.",
@@ -189314,12 +190091,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Horror",
-                "Multitasking"
+                "Multitasking",
+                "Horror"
             ],
             "info": [
-                "Has Community Objectives",
-                "Free"
+                "Free",
+                "Has Community Objectives"
             ]
         },
         "information": "Available on https://gamejolt.com/games/llcn/912329."
@@ -189341,7 +190118,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 0,
         "playersStarted": 1,
-        "playersTotal": 2,
+        "playersTotal": 3,
         "milestones": {
             "primary": 15,
             "primaryText": "World's End BLACKBOX (UNCLEARED) [0\u2605]\nObtain the All Perfect badge on all charts in the FiNALE, BUDDiES, and PRiSM+ folders.\n\nAegisfortia (UNCLEARED) [0\u2605]\nObtain the All Perfect badge on all charts in all folders that are not FiNALE, BUDDiES, PRiSM+, or any folder from the latest content update (CiRCLE).\n\nStraight Into the Light (UNCLEARED) [0\u2605]\nObtain an SSS+ rank on all charts in the FiNALE, BUDDiES, and PRiSM+ folders.\n\nHeavenly Blast (UNCLEARED) [0\u2605]\nObtain an SSS+ rank on all charts in the maimai \u30c7\u30e9\u30c3\u30af\u30b9 - FESTiVAL+ (includes \u30c7\u30e9\u30c3\u30af\u30b9, Splash, UNiVERSE and FESTiVAL and their PLUS\u2019es), BUDDiES+, and PRiSM folders.\n\nIkazuchi (UNCLEARED) [0\u2605]\nObtain an SSS+ rank on all charts in the maimai - MiLK+ folders (includes maimai, GReeN, ORANGE, PiNK, MURASAKi, MiLK and their PLUS\u2019es).\n\nNitrous Fury (UNCLEARED) [0\u2605]\nReach a rating of 11200 from OLD charts. Alternatively, obtain the kiwami rainbow rating display by reaching an overall rating of 16000.\n\nGlorious Crown [125\u2605]\nReach a rating of 11025 from OLD charts. Alternatively, obtain the rainbow rating display with 4 stars by reaching an overall rating of 15750.\n\nPANDORA BOXXX [60\u2605]\nReach a rating of 10850 from OLD charts. Alternatively, obtain the rainbow rating display with 3 stars by reaching an overall rating of 15500.\n\nMystic Parade [40\u2605]\nReach a rating of 10675 from OLD charts. Alternatively, obtain the rainbow rating display with 2 stars by reaching an overall rating of 15250.\n\nAetheric Energy [40\u2605]\nReach a rating of 10500 from OLD charts. Alternatively, obtain the rainbow rating display with 1 star by reaching an overall rating of 15000.\n\nCrazy Circle [10\u2605]\nReach a rating of 10150 from OLD charts. Alternatively, obtain the shiny gold rating display by reaching an overall rating of 14500.\n\nHyper Active [20\u2605]\nReach a rating of 9800 from OLD charts. Alternatively, obtain the gold rating display by reaching an overall rating of 14000.\n\nIsophote [15\u2605]\nReach a rating of 9100 from OLD charts. Alternatively, obtain the silver rating display by reaching an overall rating of 13000.\n\nNow or Never [10\u2605]\nReach a rating of 8400 from OLD charts. Alternatively, obtain the bronze rating display by reaching an overall rating of 12000.\n\nEnergizing Flame [5\u2605]\nReach a rating of 7000 from OLD charts. Alternatively, obtain the purple rating display by reaching an overall rating of 10000.",
@@ -189356,9 +190133,9 @@ var data =
                 "Rhythm"
             ],
             "info": [
-                "Has Community Objectives",
                 "Uncleared",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Has Community Objectives"
             ]
         },
         "information": "For all rating POs, go to https://myjian.github.io/mai-tools/ and follow the steps on the page for \"Analyze Self DX Rating\".\n\nUse either of these links to find the nearest available cabinet:\nhttps://zenius-i-vanisher.com/v5.2/\nhttps://maimaiusa.com/ (USA only)\n\nSee this link for a full listing of all in-game charts: https://arcade-songs.zetaraku.dev/maimai/.\n\nRead the first letters of each objective for a fun surprise (PANDORA BOXXX was a free space). :^)"
@@ -189373,35 +190150,37 @@ var data =
         ],
         "tier": 5,
         "points": 240,
-        "secondaryPoints": 0,
+        "secondaryPoints": 25,
         "medianPlaytime": 0,
         "createdAt": "2026-04-01T02:36:05.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
-        "playersOvercompleted": 0,
+        "updatedAt": "2026-12-31T02:38:38.000Z",
+        "playersOvercompleted": 2,
         "playersCompleted": 4,
         "playersStarted": 21,
         "playersTotal": 47,
         "milestones": {
             "primary": 9,
             "primaryText": "Come He11 on High Water [65\u2605]\nObtain an M rank in each campaign of Episode 3 Boss Pursuit in Minesweeper Adventure.\n\nCustodian of the Sea [50\u2605]\nObtain an M rank in each campaign of Episode 3 Normal in Minesweeper Adventure.\n\nTurned Up to 11 [20\u2605]\nComplete the Expert campaign of Episode 3 Boss Pursuit in Minesweeper Adventure.\n\nFalse Flag Operation [10\u2605]\nComplete the Expert campaign of Episode 3 Normal in Minesweeper Adventure.\n\nBa10 Down the Hatches! [20\u2605]\nObtain an M rank in each campaign of Episode 2 Boss Pursuit in Minesweeper Adventure.\n\n9sweeper [35\u2605]\nObtain an M rank in each campaign of Episode 1 Boss Pursuit in Minesweeper Adventure.\n\nMines, Ahoy! [15\u2605]\nObtain an M rank in each campaign of Episode 2 Normal in Minesweeper Adventure.\n\nCrunching Numbers [20\u2605]\nObtain an M rank in each campaign of Episode 1 Normal in Minesweeper Adventure.\n\nSoukaitei! [5\u2605]\nComplete the Expert campaign of Episodes 1 and 2 Normal in Minesweeper Adventure.",
-            "secondary": 0,
-            "secondaryText": "",
-            "community": 19,
-            "communityText": "Against the Current\nComplete the The Big One 5 with anti mines active, The Big One 4 with duo+anti mines active, and The Big One 4 with duo+tri+anti mines active.\n\nMinefield\nComplete The Big One 7 with duo mines active and The Big One 7 with duo+tri mines active.\n\nSweepin' Time\nComplete The Big One 8 with single mines active.\n\nThe 12th Hour\nIn the Hard Mode mod, obtain an M rank in the Grandmaster campaign of Episode 4 Normal in Minesweeper Adventure.\n\nAbandon A11 Flags, Ye Who Sail Here\nIn the Hard Mode mod, obtain an M rank in the Grandmaster campaign of Episode 3 Normal in Minesweeper Adventure.\n\n10acious Sea\nIn the Hard Mode mod, obtain an M rank in the Grandmaster campaign of Episode 2 Normal in Minesweeper Adventure.\n\nThe End is 9\nIn the Hard Mode mod, obtain an M rank in the Grandmaster campaign of Episode 1 Normal in Minesweeper Adventure.\n\nThe Point of No Return\nIn the Hard Mode mod, obtain an M rank in the Rookie, Skilled, and Advanced campaigns of Episode 4 Normal in Minesweeper Adventure.\n\nNatural Barrier\nIn the Hard Mode mod, obtain an M rank in the Rookie, Skilled, and Advanced campaigns of Episode 3 Normal in Minesweeper Adventure.\n\nEdge of Insanity\nIn the Hard Mode mod, obtain an M rank in the Rookie, Skilled, and Advanced campaigns of Episode 2 Normal in Minesweeper Adventure.\n\nMine Controlled\nIn the Hard Mode mod, obtain an M rank in the Rookie, Skilled, and Advanced campaigns of Episode 1 Normal in Minesweeper Adventure.\n\nSur5al of the Fittest\nIn the Epilogue mod, obtain an M rank in each campaign of Episode 2 Bullet Hell in Minesweeper Adventure.\n\nOn 10terhooks\nIn the Epilogue mod, obtain an M rank in each campaign of Episode 2 Boss Pursuit in Minesweeper Adventure.\n\nNau2cal Nightmares\nIn the Epilogue mod, complete each campaign of Episode 2 Bullet Hell in Minesweeper Adventure.\n\nSurface 10sion\nIn the Epilogue mod, complete each campaign of Episode 2 Boss Pursuit in Minesweeper Adventure.\n\nShip Happens\nIn the Epilogue mod, obtain an M rank in each campaign of Episode 2 Normal in Minesweeper Adventure.\n\nSail the Rough 3s\nIn the Epilogue mod, obtain an M rank in each campaign of Episode 1 Bullet Hell in Minesweeper Adventure.\n\nOut of Your 9\nIn the Epilogue mod, obtain an M rank in each campaign of Episode 1 Boss Pursuit in Minesweeper Adventure.\n\nOpen Sea, No Mercy\nIn the Epilogue mod, obtain an M rank in each campaign of Episode 1 Normal in Minesweeper Adventure.",
+            "secondary": 3,
+            "secondaryText": "Against the Current [5\u2605]\nComplete the The Big One 5 with anti mines active, The Big One 4 with duo+anti mines active, and The Big One 4 with duo+tri+anti mines active.\n\nMinefield [10\u2605]\nComplete The Big One 7 with duo mines active and The Big One 7 with duo+tri mines active.\n\nSweepin' Time [10\u2605]\nComplete The Big One 8 with single mines active.",
+            "community": 16,
+            "communityText": "The 12th Hour\nIn the Hard Mode mod, obtain an M rank in the Grandmaster campaign of Episode 4 Normal in Minesweeper Adventure.\n\nAbandon A11 Flags, Ye Who Sail Here\nIn the Hard Mode mod, obtain an M rank in the Grandmaster campaign of Episode 3 Normal in Minesweeper Adventure.\n\n10acious Sea\nIn the Hard Mode mod, obtain an M rank in the Grandmaster campaign of Episode 2 Normal in Minesweeper Adventure.\n\nThe End is 9\nIn the Hard Mode mod, obtain an M rank in the Grandmaster campaign of Episode 1 Normal in Minesweeper Adventure.\n\nThe Point of No Return\nIn the Hard Mode mod, obtain an M rank in the Rookie, Skilled, and Advanced campaigns of Episode 4 Normal in Minesweeper Adventure.\n\nNatural Barrier\nIn the Hard Mode mod, obtain an M rank in the Rookie, Skilled, and Advanced campaigns of Episode 3 Normal in Minesweeper Adventure.\n\nEdge of Insanity\nIn the Hard Mode mod, obtain an M rank in the Rookie, Skilled, and Advanced campaigns of Episode 2 Normal in Minesweeper Adventure.\n\nMine Controlled\nIn the Hard Mode mod, obtain an M rank in the Rookie, Skilled, and Advanced campaigns of Episode 1 Normal in Minesweeper Adventure.\n\nSur5al of the Fittest\nIn the Epilogue mod, obtain an M rank in each campaign of Episode 2 Bullet Hell in Minesweeper Adventure.\n\nOn 10terhooks\nIn the Epilogue mod, obtain an M rank in each campaign of Episode 2 Boss Pursuit in Minesweeper Adventure.\n\nNau2cal Nightmares\nIn the Epilogue mod, complete each campaign of Episode 2 Bullet Hell in Minesweeper Adventure.\n\nSurface 10sion\nIn the Epilogue mod, complete each campaign of Episode 2 Boss Pursuit in Minesweeper Adventure.\n\nShip Happens\nIn the Epilogue mod, obtain an M rank in each campaign of Episode 2 Normal in Minesweeper Adventure.\n\nSail the Rough 3s\nIn the Epilogue mod, obtain an M rank in each campaign of Episode 1 Bullet Hell in Minesweeper Adventure.\n\nOut of Your 9\nIn the Epilogue mod, obtain an M rank in each campaign of Episode 1 Boss Pursuit in Minesweeper Adventure.\n\nOpen Sea, No Mercy\nIn the Epilogue mod, obtain an M rank in each campaign of Episode 1 Normal in Minesweeper Adventure.",
             "achievements": 0
         },
         "CETags": {
             "genre": [
-                "Puzzle",
-                "Arcade Puzzler"
+                "Arcade Puzzler",
+                "Puzzle"
             ],
             "info": [
+                "Free",
+                "Mobile Supported",
                 "Mouse Focused",
-                "Has Community Objectives",
-                "Free"
+                "Has Secondary Objectives",
+                "Has Community Objectives"
             ]
         },
-        "information": "Game Link: https://jorel-simpson.itch.io/minesweeper-plus\nHard Mode mod: https://jack-heredia.itch.io/minesweeper-plus-hard-mode\nEpilogue mod: https://halfpint-sage.itch.io/minesweeper-plus-epilogue-mod\n\n### For all primary objectives requiring video proof, quitting to menu while in the middle of a level is not allowed. **HOWEVER, you are allowed to quit to menu from the level select to change settings as you see fit.**\n_______________________________________________\n### **M Rank Requirements (Version 3.1.1)**\nApplies to both Normal and Boss Pursuit.\n\n**EPISODE 1:**\n\u2022 Beginner: \u22643 minutes, 1750+ coins, 0 mistakes\n\u2022 Novice: \u22645 minutes, 2500+ coins, 0 mistakes\n\u2022 Veteran: \u22649 minutes, 3000+ coins, \u22641 mistake\n\u2022 Expert: \u226414 minutes, 4000+ coins, \u22642 mistakes\n\n**EPISODE 2:**\n\u2022 Beginner: \u22646 minutes, 4000+ coins, 0 mistakes\n\u2022 Novice: \u226411 minutes, 5500+ coins, \u22642 mistakes\n\u2022 Veteran: \u226418 minutes, 6500+ coins, \u22643 mistakes\n\u2022 Expert: \u226427 minutes, 7500+ coins, \u22644 mistakes\n\n**EPISODE 3:**\n\u2022 Beginner: \u226411 minutes, 6000+ coins, \u22641 mistake\n\u2022 Novice: \u226416 minutes, 7000+ coins, \u22643 mistakes\n\u2022 Veteran: \u226420 minutes, 8000+ coins, \u22644 mistakes\n\u2022 Expert: \u226425 minutes, 9000+ coins, \u22645 mistakes\n_______________________________________________\n### **Other Useful Information:**\n\u2022 Enable Instant Zero Spread to avoid any problems with accidentally revealing mines surrounding the 9.\n\u2022 Void Revealing: Reveal extra tiles by first enabling then disabling the sonar, then proceed to click around the outside of the board. [See this video for a more detailed breakdown of the mechanics](https://www.youtube.com/watch?v=GZuMd9C24SM).\n\u2022 The hotkey for enabling/disabling the sonar is Z.\n\u2022 In Minesweeper Adventure, each level has a forced mine structure that corresponds with its level number (e.g. 5 on level 5, 7 on level 7, etc.).\n\u2022 It is generally recommended to flag all mines surrounding the 9 boss before revealing any tiles on the board.\n\u2022 Right clicking the 10 boss will also reset its timer.\n\u2022 Getting zapped by the 11 does not count as a mistake.\n\u2022 For each episode, there is a shortcut available for skipping straight to the boss levels (skipped levels will not award minecoins, and will count as having taken 999 seconds to complete): hold 9 down for 9 seconds to access level 9, hold 0 down for 10 seconds to access level 10, and hold 1 down for 11 seconds to access level 11."
+        "information": "Game Link: https://jorel-simpson.itch.io/minesweeper-plus\nHard Mode mod: https://jack-heredia.itch.io/minesweeper-plus-hard-mode\nEpilogue mod: https://halfpint-sage.itch.io/minesweeper-plus-epilogue-mod\n\n### For all primary objectives requiring video proof, quitting to menu while in the middle of a level is not allowed. **HOWEVER, you are allowed to quit to menu from the level select to change settings as you see fit.**\n_______________________________________________\n### **M Rank Requirements (Version 3.1.1)**\nApplies to both Normal and Boss Pursuit.\n\n**EPISODE 1:**\n\u2022 Beginner: \u22643 minutes, 1750+ coins, 0 mistakes\n\u2022 Novice: \u22645 minutes, 2500+ coins, 0 mistakes\n\u2022 Veteran: \u22649 minutes, 3000+ coins, \u22641 mistake\n\u2022 Expert: \u226414 minutes, 4000+ coins, \u22642 mistakes\n\n**EPISODE 2:**\n\u2022 Beginner: \u22646 minutes, 4000+ coins, 0 mistakes\n\u2022 Novice: \u226411 minutes, 5500+ coins, \u22642 mistakes\n\u2022 Veteran: \u226418 minutes, 6500+ coins, \u22643 mistakes\n\u2022 Expert: \u226427 minutes, 7500+ coins, \u22644 mistakes\n\n**EPISODE 3:**\n\u2022 Beginner: \u226411 minutes, 6000+ coins, \u22641 mistake\n\u2022 Novice: \u226416 minutes, 7000+ coins, \u22643 mistakes\n\u2022 Veteran: \u226420 minutes, 8000+ coins, \u22644 mistakes\n\u2022 Expert: \u226425 minutes, 9000+ coins, \u22645 mistakes\n_______________________________________________\n### **Other Useful Information:**\n\u2022 Enable Instant Zero Spread to avoid any problems with accidentally revealing mines surrounding the 9.\n\u2022 Void Revealing: Reveal extra tiles by first enabling then disabling the sonar, then proceed to click around the outside of the board. [See this video for a more detailed breakdown of the mechanics](https://www.youtube.com/watch?v=GZuMd9C24SM).\n\u2022 The hotkey for enabling/disabling the sonar is Z.\n\u2022 In Minesweeper Adventure, each level has a forced mine structure that corresponds with its level number (e.g. 5 on level 5, 7 on level 7, etc.).\n\u2022 It is generally recommended to flag all mines surrounding the 9 boss before revealing any tiles on the board.\n\u2022 Right clicking the 10 boss will also reset its timer.\n\u2022 Getting zapped by the 11 does not count as a mistake.\n\u2022 For each episode, there is a shortcut available for skipping straight to the boss levels (skipped levels will not award minecoins, and will count as having taken 999 seconds to complete): hold 9 down for 9 seconds to access level 9, hold 0 down for 10 seconds to access level 10, and hold 1 down for 11 seconds to access level 11. **THIS IS PURELY INFORMATION FOR PRACTICE PURPOSES. YOU ARE NOT ALLOWED TO USE THIS SHORTCUT FOR ANY OBJECTIVE.**"
     },
     {
         "gameType": 5,
@@ -189451,7 +190230,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-21T17:33:06.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:35:22.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 1,
@@ -189471,6 +190250,7 @@ var data =
                 "2D Platformer"
             ],
             "info": [
+                "Mobile Supported",
                 "Free"
             ]
         },
@@ -189492,7 +190272,7 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
-        "playersStarted": 4,
+        "playersStarted": 5,
         "playersTotal": 12,
         "milestones": {
             "primary": 9,
@@ -189543,8 +190323,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Sports",
-                "Mini-Games"
+                "Mini-Games",
+                "Sports"
             ],
             "info": [
                 "Uncleared"
@@ -189598,7 +190378,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-14T14:53:19.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:35:28.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 3,
         "playersStarted": 0,
@@ -189617,7 +190397,8 @@ var data =
                 "Reflex/Reaction"
             ],
             "info": [
-                "Free"
+                "Free",
+                "Mobile Supported"
             ]
         },
         "information": "Available on:\n\n\u2022 **Google Play**: https://play.google.com/store/apps/details?id=com.altshift.notnot&hl=en_US\n\n\u2022 **App Store**: https://apps.apple.com/us/app/not-not-a-brain-buster/id1107589341\n\n\u2022 **Nintendo Store**: https://www.nintendo.com/us/store/products/not-not-a-brain-buster-switch/?srsltid=AfmBOorff3i1VtLdehkD7tH2lQBUrIx4rCCvZnE5VX2jOAiwDv4lvQG"
@@ -189670,7 +190451,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-10-23T00:01:34.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:35:34.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 14,
         "playersStarted": 0,
@@ -189689,7 +190470,8 @@ var data =
                 "Miscellaneous"
             ],
             "info": [
-                "Free"
+                "Free",
+                "Mobile Supported"
             ]
         },
         "information": "Available for download on (Google Play and App Store) \nhttps://www.devolverdigital.com/games/poinpy"
@@ -189707,7 +190489,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-01T17:21:45.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:35:41.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -189726,6 +190508,7 @@ var data =
                 "Awkward Movement"
             ],
             "info": [
+                "Mobile Supported",
                 "Delisted"
             ]
         },
@@ -189782,7 +190565,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-08-18T17:32:33.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:35:46.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 2,
         "playersStarted": 0,
@@ -189801,6 +190584,7 @@ var data =
                 "Racing"
             ],
             "info": [
+                "Mobile Supported",
                 "Free"
             ]
         },
@@ -189821,7 +190605,7 @@ var data =
         "createdAt": "2026-12-27T04:50:46.000Z",
         "updatedAt": "2026-12-27T05:00:58.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 0,
+        "playersCompleted": 2,
         "playersStarted": 0,
         "playersTotal": 3,
         "milestones": {
@@ -189835,8 +190619,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Boss Rush",
-                "Vertical Shoot'em'Up"
+                "Vertical Shoot'em'Up",
+                "Boss Rush"
             ],
             "info": []
         },
@@ -189855,7 +190639,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-09-09T21:42:47.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:35:52.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
@@ -189873,7 +190657,9 @@ var data =
             "genre": [
                 "2D Platformer"
             ],
-            "info": []
+            "info": [
+                "Mobile Supported"
+            ]
         },
         "information": "Available on:\n\u2022 Apple: https://apps.apple.com/us/app/see-saw/id1200202714\n\u2022 Google Play: https://play.google.com/store/apps/details?id=de.kamibox.seesaw&hl=en_US"
     },
@@ -189890,7 +190676,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-02T19:03:35.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:35:59.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -189909,7 +190695,8 @@ var data =
                 "Stealth"
             ],
             "info": [
-                "Delisted"
+                "Delisted",
+                "Mobile Supported"
             ]
         },
         "information": "Levels 19 and 20 of the Secret Tower are currently impossible to beat."
@@ -189983,8 +190770,8 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Has Community Objectives",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Has Community Objectives"
             ]
         },
         "information": "Store link: [https://www.dlsite.com/home/work/=/product_id/RJ091855.html/?locale=en_US](https://www.dlsite.com/home/work/=/product_id/RJ091855.html/?locale=en_US)\n\nAny character is allowed, but the game is balanced around Azerlete.\nType-S shottype is recommended over Type-C when aiming for any clears that include Last Bosses, No-Miss or No-Hit.\n\nThis game would have up to 36 different Primary Objectives if they were to be fragmented properly, as the same goals in different difficulties are not retroactive. In the interest of establishing a common route and not being too redundant, some of those objectives were not included. But since the game is so open, it's possible to play in any desired order.\n\n[More info](https://shmups.wiki/library/STELLAVANITY_-_Prelude_to_the_Destined_Calamity_-)"
@@ -190002,9 +190789,9 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-12-15T21:37:08.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:58:14.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 2,
+        "playersCompleted": 3,
         "playersStarted": 0,
         "playersTotal": 4,
         "milestones": {
@@ -190021,6 +190808,7 @@ var data =
                 "2D Platformer"
             ],
             "info": [
+                "Mobile Supported",
                 "Free",
                 "Animal Protagonist"
             ]
@@ -190040,7 +190828,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-12-16T23:08:06.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:36:05.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -190059,6 +190847,7 @@ var data =
                 "2D Platformer"
             ],
             "info": [
+                "Mobile Supported",
                 "Free"
             ]
         },
@@ -190081,7 +190870,7 @@ var data =
         "playersOvercompleted": 0,
         "playersCompleted": 40,
         "playersStarted": 0,
-        "playersTotal": 57,
+        "playersTotal": 58,
         "milestones": {
             "primary": 1,
             "primaryText": "Full Moon Fever [5\u2605]\nCollect the moons for \"Jump-Rope Genius\", \"Vanishing Road Rush\", \"Vanishing Road Challenge\", \"Breakdown Road: Final Challenge!\", and \"Long Journey's End\".",
@@ -190111,11 +190900,11 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-11-10T23:43:40.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:36:11.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 0,
-        "playersTotal": 6,
+        "playersTotal": 8,
         "milestones": {
             "primary": 1,
             "primaryText": "Olympic Plumber [5\u2605]\nCollect all black coins and complete the special courses.",
@@ -190127,11 +190916,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "2D Platformer",
-                "Autorunner"
+                "Autorunner",
+                "2D Platformer"
             ],
             "info": [
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Mobile Supported"
             ]
         },
         "information": "Available on the following platforms:\n\u2022 Apple App Store: https://apps.apple.com/us/app/super-mario-run/id1145275343\n\u2022 Google Play Store: https://play.google.com/store/apps/details?id=com.nintendo.zara"
@@ -190202,8 +190992,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Arcade Puzzler",
-                "Score Attack"
+                "Score Attack",
+                "Arcade Puzzler"
             ],
             "info": [
                 "Has Community Objectives",
@@ -190228,8 +191018,8 @@ var data =
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
-        "playersStarted": 7,
-        "playersTotal": 10,
+        "playersStarted": 8,
+        "playersTotal": 11,
         "milestones": {
             "primary": 20,
             "primaryText": "Invisible Tetris Grandmaster (UNVALUED) [0\u2605]\nPass a Promotional Exam for the Grand Master grade on Classic Rule.\n\nMaster Messier (UNVALUED) [0\u2605]\nPass a Promotional Exam for the MasterM grade (or higher) on Classic Rule.\n\nMaster Graduate (UNVALUED) [0\u2605]\nPass a Promotional Exam for the Master grade (or higher) on Classic Rule.\n\nBearer of Bad News (UNVALUED) [0\u2605]\nObtain a grade of S13 in Shirase Mode on Classic Rule.\n\nBroken Bones [70\u2605]\nReach a level higher than 1000 in Shirase Mode on Classic Rule.\n\nGarbage Day [110\u2605]\nReach a level higher than 500 in Shirase Mode on Classic Rule.\n\nLet's Go Better Next Time [25\u2605]\nObtain a grade of S5 (or higher) in Shirase Mode on Classic Rule.\n\nNo REGRETs [15\u2605]\nReach level 999 in Master Mode and trigger the invisible staff roll on Classic Rule.\n\nKicking Into Gear [5\u2605]\nObtain a grade of M1 (or higher) in Master Mode on Classic Rule.\n\nOld-Fashioned Architect [10\u2605]\nReach level 999 in Master Mode on Classic Rule.\n\nInvisible Tetris Master (UNVALUED) [0\u2605]\nPass a Promotional Exam for the Grand Master grade on World Rule.\n\nMaster Mebiusu (UNVALUED) [0\u2605]\nPass a Promotional Exam for the MasterM grade (or higher) on World Rule.\n\nMaster Undergraduate (UNVALUED) [0\u2605]\nPass a Promotional Exam for the Master grade (or higher) on World Rule.\n\nInhuman Speed [40\u2605]\nObtain a grade of S13 in Shirase Mode on World Rule.\n\nStacking Retro [15\u2605]\nReach a level higher than 1000 in Shirase Mode on World Rule.\n\nStacking Faster [30\u2605]\nReach a level higher than 500 in Shirase Mode on World Rule.\n\nStacking Cleaner [15\u2605]\nObtain a grade of S5 (or higher) in Shirase Mode on World Rule.\n\nCOOLing Off [15\u2605]\nReach level 999 in Master Mode and trigger the invisible staff roll on World Rule.\n\nTaste of Mastery [5\u2605]\nObtain a grade of M1 (or higher) in Master Mode on World Rule.\n\nFuture Sight [5\u2605]\nReach level 999 in Master Mode on World Rule.",
@@ -190241,8 +191031,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Score Attack",
-                "Arcade Puzzler"
+                "Arcade Puzzler",
+                "Score Attack"
             ],
             "info": [
                 "Uncleared"
@@ -190340,9 +191130,9 @@ var data =
         "createdAt": "2026-05-25T22:01:41.000Z",
         "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 2,
-        "playersCompleted": 21,
+        "playersCompleted": 22,
         "playersStarted": 4,
-        "playersTotal": 37,
+        "playersTotal": 38,
         "milestones": {
             "primary": 2,
             "primaryText": "Return of Spring [15\u2605]\nBeat the game on Lunatic without continues.\n\nTired of the Cold [10\u2605]\nBeat the game on Normal or higher. / Beat the Extra and Phantasm stages.",
@@ -190357,9 +191147,9 @@ var data =
                 "Vertical Shoot'em'Up"
             ],
             "info": [
-                "Has Community Objectives",
                 "Female Protagonist",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Has Community Objectives"
             ]
         },
         "information": "Available on [https://shop.akbh.jp/en/collections/touhou-project/products/2100000000036](https://shop.akbh.jp/en/collections/touhou-project/products/2100000000036)."
@@ -190377,7 +191167,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-20T21:22:09.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:36:19.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -190396,8 +191186,9 @@ var data =
                 "2D Platformer"
             ],
             "info": [
-                "Free",
-                "Has Secondary Objectives"
+                "Has Secondary Objectives",
+                "Mobile Supported",
+                "Free"
             ]
         },
         "information": "Available on https://apps.apple.com/us/app/trapadventure-hardest-retro-game/id625996479."
@@ -190432,9 +191223,9 @@ var data =
         },
         "CETags": {
             "genre": [
+                "Racing",
                 "Sports",
-                "2D Platformer",
-                "Racing"
+                "2D Platformer"
             ],
             "info": [
                 "Delisted"
@@ -190456,7 +191247,7 @@ var data =
         "secondaryPoints": 80,
         "medianPlaytime": 0,
         "createdAt": "2026-11-02T07:31:42.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:36:27.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 4,
         "playersStarted": 3,
@@ -190477,8 +191268,9 @@ var data =
                 "Sports"
             ],
             "info": [
-                "Has Secondary Objectives",
-                "Has Community Objectives"
+                "Has Community Objectives",
+                "Mobile Supported",
+                "Has Secondary Objectives"
             ]
         },
         "information": "Available for download on Android and iOS devices at https://trialsproject.com/. Be sure to read the installation instructions beforehand.\n\n**NOTE: A medal will only be shown on the level select if you:**\n**\u2022 Use the appropriate bike per tier (see PO info for Basic bikes).**\n**\u2022 MATCH or SURPASS your previous best time and faults.**\nFor the second part, this is due to the leaderboard entry taking precedence over the medal itself. If you already had a leaderboard entry with a medal below platinum, you must beat both the time and faults on your leaderboard entry to have the next best medal show up on the level select.\n\nThe website and available downloads are a **community-driven revival project**, and includes features that did not come with the original game. All primary and secondary objectives focus on content that came with the official version before its servers were shut down and the game became delisted, and proof requirements have been confirmed to be consistent with the game's original features.\n\nCommunity-added features, such as diamond medals, the Pasila bike (not acknowledged in-game as a Crazy bike due to being an unreleased vehicle), and the ability to play tracks with non-matching tier Basic bikes, are only acceptable as Community Objectives."
@@ -190496,7 +191288,7 @@ var data =
         "secondaryPoints": 0,
         "medianPlaytime": 0,
         "createdAt": "2026-04-01T17:34:20.000Z",
-        "updatedAt": "2026-12-21T16:34:09.000Z",
+        "updatedAt": "2026-12-29T22:36:34.000Z",
         "playersOvercompleted": 0,
         "playersCompleted": 1,
         "playersStarted": 0,
@@ -190512,11 +191304,12 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Score Attack",
-                "Awkward Movement"
+                "Awkward Movement",
+                "Score Attack"
             ],
             "info": [
-                "Delisted"
+                "Delisted",
+                "Mobile Supported"
             ]
         }
     },
@@ -190549,8 +191342,8 @@ var data =
         },
         "CETags": {
             "genre": [
-                "Boss Rush",
-                "Beat'em'Up"
+                "Beat'em'Up",
+                "Boss Rush"
             ],
             "info": [
                 "Has Secondary Objectives",
@@ -190562,13 +191355,13 @@ var data =
 ]
 var date =
 {
-    "day": 28,
-    "month": 12,
-    "year": 2026,
-    "hour": 10,
-    "minute": 13,
-    "second": 0,
-    "searchTime": 1240.1392214298248
+    "day": 1,
+    "month": 1,
+    "year": 2027,
+    "hour": 9,
+    "minute": 43,
+    "second": 57,
+    "searchTime": 880.4183275699615
 }
 const staticTags =
 {
@@ -190635,6 +191428,7 @@ const staticTags =
         "Has Community Objectives",
         "Has Secondary Objectives",
         "Loop Featured",
+        "Mobile Supported",
         "Mouse Focused",
         "Not English Supported",
         "Overwhelmingly Positive",
