@@ -2,108 +2,109 @@ var gameOfDay =
 {
     "game": {
         "gameType": 0,
-        "platformId": 465200,
-        "CEId": "d41ad53d-5994-4092-80ea-6172ab8fed8f",
-        "name": "Fury Unleashed",
-        "header": "https://cdn.akamai.steamstatic.com/steam/apps/465200/header.jpg?t=1637835354",
+        "platformId": 2400640,
+        "CEId": "2d1e8f62-de86-45a4-878b-7a6ca0522ebc",
+        "name": "NanoApostle",
+        "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2400640/header.jpg?t=1731421774",
         "genre": [
             "Action"
         ],
-        "tier": 3,
-        "points": 50,
+        "tier": 1,
+        "points": 15,
         "secondaryPoints": 0,
-        "medianPlaytime": 1495,
-        "createdAt": "2022-01-01T20:04:43.000Z",
-        "updatedAt": "2026-12-30T21:54:20.000Z",
+        "medianPlaytime": 738,
+        "createdAt": "2025-01-02T07:15:44.000Z",
+        "updatedAt": "2026-12-21T16:34:09.000Z",
         "playersOvercompleted": 0,
-        "playersCompleted": 17,
+        "playersCompleted": 16,
         "playersStarted": 0,
-        "playersTotal": 444,
+        "playersTotal": 60,
         "priceData": {
             "USD": {
                 "initial": 1999,
-                "final": 199,
-                "discountPercent": 90
+                "final": 999,
+                "discountPercent": 50
             },
             "EUR": {
-                "initial": 1950,
-                "final": 195,
-                "discountPercent": 90
+                "initial": 1999,
+                "final": 999,
+                "discountPercent": 50
             },
             "GBP": {
-                "initial": 1675,
-                "final": 167,
-                "discountPercent": 90
+                "initial": 1699,
+                "final": 849,
+                "discountPercent": 50
             },
             "JPY": {
-                "initial": 230000,
-                "final": 23000,
-                "discountPercent": 90
+                "initial": 297000,
+                "final": 148500,
+                "discountPercent": 50
             },
             "AUD": {
                 "initial": 2950,
-                "final": 295,
-                "discountPercent": 90
+                "final": 1475,
+                "discountPercent": 50
             },
             "CAD": {
                 "initial": 2599,
-                "final": 259,
-                "discountPercent": 90
+                "final": 1299,
+                "discountPercent": 50
             }
         },
         "milestones": {
             "primary": 1,
-            "primaryText": "Comically Good [50\u2605]\nSeparately, clear Legendary mode and clear the game without breaking your combo.",
+            "primaryText": "Sci-Fighter [15\u2605]\nComplete all challenges for each boss.",
             "secondary": 0,
             "secondaryText": "",
-            "community": 0,
-            "communityText": "",
-            "achievements": 47
+            "community": 1,
+            "communityText": "NanoApocalypse\nDefeat each boss without getting hit.",
+            "achievements": 33
         },
         "CETags": {
             "genre": [
-                "Rogue-like",
-                "Action-Platformer",
-                "Run & Gun"
+                "Boss Rush",
+                "Hack & Slash"
             ],
             "info": [
-                "Mobile Supported"
+                "Female Protagonist",
+                "Overwhelmingly Positive",
+                "Has Community Objectives"
             ]
         },
         "gameTags": [
-            "Local Co-Op",
-            "Combat",
-            "Multiplayer",
+            "Boss Rush",
             "Action",
-            "Replay Value",
-            "Roguelike",
-            "Fast-Paced",
-            "Difficult",
-            "Online Co-Op",
-            "Old School",
-            "Platformer",
-            "Shooter",
-            "2D Platformer",
-            "Local Multiplayer",
+            "Dark",
+            "Action RPG",
+            "Bullet Hell",
+            "Hack and Slash",
+            "Futuristic",
+            "Souls-like",
+            "Spectacle fighter",
             "2D",
-            "Perma Death",
-            "Roguelite",
-            "Co-op",
-            "Side Scroller",
-            "Adventure"
+            "Pixel Graphics",
+            "Anime",
+            "Top-Down",
+            "Dark Fantasy",
+            "Robots",
+            "Sci-fi",
+            "Combat",
+            "Female Protagonist",
+            "Singleplayer",
+            "Indie"
         ],
         "languages": {
-            "english": "IAS",
-            "french": "IAS",
-            "german": "IAS",
-            "japanese": "IAS",
-            "spanish": "IAS",
-            "brazilian": "IAS",
-            "koreana": "IAS",
-            "polish": "IAS",
-            "russian": "IAS",
-            "schinese": "IAS"
+            "english": "I",
+            "french": "I",
+            "german": "I",
+            "japanese": "I",
+            "spanish": "I",
+            "brazilian": "I",
+            "koreana": "I",
+            "russian": "I",
+            "schinese": "I",
+            "tchinese": "I"
         }
     }
 }
-var gameOfDayDate = '2027-01-01'
+var gameOfDayDate = '2027-01-02'
