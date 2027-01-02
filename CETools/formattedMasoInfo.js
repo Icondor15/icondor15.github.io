@@ -429,7 +429,7 @@ var masoData =
         "tier": "2",
         "owners": 278,
         "completions": 153,
-        "playtime": 200.16492374727676,
+        "playtime": 200.17200435729853,
         "newestCompletion": "2026-11-03T22:38:01.000Z",
         "badges": {
             "count": 2,
@@ -1028,9 +1028,9 @@ var masoData =
         "description": "\ud83c\udf1f You get 4 colours - Blue for Splashing, Red for Sticking, Yellow for Bouncing, and Black for your future.",
         "tier": "5",
         "owners": 158,
-        "completions": 25,
-        "playtime": 72.31200000000001,
-        "newestCompletion": "2026-12-05T14:52:36.000Z"
+        "completions": 26,
+        "playtime": 71.06410256410257,
+        "newestCompletion": "2027-01-01T19:35:09.000Z"
     },
     "204180": {
         "description": "\u2606 The most unique challenging gameplay you\"ll probably find on steam",
@@ -4513,7 +4513,7 @@ var masoData =
         "tier": "0",
         "owners": 198,
         "completions": 2,
-        "playtime": 4861.216666666667,
+        "playtime": 4861.416666666666,
         "newestCompletion": "2026-12-14T00:05:54.000Z",
         "badges": {
             "count": 1,
